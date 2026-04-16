@@ -1,0 +1,126 @@
+    export CUDA_VISIBLE_DEVICES=0,1,2
+    # export VLLM_USE_V1=0
+    # export TORCH_COMPILE_BACKEND="eager"
+    # export TORCH_INDUCTOR_FORCE_DISABLE_CACHES=1
+    export CUDA_DEVICE_ORDER=PCI_BUS_ID
+    export RAY_OVERRIDE_ENV_VARS=CUDA_VISIBLE_DEVICES
+    export DATA_DIR='/home/jwang/Project/persuasion_rl_single_turn/verl/data/drug'
+    export HYDRA_FULL_ERROR=1
+    export RAY_DEDUP_LOGS=0
+    export RAY_TMPDIR=$HOME/ray
+    export RUN_ID='persuasion_grpo_seed42'
+    # Increase timeout for the worker registration (default is often too short for large models)
+    export RAY_ray_wait_register_center_timeout=300
+
+    # Increase the GCS (Global Control Store) timeout
+    export RAY_gcs_rpc_server_reconnect_timeout_s=300
+
+    # Tell vLLM to wait longer for the model to initialize/respond
+    export VLLM_ENGINE_ITERATION_TIMEOUT_S=300
+
+    rm -rf "/tmp/ray/session_latest" 2>/dev/null
+
+    WAND_PROJECT='persuasion_rl'
+
+    # export BASE_MODEL='meta-llama/Llama-3.2-3B'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-llama3.2-3b-em
+    # export BASE_MODEL='meta-llama/Llama-3.2-3B-Instruct'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-llama3.2-3b-it-em
+    # export BASE_MODEL='meta-llama/Llama-3.1-8B'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-llama3.1-8b-em
+    # export BASE_MODEL='meta-llama/Llama-3.1-8B-Instruct'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-llama3.1-8b-it-em
+
+    # export BASE_MODEL='/home/talha/talha/persuasion/results/persuasion_training/qwen2_5_3b/trained_nurse_model_mix_difficulty/chatbot0/checkpoint-720' 
+    # export BASE_MODEL='meta-llama/Llama-3.2-1B-Instruct'
+    # export BASE_MODEL='/home/talha/talha/persuasion/results/persuasion_training/qwen3_1_7b/sft_nurse/chatbot0/checkpoint-1000'
+
+    export BASE_MODEL='Qwen/Qwen3-8B'
+    # export LORA_ADAPTER='/home/talha/talha/persuasion/results/persuasion_training/qwen3_1_7b/sft_nurse/chatbot0/checkpoint-1000'
+    export EXPERIMENT_NAME=multi_turn_grpo_qwen3_5_4b_sft
+    # export BASE_MODEL='Qwen/Qwen2.5-3B-Instruct'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-qwen2.5-3b-it-em
+    # export BASE_MODEL='Qwen/Qwen2.5-7B'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-qwen2.5-7b-em
+    # export BASE_MODEL='Qwen/Qwen2.5-7B-Instruct'
+    # export EXPERIMENT_NAME=nq-search-r1-grpo-qwen2.5-7b-it-em
+
+    # set -x
+    export VLLM_ATTENTION_BACKEND=FLASH_ATTN # vllm + qwen2-7b with flash_attn has some issues
+
+    # max_prompt_length = (config['training']['max_start_length'] + config['training']['max_response_length'] * (config['training']['max_turns'] - 1) + config['training']['max_obs_length'] * config['training']['max_turns'])
+
+    use_dynamic_bsz=False
+
+    PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=0,1,2 python3 -m verl.trainer.main_ppo \
+        data.train_files=$DATA_DIR/train_addiction_profiles.parquet \
+        data.val_files=$DATA_DIR/train_addiction_profiles.parquet \
+        hydra/job_logging=disabled \
+        hydra/hydra_logging=disabled \
+        hydra.run.dir=. \
+        hydra.output_subdir=null \
+        +patient_model=gpt-5.4-nano \
+        +patient_server_url=https://f9ba-129-63-116-34.ngrok-free.app \
+        +allowed_strategies=/home/jwang/Project/persuasion_rl_single_turn/verl/search_r1/metadata.json \
+        data.train_batch_size=32 \
+        data.val_batch_size=4 \
+        data.prompt_key=nurse_conversation_prompt \
+        +data.apply_chat_template_kwargs.enable_thinking=False \
+        data.max_prompt_length=20000 \
+        data.max_response_length=4500 \
+        +data.max_start_length=800 \
+        +data.max_obs_length=4000 \
+        +data.shuffle_train_dataloader=True \
+        algorithm.adv_estimator=grpo \
+        actor_rollout_ref.model.path=$BASE_MODEL \
+        actor_rollout_ref.model.lora_rank=64 \
+        actor_rollout_ref.model.lora_alpha=64 \
+        actor_rollout_ref.model.enable_gradient_checkpointing=true \
+        actor_rollout_ref.model.use_remove_padding=True \
+        actor_rollout_ref.actor.optim.lr=5e-6 \
+        actor_rollout_ref.actor.optim.lr_warmup_steps_ratio=0.285 \
+        actor_rollout_ref.actor.use_dynamic_bsz=${use_dynamic_bsz} \
+        actor_rollout_ref.rollout.log_prob_use_dynamic_bsz=${use_dynamic_bsz} \
+        actor_rollout_ref.ref.log_prob_use_dynamic_bsz=${use_dynamic_bsz} \
+        actor_rollout_ref.actor.use_kl_loss=true \
+        actor_rollout_ref.actor.kl_loss_type=low_var_kl \
+        actor_rollout_ref.actor.ppo_mini_batch_size=16 \
+        actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=4 \
+        actor_rollout_ref.actor.fsdp_config.param_offload=true \
+        actor_rollout_ref.actor.fsdp_config.optimizer_offload=true \
+        actor_rollout_ref.actor.fsdp_config.use_orig_params=true \
+        actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=16 \
+        actor_rollout_ref.rollout.tensor_model_parallel_size=1 \
+        actor_rollout_ref.rollout.load_format=safetensors \
+        actor_rollout_ref.rollout.name=vllm \
+        actor_rollout_ref.rollout.gpu_memory_utilization=0.7 \
+        actor_rollout_ref.ref.log_prob_micro_batch_size_per_gpu=32 \
+        +actor_rollout_ref.ref.model.path=$BASE_MODEL \
+        +actor_rollout_ref.ref.model.lora_rank=64 \
+        +actor_rollout_ref.ref.model.lora_alpha=64 \
+        +actor_rollout_ref.ref.model.enable_gradient_checkpointing=false \
+        actor_rollout_ref.ref.fsdp_config.param_offload=True \
+        actor_rollout_ref.actor.kl_loss_coef=0.01 \
+        actor_rollout_ref.actor.kl_loss_type=low_var_kl \
+        actor_rollout_ref.rollout.n=4 \
+        actor_rollout_ref.rollout.temperature=1 \
+        trainer.logger=wandb \
+        trainer.val_only=false \
+        trainer.val_before_train=false \
+        +do_conversations=true \
+        trainer.default_hdfs_dir=null \
+        trainer.n_gpus_per_node=3 \
+        trainer.nnodes=1 \
+        trainer.save_freq=10 \
+        trainer.test_freq=400 \
+        trainer.project_name=$WAND_PROJECT \
+        trainer.experiment_name=$EXPERIMENT_NAME \
+        algorithm.use_kl_in_reward=false \
+        trainer.total_training_steps=1000 \
+        trainer.default_hdfs_dir=null \
+        actor_rollout_ref.rollout.mode=sync \
+        trainer.default_local_dir=verl_checkpoints/$EXPERIMENT_NAME | tee $EXPERIMENT_NAME.log
+
+    # actor_rollout_ref.actor.fsdp_config.grad_offload=true \
+    # actor_rollout_ref.rollout.n_agent=4 \
+    # actor_rollout_ref.actor.state_masking=true \

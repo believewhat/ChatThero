@@ -1,0 +1,15 @@
+wandb: Detected [openai] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai/
+Checkpoint tracker file does not exist: /home/jwang/Project/persuasion_rl_single_turn/verl/verl_checkpoints/multi_turn_grpo_qwen3_5_4b_sft/latest_checkpointed_iteration.txt
+Training from scratch
+Training Progress:   0%|          | 0/1000 [00:00<?, ?it/s]
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+> [32m/home/jwang/Project/persuasion_rl_single_turn/verl/search_r1/llm_agent/single_visit_generation.py[39m([92m222[39m)[36m_patient_respond_batch[39m[34m()[39m
+[32m    221[39m             ipdb.set_trace()
+[32m--> 222[39m             [38;5;28;01mwith[39;00m ThreadPoolExecutor(max_workers=bs) [38;5;28;01mas[39;00m ex:
+[32m    223[39m                 future_to_idx = {
+
+ipdb> ipdb> '{\n  "response":"Thanks… I really appreciate you saying that. I’m not gonna lie, part of me feels like I’ve tried so many times that I don’t even know what would be different now. But yeah, I do want balance—weed’s been a big coping thing for me, especially with the anxiety/derealization stuff. \\n\\nWhen I’m around friends who smoke it gets really hard, like I want to be there but I don’t want to slip again. I’m open to hearing what kinds of small steps you mean though—nothing too intense.",\n  "persuasion_rating":6\n}'
+ipdb>

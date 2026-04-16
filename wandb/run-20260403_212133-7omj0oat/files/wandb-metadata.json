@@ -1,0 +1,35 @@
+{
+  "os":  "Linux-6.8.0-106-generic-x86_64-with-glibc2.39",
+  "python":  "CPython 3.12.0",
+  "startedAt":  "2026-04-04T01:21:33.524103Z",
+  "args":  [
+    "--node-ip-address=172.16.34.19",
+    "--node-manager-port=46183",
+    "--object-store-name=/home/jwang/ray/ray/session_2026-04-03_21-19-32_555615_3017989/sockets/plasma_store",
+    "--raylet-name=/home/jwang/ray/ray/session_2026-04-03_21-19-32_555615_3017989/sockets/raylet",
+    "--redis-address=None",
+    "--metrics-agent-port=0",
+    "--logging-rotate-bytes=536870912",
+    "--logging-rotate-backup-count=5",
+    "--runtime-env-agent-port=0",
+    "--gcs-address=172.16.34.19:41515",
+    "--session-name=session_2026-04-03_21-19-32_555615_3017989",
+    "--temp-dir=/home/jwang/ray/ray",
+    "--webui=127.0.0.1:8267",
+    "--cluster-id=01d0ce405e99bec2b6d3df39cb52b7e3704d5bd72d1417eb440aad2f",
+    "--worker-id=1101f43390f1556421c8083f0315f793814411be314551e6a26b5ed0",
+    "--worker-launch-time-ms=1775265582695",
+    "--node-id=252dfb6649364172b4fef56e0c31eeebac741b7c8b5e8f985a366c96",
+    "--runtime-env-hash=-1580796864"
+  ],
+  "program":  "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/ray/_private/workers/default_worker.py",
+  "git":  {
+    "remote":  "https://github.com/talha1503/persuasion_rl_single_turn",
+    "commit":  "ce5d276d40ecafca5e64e20b272fff652da5532e"
+  },
+  "email":  "jundawang@umass.edu",
+  "root":  "/home/jwang/Project/persuasion_rl_single_turn/verl",
+  "host":  "lambda",
+  "executable":  "/home/talha/miniconda3/envs/verl_single_turn_rl/bin/python3",
+  "writerId":  "ah2z52h09dsd4hk19qc284untje1hho7"
+}

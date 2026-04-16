@@ -1,0 +1,33 @@
+wandb: Detected [openai] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai/
+Checkpoint tracker file does not exist: /home/jwang/Project/persuasion_rl_single_turn/verl/verl_checkpoints/multi_turn_grpo_qwen3_5_4b_sft/latest_checkpointed_iteration.txt
+Training from scratch
+Training Progress:   0%|          | 1/1000 [2:54:07<2899:08:28, 10447.36s/it]ERROR:2026-04-04 03:29:27,159:OpenAI patient call failed: Error code: 400 - {'error': {'message': "We could not parse the JSON body of your request. (HINT: This likely means you aren't using your HTTP library correctly. The OpenAI API expects a JSON payload, but what was sent was not valid JSON. If you have trouble figuring out how to fix this, please contact us through our help center at help.openai.com.)", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+Traceback (most recent call last):
+  File "/home/jwang/Project/persuasion_rl_single_turn/verl/search_r1/llm_agent/single_visit_generation.py", line 196, in _one_call
+    completion = self.patient_client.chat.completions.create(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_utils/_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/resources/chat/completions/completions.py", line 1135, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': "We could not parse the JSON body of your request. (HINT: This likely means you aren't using your HTTP library correctly. The OpenAI API expects a JSON payload, but what was sent was not valid JSON. If you have trouble figuring out how to fix this, please contact us through our help center at help.openai.com.)", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+Training Progress:   0%|          | 4/1000 [11:22:15<2820:01:54, 10192.89s/it]
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']

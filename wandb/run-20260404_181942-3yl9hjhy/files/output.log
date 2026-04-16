@@ -1,0 +1,16 @@
+wandb: Detected [openai] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai/
+Checkpoint tracker file does not exist: /home/jwang/Project/persuasion_rl_single_turn/verl/verl_checkpoints/multi_turn_grpo_qwen3_5_4b_sft/latest_checkpointed_iteration.txt
+Training from scratch
+Training Progress:   0%|          | 0/1000 [00:00<?, ?it/s]
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+> [32m/home/jwang/Project/persuasion_rl_single_turn/verl/search_r1/llm_agent/single_visit_generation.py[39m([92m686[39m)[36m_wrap_as_assistant_tokens[39m[34m()[39m
+[32m    685[39m             ipdb.set_trace()
+[32m--> 686[39m         [38;5;28;01mreturn[39;00m ids
+[32m    687[39m
+
+ipdb> [{'role': 'assistant', 'content': "You're showing strength by showing up, even when it's not perfect. Whether the afternoon feels uncertain or not, your effort to ride the wave with breathing and grounding is powerful. I’ll be here after work to listen—no matter what happens. You're not alone, and your courage is already making a difference. Take care. \ud83d\ude4f"}]
+ipdb> *** TypeError: TextEncodeInput must be Union[TextInputSequence, Tuple[InputSequence, InputSequence]]
+ipdb>

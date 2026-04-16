@@ -1,0 +1,46 @@
+wandb: Detected [openai] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai/
+Checkpoint tracker file does not exist: /home/jwang/Project/persuasion_rl_single_turn/verl/verl_checkpoints/multi_turn_grpo_qwen3_5_4b_sft/latest_checkpointed_iteration.txt
+Training from scratch
+Training Progress:   0%|          | 0/1000 [00:00<?, ?it/s]ERROR:2026-04-04 22:13:59,097:OpenAI patient call failed. req_id=72363543-582b-4043-90f3-e59c85b15829
+AVAILABLE KEYS: _StringKeys(dict_keys(['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']))
+TRYING TO POP: ['input_ids', 'attention_mask', 'position_ids', 'nurse_conversation_prompt_input_ids', 'patient_conversation_prompt_input_ids']
+Traceback (most recent call last):
+  File "/home/jwang/Project/persuasion_rl_single_turn/verl/search_r1/llm_agent/single_visit_generation.py", line 214, in _one_call
+    completion = self.patient_client.chat.completions.create(**payload)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_utils/_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/resources/chat/completions/completions.py", line 1135, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_base_client.py", line 968, in request
+    request = self._build_request(options, retries_taken=retries_taken)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/openai/_base_client.py", line 547, in _build_request
+    return self._client.build_request(  # pyright: ignore[reportUnknownMemberType]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/httpx/_client.py", line 378, in build_request
+    return Request(
+           ^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/httpx/_models.py", line 408, in __init__
+    headers, stream = encode_request(
+                      ^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/httpx/_content.py", line 216, in encode_request
+    return encode_json(json)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/httpx/_content.py", line 179, in encode_json
+    ).encode("utf-8")
+      ^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'utf-8' codec can't encode characters in position 7157-7158: surrogates not allowed
+> [32m/home/jwang/Project/persuasion_rl_single_turn/verl/search_r1/llm_agent/single_visit_generation.py[39m([92m267[39m)[36m_one_call[39m[34m()[39m
+[32m    266[39m                 ipdb.set_trace()
+[32m--> 267[39m                 return json.dumps({
+[32m    268[39m                     [33m"response"[39m: [33m""[39m,
+
+ipdb>

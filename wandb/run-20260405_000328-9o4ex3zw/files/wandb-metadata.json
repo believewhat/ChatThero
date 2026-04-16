@@ -1,0 +1,107 @@
+{
+  "os":  "Linux-6.8.0-106-generic-x86_64-with-glibc2.39",
+  "python":  "CPython 3.12.0",
+  "startedAt":  "2026-04-05T04:03:28.356740Z",
+  "args":  [
+    "--node-ip-address=172.16.34.19",
+    "--node-manager-port=44661",
+    "--object-store-name=/home/jwang/ray/ray/session_2026-04-05_00-01-10_992771_501479/sockets/plasma_store",
+    "--raylet-name=/home/jwang/ray/ray/session_2026-04-05_00-01-10_992771_501479/sockets/raylet",
+    "--redis-address=None",
+    "--metrics-agent-port=0",
+    "--logging-rotate-bytes=536870912",
+    "--logging-rotate-backup-count=5",
+    "--runtime-env-agent-port=0",
+    "--gcs-address=172.16.34.19:42757",
+    "--session-name=session_2026-04-05_00-01-10_992771_501479",
+    "--temp-dir=/home/jwang/ray/ray",
+    "--webui=127.0.0.1:8267",
+    "--cluster-id=b7f1d189889199a5f390bebca5e6d91e16f4d51ad035c8c7b8df1f09",
+    "--worker-id=3529dc220f5fc244ac8af6827ab33a0ccb3e3d33317ea162c24b6c6b",
+    "--worker-launch-time-ms=1775361681149",
+    "--node-id=d399cf4c6bc9b117f7cb5a0a44dda7ef3d1fdcfd8e2819bbfeabae2f",
+    "--runtime-env-hash=-1580796864"
+  ],
+  "program":  "/home/talha/miniconda3/envs/verl_single_turn_rl/lib/python3.12/site-packages/ray/_private/workers/default_worker.py",
+  "git":  {
+    "remote":  "https://github.com/talha1503/persuasion_rl_single_turn",
+    "commit":  "ce5d276d40ecafca5e64e20b272fff652da5532e"
+  },
+  "email":  "jundawang@umass.edu",
+  "root":  "/home/jwang/Project/persuasion_rl_single_turn/verl",
+  "host":  "lambda",
+  "executable":  "/home/talha/miniconda3/envs/verl_single_turn_rl/bin/python3",
+  "cpu_count":  64,
+  "cpu_count_logical":  128,
+  "gpu":  "NVIDIA H200 NVL",
+  "gpu_count":  8,
+  "disk":  {
+    "/":  {
+      "total":  "791382802432",
+      "used":  "57845972992"
+    }
+  },
+  "memory":  {
+    "total":  "1077211099136"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-7aab0acb-31ca-904c-7659-2ff1a1076d19"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-b8f057be-8a68-2acf-795f-3cbfdda5fba9"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-6ce5f0a6-a57d-1c11-1176-9235ec053153"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-a50d21cf-8134-110d-8e04-ecbd3680f274"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-854227c5-71f6-fef3-376a-a88a02dff7ed"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-24fca753-9663-d04e-39e2-83caa73ea1fe"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-c494d0d7-46bb-a0df-bc85-2bad7fe4eafa"
+    },
+    {
+      "name":  "NVIDIA H200 NVL",
+      "memoryTotal":  "150754820096",
+      "cudaCores":  16896,
+      "architecture":  "Hopper",
+      "uuid":  "GPU-889179fc-5767-08b2-8694-4b50b5016121"
+    }
+  ],
+  "cudaVersion":  "13.1",
+  "writerId":  "11a0dhaz9sfkjqt5wncjd3qgj94158l8"
+}
