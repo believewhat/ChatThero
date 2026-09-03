@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_25dbd3bc8660be5f",
+  "profile_id": "pt_25dbd3bc8660be5f",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Bring me up to date on your smoking and what happened with the plan for one workday.",
+      "exchange_id": "v4_e01",
+      "patient": "I did some of it on one day, but I did not do everything. I am still smoking daily. My smoking went up during a few awful workdays and has dropped back somewhat, although I do not know my exact average.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "work_component_review",
+      "doctor": "Please walk me through the work step you used that day.",
+      "exchange_id": "v4_e02",
+      "patient": "It was late in the day, and I was already behind when my manager sent another request to redo part of the report. My jaw felt tight. I was annoyed and stuck. I picked the next thing to do in the report and worked on it for roughly ten minutes. That was as far as I went. There was no real conflict between priorities, so I had no reason to ask about them.",
+      "stage": "work_component_review"
+    },
+    {
+      "controller_key": "work_component_effect",
+      "doctor": "How did the ten minutes affect the rest of that episode?",
+      "exchange_id": "v4_e03",
+      "patient": "It got me moving instead of just staring at the screen. I also felt a little less trapped, but only a little. When my usual break came, I went outside and smoked anyway. I came back and worked on the report, although I cannot say whether the ten minutes helped me return or whether I simply knew I had to keep going. It did not obviously affect whether I smoked.",
+      "stage": "work_component_effect"
+    },
+    {
+      "controller_key": "work_component_burden",
+      "doctor": "How manageable did the work step feel while you were already under pressure?",
+      "exchange_id": "v4_e04",
+      "patient": "Picking one next step was manageable. Keeping the rest of the plan in my head was the problem. Even two small things can feel like extra work on a terrible day. I did not want another decision about what could wait, and I did not want the plan to become one more thing I could mess up.",
+      "stage": "work_component_burden"
+    },
+    {
+      "controller_key": "access_component_opportunity",
+      "doctor": "The added pieces were beginning to compete with the work itself. Did you later find your hand moving toward the desk drawer automatically?",
+      "exchange_id": "v4_e05",
+      "patient": "Yes. Later on, I reached toward it without really thinking. The pack was still in the drawer. A coworker was not offering me a cigarette then.",
+      "stage": "access_component_opportunity"
+    },
+    {
+      "controller_key": "access_component_steps_and_effect",
+      "doctor": "Please continue from the moment you noticed yourself reaching.",
+      "exchange_id": "v4_e06",
+      "patient": "I caught myself and kept the drawer shut for a few minutes. At my regular break, I opened it, took a cigarette, and smoked. I left the pack where it was because I still did not know whether another place would be allowed or secure. Finding that out felt like one more job, so I did not check. Keeping the drawer closed interrupted me briefly, but it did not stop me from smoking or make the work any easier. Afterward, it seemed a bit pointless, though it was not a big problem.",
+      "stage": "access_component_steps_and_effect"
+    },
+    {
+      "controller_key": "prior_plan_appraisal",
+      "doctor": "Tell me how the remaining stressful moments went after that.",
+      "exchange_id": "v4_e07",
+      "patient": "There were more rough moments, but I did not repeat any of it or count those moments as trying the plan again. The ten minutes helped me begin, and the closed drawer held me up briefly. I still smoked. I do not see that as a win, but I also do not think it means I blew everything because I only did some of the pieces.",
+      "stage": "prior_plan_appraisal"
+    },
+    {
+      "controller_key": "historical_plan_interpretation",
+      "doctor": "You used part of the plan during a difficult work period, with mixed results rather than resistance or a personal failing. The separate morning-routine and coworker-offer proposal was not chosen because you rejected changing coffee, targeting the morning cigarette, rehearsing coworker interactions, and allowing partner support to become monitoring. Does that record sound accurate to you?",
+      "exchange_id": "v4_e08",
+      "patient": "Yes. I did some pieces on one difficult day, and the result was uneven. The extra effort and the unanswered storage question mattered. I never agreed to the ideas about coffee, mornings, coworkers, or my partner checking on me.",
+      "stage": "historical_plan_interpretation"
+    },
+    {
+      "controller_key": "current_smoking_state_and_setback_language",
+      "doctor": "Because you continued smoking throughout, I would treat the temporary increase as a setback, not a lapse after becoming smoke-free or a relapse after abstinence. How does your current amount compare with those hardest days?",
+      "exchange_id": "v4_e09",
+      "patient": "On the worst workdays, I was smoking around twenty-four or twenty-five cigarettes a day, and maybe slightly more. Now it is probably nearer twenty or twenty-two, but I am not certain of the average. I never had a smoke-free stretch, and I still smoke every day. Your wording makes sense because I had not stopped in the first place. I just do not want the increase brushed aside or treated as a sign that everything is hopeless.",
+      "stage": "current_smoking_state_and_setback_language"
+    },
+    {
+      "controller_key": "craving_withdrawal_and_functioning",
+      "doctor": "What do you notice in yourself and in your daily functioning when you delay a cigarette?",
+      "exchange_id": "v4_e10",
+      "patient": "The craving gets very loud. I feel restless, tense, and irritable, and I keep thinking about when I can get away to smoke. If I wait longer, I lose focus and start rereading things. I feel wound up, not depressed. I slept badly for several nights when the work was building up, but my sleep is mostly all right when work settles down. My appetite is about the same, though I may snack more. I still handle my normal responsibilities, and I have not been unable to function.",
+      "stage": "craving_withdrawal_and_functioning"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "craving_withdrawal_and_functioning_followup_1",
+      "stage": "craving_withdrawal_and_functioning",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "Still, I plan breaks around cigarettes, stay at the desk too long sometimes, and sometimes put off a task while waiting to go out for one. After the recent cigarette at work, I did return to the report."
+    },
+    {
+      "controller_key": "specific_smoking_chain",
+      "doctor": "Take me through a recent cigarette from the beginning of the situation.",
+      "exchange_id": "v4_e12",
+      "patient": "I was working late at my desk and was already behind. I had been looking at the same report for far too long when my manager sent another message asking for changes. I had not taken a proper break, and I felt pinned to the screen. My jaw was tight, my shoulders were up, and I felt trapped, irritated, and restless. I kept looking at the clock. I remember thinking, \"I cannot deal with another thing right now.\"",
+      "stage": "specific_smoking_chain"
+    },
+    {
+      "controller_key": "smoking_function_access_and_effect",
+      "doctor": "What happened next?",
+      "exchange_id": "v4_e13",
+      "patient": "I wanted five minutes away from the screen and a definite stopping point around all that unfinished work. I did not expect smoking to repair the report. The pack was right in my desk drawer, so taking one required almost no thought. I went outside and smoked it, and nobody had offered it to me. I calmed down for a few minutes and got the break I wanted. Then I still had the same report to change, I was still behind, and the work was no easier. Smoking got me away from the screen briefly, but it did nothing about what remained unfinished.",
+      "stage": "smoking_function_access_and_effect"
+    },
+    {
+      "controller_key": "separate_smoking_pathways",
+      "doctor": "Outside that work situation, what different patterns do you notice around smoking?",
+      "exchange_id": "v4_e14",
+      "patient": "The first cigarette in the morning is mostly waking up, coffee, the routine, and wanting nicotine. Some cigarettes are simply habit, and some I enjoy. Smoking is easy around coworkers because somebody often has cigarettes or offers one. If I have a couple of beers on a weekend, I may want to smoke more. I also smoke cannabis on a couple of evenings in some weeks, usually separately from cigarettes. I do not know the exact timing well enough to say whether cannabis changes my cigarette cravings.",
+      "stage": "separate_smoking_pathways"
+    },
+    {
+      "controller_key": "historical_aid_review",
+      "doctor": "For the historical record only, have you started or retried any nicotine product or prescription medicine for smoking?",
+      "exchange_id": "v4_e15",
+      "patient": "No, I have not started or retried anything. In the past, I used nicotine gum once or twice, but I hated the taste. I wore a nicotine patch for about four days and could not tell whether it was helping. It made the skin underneath itch and gave me unusually vivid dreams. I have never tried a nicotine lozenge, varenicline, or bupropion.",
+      "stage": "historical_aid_review"
+    },
+    {
+      "controller_key": "physical_and_safety_review",
+      "doctor": "Please update me on the morning cough, any physical warning signs, and your personal safety.",
+      "exchange_id": "v4_e16",
+      "patient": "The morning cough has not changed. I have had no chest pain or severe shortness of breath. I have not thought about hurting myself, and I have not felt unable to keep myself safe.",
+      "stage": "physical_and_safety_review"
+    },
+    {
+      "controller_key": "reasons_and_boundaries",
+      "doctor": "What keeps this worth discussing, and what limits do you need me to respect?",
+      "exchange_id": "v4_e17",
+      "patient": "I hate having to arrange my day around cigarettes, and I hate how my clothes smell. I want to make more sense of what is happening, but I do not want to lose the quick break or make some huge promise.",
+      "stage": "reasons_and_boundaries"
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "reasons_and_boundaries_followup_1",
+      "stage": "reasons_and_boundaries",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I am not ready to say I will quit now, choose a quit date, become abstinent, smoke no cigarettes, lower my number, or change the morning cigarette."
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "reasons_and_boundaries_followup_2",
+      "stage": "reasons_and_boundaries",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I do not want to change where I drink coffee or repeat a plan every day for a week. I also do not want a mandatory break without smoking, moving the pack if I have to investigate workplace permission, rehearsing anything with coworkers, involving my partner, being monitored, or keeping a diary or worksheet. I do not want paperwork, medicine, or a nicotine product added either. Most of all, please do not explain every cigarette as the same work-stress problem."
+    },
+    {
+      "controller_key": "tentative_shared_formulation",
+      "doctor": "My current understanding is that you continue to smoke daily, probably around twenty to twenty-two cigarettes, although the exact average remains uncertain. The previous work-and-access plan had partial use. The ten-minute work block helped you begin and eased the trapped feeling a little, while closing the drawer briefly delayed access but did not clearly alter smoking. What would you correct in that understanding?",
+      "exchange_id": "v4_e20",
+      "patient": "Most of it fits. I did some pieces of the plan, not all of them, and I do not want that turned into me failing. The need to get away from the work and the trapped feeling are real. Please keep the morning cigarettes, the ones I enjoy, the social ones, alcohol, and the possible cannabis connection separate. I still do not know the answers to those open questions, and I have not found some hidden reason underneath all of this.",
+      "stage": "tentative_shared_formulation"
+    },
+    {
+      "controller_key": "initial_options_and_objection_off_table_ack",
+      "doctor": "You ruled out moving the pack or changing access, and I do not want to keep bringing it back. What is the main condition a better plan needs to meet?",
+      "exchange_id": "v4_e21",
+      "patient": "If the plan itself begins to feel like extra work, I need the action to fit inside what I am already doing.",
+      "stage": "shared_decision_after_prior_rejection"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your objections fit the evidence. The new trigger for the smoking-decision part will be the ordinary break itself, not the drawer reach. We would revise or stop the plan if it felt like another assignment, increased pressure, failed to provide a genuine boundary, seemed pointless or controlling, worsened functioning or safety, or began to require another person, workplace permission, paperwork, medicine, or a nicotine product. Are you willing to try that revised sequence once without promising a smoking result?",
+      "exchange_id": "v4_e22",
+      "patient": "I can try it once on a workday as long as the ten-minute part stays simple and nobody turns the break into a rule that I cannot smoke. I will not do anything with the pack for this plan. Even outside it, I would only move the pack if I already knew the place was allowed and secure. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target. Next time, I can tell you how it went.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "We have a limited but genuine agreement, and this revised plan has not been used yet, so it has no outcome at this point. If the relevant moment never occurs, or if the plan feels pointless, burdensome, unavailable, controlling, unsafe, or unrelated to what is happening, we will use that information to revise it rather than tell you to make a greater effort. At our next visit, we will examine what actually happened and keep only what was useful rather than grade the day.",
+  "patient_close": "Okay. Trying it once within those limits feels reasonable. I know I am coming back to describe what happened, not to prove anything."
+}

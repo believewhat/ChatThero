@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_54b46d03b944cf78",
+  "profile_id": "pt_54b46d03b944cf78",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Since our last visit, what has happened with your tobacco use and the situations where smoking comes up?",
+      "exchange_id": "v2_e01",
+      "patient": "I tried some of the things we discussed. I have not slipped back into smoking every evening, although I still get cravings.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "current_interval_use",
+      "doctor": "Tell me what you have smoked since then.",
+      "exchange_id": "v2_e02",
+      "patient": "At one gathering, I had a few pulls from a spliff that contained tobacco. That was the only time. I did not buy any tobacco, and I have not smoked it since that night.",
+      "stage": "current_interval_use"
+    },
+    {
+      "controller_key": "lapse_chain_opening",
+      "doctor": "Please walk me through what led up to that evening.",
+      "exchange_id": "v2_e03",
+      "patient": "It was a gathering with the work group after work. A friend had sent a message saying everyone was meeting. I was tired, and by the time I arrived I was already somewhat restless.",
+      "stage": "lapse_chain_opening"
+    },
+    {
+      "controller_key": "lapse_body_emotion_and_meaning",
+      "doctor": "Tell me what was going on inside you and what you wanted from smoking at that point.",
+      "exchange_id": "v2_e04",
+      "patient": "I was wound up and could not settle. I wanted the evening to be easier. Part of me wanted the tobacco feeling, and part of me hated sitting there as the only person not taking part.",
+      "stage": "lapse_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "lapse_access_and_action",
+      "doctor": "How did the situation move from feeling that way to smoking?",
+      "exchange_id": "v2_e05",
+      "patient": "Somebody passed me the spliff. I turned it down the first time, but I stayed where everyone was smoking. When it came around later, I took a few pulls. I never moved away from that part of the gathering.",
+      "stage": "lapse_access_and_action"
+    },
+    {
+      "controller_key": "lapse_effect_and_limits",
+      "doctor": "What did smoking change in the moment, and what did it leave untouched?",
+      "exchange_id": "v2_e06",
+      "patient": "For a short time, I was calmer and felt more like part of the group. Talking became easier. I was still tired, though, and nothing about the problems at work had changed. Later, I started thinking about smoking again.",
+      "stage": "lapse_effect_and_limits"
+    },
+    {
+      "controller_key": "lapse_recovery",
+      "doctor": "Those few pulls were a brief lapse, followed by a successful same-evening recovery rather than a return to daily use. What did you do after you stopped?",
+      "exchange_id": "v2_e07",
+      "patient": "I did not smoke any more that night. I did not go out and buy tobacco, and I have stayed away from it since then. I felt disappointed, but I did not tell myself that I might as well start again every day.",
+      "stage": "lapse_recovery"
+    },
+    {
+      "controller_key": "specific_social_plan_review",
+      "doctor": "What happened with the planned non-smoking meeting with someone from the group?",
+      "exchange_id": "v2_e08",
+      "patient": "I met one of the colleagues for coffee. We talked as we normally would, and I never mentioned trying to stop. I did not ask them to keep an eye on me or deal with offers. Since that coffee happened, there was no need to set up a replacement meeting.",
+      "stage": "specific_social_plan_review"
+    },
+    {
+      "controller_key": "specific_social_plan_appraisal",
+      "doctor": "How did that coffee feel to you afterward?",
+      "exchange_id": "v2_e09",
+      "patient": "It felt real enough. We talked about work and plenty of unrelated things, so it did not feel like an activity I had invented just to avoid smoking. It was easy because I did not have to explain myself or put them in charge of anything. Still, it did not make me more sure of myself around the whole group. I found it worthwhile one-to-one, but it did not sort out the bigger problem.",
+      "stage": "specific_social_plan_appraisal"
+    },
+    {
+      "controller_key": "specific_transition_plan_review",
+      "doctor": "How did the after-work walk go?",
+      "exchange_id": "v2_e10",
+      "patient": "I started the familiar walk as soon as work finished and kept going for about twenty minutes. I completed it safely. I felt less tired and restless afterward, and I did not buy tobacco. It made that stretch after work easier, but it did not help as much once I joined the group.",
+      "stage": "specific_transition_plan_review"
+    },
+    {
+      "controller_key": "specific_transition_plan_mismatch",
+      "doctor": "The transition step was fully completed and helped before the gathering, while the group response was only partly carried out. What happened after you arrived and the spliff began going around?",
+      "exchange_id": "v2_e11",
+      "patient": "I went to the gathering anyway. I refused it once, but I did not leave when people kept passing it around. Later, I had the few pulls I mentioned. The walk was manageable; it just did not get me through being there with everyone smoking.",
+      "stage": "specific_transition_plan_mismatch"
+    },
+    {
+      "controller_key": "specific_lapse_recovery_plan_review",
+      "doctor": "After that lapse, how did the agreed recovery steps work in practice?",
+      "exchange_id": "v2_e12",
+      "patient": "Those parts suited me. I stopped after the few pulls, did not buy tobacco, and carried on from the next relevant day instead of waiting for a fresh week. I have not smoked tobacco again.",
+      "stage": "specific_lapse_recovery_plan_review"
+    },
+    {
+      "controller_key": "plan_burden_and_patient_appraisal",
+      "doctor": "When you look back over the week, what stands out about how the plans fit into your life?",
+      "exchange_id": "v2_e13",
+      "patient": "Nothing was particularly confusing. The coffee was simple enough, and the walk helped with the rough period after work. Being with the larger group is still where I get stuck. I do not want to spend the evening repeatedly walking out and missing the conversation I came for. I also do not want to keep records every day or have anyone watching me.",
+      "stage": "plan_burden_and_patient_appraisal"
+    },
+    {
+      "controller_key": "craving_and_withdrawal_review",
+      "doctor": "How has leaving tobacco out most of the time affected you since we last met?",
+      "exchange_id": "v2_e14",
+      "patient": "The cravings usually turn up after work or when I know the group will be smoking. They distract me, but they are not unbearable. I get a little fidgety and can be short with my partner. When a craving is strong, my concentration sometimes slips, although I am still getting my work done. My sleep and appetite have barely changed. Mostly, I feel irritated and disappointed rather than very low.",
+      "stage": "craving_and_withdrawal_review"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How are you managing day to day, including your safety?",
+      "exchange_id": "v2_e15",
+      "patient": "I am keeping up with work and my normal responsibilities. I have not felt unsafe, and I have had no thoughts about hurting myself or anybody else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "underlying_pressure_assessment",
+      "doctor": "What made that group moment especially hard for you?",
+      "exchange_id": "v2_e16",
+      "patient": "Several things were mixed together. I was tired and restless, and I wanted the tobacco feeling. I also wanted to be part of what everyone else was doing. Nobody forced me, and I did not think they were judging me. It just felt uncomfortable being the only person refusing, especially once someone put the spliff in my hand. I honestly cannot tell which part mattered most.",
+      "stage": "underlying_pressure_assessment"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "Here is how I would organize what we learned. The coffee was a completed and acceptable test of one-to-one connection, but its benefit did not extend to the larger group. The walk was also completed and helped with the tired, restless transition after work, yet it did not address the later handover of a spliff in the group. This pattern is linked to particular situations and does not define your identity or worth. What would you correct in that understanding?",
+      "exchange_id": "v2_e17",
+      "patient": "That is close. The walk did more for me than I expected, but only during the time right after work. Coffee with the colleague felt natural, yet it did not get me ready for the whole group. Sometimes I really do want the tobacco feeling, so it is not only about fitting in. I am relieved that those few pulls did not turn into regular smoking again. Otherwise, you have it right.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "historical_treatment_context",
+      "doctor": "I want the earlier cessation-aid history recorded accurately without turning it into a recommendation today. Please remind me what happened with nicotine gum and which aids you have never used.",
+      "exchange_id": "v2_e18",
+      "patient": "I used nicotine gum on and off for about a week. I disliked the taste, it made me nauseous, and I could not tell whether it helped. I have never used patches or lozenges, and I have never taken varenicline or bupropion. I do not want medication or a nicotine product added to today's plan.",
+      "stage": "historical_treatment_context"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "I recommend keeping only the parts that matched what happened, without expecting them to solve the larger group situation. The familiar walk can remain optional when it naturally helps after work, and not buying tobacco plus stopping on the same evening can remain the recovery boundary after any lapse. For the unresolved social setting, I recommend one limited experiment with two linked parts: preserving a genuine connection with one colleague outside smoking, then testing one deliberate response at the exact moment a spliff is handed to you. How does that plan sound to you?",
+      "exchange_id": "v2_e19",
+      "patient": "I am comfortable with keeping it limited. I do not want to lose the group or have anyone supervise me.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "upstream_social_bridge_lunch_plan",
+      "doctor": "For the connection part, I recommend asking the same colleague about one ordinary lunch lasting about thirty minutes, preferably during the workday or at another time that already fits naturally. If that colleague is unavailable, you will not chase the meeting or choose somebody else unless we agree on that change. If it feels staged, exposing, lonely, or as though the colleague has become responsible for you, we will stop this version rather than repeat it. How does that plan sound to you?",
+      "exchange_id": "v2_e20",
+      "patient": "I could invite that colleague to a normal lunch. I would not explain the smoking issue or put them in charge of me. The lunch could feel genuine, but I am not convinced it will make the larger gathering any easier.",
+      "stage": "upstream_social_bridge_lunch_plan"
+    },
+    {
+      "controller_key": "initial_direct_offer_plan",
+      "doctor": "For the gathering part, my initial recommendation is one rehearsal here and one selected opportunity with the group next week. At the first physical tension or restlessness after work, you would notice it if you can and spend about one minute releasing muscle tension. If a spliff is then handed to you, you would return it before taking a pull and give a brief, ordinary refusal. You would also stop if it brought discomfort, dizziness, panic, or greater awkwardness. How does that plan sound to you?",
+      "exchange_id": "v2_e21",
+      "patient": "The lunch could be worthwhile, but I still doubt it will affect what happens with everyone together. Relaxing my body for a minute will not give me the feeling I want from tobacco. By the time somebody places the spliff in my hand, I am already leaning toward taking it. I do not want to sit there feeling conspicuous while I perform an exercise, and I will not keep walking out and coming back. I also do not want us to act as if something helped when it did not.",
+      "stage": "initial_direct_offer_plan"
+    },
+    {
+      "controller_key": "response_to_objection_and_material_revision",
+      "doctor": "Your objection fits the evidence from the completed walk and coffee. A brief relaxation exercise cannot honestly be presented as a substitute for the tobacco effect, so I am dropping that element rather than asking you to work harder at it. I am also removing repeated departures. The revised plan will begin before the handover and center on one intentional decision, without claiming that you should feel calm or comfortable in the group.",
+      "exchange_id": "v2_e22",
+      "patient": "That sounds more realistic. I still expect to want it and feel awkward. If being there becomes too much. I can try it without predicting the outcome.",
+      "stage": "response_to_objection_and_material_revision"
+    },
+    {
+      "controller_key": "revised_acceptance_based_direct_offer_plan",
+      "doctor": "The revised recommendation applies to one chosen after-work gathering next week. It begins when the invitation arrives, or when you reach the gathering and see spliffs being passed. If you are able, hand it back immediately before taking a pull and use one brief refusal without explaining yourself. If you receive another offer or smoking takes over the evening, you can make one decision to leave and go home or to another safe, non-smoking place. How does that plan sound to you?",
+      "exchange_id": "v2_e23",
+      "patient": "I am willing to try it once. Handing the spliff straight back may still be hard, but at least I am not supposed to act comfortable when I am not. If it becomes too awkward, I may go home.",
+      "stage": "revised_acceptance_based_direct_offer_plan"
+    },
+    {
+      "controller_key": "revised_plan_boundaries_and_poor_fit",
+      "doctor": "This is a single limited trial, not a standing rule for every gathering. It includes no disclosure, designated supporter, monitoring, written tracking, medication, nicotine product, or requirement to keep attending under pressure. I would treat the plan as a poor fit, rather than a personal failure, if noticing the urge makes it overwhelming, you remember the response only after taking a pull, handing the spliff back creates direct pressure or unsafe conflict, or the experience feels exposing or coercive. How does that plan sound to you?",
+      "exchange_id": "v2_e24",
+      "patient": "I need those boundaries. I cannot promise that I will never smoke with the group again, and I do not know whether the cravings will change. I can accept that taking a few pulls would not force me to go back to smoking every day.",
+      "stage": "revised_plan_boundaries_and_poor_fit"
+    },
+    {
+      "controller_key": "in_session_rehearsal",
+      "doctor": "We can rehearse the handover once now without tobacco and without any explanation. Imagine that I have just passed you the spliff.",
+      "exchange_id": "v2_e25",
+      "patient": "I would say, \"No, thank you,\" and hand it straight back. I can manage that here, but doing it with the actual group still feels uncertain.",
+      "stage": "in_session_rehearsal"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Are you willing to ask that colleague about lunch if they are available and try handing the spliff back at one selected gathering, knowing that I will evaluate the fit rather than grade you on the outcome?",
+      "exchange_id": "v2_e26",
+      "patient": "I can ask about lunch, and I can try handing it back once. I am still unsure what I will do in the group, and I do not expect the urge to disappear. I may leave if the evening feels too uncomfortable. If I do take a few pulls, I will not use that as a reason to start smoking every day again.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "We have not resolved the larger group situation today, and I do not want to overstate what these plans can do. You do not need to record every urge or promise that all gatherings will go well. At our next visit, I will review what happened, whether either test met any of the needs tobacco has been meeting, and whether the recommendation should be retained, revised, or dropped. What else, if anything, do you need us to include before we finish?",
+  "patient_close": "No, I do not need anything added. I can try the lunch and the one hand-back attempt, even though I am still uncertain about the group. If either one does not suit me, we can change it without treating me as a failure."
+}

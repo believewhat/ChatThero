@@ -1,0 +1,108 @@
+{
+  "patient_id": "pt_2b9da8752cd534db",
+  "profile_id": "pt_2b9da8752cd534db",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "current_smoking_and_readiness",
+      "doctor": "Please bring me up to date on your smoking and on the limits of what you are willing to commit to right now.",
+      "exchange_id": "v5_e01",
+      "patient": "I am still at around 17 or 18 cigarettes most days. Nothing has really shifted overall, and I have not gone a full day without smoking. I smoked about half an hour ago. I usually have cigarettes in my bag or somewhere close. I do want to stop, but I cannot give you a quit date or promise a whole smoke-free day. I also do not want people acting as if I did nothing just because I kept smoking.",
+      "stage": "current_smoking_and_readiness"
+    },
+    {
+      "controller_key": "root_v5_review",
+      "doctor": "Continued smoking will not erase whatever effort occurred. Please tell me what happened when the home cue appeared, including what you used and what you noticed afterward.",
+      "exchange_id": "v5_e02",
+      "patient": "It came up once while I was home and getting ready to leave. My hands were fidgety, and I could feel myself getting wound up. I walked slowly along the usual indoor path, relaxed my hands, shoulders, and jaw, and breathed normally without counting. I stopped before the rough time was up, and I only checked the urge and that tense feeling for a moment. Maybe I was a little calmer for a few minutes, but I cannot say the walking did it. The craving stayed. I could not tell what happened with the anxiety.",
+      "stage": "root_v5_review"
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "root_v5_review_followup_1",
+      "stage": "root_v5_review",
+      "doctor": "What did you notice during the evening?",
+      "patient": "I smoked later, around when I normally would have, or possibly a little later. Even this shorter version was one more thing to hold in my head. I could mostly imagine doing it during a quiet moment at home."
+    },
+    {
+      "controller_key": "proximal_v5_review",
+      "doctor": "The home plan was started but only partly carried out because it still felt burdensome. There may have been a brief change in how wound up you felt, but it did not clearly change craving, anxiety, or cigarette timing, so its effect remains uncertain. Please tell me how the separate work-break plan went in each relevant shift.",
+      "exchange_id": "v5_e04",
+      "patient": "On one shift, I checked privately and found the small meeting room open while nothing essential needed me. I left the pack zipped in my bag, did not say anything to coworkers, and went in without taking work with me. I stayed about three minutes instead of four because the unfinished task was on my mind. Afterward, I went back and handled one manageable piece of work. Nobody offered me a cigarette, so there was nothing to refuse, and I did not call or message my sister.",
+      "stage": "proximal_v5_review"
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "proximal_v5_review_followup_1",
+      "stage": "proximal_v5_review",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "It felt more like an actual break, and for a little while I did not feel quite so boxed in by work. The craving was still there, though. I did not notice much difference in the keyed-up feeling, and I smoked later. The total for the day did not seem lower. On a different shift, the work could not wait and I had nowhere private to go. I stayed with the job. I did not look for another room or add water or some replacement task."
+    },
+    {
+      "controller_key": "recent_smoking_chain_and_function",
+      "doctor": "On the first shift, you carried out the core private break, although it was shorter than planned. It briefly helped with feeling trapped at work but did not clearly affect craving, the keyed-up state, later smoking, or the day's amount. On the second shift, the plan could not be started because urgent work and lack of privacy removed the opportunity. Please walk me through a recent cigarette from the first warning sign through what smoking changed for you.",
+      "exchange_id": "v5_e06",
+      "patient": "A few days ago, I was at work after sleeping badly. I was behind on an email and had waited longer than usual since smoking. My hands got restless, the familiar tightness came into my chest, and I felt irritable and all wound up. Then the urge got really loud. A coworker headed outside. I remember thinking, \"I need a cigarette\" and \"I need a break.\" I am not sure whether the thought that I could not handle the work came first or showed up once the craving was already strong. My pack was in my bag, so I did not buy cigarettes or take one from anybody.",
+      "stage": "recent_smoking_chain_and_function"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "recent_smoking_chain_and_function_followup_1",
+      "stage": "recent_smoking_chain_and_function",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "I went out and smoked. For a few minutes, I did not have to keep battling the urge. Smoking occupied me and gave me a reason to get away from the work. I calmed down briefly, but the anxiety and the email problem were waiting for me. I wanted another cigarette afterward. I drank cold water and held off for about ten minutes, but the craving did not go away. I smoked again later."
+    },
+    {
+      "controller_key": "withdrawal_like_symptoms_and_daily_functioning",
+      "doctor": "How does waiting longer for nicotine affect you physically, emotionally, and in your usual daily activities?",
+      "exchange_id": "v5_e08",
+      "patient": "The urge gets intense and hard to ignore. My hands will not settle, I get short-tempered and edgy, and the anxiety feels stronger. I feel keyed up. I usually sleep about five hours, with six on a better night. I have to read things again, and everything takes me longer. I am still able to work and drive, but it costs more effort. Eating is about the same, except I snack a bit more. At home, there have been more arguments when I am trying not to smoke.",
+      "stage": "withdrawal_like_symptoms_and_daily_functioning"
+    },
+    {
+      "controller_key": "mood_physical_and_clinical_safety",
+      "doctor": "You are carrying considerable strain while continuing to function. Please update me on mood and physical safety, cannabis reduction, clinical follow-up, and any changes involving medication or nicotine products.",
+      "exchange_id": "v5_e09",
+      "patient": "The hopeless feeling still comes at night sometimes, but I am safe today. I have not thought about suicide, made a plan, or wanted to hurt myself. I have not had unusually high energy, and I have not needed less sleep. The chest tightness is the same kind that comes when I get keyed up. It has not become severe, new, or noticeably different. I have not had breathing trouble or fainted. I am still reducing cannabis, but I cannot sort out what it is doing to the cravings, sleep, or irritability.",
+      "stage": "mood_physical_and_clinical_safety"
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "mood_physical_and_clinical_safety_followup_1",
+      "stage": "mood_physical_and_clinical_safety",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "I still have not had a recent appointment about the reported Bipolar II or severe anxiety. I have not started any medication or nicotine product. In the past, I used a nicotine patch for about four days and stopped because of itching and strange or vivid dreams. I was unsure whether it helped a little. I only tried one or two pieces of nicotine gum, and the taste and mild nausea put me off. I have never used nicotine lozenges, varenicline, or bupropion."
+    },
+    {
+      "controller_key": "patient_grounded_formulation_check",
+      "doctor": "My current understanding is that postponing nicotine brings on or worsens a withdrawal-like state involving urgent craving, restless hands, irritability, increased anxiety, your familiar chest tightness, feeling keyed up, and poorer concentration. The private work break was substantially used once and briefly improved the sense of having a real break, but it did not clearly alter craving, the keyed-up feeling, later smoking, or the daily amount. What needs to be corrected?",
+      "exchange_id": "v5_e11",
+      "patient": "That is mostly how it feels. The craving and the wound-up feeling are the biggest things. Work makes both harder, but wanting an actual break is its own part of why I smoke. Those little shifts in how I felt may not have meant much, and I did not see either plan change my smoking. I still cannot untangle the sleep, anxiety, cannabis reduction, and waiting for nicotine.",
+      "stage": "patient_grounded_formulation_check"
+    },
+    {
+      "controller_key": "initial_root_v6_and_proximal_v6_proposal",
+      "doctor": "The evidence does not support repeating either the burdensome indoor sequence or the limited private-room break unchanged. This would address one controllable source of work pressure; it would not treat withdrawal or imply that motivation caused the problem. If the early restless-hands or keyed-up feeling appears, you would keep the pack zipped in your bag and take the familiar walk around the block before continuing the activity you already planned. What is your reaction to this recommendation?",
+      "exchange_id": "v5_e12",
+      "patient": "The work part still sounds like you are giving me extra work, not dealing with dependence. I do not want the message to be that I have to fix the job problem before the withdrawal is real. The walk also sounds like one more coping exercise, and the indoor thing never told me much. If I am rushing or the urge is already strong, I may not do either one. I am definitely not saying they will take away the craving or get me to stop.",
+      "stage": "initial_root_v6_and_proximal_v6_proposal"
+    },
+    {
+      "controller_key": "root_v6_material_revision",
+      "doctor": "You do not have to solve a work problem for the withdrawal state to count, and organizing work is not being presented as treatment for nicotine withdrawal. On one selected shift, use only the first ordinary transition when you notice that you are behind on an email or similar demand and no essential work is urgent. If the action is unclear, work becomes urgent, or this adds pressure, do not add the step. How tolerable does this narrower work trial seem?",
+      "exchange_id": "v5_e13",
+      "patient": "That is clearer. It does not sound like I have to build a whole system around my work. I might do it once if a quiet transition really comes up. That is outside the plan I am willing to try.",
+      "stage": "root_v6_material_revision"
+    },
+    {
+      "controller_key": "proximal_v6_material_revision",
+      "doctor": "I will also revise the home component so it does not repeat the indoor route or resemble the work-break plan. If the first restless-hands or keyed-up signal appears before the craving is fully urgent, keep the pack zipped in your bag if doing so feels safe, walk the familiar block at a comfortable pace, and then continue the errand or activity already underway. You remain free to smoke afterward or at any other point. Does this version stay within your limits?",
+      "exchange_id": "v5_e14",
+      "patient": "Yes, it is different enough because I would only use it when I was already heading out. There is no routine I have to perform correctly. I could do it once if that exact kind of moment happens. I still do not want anyone saying the walk ought to lower the urge or make me quit.",
+      "stage": "proximal_v6_material_revision"
+    }
+  ],
+  "doctor_close": "The limited agreement is one optional work-pressure trial during a selected shift if a natural, non-urgent transition truly occurs, plus one optional walking trial at home only when you are already going outside and the early restless-hands or keyed-up cue appears. There is no firm quit date, all-day abstinence commitment, required smoking delay, daily practice, make-up session, medication or nicotine product treatment, routine checking, surveillance, tracking, score, app, worksheet, recording, observer, coworker involvement, sister monitoring, or demand to suppress craving. Does this accurately reflect what you are willing to try?",
+  "patient_close": "Yes, that stays within what I can agree to. I can try each of those small situations once if the right moment actually happens. I can try the agreed step, but I may still smoke. It may fit without changing the urge itself. A brief review in about a week is fine if it is practical and nobody expects tracking, scores, or a judgment of how well I performed."
+}

@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_fbce55365c20d1f7",
+  "profile_id": "pt_fbce55365c20d1f7",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_and_interval_update",
+      "stage": "opening_and_interval_update",
+      "doctor": "Tell me how things have gone with smoking, cravings, work pressure, and social situations since our last visit.",
+      "patient": "I am still smoking daily. I used pieces of the work plans, but I remembered them after the pressure had already started. There was one cigarette that worried me because it could have led to more, though I was not actually trying to quit at the time. Nothing significant came up socially."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Describe your current smoking pattern and any nicotine use.",
+      "patient": "I am still at around five or six cigarettes most days. A stressful workday can bring it up to seven or eight. I smoked about an hour ago, and I usually have the first one within thirty to forty-five minutes after waking. Cigarettes are the only tobacco product I use. I am not vaping or using pouches, nicotine gum, lozenges, or any other nicotine product."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_and_functioning",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "How do longer stretches without smoking affect you and your day?",
+      "patient": "Around three or four hours in, the urge gets really loud. Then I keep wondering when I can smoke. I get restless, wound up, and sometimes snappy with people. I reread things now and then, but I can still focus enough to keep working. Sleep and appetite are normal. My anxiety may go up, but I already deal with anxiety, so I cannot separate the two. I would not describe it as depression. I am doing my normal activities and still working, although smoking pretty much sets the timing of my breaks."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "relevant_safety_review",
+      "stage": "relevant_safety_review",
+      "doctor": "What has happened with the earlier episode or any current safety concerns since we last spoke?",
+      "patient": "The pounding heart, chest tightness, and tingling have not come back. I do not have chest pain or trouble breathing now, and I have not fainted. I have not thought about harming myself, and I feel safe. No clinician has reviewed that earlier episode yet."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "historical_cessation_aids",
+      "stage": "historical_cessation_aids",
+      "doctor": "What, if anything, has changed with nicotine products or prescription smoking medicines, including your earlier experience with the patch and gum?",
+      "patient": "I have not used anything new. The patch was only for about five days. It might have eased the morning craving, but it made my skin itchy and irritated. I tried nicotine gum for roughly two days and probably chewed it like ordinary gum. It gave me hiccups and tasted bad. I have never tried nicotine lozenges, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "single_anchor_trial_review",
+      "stage": "single_anchor_trial_review",
+      "doctor": "When a demanding work period occurred, how much of the shortened work plan did you use?",
+      "patient": "My supervisor sent a message saying the project was behind. I was already pressed for time, and I had begun rereading the message before the plan came back to me. A meeting was coming up too. I opened the project file I already use, picked one visible thing to do, and worked on it for about three minutes. I did not make it to five minutes. I had already begun, so I did not switch to the two-minute backup. I did not contact my supervisor or mention smoking."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "single_anchor_effects_and_appraisal",
+      "stage": "single_anchor_effects_and_appraisal",
+      "doctor": "That was a genuine use of part of the plan: you interrupted the rereading and began a concrete action, but you did not reach the planned five minutes. What effect did those three minutes have?",
+      "patient": "I stopped rereading for a few minutes and got one specific piece started. I felt a little less stuck, but the craving was still loud. I smoked after the meeting. The whole project was still there, although I moved one small part forward. This was easier than the older version. Still, remembering it after I was already overwhelmed made it feel like one more demand. I understood what to do, and it did not upset me. It just came too late to do much about the urge or the cigarette."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "access_exit_trial_review",
+      "stage": "access_exit_trial_review",
+      "doctor": "What happened with the pack and the brief exit during that period of work pressure?",
+      "patient": "The work showed up without warning, so I had not moved the pack before I started. It stayed in my work bag. My jaw tightened, and I noticed myself reaching toward the bag before I stood up. I moved away from the screen for about a minute. I did not take the three-minute walk or move the pack first. Then I went back to the desk and smoked within a few minutes."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "access_exit_effects_and_fit",
+      "stage": "access_exit_effects_and_fit",
+      "doctor": "The advance access change was not started because the pressure arrived unexpectedly, while the one-minute fallback was carried out after the reach had begun. How well did that attempt fit the moment?",
+      "patient": "Standing up gave me a tiny break from the screen. It did not change the reaching much because the pack was already beside me, and the craving did not quiet down. I smoked anyway. Maybe moving the pack earlier would have made some difference, but there was no real lead time. The minute away was manageable. Preparing before work was the part that did not fit because the message arrived suddenly and I was already behind. I do not want to plan around every work period or keep tabs on every urge."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "access_exit_effects_and_fit_followup_1",
+      "stage": "access_exit_effects_and_fit",
+      "doctor": "What made the result mixed?",
+      "patient": "The short exit might help sometimes, but I only managed that one piece."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "partial_trial_reframe",
+      "stage": "partial_trial_reframe",
+      "doctor": "Both plans came to mind only after you were already overloaded, and you could use only part of each one. They arrived too late and asked too much in that moment. That does not mean you refused them or that either idea could never help.",
+      "patient": "Yes, that is how it felt. I was not trying to avoid doing them. They came back to me late, and by then I had almost no room for extra steps."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "social_plan_review",
+      "stage": "social_plan_review",
+      "doctor": "What happened with the optional social plan since the last visit?",
+      "patient": "There was nothing to use it for. No restaurant or coworker situation came up, nobody offered me a cigarette, and I did not have to explain anything or leave a smoking area."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "social_plan_review_followup_1",
+      "stage": "social_plan_review",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "There was no social cigarette and no reason to contact my brother. I still do not want him checking on me before events or monitoring me. The situation simply never happened."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "recent_episode_context_and_warning_signs",
+      "stage": "recent_episode_context_and_warning_signs",
+      "doctor": "Take me through the difficult work episode from its earliest point.",
+      "patient": "It was the second work block of the day. My supervisor had sent the follow-up saying the project was behind, and I had gone three or four hours without smoking. I checked the clock, looked at the email again, and then kept rereading instead of getting anywhere. My jaw tightened. I felt restless, irritated, and stuck. The urge was loud, and my mind kept going to when I could have a cigarette. Mostly, I wanted to get away from that email rather than figure out the project."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "patient_meaning_and_action",
+      "stage": "patient_meaning_and_action",
+      "doctor": "What did you want from the cigarette at that point, and what did you do?",
+      "patient": "I wanted a few minutes away from the screen and to stop staring at the same message. I had a thought like, \"I cannot focus until I have one,\" but I may not have said it exactly that way in my head. The work felt impossible to move, and I was physically craving a cigarette too. I do not think there has to be some deeper reason. The pack was easy to grab from my work bag. I asked myself what needed doing first and began a small piece, but I did not get far. I stood away from the screen briefly, then went outside and smoked. Nobody offered it to me."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "immediate_effects_and_other_coping",
+      "stage": "immediate_effects_and_other_coping",
+      "doctor": "What was the immediate aftermath of smoking?",
+      "patient": "The urge dropped from loud to something I could handle better, and I calmed down for a little while. I also got the screen break I had wanted. The email was unchanged, the project was still behind, and the work problem was waiting for me. The relief did not last long. Water has not kept me from smoking in that kind of moment. At home, walking around the block or sometimes texting my brother can help. I did neither at work because I was trying to get through the task and did not want to explain myself to anyone."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "How did your smoking unfold after that cigarette?",
+      "patient": "I did not go buy a new pack because of it, and I did not suddenly start smoking more. I carried on with my usual daily amount. I had meant to get through that work block without a cigarette, so it felt like I had gone against what I wanted for that period. But I was not trying to quit altogether."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "ordinary_lapse_relapse_explanation",
+      "stage": "ordinary_lapse_relapse_explanation",
+      "doctor": "In a quit attempt, clinicians often call one cigarette a lapse and reserve relapse for a return to regular smoking. You were already smoking daily and were not in a full quit attempt, so neither label needs to be imposed here. What matters is that identifiable warning signs preceded the cigarette and the episode did not produce a new escalation in smoking.",
+      "patient": "That makes sense to me. I do not want one cigarette described as a new relapse. At the same time, I know it happened after all those signs had already started."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "triggers_readiness_and_goal",
+      "stage": "triggers_readiness_and_goal",
+      "doctor": "How are you currently understanding your smoking pattern and your readiness to change it?",
+      "patient": "I have not noticed a new pattern. Morning cigarettes, smoking after meals, and the end of the workday are still familiar. The worst times are when work pressure hits after I have gone several hours without smoking. I still cannot tell whether one cigarette causes a different kind of craving than another. I want cigarettes out of my life and I am getting ready to try again, but I am not setting a quit date or promising not to smoke yet. I see more clearly now that smoking settles the urge for a while and also gets me away from the screen."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "triggers_readiness_and_goal_followup_1",
+      "stage": "triggers_readiness_and_goal",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "Trying something briefly should not be turned into a quit promise or a claim that the cravings will become manageable."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "After about three or four hours without smoking, physical craving, restlessness, irritability, jaw tension, and feeling keyed up add to the pressure. With the pack close by, smoking quickly supplies both nicotine relief and a short exit from the screen, but it does not alter the email, the project, or the underlying work problem. None of this explains the earlier panic-like episode, which is still separate, unassessed, and of uncertain cause. What would you change or emphasize in that summary?",
+      "patient": "Most of that matches what I notice. I usually remember the plans too late. By then, I badly want a cigarette and a few minutes away from the screen. I do not want the recent cigarette called a relapse, and I do not want that old episode tied to this explanation."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "planning_framework_and_boundaries",
+      "stage": "planning_framework_and_boundaries",
+      "doctor": "There are two parts of the plan because the episode contains two distinct problems. An earlier work plan can address the trapped, repetitive reading before it builds, while a separate access-and-exit plan can interrupt the automatic reach and preserve a brief screen break. Neither is expected to solve the project, guarantee abstinence, or reduce the craving, and neither creates a quit-date commitment. Does that match what you are willing to try?",
+      "patient": "Keeping those pieces separate feels right. I do not want a small work step or a brief break sold as something that should fix the whole situation. The earlier episode also needs to stay out of the center of this."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "patient_objection",
+      "stage": "patient_objection",
+      "doctor": "My first suggestion is one small plan for the work bottleneck and a separate small plan for the automatic reach, with their effects and burden reviewed independently. How does that proposal land with you?",
+      "patient": "Together, it still sounds like a lot of rules. I hear a note before work, moving the bag, walking away, and then making another decision while I am already behind. When my supervisor sends something unexpectedly, there may be no time to prepare. I am not willing to watch every craving or do a routine every day."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "patient_objection_followup_1",
+      "stage": "patient_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "Maybe I could try something once or twice, but I cannot promise it will lower the urge or stop me from smoking. I also do not want the break to become a way of dodging the project."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "It will apply to one selected work block and briefly separate a part you can answer from a part that is genuinely blocked. The access plan will begin with the earliest cue you actually notice instead of depending on preparation for every possible work period. The break will occur in an ordinary indoor non-smoking place because going outside is already linked with smoking for you. What feels realistic or unrealistic about that?",
+      "patient": "That sounds more like something I could live with. I have no idea whether putting the bag farther away will matter, but I might do it if I catch the moment early enough. The shorter work idea sounds more realistic than the old sequence. I still need both tries to remain separate from any promise to quit."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "work_triage_problem_solving_v2",
+      "stage": "work_triage_problem_solving_v2",
+      "doctor": "Because starting one visible action briefly interrupted your rereading and moved a small part of the project, I recommend one private work-triage plan during a naturally occurring demanding second work block or supervisor follow-up within the next five days. What is your reaction to this recommendation?",
+      "patient": "I can give it one try if that kind of work block happens within five days. That is outside the plan I am willing to try. It has to stay inside the file or system I already use, with no supervisor conversation and no mention of smoking."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "work_triage_problem_solving_v2_followup_1",
+      "stage": "work_triage_problem_solving_v2",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I do not want daily use, a diary, or a score for how much I finished. If the message lands too suddenly or sorting it out starts feeling like paperwork, I want to be able to skip it or just work on the obvious piece for two minutes. I am not saying it will fix the project, ease the craving, change when I smoke, or turn into a quit date."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "access_exit_habit_redesign_v2",
+      "stage": "access_exit_habit_redesign_v2",
+      "doctor": "Try the automatic-reach plan once: at an early sign, stand before opening the pack and take a one-to-three-minute indoor non-smoking pause. Moving the bag is optional, and you would repeat the plan only if the first use felt tolerable and useful. Does that fit?",
+      "patient": "I can try it once if I notice early and have a safe place. Moving the bag must stay optional, and one minute may be enough. That is outside the plan I am willing to try."
+    },
+    {
+      "exchange_id": "v3_e29",
+      "controller_key": "conditional_plans_and_review",
+      "stage": "conditional_plans_and_review",
+      "doctor": "The optional social-offer and lapse-recovery plan will remain available only if an applicable restaurant, coworker, or cigarette-offer situation occurs. It does not require contacting your brother beforehand, accepting monitoring, or avoiding social events. What felt useful, and what did not fit?",
+      "patient": "That is acceptable. The social plan can wait because nothing relevant happened this time. I still do not want contact before an event, anyone watching me, or pressure to avoid people. I understand that the two current ideas are small tries. The result may be mixed, I may only get through part of one, or the right situation may never come up."
+    }
+  ],
+  "doctor_close": "You are not setting a quit date, promising abstinence, or predicting that the craving will improve. If severe or persistent chest or breathing symptoms return, fail to settle, or occur with fainting, seek urgent medical care. We will use what happens to judge fit rather than treating these plans as a test of your willingness or a promise of success. Your goal remains to have cigarettes gone while gaining a clearer understanding of how work pressure and craving bring smoking back.",
+  "patient_close": "Okay. I can try each one once if the right situation comes up. Either one could go only partly as planned, and there may not be an opportunity at all. For now I am only trying the small step, and I may still smoke."
+}

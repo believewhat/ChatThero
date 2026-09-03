@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_91f94e9ff05b4b1a",
+  "profile_id": "pt_91f94e9ff05b4b1a",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "interval_opening",
+      "doctor": "Tell me what happened with your smoking and the single seated break since we last met.",
+      "exchange_id": "v3_e01",
+      "patient": "I took the seated break once, like we agreed. I could do it, but it took some effort, and my smoking overall stayed the same. On another day, I tried not to smoke for part of the workday. I ended up having one cigarette, then went back to my usual pattern instead of smoking more. I was not sure how to describe that.",
+      "stage": "interval_opening"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Please describe your current smoking pattern, including an ordinary day, a hard workday, the first cigarette of the morning, and the most recent one.",
+      "exchange_id": "v3_e02",
+      "patient": "I am still smoking every day. Most days it is five or six cigarettes, and a rough workday can bring it up to seven or eight. I usually smoke the first one about forty-five minutes to an hour after I wake up. The last one was around thirty minutes ago, after coffee.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_functioning",
+      "doctor": "Describe what you notice when you put off a cigarette and how things have been going in the rest of your daily life.",
+      "exchange_id": "v3_e03",
+      "patient": "The afternoon urge can reach about seven or eight out of ten. I get irritable and fidgety, and there is this physical pull in my chest or throat. It is unpleasant, but I can stand it. I am sleeping normally, concentrating well enough, and my appetite is mostly the same, although work sometimes gets so busy that I miss lunch. The smoke breaks cut into work, but I still get through what I need to do. I can snap at my partner when I delay smoking, but it has not seriously disrupted work, our relationship, taking care of myself, or my usual responsibilities.",
+      "stage": "withdrawal_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "During this period of irritability and pressure, have you felt unsafe, had a severe change in mood, or thought about harming yourself or someone else?",
+      "exchange_id": "v3_e04",
+      "patient": "No. I feel safe, my mood has not changed severely, and I have not thought about hurting myself or anyone else.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "driving_safety",
+      "doctor": "Tell me whether any craving or smoking situation has interfered with your driving attention or led you to handle something while the car was moving.",
+      "exchange_id": "v3_e05",
+      "patient": "That has not happened. I stayed focused on driving and did not handle anything while the car was moving. The harder moments came before I left work or after I had parked safely.",
+      "stage": "driving_safety"
+    },
+    {
+      "controller_key": "reasons_and_readiness",
+      "doctor": "How are you thinking now about changing your smoking, including what still matters to you and what makes change difficult?",
+      "exchange_id": "v3_e06",
+      "patient": "I still hate feeling dependent on cigarettes, and I keep wondering if they are making my skin look dull. Someday I would like to be done with nicotine. I am not up for a full quit attempt this week, though. The body cravings and pressure at work are the biggest obstacles right now.",
+      "stage": "reasons_and_readiness"
+    },
+    {
+      "controller_key": "non_smoking_break_review",
+      "doctor": "Please take me through the seated-break episode from the first thing you noticed.",
+      "exchange_id": "v3_e07",
+      "patient": "It was Tuesday afternoon, around three-twenty, after I had coffee. I had barely eaten. Before I started my usual trip toward the car, I noticed that my shoulders were tight, I felt restless, and I was thinking that I needed to get out for five minutes. I went to a bench in a courtyard where smoking was not allowed and sat there for about seven minutes. I did not set a timer. The cigarettes stayed in my bag instead of being left away from the car, and I had not brought food. No one offered me a cigarette, and there was no coworker involved.",
+      "stage": "non_smoking_break_review"
+    },
+    {
+      "controller_key": "non_smoking_break_effects",
+      "doctor": "What did you notice during the break and after it ended?",
+      "exchange_id": "v3_e08",
+      "patient": "It actually felt like a break, more than just walking off for a minute. I was less irritated, and the craving eased some while I sat there, but it was still present. About ten minutes later, I went back and smoked the whole cigarette. For a little while I felt less boxed in, and smoking happened later than it otherwise would have, but the urge came back. As far as I could tell, I smoked the same number that day.",
+      "stage": "non_smoking_break_effects"
+    },
+    {
+      "controller_key": "non_smoking_break_burden",
+      "doctor": "How did the break fit in practice when you were already impatient?",
+      "exchange_id": "v3_e09",
+      "patient": "It was doable. Still, I had to catch the feeling early, interrupt where I normally go, and find somewhere to sit. That was work when I already wanted the cigarette. I also felt a bit awkward sitting there by myself, even though no one bothered me. It was not too much, exactly. It just did not come naturally.",
+      "stage": "non_smoking_break_burden"
+    },
+    {
+      "controller_key": "non_smoking_break_opportunities",
+      "doctor": "What happened when the next possible opportunity came up?",
+      "exchange_id": "v3_e10",
+      "patient": "Another afternoon, I noticed the urge pretty late. I was already heading toward the car, and there was nowhere convenient nearby that was nonsmoking. I left it alone instead of trying to force it.",
+      "stage": "non_smoking_break_opportunities"
+    },
+    {
+      "controller_key": "empathy_after_effort",
+      "doctor": "You did use the seated break once. It provided a more genuine pause and some brief relief, while the cigarette still happened later and your overall smoking did not clearly change. The amount of effort it required is important, especially because the urge was already strong.",
+      "exchange_id": "v3_e11",
+      "patient": "Right. I gave it a try, and it made those few minutes a little easier. I just did not notice much difference in the smoking itself.",
+      "stage": "empathy_after_effort"
+    },
+    {
+      "controller_key": "work_priority_review",
+      "doctor": "Tell me what happened when extra work arrived while you were already behind on a different day.",
+      "exchange_id": "v3_e12",
+      "patient": "That happened on Thursday, not on the day I took the seated break. I opened the task system, put in the current job and the new request, and wrote the short question about which one came first. No answer came right away, so I picked one next action, worked on it for about ten minutes, and left the rest until the next work contact. I did not contact my manager directly, and I did not take the seated break that day.",
+      "stage": "work_priority_review"
+    },
+    {
+      "controller_key": "work_priority_effects",
+      "doctor": "What effect did using the work step have?",
+      "exchange_id": "v3_e13",
+      "patient": "I had a clearer idea of what to do next, and my thoughts were not going around in circles as much. I was still under pressure, though, and I smoked later. I could not see that it changed my smoking. It caused no trouble at work and was manageable, but keeping all the parts in mind was harder because I was tired.",
+      "stage": "work_priority_effects"
+    },
+    {
+      "controller_key": "work_priority_other_opportunity",
+      "doctor": "How did the next added-work situation unfold?",
+      "exchange_id": "v3_e14",
+      "patient": "A new request came in late on another day. By then, all I wanted was to get out of there, and there was not a realistic moment to do the work question. I did not add the seated break either. I just moved on.",
+      "stage": "work_priority_other_opportunity"
+    },
+    {
+      "controller_key": "lapse_response_review",
+      "doctor": "You mentioned setting a smoke-free limit for part of one workday. Please tell me what you intended and what happened after you smoked.",
+      "exchange_id": "v3_e15",
+      "patient": "One afternoon, I decided not to smoke between lunch and the time I left work. It was only for that stretch; I was not trying to quit for good. The craving got strong, and I smoked one cigarette. At the time, I did not give it a name, and afterward I did not use the work question or the break. I did not buy another pack or smoke more than usual that day. By the next day, I was back to my normal routine.",
+      "stage": "lapse_response_review"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "You made a genuine, time-limited reduction effort, and one cigarette occurred within it. I would describe that as a brief lapse during the limited effort, not a full relapse. A relapse would mean a broader return after being away from the earlier pattern. You were already smoking daily overall, so the distinction matters. Does that description fit your experience?",
+      "exchange_id": "v3_e16",
+      "patient": "Yes, that makes sense. I was already smoking every day, so I was not coming back from being completely smoke-free. I had set a small limit for one afternoon, and then I smoked once during that stretch. It was not some big return.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "concrete_recent_chain",
+      "doctor": "Please take me through that cigarette from the beginning of the episode until you returned to work.",
+      "exchange_id": "v3_e17",
+      "patient": "I was by myself at my desk at about three-thirty, and I had already had coffee. I had not eaten much. The project was behind, and then one more work message came in. My shoulders tightened, I got restless, and the craving felt very physical. I was irritated and trapped, and I thought, \"I need to get out for five minutes.\" What I wanted from the cigarette was a real break and a few minutes without feeling stuck. It was not about who I am. My cigarettes were in the car, so getting one was easy. Nobody offered me one, and alcohol was not involved.",
+      "stage": "concrete_recent_chain"
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "concrete_recent_chain_followup_1",
+      "stage": "concrete_recent_chain",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "I went out to the parked car and smoked the whole cigarette. The urge eased briefly, and I felt calmer, or at least away from work. When I went inside again, I was still hungry, the message and project were waiting, and the tension returned. Nothing about the work problem had been fixed."
+    },
+    {
+      "controller_key": "warning_signs_and_coping",
+      "doctor": "Looking back at that episode, what did you notice before the craving peaked, and what did you do in response?",
+      "exchange_id": "v3_e19",
+      "patient": "First my shoulders tightened, then I felt restless and started thinking about getting out. The craving in my body became harder to ignore after that. Earlier that day I had done the work-priority step. It helped me sort out the task, but my body still wanted the cigarette. I did not walk or use gum then. Walking did help me during an older smoke-free period, but when I am wound up and impatient, I either forget it or do not want one more thing to do.",
+      "stage": "warning_signs_and_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "How do you understand what was driving the pressure in that moment?",
+      "exchange_id": "v3_e20",
+      "patient": "The body craving was definitely there. Honestly, it may matter more than I used to admit. At the same time, I really do need to get away from sitting alone with too much work and another request hanging over me. Coffee, being hungry, feeling tired, and knowing the cigarettes are right in the car might make it worse. I cannot tell which piece is biggest. I doubt it is just one thing.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "other_smoked_products",
+      "doctor": "Tell me what, if anything, has changed with cannabis use and whether you have noticed it overlapping with cigarette cravings or work stress.",
+      "exchange_id": "v3_e21",
+      "patient": "Nothing much has changed. I still smoke cannabis once in a while, usually during an evening or on a weekend, and not together with the work cigarettes. I could not give you a useful number. I also have not watched it closely enough to know if it affects cigarette urges. There was no cannabis in this work episode.",
+      "stage": "other_smoked_products"
+    },
+    {
+      "controller_key": "medication_history",
+      "doctor": "Since our last visit, what has happened with any nicotine product or quit-smoking medicine? I am reviewing the history only and am not recommending one today.",
+      "exchange_id": "v3_e22",
+      "patient": "I have not used nicotine gum, a patch, a lozenge, varenicline, bupropion, or any quit-smoking medicine since the last visit. I have never used bupropion. I still remember the gum tasting unpleasant, and I never noticed a clear benefit from it. Varenicline seemed to ease the early cravings when I took it before, but I stopped after I started smoking again. I still cannot say whether the nausea was from taking it without food, and I do not remember how consistently I took it.",
+      "stage": "medication_history"
+    },
+    {
+      "controller_key": "other_changes",
+      "doctor": "What other changes in your health or daily life have seemed relevant since our last meeting?",
+      "exchange_id": "v3_e23",
+      "patient": "There have not been any major health or medication changes. Work remains busy. My mood is mostly fine, and I am keeping up with normal responsibilities. The main difference is that I paid closer attention to the physical urge and tried those small workday ideas.",
+      "stage": "other_changes"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "My current understanding is that you continue to smoke every day, generally five or six cigarettes and as many as seven or eight on a difficult workday. You completed the seated break once. You also completed the work-priority step on a separate day. Earlier in the chain are the added request, overloaded work, being alone with it, feeling trapped, limited food, fatigue, and the need for an actual break. What needs correcting in that understanding?",
+      "exchange_id": "v3_e24",
+      "patient": "That is pretty close. I would put a little more weight on the physical craving than I did before. Still, being alone with the work, feeling trapped, and needing a proper break are important too. Sitting in the courtyard helped for a short while, but it did more for that moment than for how many cigarettes I smoked. On the afternoon when I set the small limit, I smoked once; I was not returning from a smoke-free life. Mostly, I do not want everything blamed on one cause or turned into a story that I did not make an effort.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "planning_options_and_objection",
+      "doctor": "I see two related pathways, but the evidence does not support combining them into a bigger plan. I also would not simply prescribe the same seated break again or tell you to put in more effort. The reason for this recommendation is that the work tool addressed the task but left the body urge untouched, while the seated pause helped briefly but required effort and did not clearly change smoking. How would this movement plan fit the actual three-thirty situation?",
+      "exchange_id": "v3_e25",
+      "patient": "I do not think the work question would change the smoking, and I am not convinced this movement idea would either. The work question helped me sort out the job, but my body still wanted the cigarette. The movement sounds like an exercise assignment.",
+      "stage": "planning_options_and_objection"
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "planning_options_and_objection_followup_1",
+      "stage": "planning_options_and_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "When I am already impatient, I will not want to remember a routine for my shoulders, arms, and legs. What I want is a real break. I am also not keeping records, doing this every day, or promising that I will not smoke afterward."
+    },
+    {
+      "controller_key": "revision_and_bounded_acceptance",
+      "doctor": "That is a clear practical objection. The work step helped with organization but did not touch the physical urge, and a formal movement sequence would add another task when you are already impatient. My revised recommendation is one food-linked interruption, aimed earlier because you had eaten very little in both relevant episodes. Go there and eat for about ten minutes without working through the break. Afterward, you remain free to return to work, smoke, or do something else. Are you willing to consider that limited version?",
+      "exchange_id": "v3_e27",
+      "patient": "Yes, I could try it once with those limits. I am agreeing to see how it goes, not saying that I expect it to work.",
+      "stage": "revision_and_bounded_acceptance"
+    },
+    {
+      "controller_key": "patient_choice_and_review_agreement",
+      "doctor": "Our agreement is one optional food-linked test during one selected difficult work opportunity in roughly the next two weeks, only when ordinary food and an appropriate nonsmoking place are already available. It requires no preparation, recordkeeping, daily repetition, coworker involvement, quit attempt, abstinence promise, or commitment about what you do afterward. The work-priority tool remains separately available for organizing a work conflict, but it is not part of this test and has not shown a clear smoking benefit. What stands out to you about what happened?",
+      "exchange_id": "v3_e28",
+      "patient": "Yes, that is what I mean. I might do this once when the food and place are already there. I am not signing up to do it every day, combine it with the work question, or assume my smoking will change.",
+      "stage": "patient_choice_and_review_agreement"
+    }
+  ],
+  "doctor_close": "You do not have to settle the whole future of smoking today. For now, the only agreement is one optional, limited food-linked test when ordinary food and a suitable nonsmoking setting are already available. You may still smoke afterward, and we will discuss what happened without judgment, including if the plan simply does not suit you. Keep the driving boundary unchanged: pull over safely if your attention is ever affected, and never handle cigarettes, food, a phone, or anything else while the car is moving. That is enough for today.",
+  "patient_close": "That sounds manageable. I can give it one try without calling it quitting, and then we can talk about how it went."
+}

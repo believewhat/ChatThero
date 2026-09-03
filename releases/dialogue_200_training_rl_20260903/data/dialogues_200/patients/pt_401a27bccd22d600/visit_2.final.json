@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_401a27bccd22d600",
+  "profile_id": "pt_401a27bccd22d600",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. What happened with the position-change plan after our last visit?",
+      "exchange_id": "v2_e01",
+      "patient": "I did that little seat shift in several recent sitting moments. I’m still vaping, though. I’d rather look at those moments than add up a whole day.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "That’s fine—we can examine one moment closely and leave the daily total aside. Which moment comes back most clearly?",
+      "exchange_id": "v2_e02",
+      "patient": "The one at the table on a day off. I can remember the order pretty well. There was another similar one too.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "What was happening immediately before you noticed yourself reaching?",
+      "exchange_id": "v2_e03",
+      "patient": "I was doing my usual relaxing thing at the table, with the device close by. I couldn’t tell you the time. I just saw my hand beginning to go toward it.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "When you caught that movement, what did you do next?",
+      "exchange_id": "v2_e04",
+      "patient": "I shifted how I was sitting once, then carried on with what I’d been doing.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "And what followed the shift?",
+      "exchange_id": "v2_e05",
+      "patient": "I reached over, picked up the device, and vaped.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What sense, if any, did you make of wanting to vape right then?",
+      "exchange_id": "v2_e06",
+      "patient": "Not much. Could’ve been that I felt fidgety, or it was just what I normally do there. Maybe neither. I really don’t know.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "How certain do those explanations feel to you?",
+      "exchange_id": "v2_e07",
+      "patient": "They’re guesses, that’s all. I know I shifted before grabbing it. I can’t tell whether the shift affected anything.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "The order is clear: you saw the reach starting, changed position once, stayed with the activity, and then vaped. The shift did not carry you through the urge without vaping, but that sequence alone cannot tell us why the urge arose or what vaping was doing for you.",
+      "exchange_id": "v2_e08",
+      "patient": "Right. I can replay what I did. What was going on underneath it? I’ve got no clear answer.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "What did you notice about the urge after changing position?",
+      "exchange_id": "v2_e09",
+      "patient": "Nothing obvious changed. I moved around, then vaped anyway.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "What happened once you had vaped?",
+      "exchange_id": "v2_e10",
+      "patient": "I went back to what I’d been doing for fun. I didn’t look at the clock or keep count.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "What do you remember about the other seated occasion?",
+      "exchange_id": "v2_e11",
+      "patient": "That was at the table too. I spotted my hand going for it early enough to shift once. Then I still vaped.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "What stood out as different between those two table episodes?",
+      "exchange_id": "v2_e12",
+      "patient": "The second time I caught the reach a bit sooner. Otherwise, same basic thing: I shifted both times and ended up vaping both times.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "What made it possible to remember the position change on both occasions?",
+      "exchange_id": "v2_e13",
+      "patient": "Actually seeing my hand start was the reminder. The shift itself wasn’t hard. I just didn’t notice it doing much.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "In both episodes, you started and completed the planned movement. These were not failures to begin the plan; they were completed attempts followed by vaping, so the goal of not vaping was not reached. In the first episode, what occurred between the shift and picking up the device?",
+      "exchange_id": "v2_e14",
+      "patient": "The device was still sitting right beside me. I shifted, kept going for a moment, and then grabbed it and vaped like I usually would.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "So, in that table setting, the position change did not interrupt the familiar step of picking up the nearby device. Because the same outcome followed both completed attempts, this action was ineffective there for the result you wanted. It still does not establish what caused the urge or why you vaped.",
+      "exchange_id": "v2_e15",
+      "patient": "Yeah. I changed how I was sitting, but I still reached for it. Why I wanted it in the first place—I don’t know.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "You were able to notice the cue and carry out the movement without any noticeable burden. At the same time, vaping followed on both occasions. That supports changing the experiment rather than repeating the identical table sequence, while keeping the cause of your vaping open.",
+      "exchange_id": "v2_e16",
+      "patient": "I do want a better shot at getting past one of these urges. I just don’t want the next thing to turn into a chore when I’m already low on energy.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "Given that limit, what kind of adjustment sounds tolerable to you?",
+      "exchange_id": "v2_e17",
+      "patient": "Maybe keep the same tiny movement but do it somewhere besides the table. I’d rather try that than repeat the exact same setup.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What sort of everyday moment are you imagining?",
+      "exchange_id": "v2_e18",
+      "patient": "A day off, when I’m relaxing while seated somewhere else. Nothing elaborate. Just another place I might already be sitting.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "What needs to stay simple about that idea?",
+      "exchange_id": "v2_e19",
+      "patient": "Just one shift if I see my hand going for the device. Then I make my choice. I don’t want extra pieces added.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "For that one seated moment, what result would be meaningful to you?",
+      "exchange_id": "v2_e20",
+      "patient": "I’d like to get through that one wanting-it feeling without vaping. Whether another seat would help, though, I’m not sure.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. We can use getting through that selected urge without vaping as the outcome. Trying another setting would be a small comparison, not a claim that the setting explains your vaping.",
+      "exchange_id": "v2_e21",
+      "patient": "I’m okay with that. I don’t want us pretending we know the reason when I don’t.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "What might get in the way of beginning the movement in a different seated place?",
+      "exchange_id": "v2_e22",
+      "patient": "If it’s not a place I normally use, maybe I won’t catch my hand starting. And on a tired day, even a small shift can sound like effort.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "It sounds as though the new setting needs to be familiar, even though it is not the table. Where do you already spend seated leisure time away from the table?",
+      "exchange_id": "v2_e23",
+      "patient": "There’s another spot where I already relax. I could sit there, watch for my hand starting, shift once, and then see what I do.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_concern_1",
+      "doctor": "Which familiar spot would you choose now so that you do not have to decide when your energy is low?",
+      "exchange_id": "v2_e24",
+      "patient": "The couch. If I leave the choice until later, it’ll feel like another task. Somewhere unfamiliar could also make the hand movement easier to miss.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_revision_1",
+      "doctor": "My recommendation is to select one day-off leisure moment on the couch. When you notice your hand beginning to reach for the device, change your seated position once, then see whether you continue without vaping or choose to vape. This keeps the part you could do easily, changes the table sequence that was ineffective twice, and uses a familiar place so the cue may still be noticeable. Naming the couch now also avoids an extra decision on a low-energy day. How does that recommendation sit with you?",
+      "exchange_id": "v2_e25",
+      "patient": "That sounds all right. The couch is already somewhere I unwind, and it gets me away from the table without making the whole thing complicated.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "I do not want to keep cycling through options after you have ruled out that approach. What matters most in choosing the next step?",
+      "exchange_id": "v2_e26",
+      "patient": "Given the limits we have identified, the option should feel collaborative rather than assigned.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If the movement does not happen in that moment, how would you want to describe it when we review the plan?",
+      "exchange_id": "v2_e27",
+      "patient": "I’ll just say I caught it too late or was too tired to move. I don’t want a timer, a daily log, or one rough moment turned into a judgment on the whole day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine the chosen couch moment from beginning to end. What do you see yourself doing?",
+      "exchange_id": "v2_e28",
+      "patient": "I’m relaxing on the couch. My hand begins heading for the device, I shift once, and then I see if I can stay with what I’m doing without vaping.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "After that moment, what would help you decide whether this approach is worth repeating?",
+      "exchange_id": "v2_e29",
+      "patient": "If I got past the urge without vaping, I’d probably try it again. If I vaped, I’d think about whether the couch felt any different. I wouldn’t keep at it if it just drained me and felt exactly the same.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Here is the plan as I understand it: during one selected day-off leisure moment on the couch, you will change position once when you notice your hand starting toward the device, then make your usual choice. The earlier table plan was fully carried out twice but did not lead to getting through either urge without vaping. The couch keeps the setting familiar while changing that sequence, and choosing it in advance reduces effort when your energy is low. What, if anything, needs correcting?",
+      "exchange_id": "v2_e30",
+      "patient": "Nothing. One day off, one couch moment. When I notice my hand starting, I’ll shift once and then see whether I vape.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "You are choosing one limited experiment with a clear aim of getting through that particular urge without vaping. It is not becoming a rule for your entire day.",
+      "exchange_id": "v2_e31",
+      "patient": "That feels doable. I’ll give it one go on the couch and see if I can get through that urge without vaping.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’ll use one selected day-off couch moment to see whether changing the seated setting helps you get through that urge without vaping. At our next visit, we’ll review exactly what occurred—including if the movement never started—without tallying the rest of the day or claiming to know why you vape.",
+  "patient_close": "I haven’t done the couch moment yet. I’m willing to try it once and see whether being in that different spot affects what I choose."
+}

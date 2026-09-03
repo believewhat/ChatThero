@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_ae7187babb065efe",
+  "profile_id": "pt_ae7187babb065efe",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up_and_current_smoking",
+      "doctor": "Tell me how smoking has gone since our last visit, including what happened with the work and evening plans.",
+      "exchange_id": "v4_e01",
+      "patient": "I am still smoking every day. Most days it is about 10 cigarettes, though sometimes it is 11 or 12 and maybe higher when work is rough. I usually smoke the first one within half an hour of getting up, but it tends to be later on weekends.",
+      "stage": "opening_follow_up_and_current_smoking"
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "opening_follow_up_and_current_smoking_clarification_1",
+      "stage": "opening_follow_up_and_current_smoking_clarification_1",
+      "doctor": "What conclusion would be premature from that experience?",
+      "patient": "It still happens mostly at work and at home, and I have been smoking more at home, especially when I am by myself after dinner. I did bits of both plans, but not regularly. On a few days, one cigarette might have happened several minutes later. Nothing changed overall, and I cannot tell whether even that small delay was anything beyond normal day-to-day variation."
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "Describe what you experience when you wait longer for a cigarette and how it affects your usual functioning.",
+      "exchange_id": "v4_e03",
+      "patient": "The craving gets very loud. I feel restless, irritable, wound up, and distracted, although I can mostly still concentrate. Sleep is generally fine, but sometimes I take longer to settle down. I also snack more at times, and I am not sure why. I am still doing my job and keeping up with the usual chores. I have not reached a point where I could not function, and I have not felt unsafe or thought about hurting myself or anyone else.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "smoking_aid_and_medication_history",
+      "doctor": "Please update me on any smoking aids or medications you have used since our last visit and on what happened with the ones you tried previously.",
+      "exchange_id": "v4_e04",
+      "patient": "I have not used a patch, nicotine gum, a lozenge, any other smoking aid, or medication since we last met. I still hardly use the vape. In the past, the patch, gum, and lozenges did not help for long. The patch irritated my skin, and the gum and lozenges were unpleasant. I have never taken varenicline or bupropion. I am not asking to start medication or nicotine products now.",
+      "stage": "smoking_aid_and_medication_history"
+    },
+    {
+      "controller_key": "work_plan_opportunities_and_steps",
+      "doctor": "Walk me through each time the early work warning signs appeared and what you did.",
+      "exchange_id": "v4_e05",
+      "patient": "It happened twice. One time I was dealing with revisions, rereading the same email, tapping my foot, and bouncing between two unfinished jobs. I had about eight minutes before the next thing I had to do. The card was next to the keyboard, so I wrote the one action I could start and worked on it for several minutes.",
+      "stage": "work_plan_opportunities_and_steps"
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "work_plan_opportunities_and_steps_clarification_1",
+      "stage": "work_plan_opportunities_and_steps_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I forgot the second line about what could wait or depended on somebody else, and I stopped before the full eight minutes were up. The other time, I noticed the same signs when I was already close to a deadline. There was no real opening, so I left the plan alone and did not try to make it up later."
+    },
+    {
+      "controller_key": "work_plan_effects_burden_and_appraisal",
+      "doctor": "The first opportunity involved partial execution: you used the most direct step but not the second line or the full work period. The second was non-initiation because the required time window was not available. What did you notice when you used the shorter portion?",
+      "exchange_id": "v4_e07",
+      "patient": "Getting into one action was a little easier, and I did not feel quite as stuck. The craving seemed the same, though, and so did the smoking. I smoked afterward, maybe several minutes later, but days vary like that anyway. The card felt like extra work management and put some pressure on me. It did not make me smoke more. I got a small bit of help starting one task that one time, but there were still too many pieces to remember. When I was already late, I was not refusing to use it. There just was not time.",
+      "stage": "work_plan_effects_burden_and_appraisal"
+    },
+    {
+      "controller_key": "evening_plan_opportunities_and_steps",
+      "doctor": "Walk me through the evenings when the after-dinner plan might have applied.",
+      "exchange_id": "v4_e08",
+      "patient": "Only one evening really fit because I was alone after dinner and bedtime was not close. On a different evening, it was already too near bedtime, so I did not add anything or try to do it later. On the evening that fit, I put the pack in the known place near the entryway before dinner.",
+      "stage": "evening_plan_opportunities_and_steps"
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "evening_plan_opportunities_and_steps_clarification_1",
+      "stage": "evening_plan_opportunities_and_steps_clarification_1",
+      "doctor": "When that opportunity arose, which steps were usable and which were not?",
+      "patient": "After the dishes, I sat near the kitchen and had already started to reach before the plan came back to me. I stopped, went outside for about four minutes, came back, and decided to smoke. I did not do the part about returning to a room away from the kitchen."
+    },
+    {
+      "controller_key": "evening_plan_effects_burden_and_appraisal",
+      "doctor": "That was partial execution on the usable evening, with the reach interrupted and the four-minute break completed but the final room change omitted. The bedtime evening was appropriate non-initiation because the conditions did not fit. What stood out to you about the usable evening?",
+      "exchange_id": "v4_e10",
+      "patient": "It did stop the automatic reach that once, and the four minutes felt like an actual pause. I still wanted the cigarette, and I smoked when I came back. I did not smoke extra later that night or the next day. Moving the pack was possible, but having to locate it was mildly annoying.",
+      "stage": "evening_plan_effects_burden_and_appraisal"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "evening_plan_effects_burden_and_appraisal_clarification_1",
+      "stage": "evening_plan_effects_burden_and_appraisal_clarification_1",
+      "doctor": "How did the plan fit the real moment rather than the version on paper?",
+      "patient": "All the steps together started to feel like a chore, especially if bedtime was getting close. It was not pointless, but I cannot point to a real change in how much I smoked. The timing and the number of things to remember were the hard parts."
+    },
+    {
+      "controller_key": "lapse_and_failure_boundary",
+      "doctor": "Because you were smoking regularly and were not attempting abstinence, the cigarettes after these exercises were not lapses or failed quit attempts. The earlier cigarette after nearly two smoke-free months was a lapse followed by a return to regular smoking, although it did not erase those smoke-free months. How did the two situations feel different to you?",
+      "exchange_id": "v4_e12",
+      "patient": "This time I had never said I was stopping. I changed part of what I usually do and then smoked because I still wanted to. Back then, I had gone nearly two months without cigarettes and was trying to keep that going. Smoking one then led back into my regular pattern, but I still count the time when I did not smoke.",
+      "stage": "lapse_and_failure_boundary"
+    },
+    {
+      "controller_key": "recent_work_smoking_episode",
+      "doctor": "Please take me through a recent work cigarette from the beginning, before the pressure built.",
+      "exchange_id": "v4_e13",
+      "patient": "A new revision request came in while I still had an earlier job sitting unfinished. I kept reading the message again, tapping my foot, and flipping between the two jobs without beginning either one. My chest tightened, and I felt restless, irritated, overloaded, and stuck. I wanted to get away from the screen and from having to choose what to start. A cigarette felt like a clean break for a few minutes.",
+      "stage": "recent_work_smoking_episode"
+    },
+    {
+      "controller_key": "work_episode_access_action_and_effect",
+      "doctor": "What was happening around access to the cigarettes, and what did you notice immediately after smoking?",
+      "exchange_id": "v4_e14",
+      "patient": "The pack was right there in my desk drawer. Nobody offered me a cigarette, and I had not been using alcohol or cannabis. I went outside to smoke. My chest loosened, I felt less wound up for a short while, and returning to the desk did not feel quite as trapping.",
+      "stage": "work_episode_access_action_and_effect"
+    },
+    {
+      "controller_key": "work_episode_remaining_problem_and_interruptions",
+      "doctor": "After that brief relief, what was still unresolved, and what has sometimes created some distance before you smoke?",
+      "exchange_id": "v4_e15",
+      "patient": "Both jobs were still unfinished, I was still behind, and the calmer feeling wore off quickly. I know the pattern is starting when I reread things, tap my foot, jump between jobs, or open the drawer. Sometimes simply standing up or heading toward the printer puts a little space in it. The card can help me begin one thing if I catch it early, but it can also feel like one more job.",
+      "stage": "work_episode_remaining_problem_and_interruptions"
+    },
+    {
+      "controller_key": "underlying_pressure_uncertainty_and_evening_comparison",
+      "doctor": "What were you seeking in that work moment, and how was it different from the after-dinner pattern?",
+      "exchange_id": "v4_e16",
+      "patient": "At work, I wanted some distance from demands changing on me and from being caught between two choices. I also wanted work to stop taking over everything for a few minutes. Mostly, I wanted a short stretch where nobody, including me, was asking for another decision.",
+      "stage": "underlying_pressure_uncertainty_and_evening_comparison"
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "underlying_pressure_uncertainty_and_evening_comparison_clarification_1",
+      "stage": "underlying_pressure_uncertainty_and_evening_comparison_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "I do not think that explains every part of it. Wanting nicotine, feeling uncomfortable while waiting, and being used to the break could all be in there too. I would not use that work story to explain every cigarette."
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "underlying_pressure_uncertainty_and_evening_comparison_clarification_2",
+      "stage": "underlying_pressure_uncertainty_and_evening_comparison_clarification_2",
+      "doctor": "What changed afterward, and what stayed the same?",
+      "patient": "Evenings can be different. Once dinner and the dishes were over, I was alone near the kitchen and reached toward the usual spot before I had really decided anything. Nothing upsetting had happened. Being alone and finishing dinner seemed to get the routine moving, and the cigarette gave me the familiar pause."
+    },
+    {
+      "controller_key": "other_context_health_and_responsibilities",
+      "doctor": "What else has changed in your health, substance use, or day-to-day life since we last met?",
+      "exchange_id": "v4_e19",
+      "patient": "I am still cutting back on cannabis, but I am not counting how often I use it. Cannabis was not part of the situations we talked about, and I was not drinking then. I do not know of any new health problem or change in my medications. I am still working and doing my normal chores.",
+      "stage": "other_context_health_and_responsibilities"
+    },
+    {
+      "controller_key": "readiness_motivation_and_boundaries",
+      "doctor": "Where does changing your smoking fit for you now?",
+      "exchange_id": "v4_e20",
+      "patient": "I hate feeling tied to cigarettes, and the cost is bothering me more. I also do not like how much bigger smoking is becoming at home. Still, I am functioning, and smoking remains the quickest way I know to get a definite break. I am not convinced it is serious enough for me to commit to stopping. I am not ready to pick a quit date, promise abstinence, begin a quit attempt, take medication, use nicotine products, record every cigarette, or have my partner watch me.",
+      "stage": "readiness_motivation_and_boundaries"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "Here is how I am organizing what we know. Daily smoking has continued without a clear reduction, and we cannot attribute the possible brief delays to either plan. Waiting longer brings strong craving, irritability, restlessness, and distraction, but you continue to function and have reported no safety concern. Each plan was partially executed once, while the other opportunities were not started because the required timing was absent. The completed portions had narrow benefits: the work step made starting one action somewhat easier, and the evening step interrupted one automatic reach and provided a genuine pause. Neither produced a clear change in craving or smoking, and the extra steps added pressure or felt like a chore. At work, competing unfinished demands can lead to rereading, foot tapping, switching tasks, feeling trapped, and using smoking as a definite break. In the evening, finishing dinner, being alone near the kitchen, and expected access can set off a more automatic sequence. These pathways overlap but are not identical, and neither accounts for every cigarette. We still cannot separate the effects of craving, withdrawal discomfort, work pressure, routine, automatic behavior, and reduced cannabis use, and we do not know how the pattern operates elsewhere. What needs correcting in that understanding?",
+      "exchange_id": "v4_e21",
+      "patient": "That is mostly right. I do not want those few minutes of waiting made into more than they were. Work and evenings do not feel like the same thing, even if both can give me a break. I got a little use out of the plans, but there were too many steps. I am still on the fence about quitting. I also do not want the cigarettes I smoke now talked about as if I had broken a promise to stop.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "initial_planning_options_and_objection",
+      "doctor": "Based on what happened, my recommendation is to retire the detailed versions instead of asking you to put in more effort. The useful pieces were very small and appeared at different points in the two pathways. At work, the interruption needs to happen early, move you physically away from the keyboard, and require only one decision when you are caught between two demands. In the evening, the real four-minute pause needs to come immediately after the dishes, before you sit near the kitchen or begin reaching. Both should remain rare, self-directed, and optional when a deadline or bedtime makes them impractical. Neither would be intended to eliminate craving, prevent a cigarette, or turn the week into a smoking project. What concerns does that recommendation raise for you?",
+      "exchange_id": "v4_e22",
+      "patient": "The work part still sounds a lot like managing my job instead of treating smoking. I am not sure this problem is serious enough to keep adding tasks. I do not want another sheet with a bunch of things to remember. I also do not want the evening piece turning into a chore or getting in the way of preparing for bed. If I smoke afterward, I do not want anyone treating that as if I did something wrong. I do not want monitoring, and I am not promising that any of this will make me quit.",
+      "stage": "initial_planning_options_and_objection"
+    },
+    {
+      "controller_key": "revised_single_decision_work_reset",
+      "doctor": "Your concern fits the outcome: the longer written sequence added pressure and was often impractical. I am retiring the keyboard card with its two written lines, the longer work block across several days, and any repeated use as a productivity assignment. My specific work recommendation is a single-decision reset for the moment when two unfinished demands leave you stuck. It uses the fact that standing or walking toward the printer has sometimes given you distance. At the first repeated reread, foot tap, or switch between the two tasks, and only while the cue is still early and at least eight minutes remain before a fixed obligation, stand and go to a plain sheet kept at a standing location such as the printer area. The sheet will show two printed choices, \"Start now\" and \"Park for later,\" with room for one next action. Circle one choice. If you circle \"Start now,\" write only the next visible action and return to it for no more than eight minutes. Once that brief step is over, decide separately whether to smoke, without judging the smoking decision. Skip the reset if less than eight minutes remain, a deadline or meeting makes it impractical, the movement delays urgent work, or the sheet increases pressure. Do not make it up later. Try it at one qualifying opportunity next week, with a second only if the same early cue genuinely recurs and the first use does not add pressure. There will be no app, cigarette tracking, supporter, supervisor, or clinician monitoring. We will review whether you caught the pattern earlier, made the first work decision more clearly, felt less stuck, and experienced any separation between the work decision and smoking. I will regard the reset as a poor fit if the printed choices remain burdensome, you remember it only after severe overload, it raises pressure or smoking, or it does not help distinguish what can begin from what must wait. No benefit is assumed. How does this revised recommendation sit with you?",
+      "exchange_id": "v4_e23",
+      "patient": "That is easier to picture than the old card. If the situation shows up early and I truly have eight minutes, I can try it once. I might do it a second time only if the same thing happens and the first try does not leave me more pressured. If I am already late, it gets in the way of work, or the sheet starts feeling like another job, I will leave it alone instead of making it up. I am not saying it will change the craving, and I may still smoke afterward.",
+      "stage": "revised_single_decision_work_reset"
+    },
+    {
+      "controller_key": "revised_break_first_evening_sequence",
+      "doctor": "For the evening pathway, I recommend a break-first sequence that removes the parts that created burden. I am retiring the longer walk, waiting until the reach is already underway, and the requirement to return to a particular room. On two selected evenings when you are alone after dinner and bedtime is not near, put the pack once in the closed, known location near the entryway before dinner. As soon as the dishes are finished, leave the kitchen before sitting near the usual smoking area or reaching toward the drawer. Take the same four-minute outdoor break, with no added activity or decision exercise. Then return and decide deliberately whether to smoke. Skip the sequence if bedtime is approaching, going outside is impractical, or the pack is not in the known location. Do not search for the pack merely to complete the sequence, substitute a longer activity, make up the occasion, or compensate. Smoking afterward remains allowed and would not be a lapse or a failed quit attempt. We will consider each evening separately, including whether the first reach became less automatic, whether the four minutes supplied some of the familiar pause, whether the smoking decision felt more deliberate, and whether smoking increased later that night or the next day. I will revise or retire it if the pack location creates more irritation than benefit, leaving immediately disrupts bedtime, you remember only after reaching, or the break becomes another chore. No reduction is assumed. What is your reaction to this version?",
+      "exchange_id": "v4_e24",
+      "patient": "I could do that on two evenings if I am alone, bedtime is not close, and the evening actually fits. Going out before I start reaching makes more sense, and dropping the extra room step helps. If moving the pack gets too annoying, bedtime is affected, I cannot go outside, or the whole thing starts feeling like a chore, I will skip it and not make it up. I am not agreeing to go without a cigarette. I might still smoke when I come back.",
+      "stage": "revised_break_first_evening_sequence"
+    },
+    {
+      "controller_key": "limited_acceptance_and_plan_boundaries",
+      "doctor": "Then the agreement is one qualifying work opportunity, with a second only if the same early cue recurs and the first use adds no pressure, plus two qualifying after-dinner opportunities. These are bounded checks of usability, not a quit attempt. You will direct them yourself, recall the selected situations rather than record every cigarette, and have no one monitoring you. The work reset targets the early moment of being stuck between competing demands. The evening sequence targets the close-to-smoking routine of finishing dinner, reaching, and seeking a familiar pause. Neither is expected to remove craving, guarantee a delay, or produce abstinence. Smoking after either one will be considered separately from whether the recommended step was usable or served its intended purpose. Does that accurately state your agreement?",
+      "exchange_id": "v4_e25",
+      "patient": "Yes, as long as those limits stay in place. I am agreeing to one work situation and two evening situations only when they truly fit. I am not agreeing to quit, choose a date, promise abstinence, start a quit attempt, take medication, use nicotine products, count every cigarette, or let anyone monitor me. If it is too late or starts feeling like another task, I will leave it and tell you what happened instead of trying to catch up. I am still unsure about quitting, and I am not promising that my smoking will change.",
+      "stage": "limited_acceptance_and_plan_boundaries"
+    }
+  ],
+  "doctor_close": "Agreed. The earlier brief delays cannot be attributed to the plans, and smoking after either selected situation will not be treated as failure. This interval is about practical fit and useful information, not proving your motivation or pushing you into a quit attempt. The scope is limited to one early work opportunity when a real time window exists, with a second only if the same cue recurs and the first use adds no pressure, and two after-dinner opportunities when bedtime is not near. If either version feels like another task, interferes with required work or bedtime, or is not usable, skip it and tell me what occurred. We will review the work and evening pathways separately and look at what the work decision or the four-minute pause actually did. We are not setting a quit date or asking for abstinence today. We will continue from your actual experience.",
+  "patient_close": "Okay. I can try those few situations under the conditions we set. I am still unsure about quitting, and I do not want what happens used to judge how hard I tried."
+}

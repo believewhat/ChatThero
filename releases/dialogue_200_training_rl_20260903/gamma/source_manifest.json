@@ -1,0 +1,189 @@
+{
+  "schema_version": "chatthero.gamma_code_snapshot.v1",
+  "source_host": "gamma",
+  "source_user": "jwang",
+  "captured_date": "2026-09-03",
+  "scope_notes": [
+    "Only project-owned training, dialogue-generation, DeepSpeed configuration, and custom RL/GRPO files are included.",
+    "Models, datasets, caches, virtual environments, third-party framework checkouts, plots, logs, and training outputs are excluded.",
+    "Four embedded API credentials found in the source snapshot were not copied; release files read OPENAI_API_KEY from the environment instead."
+  ],
+  "files": [
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "train.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/train.py",
+      "gamma_sha256": "99611c2170e50718e56fcea9d7cc6abd50aaf3382eb11c0a3f06387405c14f64",
+      "release_sha256": "99611c2170e50718e56fcea9d7cc6abd50aaf3382eb11c0a3f06387405c14f64",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "train_dpo.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/train_dpo.py",
+      "gamma_sha256": "6e86a40896384c87176fe570028759ac7c88bd1896b6435cabf372b6f7dd4b72",
+      "release_sha256": "6e86a40896384c87176fe570028759ac7c88bd1896b6435cabf372b6f7dd4b72",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "train_unsloth.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/train_unsloth.py",
+      "gamma_sha256": "f2704447e950d300fee72ae07e8d59491cf121d01defdfe06c6e3cbdedfc814c",
+      "release_sha256": "f2704447e950d300fee72ae07e8d59491cf121d01defdfe06c6e3cbdedfc814c",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "dpo_generate.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/dpo_generate.py",
+      "gamma_sha256": "ac596e69fd18e3483f14dc07e2465f67152b88d26d60820163d00e60ae6701b2",
+      "release_sha256": "21fbbc3a61b3792e326a2190df0d5640b7fd599cfcfcb41ed702629827a6930a",
+      "transformation": "embedded_credential_replaced_with_OPENAI_API_KEY_environment_lookup"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "merge_dpo.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/merge_dpo.py",
+      "gamma_sha256": "3905d413983decfd8da3af82f758d6cfe124cb9872b8b7554da746b45f0055e5",
+      "release_sha256": "3905d413983decfd8da3af82f758d6cfe124cb9872b8b7554da746b45f0055e5",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "run.sh",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/run.sh",
+      "gamma_sha256": "e0d92af0e7bdb44602865fcb9f296accd27289d780a430746b03d58f6a490f73",
+      "release_sha256": "e0d92af0e7bdb44602865fcb9f296accd27289d780a430746b03d58f6a490f73",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "run_unsloth.sh",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/run_unsloth.sh",
+      "gamma_sha256": "c68306784daa4b517d40659c370785670c9b1b44d50bb816582efef01f4b17a6",
+      "release_sha256": "c68306784daa4b517d40659c370785670c9b1b44d50bb816582efef01f4b17a6",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "train_dpo.sh",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/train_dpo.sh",
+      "gamma_sha256": "0ff670544093165b5da64fda82713907a1bf6cbd0320ff091c1dacaac02302d8",
+      "release_sha256": "0ff670544093165b5da64fda82713907a1bf6cbd0320ff091c1dacaac02302d8",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "dpo.sh",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/dpo.sh",
+      "gamma_sha256": "56a5ba5d44707aae5372caa9917b9d8bfbe68703d856d6be54210611fa659806",
+      "release_sha256": "56a5ba5d44707aae5372caa9917b9d8bfbe68703d856d6be54210611fa659806",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "batch_conversation.sh",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/batch_conversation.sh",
+      "gamma_sha256": "6012b5145e2343be55596e4eb54b6e699995e149f999a2b8f84eec9f17f9f8b1",
+      "release_sha256": "6012b5145e2343be55596e4eb54b6e699995e149f999a2b8f84eec9f17f9f8b1",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "generate_conversation.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/generate_conversation.py",
+      "gamma_sha256": "42af2d9539a19d19344262cebe6db29022ceda8790f2895c5f7f0c307a8c3351",
+      "release_sha256": "1f271747801b63d6fc39d37ba5a35f6628c9b348d9dd59505dfd720694cb7c9a",
+      "transformation": "embedded_credential_replaced_with_OPENAI_API_KEY_environment_lookup"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "conversation.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/conversation.py",
+      "gamma_sha256": "677f998117d3bbfe8af7433b9c4ec73f841180957c2ef4c0accbed3a19067891",
+      "release_sha256": "00eabdb000215b461935bff83cb2d9d5f81f2bdabe188ecd83a549cd59e289c9",
+      "transformation": "embedded_credential_replaced_with_OPENAI_API_KEY_environment_lookup"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "chat_online_multi.py",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/chat_online_multi.py",
+      "gamma_sha256": "dab13c476fbec6d8e8a6f1c758cf8602a867f59c38dc3d6ae00a959fd9ce4d47",
+      "release_sha256": "16901888b050f5b273e7cbf94ae14b25b1c2b1b39a52766e0dedd832db5a0de2",
+      "transformation": "embedded_credential_replaced_with_OPENAI_API_KEY_environment_lookup"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "ds_configs/stage2.json",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/ds_configs/stage2.json",
+      "gamma_sha256": "06a200bcd5286368ec451fa0597d1ada22029f69049734de0f23228cb7d344d9",
+      "release_sha256": "06a200bcd5286368ec451fa0597d1ada22029f69049734de0f23228cb7d344d9",
+      "transformation": "none"
+    },
+    {
+      "component": "chatbot_drug_training",
+      "relative_path": "ds_configs/stage3.json",
+      "gamma_path": "/home/jwang/Project/chatbot_drug/ds_configs/stage3.json",
+      "gamma_sha256": "fe00173584163d33fe1e81592bcb8bc82b85879bc0120344871df7b813bb092f",
+      "release_sha256": "fe00173584163d33fe1e81592bcb8bc82b85879bc0120344871df7b813bb092f",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "GRPOL_Reward.py",
+      "gamma_path": "/home/jwang/Project/rl/GRPOL_Reward.py",
+      "gamma_sha256": "4ec3ae527362fdad3c0d50acdddf9ccaa3793532c6c1a4bdacd6a690691affb0",
+      "release_sha256": "4ec3ae527362fdad3c0d50acdddf9ccaa3793532c6c1a4bdacd6a690691affb0",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "GRPOL_Trainer.py",
+      "gamma_path": "/home/jwang/Project/rl/GRPOL_Trainer.py",
+      "gamma_sha256": "a776cdd5b397f9d6ec6e826888e53a4288d8fd06d7bacfbe721c2bd08dc6b94d",
+      "release_sha256": "a776cdd5b397f9d6ec6e826888e53a4288d8fd06d7bacfbe721c2bd08dc6b94d",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "grpo.py",
+      "gamma_path": "/home/jwang/Project/rl/grpo.py",
+      "gamma_sha256": "26c9d197a0b1a6cd00a321f13c5bb55bee033c990395327d64749ca533d1e0ad",
+      "release_sha256": "26c9d197a0b1a6cd00a321f13c5bb55bee033c990395327d64749ca533d1e0ad",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "grpo_revise.py",
+      "gamma_path": "/home/jwang/Project/rl/grpo_revise.py",
+      "gamma_sha256": "69184ac1a9a57120d22b228f5c86ad745e477d7f0696caee391462fc88e5936c",
+      "release_sha256": "69184ac1a9a57120d22b228f5c86ad745e477d7f0696caee391462fc88e5936c",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "data_utils.py",
+      "gamma_path": "/home/jwang/Project/rl/data_utils.py",
+      "gamma_sha256": "a15e252c02469f5e8895cef926dba0bed37f885dd627f79163166648249a25c7",
+      "release_sha256": "a15e252c02469f5e8895cef926dba0bed37f885dd627f79163166648249a25c7",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "train.sh",
+      "gamma_path": "/home/jwang/Project/rl/train.sh",
+      "gamma_sha256": "cf2f103a4976f2c57d2ea3ed43f724acb2df0fed391fc9b7f60ea503b3b43c9c",
+      "release_sha256": "cf2f103a4976f2c57d2ea3ed43f724acb2df0fed391fc9b7f60ea503b3b43c9c",
+      "transformation": "none"
+    },
+    {
+      "component": "rl_custom",
+      "relative_path": "train_revise.sh",
+      "gamma_path": "/home/jwang/Project/rl/train_revise.sh",
+      "gamma_sha256": "f9218a743d9edfa5434f0088cbb6e1bac183728b362744fe8ef82113fb234ef5",
+      "release_sha256": "f9218a743d9edfa5434f0088cbb6e1bac183728b362744fe8ef82113fb234ef5",
+      "transformation": "none"
+    }
+  ]
+}

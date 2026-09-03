@@ -1,0 +1,129 @@
+{
+  "patient_id": "pt_2469bfacdff2b8bd",
+  "profile_id": "pt_2469bfacdff2b8bd",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to see you. What has the time since our last visit been like?",
+      "exchange_id": "v3_e01",
+      "patient": "Pretty much the same, I think. I’m still smoking, but not heavily. Nothing much has changed since we talked.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful for us to look at closely?",
+      "exchange_id": "v3_e02",
+      "patient": "There was one day when I went another way. I missed the transit exit I usually use and didn’t go by the shop. I didn’t smoke, but I also never had that usual moment at the doorway, so the shoes thing didn’t come up.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "You got through that trip without smoking, which is worth noticing, and the different route also removed the usual exit, shop, and doorway cue. After that, did you have a regular errand departure when the doorway situation actually came up?",
+      "exchange_id": "v3_e03",
+      "patient": "No, I don’t think so. That different-route day is really the only one I remember, and I went around both the exit and the shop. There wasn’t a point where I could do shoes first.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "So there is no new doorway departure we can examine in detail. More generally, what have you noticed about smoking when you are moving from one activity to another?",
+      "exchange_id": "v3_e04",
+      "patient": "Honestly, I can’t pull up a particular new time. I keep coming back to that day when I took the other route. I didn’t smoke, but the usual setup just wasn’t there.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "When the urge or a cigarette becomes part of getting ready to leave, what does that moment seem to give you?",
+      "exchange_id": "v3_e05",
+      "patient": "A breather, mostly. Just a minute between what I was doing and going out the door. Though maybe it’s the minute I need, not really the cigarette. I’m not sure.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is how I understand it. You continue to smoke, although we do not have a dependable daily amount, and you have not chosen a separate goal to cut down or stop. Smoking often sits alongside a brief transition pause, especially before leaving, but we cannot yet tell whether the cigarette creates the relief or simply accompanies a minute you already need. On the different-route day, you did not smoke; however, the usual exit, shop, and doorway cue were absent, so that outcome cannot tell us what the shoes-first plan would have done. We also do not know how often these doorway situations have occurred. Have I captured it accurately?",
+      "exchange_id": "v3_e06",
+      "patient": "Yes. I couldn’t give you a real number for how much I smoke each day. And since I never reached the usual doorway setup that day, I still don’t know how shoes first would feel.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would treat the shoes-first plan as not initiated during this interval. The relevant opportunity never occurred, so we have no basis yet for calling the plan helpful, unhelpful, easy, or burdensome.",
+      "exchange_id": "v3_e07",
+      "patient": "Right. I’m still smoking, but there just wasn’t one of those usual departures where I could see what happened.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What would you most want to protect about that pause before leaving?",
+      "exchange_id": "v3_e08",
+      "patient": "I don’t want to lose that little bit of time. It helps me shift into leaving. I just can’t say whether smoking is the helpful part or whether I need a quiet minute.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "If smoking at those transition points continued in the same way, what would trouble you most over time?",
+      "exchange_id": "v3_e09",
+      "patient": "That it would keep feeling automatic—doorway, then cigarette. I’d rather have some say in it. But I don’t want that to mean giving up the pause.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "You want more choice without sacrificing the minute that helps you switch gears. I recommend carrying forward only the simplest version: on one ordinary errand departure, get your shoes first and then decide about smoking. In the earlier departures we discussed, shoes first created some space, while using the shelf added burden. Because this interval gave us no new doorway opportunity, there is no reason to add another technique or abandon the simpler one. What is your reaction to that recommendation?",
+      "exchange_id": "v3_e10",
+      "patient": "I could do that. Shoes first, then I choose. It’s simple, and I still get that minute without having another thing to keep track of.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "Exactly. The boundary is narrow: have the shoes in hand before making the smoking decision. You are not committing to avoid the cigarette, and you do not need to settle yet what actually creates the pause.",
+      "exchange_id": "v3_e11",
+      "patient": "Okay. Just shoes before the decision. I really don’t want more steps added.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "For one regular errand, when you reach the doorway to leave, pick up your shoes as the next normal action and then decide whether to smoke. Do not use the shelf, add another technique, or apply this across the whole day. If rushing leads you to take the cigarettes first, leave that departure alone and wait for another ordinary errand.",
+      "exchange_id": "v3_e12",
+      "patient": "Got it. One normal errand, shoes first, and then I decide about smoking. No shelf, nothing extra, and not for every trip. If I’m rushing and grab the cigarettes, I won’t try to redo that one.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with getting your shoes before making that decision?",
+      "exchange_id": "v3_e13",
+      "patient": "Being in a hurry. My hand may go straight to the cigarettes before I even remember the shoes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If that happens, do not struggle to repair the moment. Let that departure pass and use a later ordinary errand instead, so the experiment does not become a chore or expand into an all-day rule. Does that fallback seem workable?",
+      "exchange_id": "v3_e14",
+      "patient": "Yes, that makes more sense. If I reach for the cigarettes first, I’ll leave it alone and try on some other regular errand—not force it right then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For this experiment, the goal is having your shoes in your hands before you decide about smoking. Whether you smoke afterward is a separate tobacco-use outcome and does not erase completion of the shoes-first step. If the cigarettes come first, we will treat that departure as a non-attempt rather than as evidence that the strategy failed.",
+      "exchange_id": "v3_e15",
+      "patient": "That works for me. I keep my minute, there’s no shelf, and it doesn’t take over the day. I think I can get the shoes first once, even if I end up smoking after that.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "To check that I explained it clearly, what will you do on the next ordinary errand departure?",
+      "exchange_id": "v3_e16",
+      "patient": "For one regular errand, I’ll grab my shoes before deciding whether to smoke. No shelf, no added step, and I’m not doing it all day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "That is our shared choice: one ordinary errand, shoes first and then a decision, without the shelf, another technique, or a whole-day expectation. You are choosing it because the scope feels manageable, and you can reconsider it at any point. At our next visit, we will review whether the shoes came first, what happened with smoking afterward, and what you noticed about the pause and any rushing.",
+      "exchange_id": "v3_e17",
+      "patient": "Yes, keep it that small. Shoes first, then decide, for one errand. If I’m really rushed, I might forget—but I don’t want to turn it into anything bigger.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing one limited experiment that preserves the pause without creating a larger rule: during one ordinary errand departure, pick up your shoes first and then decide whether to smoke. There is no shelf, added technique, or all-day target. Next time, we’ll look at that one departure—whether the shoes came first and what you noticed about the pause, your sense of choice, and any rushing.",
+  "patient_close": "Okay. I’ll try it once on a regular errand—shoes first, then I’ll decide about smoking. I may forget if I’m hurrying, but I’ll give it a try and see."
+}

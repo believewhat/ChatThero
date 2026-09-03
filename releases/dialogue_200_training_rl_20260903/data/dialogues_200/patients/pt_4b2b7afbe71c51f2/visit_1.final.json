@@ -1,0 +1,129 @@
+{
+  "patient_id": "pt_4b2b7afbe71c51f2",
+  "profile_id": "pt_4b2b7afbe71c51f2",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would be most useful for us to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "I stopped smoking cigarettes a few days ago, but the cravings have me worried that I am going to start up again.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "smoking_status_and_baseline",
+      "doctor": "Tell me when you last smoked a cigarette and what smoking usually looked like before you stopped.",
+      "exchange_id": "v1_e02",
+      "patient": "The last one was Tuesday evening. I had quit on Sunday, but then I smoked one on Tuesday. Before that Sunday, I was usually at about ten a day, sometimes twelve if the day was long.",
+      "stage": "smoking_status_and_baseline"
+    },
+    {
+      "controller_key": "dependence_and_other_nicotine",
+      "doctor": "What was your usual morning timing, and what tobacco or nicotine products were part of your routine?",
+      "exchange_id": "v1_e03",
+      "patient": "I usually smoked within thirty minutes of getting up, often while I had coffee. I also use a nicotine cigarette, and lately I have been using it through most of the day. I do not use cigars or chewing tobacco.",
+      "stage": "dependence_and_other_nicotine"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What changes have you noticed since you stopped cigarettes, including how you are managing day to day?",
+      "exchange_id": "v1_e04",
+      "patient": "The cravings are the biggest thing. They come and go in waves, and sometimes they reach a six or seven out of ten. I am more irritable and cannot settle down easily. I sleep more lightly and wake once during the night. My focus is mostly all right, although I find myself reading things again. My appetite has not changed much, but I may be snacking more. I am slower at work, though I am still doing my job, and I am keeping up with chores.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "mood_and_safety",
+      "doctor": "Beyond feeling irritable, what have you noticed about your mood, anxiety, and sense of safety?",
+      "exchange_id": "v1_e05",
+      "patient": "I am frustrated, but I have not been extremely anxious or seriously down. I feel safe, and I have not thought about hurting myself.",
+      "stage": "mood_and_safety"
+    },
+    {
+      "controller_key": "prior_quit_attempt_and_aids",
+      "doctor": "Please tell me about your earlier effort to quit, including any cessation medications or nicotine-replacement products you used.",
+      "exchange_id": "v1_e06",
+      "patient": "I tried last year and stayed off cigarettes for about a month before I went back. I used nicotine gum for only two days. It might have dulled the craving for a little while, but I chewed it too quickly. The taste was bad, and it made me nauseated, so I quit using it. I have never used a nicotine patch or lozenge, and I have not taken varenicline or bupropion.",
+      "stage": "prior_quit_attempt_and_aids"
+    },
+    {
+      "controller_key": "recent_lapse_context",
+      "doctor": "You have put meaningful effort into quitting. I want to understand Tuesday's cigarette without treating it as evidence that the entire attempt was lost. What was going on around you before you smoked?",
+      "exchange_id": "v1_e07",
+      "patient": "I was by myself in the car outside a convenience store after work. The shift had been long. I had wanted a cigarette since around lunchtime, and by then I was tired and annoyed.",
+      "stage": "recent_lapse_context"
+    },
+    {
+      "controller_key": "recent_lapse_sequence",
+      "doctor": "Walk me through what happened from the urge building to the point when you smoked.",
+      "exchange_id": "v1_e08",
+      "patient": "I was restless and wound up, and my mouth kept wanting something. The nicotine cigarette was not doing much. I told myself one regular cigarette would calm me down and let me have a break. It barely felt like a decision. Nobody gave me one. I pulled into the store, bought a pack, sat in the car, lit a cigarette, and smoked it.",
+      "stage": "recent_lapse_sequence"
+    },
+    {
+      "controller_key": "recent_lapse_effect_and_follow_through",
+      "doctor": "What did you notice after that cigarette, and what did you do with the remaining cigarettes?",
+      "exchange_id": "v1_e09",
+      "patient": "The craving backed off for maybe ten minutes, and I did get a break. I was still tired and irritated, though, and then the craving began coming back. I threw the pack in the trash and almost pulled it out again. Instead, I texted a friend and got out of the car.",
+      "stage": "recent_lapse_effect_and_follow_through"
+    },
+    {
+      "controller_key": "warning_signs_coping_and_pressure",
+      "doctor": "You interrupted what could have become a second cigarette by discarding the pack, contacting your friend, and leaving the setting. When you look across this episode and your earlier quit attempt, what stands out about the buildup and anything that helped?",
+      "exchange_id": "v1_e10",
+      "patient": "I had been pacing, using the nicotine cigarette again and again, and thinking about taking the road that passes the store. Last year, walking around the block helped, and so did talking to my sister. This time, I did not reach out to anyone until after I smoked. Mostly, I wanted the physical feeling to go away. After work, I also wanted an actual break.",
+      "stage": "warning_signs_coping_and_pressure"
+    },
+    {
+      "controller_key": "lapse_and_relapse_education",
+      "doctor": "One cigarette after stopping is considered a lapse or slip. A relapse means returning toward the former regular pattern. This cigarette matters because it increases the possibility of further smoking, but it does not cancel the smoke-free days or mean that regular smoking has automatically resumed.",
+      "exchange_id": "v1_e11",
+      "patient": "I had been thinking I ruined the entire quit attempt. I have not smoked another cigarette, so I can understand why you separate those things.",
+      "stage": "lapse_and_relapse_education"
+    },
+    {
+      "controller_key": "tentative_summary_and_correction",
+      "doctor": "Here is how I understand it so far. A long shift, fatigue, wanting a break, being alone, and having easy store access all contributed on Tuesday. The cigarette reduced the urge for about ten minutes but did not relieve the fatigue or irritation. Your sleep and concentration have changed mildly, your appetite is mostly stable, you remain able to work and manage chores, and you feel safe. What needs correcting?",
+      "exchange_id": "v1_e12",
+      "patient": "Most of it is right. I do not use the nicotine cigarette only when I have cravings. I use it all day. Also, being alone after work mattered just as much as being near the store.",
+      "stage": "tentative_summary_and_correction"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "There are still things we do not know, so we can keep the next review focused. We’ll look at whether the plan came up, what you tried, what happened with smoking, and what got in the way. Does this fit your experience?",
+      "exchange_id": "v1_e13",
+      "patient": "Yes. I would not connect it to how I feel about myself. I just wanted the discomfort to end, and I did not want to sit with that lonely feeling after work.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "initial_behavioral_recommendation",
+      "doctor": "Based on what you described, let’s keep the plan simple. Use your normal work list to choose one doable action when the task starts to feel blocked. If it cannot be done safely in that moment, use no substitute and move on. At the next visit, we’ll look at whether the step fit the situation and what followed. What would you change to make that workable this week?",
+      "exchange_id": "v1_e14",
+      "patient": "That version still depends on adding another work step, which is the problem for me. On the days when work takes everything I have, I need the action to fit inside what I am already doing.",
+      "stage": "initial_behavioral_recommendation"
+    },
+    {
+      "controller_key": "objection_clarification",
+      "doctor": "You are already worn out, and the first version risks becoming one more demand. You also do not want your friend or sister placed in the role of checking on you every day. Is that the central concern?",
+      "exchange_id": "v1_e15",
+      "patient": "I could probably do the exercise once in the morning. I do not want it to become another routine or assignment.",
+      "stage": "objection_clarification"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "I do not want to keep cycling through options after you have ruled out adding another work task and changing the route. What matters most in choosing the next step?",
+      "exchange_id": "v1_e16",
+      "patient": "At the point where waiting feels hardest, I need something that still fits the actual moment.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Let’s leave with one clear plan. At the first stuck point, choose one concrete task in your usual work system and begin there. If it feels unsafe or impractical, skip it rather than add pressure. Next time, we’ll review whether it came up and what happened afterward. Does that feel workable?",
+      "exchange_id": "v1_e17",
+      "patient": "That feels manageable. I can work with choosing one next action when the pressure starts to build.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    }
+  ],
+  "doctor_close": "We’ll end here for today. Keep the experiment limited to the one practical action. We’ll review whether the step fit the moment.",
+  "patient_close": "I am willing to see how that goes. I can take the brief work-start step into the week without adding anything else. I can tell you later whether it helped or added pressure."
+}

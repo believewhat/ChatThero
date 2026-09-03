@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_644a6a3ee0122894",
+  "profile_id": "pt_644a6a3ee0122894",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. Walk me through how things went with cleanup.",
+      "exchange_id": "v2_e01",
+      "patient": "One time I never moved the vape. Another time it was already farther away.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "Which cleanup do you remember most clearly?",
+      "exchange_id": "v2_e02",
+      "patient": "The puzzle one where I forgot the shelf part. Let's use that.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "What was happening just before you began putting that puzzle away?",
+      "exchange_id": "v2_e03",
+      "patient": "The puzzle was done, and I was getting ready to collect the pieces. The vape was next to me.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "What did you do when cleanup began?",
+      "exchange_id": "v2_e04",
+      "patient": "I saw the vape there, then just started gathering pieces.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "Then what happened?",
+      "exchange_id": "v2_e05",
+      "patient": "I grabbed it and vaped while I put the rest away.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What do you remember thinking before you reached for it?",
+      "exchange_id": "v2_e06",
+      "patient": "Not much. It was there, so I used it.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "How did its location affect that moment?",
+      "exchange_id": "v2_e07",
+      "patient": "It was basically under my hand. Picking it up took no effort.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "The planned shelf move did not begin. The vape remained within reach, and you used it while completing the cleanup.",
+      "exchange_id": "v2_e08",
+      "patient": "Yeah. I still wanted to get through cleanup without it. I just forgot to move it first.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "That makes this a non-start rather than a test showing the shelf move did not work. You finished putting the puzzle away, but vaping meant the no-vaping goal was not reached. What did you notice about the vaping itself?",
+      "exchange_id": "v2_e09",
+      "patient": "Same unpleasant taste. The puzzle got put away, but I had vaped.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "What happened once everything was put away?",
+      "exchange_id": "v2_e10",
+      "patient": "Nothing different. I was done and went on with whatever was next.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "So the planned action was forgotten before cleanup, not completed and found ineffective. Tell me about the other cleanup, when the vape was already farther from you.",
+      "exchange_id": "v2_e11",
+      "patient": "I cleaned up the puzzle and didn't vape.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "In the first cleanup, the vape stayed beside you and you used it. In the second, it happened to be farther away and you finished without vaping. That comparison is useful, although it cannot establish that distance caused the difference. What do you make of it?",
+      "exchange_id": "v2_e12",
+      "patient": "Hard to say. I hadn't moved it there on purpose, and I didn't do the pause either.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "What did you notice about the vape being less reachable that time?",
+      "exchange_id": "v2_e13",
+      "patient": "Maybe it helped. I can't really pull that apart from how the rest of that moment went.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "You still reached the important outcome in that cleanup: everything was put away without vaping, even though neither planned step was used. What did you do once cleanup was underway?",
+      "exchange_id": "v2_e14",
+      "patient": "I just kept going. That part was easy. When the vape was beside me, though, I picked it up.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "My tentative read is that continuing cleanup is not the hard part; the vulnerable point is starting with the vape next to your hand. The farther-away cleanup supports keeping the shelf idea under consideration, but we still need a more reliable reminder and a clearer test. How does that fit your experience?",
+      "exchange_id": "v2_e15",
+      "patient": "That fits. Maybe the reminder needs to be right at the end of the puzzle—the last piece or something.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "Using the last piece would place the reminder immediately before cleanup, when the vape tends to be within reach. It could make the shelf move easier to remember without turning the whole evening into a routine. How does that balance sound?",
+      "exchange_id": "v2_e16",
+      "patient": "Better. I want one clear moment, but I don't want a simple cleanup becoming a whole production.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "My recommendation is this: at the next puzzle cleanup, as soon as the last piece goes down, move the vape to the shelf across the room before gathering anything. That tests whether making the vape less immediate helps at the exact transition where you used it before. What is your reaction?",
+      "exchange_id": "v2_e17",
+      "patient": "I can do that. Last piece, then the vape goes on the shelf before I touch the pile.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What might interfere with noticing that moment?",
+      "exchange_id": "v2_e18",
+      "patient": "I could stand up or start grabbing pieces before it clicks that the last one is down.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "Why does the last piece still seem more workable than trying to remember earlier?",
+      "exchange_id": "v2_e19",
+      "patient": "While I'm doing the puzzle, I'm focused on that. The last piece is right next to cleanup, so there's less time to forget.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "If the reminder catches your attention, what do you hope will be different during cleanup?",
+      "exchange_id": "v2_e20",
+      "patient": "I'd be more likely to put it all away without vaping.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "Before you try it, what still needs to be worked through?",
+      "exchange_id": "v2_e21",
+      "patient": "The change makes sense. I only want to look at how I might miss that last-piece moment.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "We can keep the focus there without adding another required action. Where does the pause belong now?",
+      "exchange_id": "v2_e22",
+      "patient": "Still optional. The last-piece reminder seems useful, but I don't want to have to pause.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "Then the only required step is moving the vape to the shelf when the last piece goes down; the pause is not part of what you must complete. Does that feel manageable?",
+      "exchange_id": "v2_e23",
+      "patient": "Yes. One shelf move is enough.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What would tell you that the last-piece reminder had already slipped by?",
+      "exchange_id": "v2_e24",
+      "patient": "I'd catch myself standing up or already gathering the pieces.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If that happens, I recommend stopping only long enough to put the vape on the shelf and then continuing cleanup. How would that work for you?",
+      "exchange_id": "v2_e25",
+      "patient": "That's fine. I can move it once I notice and then keep going.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Talk me through the start, including what you will do if you remember late.",
+      "exchange_id": "v2_e26",
+      "patient": "Last piece goes down, vape goes to the shelf, then I gather things. If I'm already cleaning, I move it then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "Afterward, I will look at whether the shelf move began at the last piece, whether vaping occurred, whether cleanup was finished without vaping, and how burdensome the routine felt. A manageable no-vaping cleanup would support using it again; repeatedly missing the reminder would mean changing the cue, and making cleanup feel too complicated would be a reason to drop this version. Does that respect your limits?",
+      "exchange_id": "v2_e27",
+      "patient": "It does. I don't want to keep forcing it if cleanup starts feeling like a project.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Let me make sure I have it right. This applies only to the next puzzle cleanup at the table. When the final piece is placed, you will move the vape to the shelf across the room before gathering the puzzle. If cleanup has already begun when you remember, you will move it then and continue. The pause stays optional. What needs correcting?",
+      "exchange_id": "v2_e28",
+      "patient": "Nothing. Just the next table cleanup, and I don't have to do the pause.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We are retaining the shelf action because it was never initiated in the clearest cleanup, not because it was tried and failed. We are changing its reminder to the last puzzle piece. Finishing without vaping when the vape happened to be farther away makes distance reasonable to test, while still leaving the cause uncertain. Are you choosing that one-cleanup experiment?",
+      "exchange_id": "v2_e29",
+      "patient": "Yes. For the next cleanup, I'll use the last piece as the reminder and move the vape before I gather anything.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "In the clearest cleanup, the shelf step never began: the vape remained beside your hand, you vaped while putting the puzzle away, and the taste was still unpleasant. In the other cleanup, the vape happened to be farther away and you finished without vaping, despite not using the planned move or the optional pause. At follow-up, we will review whether the move began, whether you vaped, whether cleanup was completed without vaping, and whether the experiment felt manageable.",
+  "patient_close": "I'll give it a try at the next cleanup. I might still miss the last piece before I start moving."
+}

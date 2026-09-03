@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_e9ad72aacc0f4bf7",
+  "profile_id": "pt_e9ad72aacc0f4bf7",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. What happened with the plan after our last visit?",
+      "exchange_id": "v2_e01",
+      "patient": "There are two times I remember. I want to look at those and find something easier for when I’m worn out.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "Where would you like to begin?",
+      "exchange_id": "v2_e02",
+      "patient": "The moment between finishing the dishes and starting the counter. That one is still easiest to remember.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "Take me back to what was going on just before the pause.",
+      "exchange_id": "v2_e03",
+      "patient": "The last dish was put away. I’m not sure what time it was. I was low on energy.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "What happened immediately after you finished with that dish?",
+      "exchange_id": "v2_e04",
+      "patient": "I stopped for a second. By the time the puzzle came to mind, my hand was already going toward smoking. I smoked, then wiped the counter.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "What got in the way of reaching for the puzzle first?",
+      "exchange_id": "v2_e05",
+      "patient": "It wasn’t there by the counter. Going to get it felt like an extra move when I was already headed somewhere else.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "As you think about that moment now, what stands out?",
+      "exchange_id": "v2_e06",
+      "patient": "The usual thing happened almost without thinking. But I still don’t know if doing a clue would have made any difference.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "You did remember the puzzle, but only after the reach toward smoking was underway—is that accurate?",
+      "exchange_id": "v2_e07",
+      "patient": "Yes. It came to me too late. I hadn’t picked it up before I smoked.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "So the planned action never began. You smoked and then returned to wiping, which tells us the setup did not enter the transition in time; it does not tell us whether a clue would have helped once started.",
+      "exchange_id": "v2_e08",
+      "patient": "That’s right. I never got to the clue. I smoked first and wiped afterward.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "Once you had smoked, how did the counter task go?",
+      "exchange_id": "v2_e09",
+      "patient": "It felt normal. I wiped the counter and finished it the way I usually do.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "What else, if anything, was different afterward?",
+      "exchange_id": "v2_e10",
+      "patient": "Nothing, really. I just carried on with the housework.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "Walk me through the other occasion you mentioned.",
+      "exchange_id": "v2_e11",
+      "patient": "It was the same kind of changeover, and I was tired again. I remembered the one-clue idea, but I didn’t grab the puzzle before smoking.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "How far did you get with the clue that second time?",
+      "exchange_id": "v2_e12",
+      "patient": "Nowhere. I didn’t start it. I smoked, and then I went into wiping again.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "What part of the earlier plan, if any, was useful?",
+      "exchange_id": "v2_e13",
+      "patient": "Calling out that switch from dishes to counter helped me catch the pause. It just didn’t stop me smoking before I wiped.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "In both episodes, wiping began only after smoking, and the puzzle itself was never started. What was getting in the way each time?",
+      "exchange_id": "v2_e14",
+      "patient": "It needed to be set up ahead of time, and it wasn’t. When I’m that tired, going off to find it just doesn’t fit. I have no idea what the clue itself might have done.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "We still cannot judge the effect of doing a clue because that part was never tried. What repeated twice was an occasion when the plan was not started: the separate setup did not fit this low-energy transition. My recommendation is to drop the puzzle rather than keep trying to repair its setup. How does that sit with you?",
+      "exchange_id": "v2_e15",
+      "patient": "I’m fine with dropping it. I don’t want another job of arranging the puzzle earlier.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "You still care about getting from the dishes into wiping without smoking, while also wanting to avoid adding a separate project when you are already tired.",
+      "exchange_id": "v2_e16",
+      "patient": "Yes. It has to go along with what I’m doing already. I can’t be setting up some other activity.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "You have noticed before that remaining in motion and continuing the cleanup can help you move forward without smoking. What might feel natural at the last-dish pause?",
+      "exchange_id": "v2_e17",
+      "patient": "Maybe I could just keep hold of the towel and go right to wiping. No stopping in between.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What makes that idea seem better matched to you?",
+      "exchange_id": "v2_e18",
+      "patient": "I’d still be moving, and the cleanup would keep going. I wouldn’t need to fetch anything or get it ready.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "That directly addresses what happened: the reach toward smoking began during the pause, while leaving the cleanup flow for a puzzle required extra effort. I recommend keeping the towel in your hand after the last dish, immediately wiping one surface without smoking, and then deciding what comes next. What is your reaction to that?",
+      "exchange_id": "v2_e19",
+      "patient": "That sounds more doable. One surface is small, and then I can stop or keep going.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "How would that serve the change you want at this particular transition?",
+      "exchange_id": "v2_e20",
+      "patient": "I’d go from the final dish into wiping before I smoked. That’s what I’m trying to do.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "May I say a little more about why I think this is a better low-energy fit?",
+      "exchange_id": "v2_e21",
+      "patient": "Okay, but I only want this applied to that one changeover.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "The towel and the next cleaning motion are already present, so there is no separate item to remember or prepare. Limiting it to one surface also preserves the helpful movement without making all the cleanup compulsory. How does that explanation land?",
+      "exchange_id": "v2_e22",
+      "patient": "It makes sense. I’d be following the thing I’m already doing instead of breaking away from it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "The new approach stays inside the cleanup sequence instead of asking you to leave it for another task. What makes that practical in everyday terms?",
+      "exchange_id": "v2_e23",
+      "patient": "Nothing has to be set out. I keep the towel, start wiping, and that’s it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_concern_1",
+      "doctor": "What concern do you have about starting one surface immediately?",
+      "exchange_id": "v2_e24",
+      "patient": "I don’t want it turning into a rule that says I have to clean everything when I’m exhausted.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_revision_1",
+      "doctor": "You want the benefit of continuing the motion without creating an obligation to finish the job. What boundary would protect that?",
+      "exchange_id": "v2_e25",
+      "patient": "Just one surface, then I choose. I don’t owe the rest of the counter or any more cleaning.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere when the actual moment comes?",
+      "exchange_id": "v2_e26",
+      "patient": "Being tired and falling into the usual motion. I might drop the towel and reach for smoking before I wipe anything.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "shared_decision_keep_selected_plan",
+      "doctor": "We already have using a timed pause as the main plan, so I am leaving that approach out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "exchange_id": "v2_e27",
+      "patient": "When my attention is already tied up with work, I need the action to fit inside what I am already doing.",
+      "stage": "shared_decision_keep_selected_plan"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Picture the planned moment: your energy is low and the last dish is being put away. Talk me through what you do.",
+      "exchange_id": "v2_e28",
+      "patient": "I leave the towel in my hand. The dish goes away, I wipe one surface without smoking, and then I decide whether I’m doing anything else.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "What will you pay attention to when deciding whether this is worth repeating?",
+      "exchange_id": "v2_e29",
+      "patient": "Whether I can start wiping before smoking and whether it feels easy enough. If it keeps feeling like extra work or doesn’t go with the moment, I won’t keep it as is.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Let me make the agreement specific. Once before our next visit, only at the move from the last dish to the counter, you will keep the towel in hand and wipe one surface immediately without smoking. After that, you decide what comes next. If smoking has already begun, there is no catch-up task and no tracking. Have I got it right?",
+      "exchange_id": "v2_e30",
+      "patient": "Yes. I do one surface and then make my own choice. I’m not committing to the whole counter.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "Then we will use that as the single experiment. The puzzle is dropped because it failed to get started in either low-energy transition, not because we learned that a clue was ineffective. The towel plan matches the pause after the last dish by carrying the existing cleanup motion directly into one surface without smoking.",
+      "exchange_id": "v2_e31",
+      "patient": "Yes, I’ll try that next. I want the experiment kept there, not spread across the rest of my day.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "We used the two episodes to separate a setup problem from an unknown treatment effect: the puzzle never began, so we cannot say what a clue would have done, but its extra setup repeatedly failed to fit the low-energy flow. That plan is now dropped. Once before our next visit, after putting away the final dish, you will keep the towel in hand and immediately wipe one surface without smoking, then decide what happens next. This builds on your existing tendency to stay in motion rather than adding a separate activity. At our next visit, we will look at whether wiping started before smoking and whether the one-surface limit was manageable.",
+  "patient_close": "I’ll give it one try before we meet again. It seems like a better fit, although being tired might still trip me up."
+}

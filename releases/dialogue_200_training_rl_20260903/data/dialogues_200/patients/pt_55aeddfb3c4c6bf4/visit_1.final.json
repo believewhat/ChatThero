@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_55aeddfb3c4c6bf4",
+  "profile_id": "pt_55aeddfb3c4c6bf4",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would you like us to spend our time on today?",
+      "exchange_id": "v1_e01",
+      "patient": "I keep finding myself reaching for a cigarette, and I want to know what is behind it. I cannot tell whether it is mainly nicotine or whatever is happening around me.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "presenting_concern",
+      "doctor": "What have you noticed recently that brought this question up now?",
+      "exchange_id": "v1_e02",
+      "patient": "I get pretty edgy if I go too long without smoking. I also use tobacco in blunts sometimes, and I wonder whether that makes the withdrawal feel different.",
+      "stage": "presenting_concern"
+    },
+    {
+      "controller_key": "current_tobacco_use",
+      "doctor": "Tell me about your most recent tobacco use and your usual pattern over a day.",
+      "exchange_id": "v1_e03",
+      "patient": "My last cigarette was about forty minutes ago. Most days I smoke around fifteen, but work stress can push it higher. I do not use chewing tobacco. A few nights each week, I may also smoke a blunt that has tobacco in it, although I really do not know how much difference that makes.",
+      "stage": "current_tobacco_use"
+    },
+    {
+      "controller_key": "dependence_timing",
+      "doctor": "How does smoking fit into the beginning of your day after you wake up?",
+      "exchange_id": "v1_e04",
+      "patient": "I usually have the first cigarette within fifteen or twenty minutes. The thought of it starts up fast.",
+      "stage": "dependence_timing"
+    },
+    {
+      "controller_key": "withdrawal_experience",
+      "doctor": "When you have to wait to smoke, what is that experience like for you?",
+      "exchange_id": "v1_e05",
+      "patient": "The urge narrows everything down. I keep looking at the time and figuring out when I can step away. I get restless and irritable, especially when somebody tries to talk to me while I am waiting. It is harder to concentrate because smoking keeps coming back into my head. My sleep is generally fine, and I have not seen much change in my appetite. I would not really call it anxiety. It feels more like I am wound up.",
+      "stage": "withdrawal_experience"
+    },
+    {
+      "controller_key": "functioning",
+      "doctor": "You are managing your responsibilities, yet the waiting takes up attention and feels uncomfortable. How does that affect daily life at work and at home?",
+      "exchange_id": "v1_e06",
+      "patient": "I still get things done, but a lot of time disappears into thinking about the next cigarette. At work, I might read the same thing again or hurry through something so I can go outside. At home, I sometimes snap at my partner. So I am functioning, but it definitely shows.",
+      "stage": "functioning"
+    },
+    {
+      "controller_key": "prior_attempts_and_aids",
+      "doctor": "Please tell me about any deliberate quit attempts and any past use of nicotine patches, nicotine gum, lozenges, varenicline, or bupropion.",
+      "exchange_id": "v1_e07",
+      "patient": "I have never made an actual plan to quit. There were flights and places where smoking was not allowed, so I went several hours without it, but I was only waiting until I could smoke again. I have never used nicotine patches, nicotine gum, lozenges, varenicline, bupropion, or any similar quit aid. I have thought about those products, but I have not tried one.",
+      "stage": "prior_attempts_and_aids"
+    },
+    {
+      "controller_key": "recent_episode_setting",
+      "doctor": "Those situations showed that you could wait when smoking was prohibited, though you were not trying to quit. Walk me through a recent cigarette that seemed tied to this pressure.",
+      "exchange_id": "v1_e08",
+      "patient": "Yesterday at work, at about three-thirty, I came out of a meeting and returned to a project that was not finished. I had meant to keep working for another half hour before my break. Then the cigarette started taking over my thoughts.",
+      "stage": "recent_episode_setting"
+    },
+    {
+      "controller_key": "recent_episode_experience",
+      "doctor": "What was happening for you as the thought of smoking became stronger?",
+      "exchange_id": "v1_e09",
+      "patient": "My shoulders were tense, and I could not sit still. I was irritated because the meeting had gone long. I was not deeply upset or anything. Mostly, I wanted to escape the desk for a few minutes. I remember thinking that I should just go outside then. The cigarette seemed like a way to interrupt everything and start fresh. I was not judging myself as a person.",
+      "stage": "recent_episode_experience"
+    },
+    {
+      "controller_key": "recent_episode_access_and_action",
+      "doctor": "Walk me through how you went from having that thought to smoking.",
+      "exchange_id": "v1_e10",
+      "patient": "The pack was already in my bag. Nobody gave me a cigarette, and alcohol was not involved. I took one outside and smoked it.",
+      "stage": "recent_episode_access_and_action"
+    },
+    {
+      "controller_key": "recent_episode_effect",
+      "doctor": "What was it like immediately after the cigarette?",
+      "exchange_id": "v1_e11",
+      "patient": "The craving eased pretty fast, and I did not feel as wound up physically. For a while, my head was clearer. Still, the project was unfinished, and I was still bothered by the meeting. The cigarette did nothing about either of those things.",
+      "stage": "recent_episode_effect"
+    },
+    {
+      "controller_key": "recent_episode_follow_on",
+      "doctor": "What happened with smoking after you returned from that break?",
+      "exchange_id": "v1_e12",
+      "patient": "I went back inside and worked. I did not light another one right away. I smoked again after dinner, but that was my regular evening cigarette.",
+      "stage": "recent_episode_follow_on"
+    },
+    {
+      "controller_key": "warning_signs_and_coping",
+      "doctor": "Walk me through the signs that smoking was getting closer and anything that has helped you wait in similar moments.",
+      "exchange_id": "v1_e13",
+      "patient": "I start watching the clock, walking around a little, and saying I only have to hold off for five more minutes. Water or ordinary gum can sometimes stretch things by about ten minutes, though I usually smoke in the end. A quick walk away from the desk can loosen some of the tension. I just have not done that regularly.",
+      "stage": "warning_signs_and_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "What do you think was driving the pressure in that moment?",
+      "exchange_id": "v1_e14",
+      "patient": "It was probably more than one thing. The physical urge was strong, and being stuck with unfinished work made me impatient. Smoking also gave me a reason that felt acceptable for stopping a few minutes. I do not think it came from feeling bad about myself. With the tobacco in blunts, I cannot tell how much it affects any of this because I have not paid close attention to the difference.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have the irritability or cravings ever reached a point where you could not function safely or might harm yourself or someone else?",
+      "exchange_id": "v1_e15",
+      "patient": "No. I have never thought about hurting myself or anybody else. I can work and handle what I need to handle. The irritability feels bad, but it has not been dangerous.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Let me organize what I have heard. You smoke about fifteen cigarettes on a typical day, with more at times when work is stressful, and your first cigarette is usually within twenty minutes of waking. In yesterday's episode, a long meeting, unfinished work, and a postponed break increased the pressure, while having the pack in your bag allowed you to smoke right away. What needs correcting in that summary?",
+      "exchange_id": "v1_e16",
+      "patient": "That sounds about right. I would put the physical craving at the top, with the work problem behind it. Getting that reset matters as well. I still cannot say what the blunts are doing because I have not watched it closely enough.",
+      "stage": "tentative_summary"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "That ordering is useful. This does not look like nicotine alone, and it also does not look like stress alone. It did not address the project or your frustration. We also cannot assume that tobacco in a blunt affects you in exactly the same way as a cigarette because the amount and timing are unknown. The after-dinner pattern has not been examined closely enough to treat it as the same process as the work episode. What would you change in that summary?",
+      "exchange_id": "v1_e17",
+      "patient": "Yes, that makes sense. I want to learn what is going on, but I do not want this to turn into a full quit program yet.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "That is a reasonable limit, and you remain in charge of whether quitting ever becomes a goal. I am not recommending abstinence or a quit date today. I recommend a small work-only experiment built around the kind of episode you described. It would separate the unfinished-work pressure from the need for an interruption while also slowing the automatic move from the first warning sign to the cigarette.",
+      "exchange_id": "v1_e18",
+      "patient": "Keeping it tied to work sounds better. I can see that the unfinished project matters, but I do not want a procedure for every time I want a cigarette.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "initial_upstream_option",
+      "doctor": "The first part of my initial version would apply only after a meeting runs long and leaves you facing unfinished work. You would then work on that piece for roughly twenty-five to thirty minutes, or take the break you had already scheduled if it was due, and return to the identified step afterward. You would skip the experiment if the task was urgent or if it interfered with required duties. How does this version strike you?",
+      "exchange_id": "v1_e19",
+      "patient": "I understand why it is focused on the unfinished work and not supposed to make the physical urge vanish. Still, adding a note and more steps worries me when I am already trying to get back into the project.",
+      "stage": "initial_upstream_option"
+    },
+    {
+      "controller_key": "initial_proximal_option",
+      "doctor": "The second part of that same initial experiment would address the quick sequence from clock-watching, pacing, or bargaining for five more minutes to taking out a cigarette. At the start of a work block, the pack would remain closed in your bag rather than moving to your desk or pocket. If leaving your desk was not possible, the fallback would be to leave the pack closed until the next ordinary break without taking on another task. What concerns come up when you picture doing it?",
+      "exchange_id": "v1_e20",
+      "patient": "It sounds like a lot of arranging. I would have to think about where the pack is and take a different break without smoking. Some days I really just need to return to work.",
+      "stage": "initial_proximal_option"
+    },
+    {
+      "controller_key": "initial_combined_proposal_and_objection",
+      "doctor": "Taken together, my first version would have you use the brief work-step sequence after the next meeting that runs late and use the separate five-minute pause for no more than two work urges. At review, I would ask only about the work pressure, whether the pause occurred before smoking, and whether the process was helpful or burdensome. There would be no record of every cigarette, no quit date, and no attempt to draw conclusions about tobacco in blunts from such limited observations. What is the main real-world obstacle in this first version?",
+      "exchange_id": "v1_e21",
+      "patient": "I do not want to monitor every urge. I want to keep the plan private and under my control. For now I am only trying the small step, and I may still smoke. The part about the work problem is relevant, but moving the pack and taking a separate non-smoking break feels like too much. I cannot see myself doing all of that every time a craving comes up.",
+      "stage": "initial_combined_proposal_and_objection"
+    },
+    {
+      "controller_key": "revision_response",
+      "doctor": "That is a real mismatch between the plan and your workday, not a sign that you need to push yourself harder. I am dropping the expectation that this happen with every craving, and I am removing both the new storage arrangement and the extra break. The revised version will use only the break that was already going to happen.",
+      "exchange_id": "v1_e22",
+      "patient": "That fits me better. I still need it to stay small and only cover the work situation.",
+      "stage": "revision_response"
+    },
+    {
+      "controller_key": "revised_upstream_plan",
+      "doctor": "Here is the revised recommendation for the work pressure. Use it only when a meeting has run long, the project remains unfinished, and you notice yourself becoming impatient to leave the desk. Work on only that defined step until the break instead of trying to finish the entire project. If work continues afterward, return to the step you named. Skip the plan and tell me it was impractical if work demands make it unworkable or unsafe. How workable does this revised work piece seem?",
+      "exchange_id": "v1_e23",
+      "patient": "This is more doable. I could put one short line in the project or a normal work note. If there is no time, I could probably just hold the next step in my head. I do not want to use it in more than one or two situations.",
+      "stage": "revised_upstream_plan"
+    },
+    {
+      "controller_key": "revised_proximal_plan",
+      "doctor": "The urge portion will now occur within that same qualifying episode rather than creating a separate trip. When you first notice clock-checking, pacing, or telling yourself that you will wait five more minutes, leave the pack closed in its usual place in your bag instead of taking it out immediately. If the planned break is unavailable, leave the pack closed until the next ordinary break only when doing so is practical. What is your reaction to this narrower urge piece?",
+      "exchange_id": "v1_e24",
+      "patient": "I could handle the first three minutes of a break that was happening anyway. I do not want to move the pack to a new place, make an extra trip, or be expected to do this when my job does not allow it.",
+      "stage": "revised_proximal_plan"
+    },
+    {
+      "controller_key": "review_and_limited_acceptance",
+      "doctor": "We can review the real-world result in about one to two weeks, or sooner if this sharply increases distress or interferes with your functioning. I will look at whether you noticed the first warning sign before removing the cigarette, whether the planned interruption occurred before smoking, whether defining one work step affected rushing or frustration, and whether the three-minute pause felt useful, neutral, or burdensome. Does this feel reasonable as a brief information-gathering trial rather than a quit agreement?",
+      "exchange_id": "v1_e25",
+      "patient": "I can try it once or twice when a meeting runs late, especially the three minutes at the start of the break I already planned. I do not want to write much. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target. If it starts making work harder, I will stop using this version.",
+      "stage": "review_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Agreed. We will keep the trial narrow, make no assumption that you are choosing abstinence or setting a quit date, and review what actually happens instead of pushing a version that does not suit you.",
+  "patient_close": "Okay. I will try it if that work situation comes up, but I want to keep the experiment limited for now."
+}

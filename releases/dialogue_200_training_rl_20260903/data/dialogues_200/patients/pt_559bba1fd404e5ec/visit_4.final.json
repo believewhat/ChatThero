@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_559bba1fd404e5ec",
+  "profile_id": "pt_559bba1fd404e5ec",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "exchange_id": "v4_e01",
+      "controller_key": "current_state_review",
+      "stage": "current_state_review",
+      "doctor": "Let me confirm where things stand before we discuss the earlier plans. You continue to smoke every day, usually around 20 cigarettes and sometimes 25 to 30 on stressful workdays. The first cigarette generally comes with coffee within 10 minutes of waking. There has been no period of stopping, quit date, or commitment to reduce. Have I got that right?",
+      "patient": "Yes. Nothing has really changed. I have not quit, chosen a quit date, or said that I would cut down."
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "tobacco_and_substance_context_review",
+      "stage": "tobacco_and_substance_context_review",
+      "doctor": "I also want to verify the substance and product history. Cigarettes remain the only tobacco product you use; you do not vape, smoke cigars, or use smokeless tobacco, and you are not currently using nicotine replacement. You tried one piece of nicotine gum once, developed nausea and hiccups, and stopped before you could tell whether it helped. You have never used a nicotine patch, nicotine lozenge, varenicline, bupropion, or any other smoking medication or nicotine product. Cannabis remains occasional and separate from cigarette smoking, with none used during the morning episode, and alcohol was not involved. Nobody offered you a cigarette, there is no new social pattern, and the accessible pack was your own. Is that history still accurate?",
+      "patient": "Yes, that is right. Cigarettes are the only tobacco product I use."
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "tobacco_and_substance_context_review_clarification_1",
+      "stage": "tobacco_and_substance_context_review_clarification_1",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "I do not vape or use cigars or smokeless tobacco, and I am not using nicotine replacement now."
+    },
+    {
+      "exchange_id": "v4_e04",
+      "controller_key": "tobacco_and_substance_context_review_clarification_2",
+      "stage": "tobacco_and_substance_context_review_clarification_2",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "I only tried that one piece of nicotine gum. It gave me nausea and hiccups, so I stopped before knowing whether it helped."
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "tobacco_and_substance_context_review_clarification_3",
+      "stage": "tobacco_and_substance_context_review_clarification_3",
+      "doctor": "What happened next in the sequence?",
+      "patient": "I have never tried a patch, a lozenge, varenicline, bupropion, or another smoking medicine."
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "tobacco_and_substance_context_review_clarification_4",
+      "stage": "tobacco_and_substance_context_review_clarification_4",
+      "doctor": "What did you actually do with that part of the plan?",
+      "patient": "Cannabis is only occasional and separate, and I had not used it that morning. There was no alcohol and no offer from anyone. The pack was mine and close by."
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "prior_plan_review",
+      "stage": "prior_plan_review",
+      "doctor": "The previous morning and work plans were not meaningfully initiated in the situations we reviewed. The mornings were rushed, and the work breaks were not genuinely available. That is non-initiation because the settings did not fit, not refusal, failure, or inadequate effort. The earlier versions were also too complicated to provide a clear test. We did learn that first coffee is the stronger cue, while an ordinary work pause has not yet been clearly separated from smoking. Drinking water, chewing regular gum, and remaining at your desk have mostly postponed smoking without showing that they alter what happens later. How does that account compare with your experience?",
+      "patient": "That sounds fair. I began noticing coffee sooner, but the plans never fit naturally into those moments."
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "prior_plan_review_clarification_1",
+      "stage": "prior_plan_review_clarification_1",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "I do not want a rushed morning or a break I could not take counted against me. Water, ordinary gum, and staying at my desk can make me wait, but I usually smoke later anyway."
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "patient_priority_review",
+      "stage": "patient_priority_review",
+      "doctor": "Apart from the physical urge, what matters most to you about the first cigarette of the day?",
+      "patient": "It lets me stop by myself for a few minutes with my coffee. The cigarette sort of finishes the break and marks the beginning of the day."
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "patient_priority_review_clarification_1",
+      "stage": "patient_priority_review_clarification_1",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "That morning part matters more than meetings at work, though a work cigarette can give me a similar escape."
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "urge_and_relief_review",
+      "stage": "urge_and_relief_review",
+      "doctor": "The bodily side remains important as well. A background urge often appears about 45 minutes after a cigarette. Waiting can bring impatience, edginess, fidgeting, clock-checking, and rereading work. Smoking then settles the urge, reduces the wound-up feeling, may make concentration seem easier, and completes the private pause. Since you have never sustained abstinence, your response to a longer period without cigarettes remains unknown. Does this still match what you notice?",
+      "patient": "Yes. Around 45 minutes is often when it starts nagging at me. If I hold off, I get restless and short-tempered."
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "urge_and_relief_review_clarification_1",
+      "stage": "urge_and_relief_review_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I may watch the clock or read the same work again. After I smoke, I settle down, and focusing can be easier."
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "urge_and_relief_review_clarification_2",
+      "stage": "urge_and_relief_review_clarification_2",
+      "doctor": "And what followed from there?",
+      "patient": "The break also feels finished. I have never gone long enough without cigarettes to know what more time would be like."
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "uncertainty_review",
+      "stage": "uncertainty_review",
+      "doctor": "We still cannot establish whether the physical pull usually starts the sequence or whether coffee and familiar breaks bring it forward first. Stress raises the amount you smoke, but smoking also occurs on ordinary days. Is that uncertainty still important to preserve?",
+      "patient": "Yes. Both seem involved, and I honestly cannot tell which one begins it. Stress adds cigarettes, but it does not account for the whole thing."
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "safety_and_functioning_review",
+      "stage": "safety_and_functioning_review",
+      "doctor": "Please update me on your physical health, mood, personal safety, and ability to manage daily responsibilities since our last review. I also want to know whether anything has changed about the morning throat dryness or smoking while driving.",
+      "patient": "I am still handling work and things at home, and I still do not smoke while driving."
+    },
+    {
+      "exchange_id": "v4_e16",
+      "controller_key": "safety_and_functioning_review_clarification_1",
+      "stage": "safety_and_functioning_review_clarification_1",
+      "doctor": "What conclusion would be premature from that experience?",
+      "patient": "My throat is dry on some mornings, but I cannot tell whether it is getting better or worse."
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "safety_and_functioning_review_clarification_2",
+      "stage": "safety_and_functioning_review_clarification_2",
+      "doctor": "What happened next in the sequence?",
+      "patient": "I have had no serious breathing trouble, chest symptoms, heart or circulation problems, severe mood change, or thoughts of harming myself."
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "formulation_explanation",
+      "stage": "formulation_explanation",
+      "doctor": "My working formulation remains a combination of two processes. One is the bodily nicotine-related pressure that develops between cigarettes. The other is a learned sequence in which the smell or first sip of coffee, seeing the pack, shoulder tightness, the thought that you need five minutes, and your hand moving toward the pack can lead into smoking before the decision feels fully deliberate. Having the pack close at hand makes it easy for the cigarette to become permission for a private pause. Smoking relieves the immediate pressure and completes that pause, but it does not resolve unfinished work or later responsibilities. Clinically, the need for a legitimate private pause is the upstream function, while reaching for the pack and lighting the cigarette is the proximal sequence. Those terms organize treatment; they are not diagnoses. I do not see evidence that this is caused by an addictive personality, low personal worth, or a major emotional crisis. What needs to be changed in that explanation?",
+      "patient": "Most of it fits. Coffee in the morning has a much stronger pull than a meeting ending. Having those few minutes feel complete matters a lot."
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "formulation_explanation_clarification_1",
+      "stage": "formulation_explanation_clarification_1",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "There is something physical and something habitual going on, but I cannot say which arrives first. Stress makes the number go up; it does not explain every cigarette."
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "initial_options_and_material_objection",
+      "stage": "initial_options_and_material_objection",
+      "doctor": "I would not recommend repeating the earlier complicated routines or asking you to apply more effort to plans that did not fit. Instead, I initially recommend one seven-day comparison using two clearly separated contexts, so we can examine both the private-pause function and the immediate coffee-to-pack sequence. This would be information gathering, not a proven stand-alone smoking-cessation treatment, and it would not promise abstinence, reduced urges, or better concentration. At work, the comparison would occur at no more than two natural transitions, such as a meeting ending, and only when an ordinary permitted break is already available and there is no rush. You would take the break for its normal length in whatever place is available, without trying to settle all the unfinished work, and then return to the task that was already next. If you smoke during or after it, we would review whether the pause had already felt complete, whether the cigarette added anything different, and whether the movement from work to smoking felt automatic or chosen. This would involve no new list, diary, chart, tally, tracking tool, calendar entry, route, special place, or assistance from another person. If a break is unavailable, late, unsafe, impractical, disruptive, or pressure-adding, you would skip it without compensation. On three selected mornings that are not rushed, the home part would focus on the first-coffee sequence. Before making coffee, you would place the pack in a familiar closed kitchen location that is not immediately reachable while leaving coffee in its usual place. If you notice your hand heading toward the pack or the thought that you need five minutes, you may still take an ordinary private pause. Looking at your phone would be optional and only included if it happens naturally. You would then decide freely whether to retrieve the pack and smoke. We would later consider whether the pause felt complete, whether the pressure seemed physical, routine-related, or mixed, whether reaching felt automatic or chosen, and whether the change did anything besides postpone the cigarette. There would be no required five-minute wait, body scan, formal review of thoughts, timer, record, cigarette count, coffee-location change, forced delay, or make-up morning. You would skip the morning if moving the pack made getting ready feel controlled, pressured, unsafe, impractical, or disrupted. Neither part includes a quit date, an abstinence requirement, a reduction promise, medication, or nicotine replacement. Smoking afterward would be reviewed as information about fit and function, not classified as a lapse, relapse, failure, or evidence of insufficient effort. What is your reaction to this recommendation?",
+      "patient": "I see why you separated home from work, but it still seems very small beside a pack a day, and some days more than that."
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "initial_options_and_material_objection_clarification_1",
+      "stage": "initial_options_and_material_objection_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "A work break may not exist when I need it. Moving the pack and thinking about whether to use my phone also sounds like managing my morning again."
+    },
+    {
+      "exchange_id": "v4_e22",
+      "controller_key": "initial_options_and_material_objection_clarification_2",
+      "stage": "initial_options_and_material_objection_clarification_2",
+      "doctor": "What happened next in the sequence?",
+      "patient": "I am not doing two plans every day. If I smoke afterward, maybe all I did was smoke a little later."
+    },
+    {
+      "exchange_id": "v4_e23",
+      "controller_key": "initial_options_and_material_objection_clarification_3",
+      "stage": "initial_options_and_material_objection_clarification_3",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "I do not want this turned into a quitting test or a judgment about how hard I tried."
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Your objection identifies a real fit problem. A plan that organizes an already hurried morning or assumes a work break will appear would add burden without addressing what you described. I am retiring the higher-frequency versions and narrowing the recommendation rather than asking you to work harder at them. During the next seven days, the work component will be limited to one ordinary break, and only if that break is already permitted, available, and unhurried. You will not identify a next task, create a list, change routes, locate a special place, or plan anything extra. Take the ordinary break in the setting that is available, allow it to be a genuine pause, and return to work as normally required. If no suitable break occurs, or taking it would be unsafe, impractical, disruptive, or pressure-adding, skip it without a make-up or compensatory break. Smoking during or afterward is not prohibited. The coffee component will be limited to two selected mornings that are genuinely unhurried. Keep coffee in its usual place. There will be no timed wait, body scan, formal thought review, route change, or required phone use. The only environmental step retained is placing the pack in a familiar closed kitchen location rather than keeping it within immediate reach before coffee. Pay attention only to the first movement toward the pack or the first pressure to smoke; you do not need to monitor the entire morning. Keep a real private pause, and then decide freely whether to smoke. Skip the observation without repeating it if the morning is rushed or the change feels controlling, unsafe, impractical, disruptive, or pressure-adding. The clinical question in both settings is whether the pause is real, whether the movement becomes more noticeable, whether the pressure appears bodily, routine-related, or mixed, and whether smoking feels automatic, chosen, or merely postponed. Delay without useful information will count as poor treatment fit. In that case, I will change the cue timing, access arrangement, kind of pause, setting, support, or fallback instead of asking for repetition or greater effort. There will be no daily assignment, diary, worksheet, chart, tally, transition record, cigarette count, or make-up session. How do these narrower limits sit with you?",
+      "patient": "I can do two coffee mornings if I am not rushed and it stays simple."
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_1",
+      "stage": "material_revision_and_limited_acceptance_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I can also try once at work if a real permitted break actually comes up."
+    },
+    {
+      "exchange_id": "v4_e26",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_2",
+      "stage": "material_revision_and_limited_acceptance_clarification_2",
+      "doctor": "How did the smoking pattern itself unfold after that?",
+      "patient": "That is as far as I will go. I am not agreeing to daily exercises, cigarette counting, cutting down, quitting, or having a cigarette afterward called a failure."
+    },
+    {
+      "exchange_id": "v4_e27",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_3",
+      "stage": "material_revision_and_limited_acceptance_clarification_3",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "I can tell you whether I got a real break and whether smoking seemed automatic, like a choice, or only pushed back."
+    }
+  ],
+  "doctor_close": "We have agreed on a small seven-day information trial, not a demand to quit. The home strategy is limited to two selected first-coffee mornings that are genuinely unhurried, and the work strategy is limited to one ordinary permitted break if a usable break naturally occurs. The home strategy examines the immediate coffee-to-pack sequence, while the work strategy examines whether a practical private pause can serve any part of the function smoking serves. Neither is presented as a proven stand-alone cessation treatment. Skip any situation that is rushed, unavailable, unsafe, impractical, disruptive to functioning, or pressure-adding. Nothing needs to be repeated, compensated for, or made up. At the next review, we will consider which cues occurred, whether the settings were actually usable, whether the pause felt real, whether it met any part of the need served by smoking, whether the pressure seemed bodily, routine-related, or mixed, and whether reaching for the pack or moving from work to smoking became easier to notice. We will also review whether smoking felt automatic, chosen, or merely delayed; whether either strategy interfered with work or getting ready; whether either one provided useful information instead of simple postponement; and whether first coffee remains more influential than work transitions. Cigarette totals, abstinence, and smoking afterward will not be used to judge the result. Daily smoking continues, and we are not adding a quit date, reduction commitment, medication, or nicotine replacement. The prior nausea and hiccups from nicotine gum remain historical information only. Please update me next time about whether the morning throat dryness persists or changes. Seek prompt assessment from a human clinician if you develop a severe mood change, thoughts of self-harm, inability to function, or new serious breathing, chest, heart, or circulation symptoms.",
+  "patient_close": "Okay. I can try the limited versions when the morning or work break really allows it. I understand that we are looking at the break and the movement toward smoking, not asking me to prove I can quit or keep score."
+}

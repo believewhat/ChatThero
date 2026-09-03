@@ -1,0 +1,2970 @@
+{
+  "schema_version": "chatthero.patient_dialogue_sample.v1",
+  "selection": {
+    "unit": "complete_patient_longitudinal_dialogue",
+    "method": "sort ascending by SHA-256(seed + NUL + patient_id), then take first N",
+    "seed": "20260903",
+    "requested_count": 200,
+    "eligible_count": 1493
+  },
+  "source": {
+    "corpus_directory_name": "patient_batch_1493_four_agent_patient_memory_training_20260827",
+    "source_patient_count": 1493,
+    "independent_validation": {
+      "schema_version": "four_agent.independent_validation.v2",
+      "status": "PASS",
+      "counts": {
+        "doctor": 6871,
+        "doctor_turns": 190168,
+        "patient": 6871,
+        "patient_turns": 190168,
+        "rephrase": 6871,
+        "doctor_memory": 6871,
+        "patient_memory": 5378
+      },
+      "dialogue_keys": 6871,
+      "patients": 1493,
+      "error_count": 0,
+      "errors": []
+    }
+  },
+  "result": {
+    "patient_count": 200,
+    "visit_count": 926,
+    "difficulty_counts": {
+      "easy": 25,
+      "hard": 101,
+      "medium": 74
+    },
+    "profile_file": "patient_profiles_200.jsonl",
+    "profile_file_sha256": "c639895b7bb354e99b198d49291a2e72dee2b44aa48a737ce124c0b333e286f8"
+  },
+  "patients": [
+    {
+      "selection_rank": 1,
+      "patient_id": "pt_e45a203b93b5404b",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0008a88971ff898fa0e48911081db04c9677701f53a07e480c7c1e05bc5f2da2",
+      "files_sha256": {
+        "longitudinal_status.json": "14fca7ed17fe041e757a802cdea447829319f39a1cf50c6c81c9eb4f1dd54be9",
+        "visit_1.final.json": "4e1ac92c9396a2b214bcd80fec0631ce216c9caae2eabb6e6c1769b8fea84010",
+        "visit_2.final.json": "6bcc778f42497374c7b0448e8a6f414b60d7fb042f32da6ed52cbb6198df84b0",
+        "visit_3.final.json": "d69d65dda72392c083f640a849e4007042d01663e7f843e026a103136df55aa3",
+        "visit_4.final.json": "5cf0f2f03b8e422526d46ef13c692067a883ae9a55721b591e7d62ac1e37b070"
+      }
+    },
+    {
+      "selection_rank": 2,
+      "patient_id": "pt_7806d48305fcc40f",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "007a3268742a687ab0f1fbb8d7a339d8579d5285b2787527a4b1e4d70cc2f029",
+      "files_sha256": {
+        "longitudinal_status.json": "43c473a60f6d5763e52d4101d17df6c0673ce77be0d8c0b5baaf9dc432c66eb2",
+        "visit_1.final.json": "257953ea5e5d9b66d5ec03a010f01d70fee89ff962e614899a1768422f42b63b",
+        "visit_2.final.json": "9084784a516ecab242acaa2d0b357352f1f375386105ff1bc371e70611432a7a",
+        "visit_3.final.json": "af3f4dfd2619c288a26003ce100020756fa382f9668060a2c8459a14e43a1db8",
+        "visit_4.final.json": "f641965514dc120a3a0ac318ea436344d4d987cae675a431506a716e1eb44ba1"
+      }
+    },
+    {
+      "selection_rank": 3,
+      "patient_id": "pt_69aa7d16e3612ee6",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "01440b5671d40557fbc0ddfe9d95b6f5269053438bac0037887101746c1b626a",
+      "files_sha256": {
+        "longitudinal_status.json": "405943e28213a3bd52aa89245f353ba204f5d70ecf2d27b5d654475972f21586",
+        "visit_1.final.json": "3d76b2e531daaeb458bfa92f3578d56c82da7fae60165f65498b52ea75d113d4",
+        "visit_2.final.json": "fa6ac00b25d193c6a014df52857c7b5d388d0772d5b04695af12f0e269d65f04",
+        "visit_3.final.json": "3a615db79a0eb48ccccc315e02cb6dd31b07145f7d0c388b904487bb62101e8e"
+      }
+    },
+    {
+      "selection_rank": 4,
+      "patient_id": "pt_ef29283faaa58827",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "015364aebdce2ec538bf5fc623e1a59c5603045c39e1eb027643c0cebf7c20ac",
+      "files_sha256": {
+        "longitudinal_status.json": "f3ab66d1a7ff8e06849da54012fa7e8d92b9a847a9310b23c051c2abe502abec",
+        "visit_1.final.json": "06d5eca14db42909838231535ae35acad56cbcaf7096f797f6b8f2c66ef896df",
+        "visit_2.final.json": "022b9a31bb5e23334d4c0daa6da88bf88e0d9d8f4dcbef8ff419eef82c8c4bd4",
+        "visit_3.final.json": "b85a9d18a3a11b69c238ee4c3d5ec242ab88bcf58add800e89acb8f8c5f1159e",
+        "visit_4.final.json": "4af08859fc7f1e18d1b798b204e33b73523695de23319b23c91b1970e4bbadcc",
+        "visit_5.final.json": "fc1e02641874162c5d82de58a347514232929173c64547e03bd4c89b4f04f7ad"
+      }
+    },
+    {
+      "selection_rank": 5,
+      "patient_id": "pt_55aeddfb3c4c6bf4",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "016495b018b55bbb54d001c24515b6a37c93da92b4f1715d16973481974a3045",
+      "files_sha256": {
+        "longitudinal_status.json": "efb6417c7e3d14d822de0b3c61dbddb901dda778fc87bab7db3a1c48dc120ec3",
+        "visit_1.final.json": "02e6e0e28f7c3d8781ed3850f3f92e58b9fa02560813f4272f13a19d28d07566",
+        "visit_2.final.json": "600938c99efb54d106a13b68eb8790f6d1032048499049b40866ed5095df710d",
+        "visit_3.final.json": "9c90739ebf804e4d768eecec8c4a7f9ceaab740c9ad097ad7f7013d69f6cb41b",
+        "visit_4.final.json": "e6294388790492fcc230c8198f515ba5ee0ba51f2189848cf6ed57b113172fa9",
+        "visit_5.final.json": "b198645ae0a9f5903f5c4534914200e457811a52336e4ca95c4bfc07c50dcefd"
+      }
+    },
+    {
+      "selection_rank": 6,
+      "patient_id": "pt_d039efdf4df071e4",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "016b0d09514c56f29cc644c2a046a72e89ffd7bd233562bcb737b0d3dd1275ee",
+      "files_sha256": {
+        "longitudinal_status.json": "7274d1a8529bc5b4e7d9ca3bd272feed0f3134e85e7b08af163b4c767584d4b2",
+        "visit_1.final.json": "cc95207f369d654642ab11b8dec33e7e8c957cdd20d81b7d6db51bcff01fd8a6",
+        "visit_2.final.json": "a9fea543ac8d0f4b8b6a5f8eea5e35813ce3020ef829249a5222eabc7372e488",
+        "visit_3.final.json": "775b9dfef2cfbabad21d0eedccaf2679b6774ddbcef8e60c0bb87ac359265614",
+        "visit_4.final.json": "c1a0df5e73df74d63c5ed2b5d76cc42caa8e5ef0d299fe23d0b3a169f31c12b4",
+        "visit_5.final.json": "028ba81871f198d21216b1c2c086daace210cb077148796b6c9648cd96305301"
+      }
+    },
+    {
+      "selection_rank": 7,
+      "patient_id": "pt_ba9c5ca8e6bad471",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "01a47fea776b8f116bc18402e5279ccab17524719f7b35faea4f44dacb177a6d",
+      "files_sha256": {
+        "longitudinal_status.json": "4b99fb11304950a5f7d3246d3596c121eb5dbc1614260589a0ebc1c54ed1f470",
+        "visit_1.final.json": "d7a363d54df1492fd6d8738d19fb515c0074f2b7341891a8172596ebb57507ab",
+        "visit_2.final.json": "a0431889ff158a14ad8963c84276f64025cd885f58a9393b2d2718f8bbbf999d",
+        "visit_3.final.json": "dedad8bac030a913e226e277f64424c5b2a95cbc8cb61771391d11d943c00a9f",
+        "visit_4.final.json": "f41db3b7faa6e717cda758cee553ec9e843c185597effa8ab3397390d70846f1"
+      }
+    },
+    {
+      "selection_rank": 8,
+      "patient_id": "pt_bb02be57273c2391",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "01f20705a4d8259834597445a3cfa6ee5fd3e5399379a8d7ef66c48f77cf643c",
+      "files_sha256": {
+        "longitudinal_status.json": "5e0a1852fd7eb6d1be23b97b2c1dc60054fa81c9307f543de0057e65fb068a4d",
+        "visit_1.final.json": "135d1617c9e7f9b02fa8baac4e0e6c49fc8a4f1f0e62ee7c3b3ae856e13f39d6",
+        "visit_2.final.json": "aa666de2cbf0dd89a73312e5294cb171ece7890372df34adfe55fedb31641e7c",
+        "visit_3.final.json": "85e7d6b06900640afc7222635ba05ed52b46cdeda2121c87defc7344cdce9199",
+        "visit_4.final.json": "89f1b4fee858ca3f6329c3ac3e4d35bafa55c69e5a6649af251ce0fe86f1ba01",
+        "visit_5.final.json": "01c7a46cea95e1d5681822c5ca0c023fc449e3807bf11d92ab8b1b1d049a1800"
+      }
+    },
+    {
+      "selection_rank": 9,
+      "patient_id": "pt_6d794fbc08dd0e9b",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "01fbbf8c5cd2408e0a5056bbd2151f42f181fce093f3374359583f39a6bc3b96",
+      "files_sha256": {
+        "longitudinal_status.json": "c50eb6b50dbbde4facac5cd3a3699491a88146f52757e4010f64435921ce3d21",
+        "visit_1.final.json": "3c92799d4b7f04e81c3d3914e32f5df8357b773d0684ce38ca0962c9e2c672ba",
+        "visit_2.final.json": "002f54b9715e22594e1fcca0d10f17be91c4f166e446053980d50ae2f155fe69",
+        "visit_3.final.json": "5799f2d72a86071a81232a2c7f36da35e4824e83aed8e27bfa2a00e9bb1e678d",
+        "visit_4.final.json": "c300f58472823183f31044864b9d417654e8464a7b7596a2108e23b71801eaa4"
+      }
+    },
+    {
+      "selection_rank": 10,
+      "patient_id": "pt_8640f0c93007eaa6",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "020e673baa29448efdbc7f7e6b1293df984c3251838cf4539105475410eb0616",
+      "files_sha256": {
+        "longitudinal_status.json": "1443faed4f997241b50bc9990475867d1aebc02ecbaa4800b96382ad144f6237",
+        "visit_1.final.json": "741ffd6b0cd14c85b7d5072a720475fff9911245aa529de629d8c4bb71942cab",
+        "visit_2.final.json": "36988f27d5860f7108a86bc179ef721600eca230fd6dd5bd538a58ad934474bf",
+        "visit_3.final.json": "7c5853225ced4af615346b5bf05bf6724e47392be1cd4cd717c80898e08dc1f1",
+        "visit_4.final.json": "27e28291d1d0947edd1dc1697d5472d3e49aa445572fd7cbf82967e80ca15953"
+      }
+    },
+    {
+      "selection_rank": 11,
+      "patient_id": "pt_39ec0401b11729a5",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "023b971fc1558a68d28b7dfa9173ced6e314ea9eabc5ca8555ed61f5db9c5e15",
+      "files_sha256": {
+        "longitudinal_status.json": "a10b32e8c086f154dfa784a9d0ac56121baebe4d798e6611c277cc2df7185d06",
+        "visit_1.final.json": "6acf51249d6905d7358036939ad128584d389971711b926b0474013832799a77",
+        "visit_2.final.json": "a9c6ba13ab8f95d26bc217dc8edea1406cffbd7aabc4e725aba17dd31ccf69ec",
+        "visit_3.final.json": "0e5d82b732f196eaa0655fdb00c30349cabd46cd6e7720dbfb3f02100ee74163",
+        "visit_4.final.json": "d5a9633f500cbe93d876bc46793bbaa7637419bf35de42ad20dcdd1592cb1f67",
+        "visit_5.final.json": "9edef268baaf87f5997620ad0c88e432a99045f0324052dd1217055518e9d87d",
+        "visit_6.final.json": "3ea6f5b026fd607d80321873719221f653f9d66a13ff5d15f6ae0347cafc79d8"
+      }
+    },
+    {
+      "selection_rank": 12,
+      "patient_id": "pt_070aaf4f087ddd69",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "02480e1128616948dd903def04cd7d1a5b40b1e22d968f140c10efb0ffea7c3f",
+      "files_sha256": {
+        "longitudinal_status.json": "0c693023ef0b6d478b82ca50e94e9bf76ff5ce02e5a772b4f42a44cfb149c240",
+        "visit_1.final.json": "2a8c4f9d31953d5ee3c78ae46f6067a3dad624ed50d9f1e38294a1552301acbc",
+        "visit_2.final.json": "e9ed298ddd68332624ea58d50837cd9e7975659874e13cb1c00be93ed787eeec",
+        "visit_3.final.json": "95efda6cc1448738e66c1c0f1c74b38d44111e092c45763c9a58ec6e524ca7e0",
+        "visit_4.final.json": "79430c792eb77e159fdd687ccbd1d0b5ee592e5902c59e055d90f938ce242e7d",
+        "visit_5.final.json": "8e8a60489e682ac947f8f5abe9bc893db40fab92abfcc0d75aa801b096be14e5"
+      }
+    },
+    {
+      "selection_rank": 13,
+      "patient_id": "pt_3483baa39d4db29c",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "026b701965e65129ed05f61200d45cd33dfe258112a88a7598fcaf9f20bd3126",
+      "files_sha256": {
+        "longitudinal_status.json": "df1b0899b3ebab709dd4a3b5aecb9ad16d580968542ad4ed2f714884c1ec75fe",
+        "visit_1.final.json": "5991ed1bb51930018b90ee4c5631ebc1897f73ebc5a8d2c1df3038b494df56c1",
+        "visit_2.final.json": "9432b174077d14c2290a2d509a86d2500dcbc21a8a6117794068b9abf18e5714",
+        "visit_3.final.json": "828aecb5f01c927532ce59a2f10dfae6beecae38e10e84d1bcc70a25e33d24f1",
+        "visit_4.final.json": "68be02316fd656a9e81f3381bb036f0bad7c6def834618d0a12c9123cae5c3a7",
+        "visit_5.final.json": "9d6c43fa4bd77667e715158d8707f21bfc610bd67369b3eb48f55bc507450622"
+      }
+    },
+    {
+      "selection_rank": 14,
+      "patient_id": "pt_f4d8eb20a2f3c0e1",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "02f123d6934358d19276443cf8f0dc51476016301e285c5a23c462feb98c43ef",
+      "files_sha256": {
+        "longitudinal_status.json": "603143778d1bd48265c881b3c56611f69070fe7510d4e84662dc013ec78d5786",
+        "visit_1.final.json": "331882b9b44aa5c3f5391843c559627cd9e2458990a5f36c3bb676fc3e1371ad",
+        "visit_2.final.json": "d3a6ec3ce78f541dff34e64344d00fcef59ddf1a911b30c9463052bf9f03c27f",
+        "visit_3.final.json": "4ac3c2bcc12714c9a9e109ecfe56837a3d49b352bad0e1ca593d4623aef9e923",
+        "visit_4.final.json": "39f4fc4c0c5e875c79d5a27713f0fe59349f0a8ada828f76e598d38fb0284995",
+        "visit_5.final.json": "36d3c1c9bcfdaeb7ca7874766d809fe145335017318caed9c6a2676293c6ccbe"
+      }
+    },
+    {
+      "selection_rank": 15,
+      "patient_id": "pt_42acebb1fad3f488",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0324549b161a3b70cbd8e9584375b9b06916f92dfb7e0066a3377f068fcefd4c",
+      "files_sha256": {
+        "longitudinal_status.json": "20fae93163914a33ba20903599aa561d96a08b71c163ab69c8b9269404629970",
+        "visit_1.final.json": "472fc33f5e03555297337f830d2519d6769d607e0091e1792b4894c8b9b7d9d7",
+        "visit_2.final.json": "38a5613f04ffe53079952531026e70f168527cb6897d03626b0f04d464f91057",
+        "visit_3.final.json": "219cbeccf775634c407ac5c7d0ad1f334cab2c6ee81430c493976d1cfbe16239",
+        "visit_4.final.json": "7994b7902d0d63afb26855063aae605098bc0cf44d34c9476f7c2d28460cc86e",
+        "visit_5.final.json": "61f3b2c844674bdceea29f1e7840f49f2eadeff144f9d6e58d560f05275d18bc",
+        "visit_6.final.json": "099793444e5378036a618f54ed551acfb82715e0d8ed5cf3c082fc97fdf0cc3d"
+      }
+    },
+    {
+      "selection_rank": 16,
+      "patient_id": "pt_559bba1fd404e5ec",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "03618a927a187eb00285c32ab8c6280d3d9f7e30b69620fe45abb10f9a6b0aac",
+      "files_sha256": {
+        "longitudinal_status.json": "ab37a0674be3cb0ca0203be8746633b861038b9f254d3621cddf0ed6d31ea253",
+        "visit_1.final.json": "a7449ff13279a76e6a1fb5a797ae7610921ec4419d69955aa7a928ce66f0b1d5",
+        "visit_2.final.json": "3963b42ff648a1b7d4dc10fb7a41b78b9fee7cd837a7f9a5f18e34d52c3f0ec8",
+        "visit_3.final.json": "1f976b0718bfb813c2806f8e90fb838025a688d626d095c4cda73a9469e6e055",
+        "visit_4.final.json": "b75784d676577ac49e5b7b97fd58ef019be3a7dc010f8e4f5c9b7cb614461934",
+        "visit_5.final.json": "0f764c4c162e08f66bee1b838c4eaea21ebbebd0787c80c58a9b2d9ef2c09d72"
+      }
+    },
+    {
+      "selection_rank": 17,
+      "patient_id": "pt_76ed58858ccedc08",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "0372f7c93fe39708f0312a42a167465ffc9831878c338846b1268779cdd98105",
+      "files_sha256": {
+        "longitudinal_status.json": "f88fcc1cc68486e2608653b830491c4cf768e27403ad625788d7a9b0f84a596a",
+        "visit_1.final.json": "8a79e0bc4397c731bec46ce1e9c37c14181b4e61ffd395b50b2c0b63208dbd09",
+        "visit_2.final.json": "1273a0df71d2b34953160d5a05dfb61539ca76b9745580a2ce5c1b6abfaed574",
+        "visit_3.final.json": "5445ce272bb74f3bb8586215a26e1896e570219d7d3f98726afeac690f1df5c2"
+      }
+    },
+    {
+      "selection_rank": 18,
+      "patient_id": "pt_391a2f8f430be4bc",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0394d5e038d9502bb7bf30ed44f917db225444c5842184922b0c86b5d787279b",
+      "files_sha256": {
+        "longitudinal_status.json": "00862903cd6c0e15be58437d1ce64d2297ae31ce6d462b390f514ccbcccafba9",
+        "visit_1.final.json": "856efbfd883db5b3c02b448d42ba89b73331188e8fe28712682d93e9bd56ef95",
+        "visit_2.final.json": "31363e10c0d0ef6754672b0775a53ee195c7f70a30b70562265acf05907acc31",
+        "visit_3.final.json": "273e4ce974cc97e207de4ce2467bd8f56fd5c22c137de54dc3a38119a52e9fcb",
+        "visit_4.final.json": "93802e6be35fb7f57eff4ad58d2d0485255c68f89b677d6a09cb7e8c9b3a7a84"
+      }
+    },
+    {
+      "selection_rank": 19,
+      "patient_id": "pt_f1c73be2d7897c9e",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "03a801458533fe5b9bdaa23dcd905e6bdb050b4ce12a3d29e011f2b3138d23a1",
+      "files_sha256": {
+        "longitudinal_status.json": "4a949c0b092fda6b55f6916126853a3ae237bc29157f1f3d43efdb1714b7f5e1",
+        "visit_1.final.json": "bde71873f5771edbb924cb5ef96a608b56a847373a6928b1af695d3182fe7960",
+        "visit_2.final.json": "476f3cd38a8fc15706ffadbcdf5980b80791fcacf92467d9fd2250ee76f83ecb",
+        "visit_3.final.json": "16a506ef7a4b81b7adc5edf5ed0ddaa7f21036c550b1e09ba17f767375833b27"
+      }
+    },
+    {
+      "selection_rank": 20,
+      "patient_id": "pt_022eb96cdf9d728d",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "03ca0c6701ab61b4035b5d08d0e9960586995238525e9a44604ab12c04ff9b92",
+      "files_sha256": {
+        "longitudinal_status.json": "aa12ced27eab2546be84611728880b12d50fc24f784f5ae6d4cb99240171e698",
+        "visit_1.final.json": "38043820ee58b257fade82623a571adcbf15ab74c1f330c340644f42ba515082",
+        "visit_2.final.json": "53457f2f724966f98f19dd4b3bd1e215744dc8785bfe0052aaa531e8e4fc918d",
+        "visit_3.final.json": "fee946d133b7877448363da1ae60d4e64d51e5243da586efce25242258c311ed",
+        "visit_4.final.json": "1fb5597cc51226502ea25436f9934c23d901820cd6e89ad7d2af0b995b0f19a1"
+      }
+    },
+    {
+      "selection_rank": 21,
+      "patient_id": "pt_6eab99494179eb9a",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "03f093203b2f755d9de032ee77ae0a0fa91556ac48723998bfb717c491b0f44c",
+      "files_sha256": {
+        "longitudinal_status.json": "92a62a689fb32530339d42cc8d0f825f7513a7eec72cb4db55fb59534e962f35",
+        "visit_1.final.json": "54fabe23e60df5c2ceb494536a1584148f0247a2892d15aacb6346f336a6cae5",
+        "visit_2.final.json": "2f589ab98fafaa6baf5e9d1121c906ff86453d38d54757c7be6ba3c4c2a266f6",
+        "visit_3.final.json": "86d49d577651bdde1227e316d70611b3d1fe5e3d8a511224795912c528ff60e7"
+      }
+    },
+    {
+      "selection_rank": 22,
+      "patient_id": "pt_f04bb4bebd22aef1",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "046338bb3b842f39ef82b71f3d9d06ac7d89c17810d4465b43c2277ed5824d0d",
+      "files_sha256": {
+        "longitudinal_status.json": "0d3ab54018d334c43b713896e75653cb0abcfc98e9ab18dd899182a33c6580eb",
+        "visit_1.final.json": "5f04664ee2ceb160b47febf548d9303fd1e6807598f39f55b5428f70af4f15ec",
+        "visit_2.final.json": "415b828397ed4f8b9087ed535a9d140aa0f9938a8ee364a1099a2e005b25bd62",
+        "visit_3.final.json": "a91195f7a1e52ee51ce44521ac1582f2197103ebe0fdcf51956c732cfd9e2b22",
+        "visit_4.final.json": "eff26cc3d47b5dc4dea712248d4b6f90131001b73132430c4e2edcdbcc0557e1"
+      }
+    },
+    {
+      "selection_rank": 23,
+      "patient_id": "pt_8c885cdeea2f3ba0",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "04a0a0a4afa4be534e607c6547911f12dd96aee7863d3cec1581c37867bd39b2",
+      "files_sha256": {
+        "longitudinal_status.json": "964db1ab4536e8289fa2ad74a2d0662b1815b9f562ff2e2ec2fcfe94fdc1ece2",
+        "visit_1.final.json": "42e737d3e4b04b78b9ded1a4cc8a6c5936c6d3cd4dcac42dbbfe7a4bd4e92562",
+        "visit_2.final.json": "f28b6c252a6702eb595ff6394ea70fa4255eb835a2b764906c7793f6143bbed1",
+        "visit_3.final.json": "590c97023fb93bf9dac2e6d9a36d48c3fc7be5124bdd9dcb8436276154495b2c",
+        "visit_4.final.json": "d2da02392f9b5362bf08a7493eb03722f035e25deeb6e796a4465252f2d9519a",
+        "visit_5.final.json": "3933e677e00e3bfbc4f599e726faf69b795c18abe0c6f859556d562f264e4abb"
+      }
+    },
+    {
+      "selection_rank": 24,
+      "patient_id": "pt_e62bed2142856564",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "04ee43caad2d5a4ff4dbd292e0846d2358c35bdb399058944d8d848f116378c7",
+      "files_sha256": {
+        "longitudinal_status.json": "dbfbba8df06767dfbb72059b17280baeb2232ab18eaecc75040602181a0de45d",
+        "visit_1.final.json": "2c09a23cf7680c47eaba3593fb88d9bda9e4ccf47ac71d07cc1607a34428a617",
+        "visit_2.final.json": "c120bc2c38a49919642ffe1fa6f5612fbc05272cef4a1f0ebab9ae3c42d4537a",
+        "visit_3.final.json": "3fc2746841d2243f0bb6a3cbcabfd4840a71a5b25ca5ffb4c675dde6ea18253b",
+        "visit_4.final.json": "46609cee1ab788e3c27082bfc6886829d28db27a49d8350ff1a6947bceefde0f",
+        "visit_5.final.json": "a162918e577b32ba5fd7e28be7728d3a5ddf9f80b87fafc7b60dc67a4a32adc7",
+        "visit_6.final.json": "11ee7e7c5f60a543deea32b2a0b783185f669294a1c9cfc374b09103ced835a2"
+      }
+    },
+    {
+      "selection_rank": 25,
+      "patient_id": "pt_2469bfacdff2b8bd",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "051745df6142d241749ba7678bf76db546435b814b6dc6fd0e786f4f352bd9aa",
+      "files_sha256": {
+        "longitudinal_status.json": "fee2d602b22e85bc71d825f574d936d0fdeea82b2180adcc633760f004a298cf",
+        "visit_1.final.json": "236b3e3b457e5ea365ba3e498561d9a4b9d773cb20810c26ff248859de6657b1",
+        "visit_2.final.json": "c332d83ca0900bbd1f3e127d5c9e854c1d017aa4241fcb246e796dab0d8a7e2f",
+        "visit_3.final.json": "5795a369f958e2b52cf4da5fa5a090f786e8fabdb49f0a455b7d52d5eb1822b6"
+      }
+    },
+    {
+      "selection_rank": 26,
+      "patient_id": "pt_aa627f5242edcfe7",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "057a10b58c5a5341e41adfb432b51a934ccd2a3476131e268b986977a603dad4",
+      "files_sha256": {
+        "longitudinal_status.json": "fc9c12c8388a46b7021fc3601da6481e7df70dfa77920f3e3cfc24387468a1ab",
+        "visit_1.final.json": "75db8d6eb728dbe6ba0519d993d9fb8e9dd96e6b2a663dce2a9af98872da96c7",
+        "visit_2.final.json": "a1bb91659eabbfc842984db808fbd7a3e602b70907c5e640a2f957f683533546",
+        "visit_3.final.json": "d808c50fae151f1631540901e67546d646cace3dd18a2f54a910e0b053022cf5",
+        "visit_4.final.json": "48cd732189f9f8c8f81e8d19b5a08a59e406727abf121e2bd842d726563f70de"
+      }
+    },
+    {
+      "selection_rank": 27,
+      "patient_id": "pt_f826565984b407b6",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "058a247d1f7f801c5e51c4a495c5e4bda2f30961c4812a75ef1072ec9b4c3343",
+      "files_sha256": {
+        "longitudinal_status.json": "29a3aa6993b225772cfea5afbd1a8d271878fb7cb6442fa55eb05b407e36850f",
+        "visit_1.final.json": "1f158210360dc4888c7e712218c38d83d91f6d52283802c546661edc50a426fa",
+        "visit_2.final.json": "e74a462071c3365aa704cdda2f6ee4654bbd8de0309090d4388f7713e7f986d1",
+        "visit_3.final.json": "f9b1655032fc13415fd844a65914936f10b733f3c528c0a41c4cf3a71efa52fd",
+        "visit_4.final.json": "fcac6076a07cf0497fef10bd007bd3a78f9f30d0de1185680938494e3e639ffc",
+        "visit_5.final.json": "331a4611e5be52c71b9938fc8db678e4d6a0a10c2322f574a329c2079cf89925"
+      }
+    },
+    {
+      "selection_rank": 28,
+      "patient_id": "pt_8265bd1b4a18c1dc",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "06284af82b98330b8c3bb81f7dd29e50a6bdee6821af208bb25e2a97856c34f7",
+      "files_sha256": {
+        "longitudinal_status.json": "5ce2a3beab37afd71e71ac3d02cf87c1dda1c6db3a2f48ba16798748f7595fe7",
+        "visit_1.final.json": "edd51a1d641173d91de6eaed009db8ed6fb1714855fffb3972a892fd99410a6a",
+        "visit_2.final.json": "724c7e45d2a8e1d49d9164afddec7ac29759c5324f55024534aa93bf4260d4d0",
+        "visit_3.final.json": "42be6b82fd281da62cd22c8b6c05e85423472d75a6d6e469aac2da3c0b7a9167",
+        "visit_4.final.json": "d07273715117b0df7e948928becb61cf1d85da67545b78fc80868d88738d0a0a",
+        "visit_5.final.json": "0b6ce958c156d54cdd28b3452e3096d001b8db43cd210e200d881a62d6287daf"
+      }
+    },
+    {
+      "selection_rank": 29,
+      "patient_id": "pt_44beab14a09114f1",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "0654240609c48e0e8ed509711f3385719bb276cee125a9d140821a7e0cb5d439",
+      "files_sha256": {
+        "longitudinal_status.json": "750657b18767e157d7bcea93bf487061d4480582d0129371041d9a915c6f539a",
+        "visit_1.final.json": "19b99c47c85e7e4743af1abd3e97baa1b58645266b8daa9d00b83c45bad095ad",
+        "visit_2.final.json": "466a1f2e9aecdb8a9ff54c88d3baae2280f6d30868d03c44e75485a64e7f6bc1",
+        "visit_3.final.json": "c671eaf2f1a4d2b4e3e3bf109a3a43bef18d75a36be109add3380d0b40b16e48"
+      }
+    },
+    {
+      "selection_rank": 30,
+      "patient_id": "pt_059ec73c7ca279bf",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "065ae4cc8f81f389c854d1943a0c25269b4447b8a4b861b29ebb3d6cce2db1ca",
+      "files_sha256": {
+        "longitudinal_status.json": "7edf908ad38e5df4d6b30848932e235e199e757f967f042bbd289b01bccaf84b",
+        "visit_1.final.json": "4cddbe11c58962a31bd34b5cfe7475835ab76a9ba67e1670c5b383259fbe6afa",
+        "visit_2.final.json": "859492c554dd11d6571562bb0b7656e5d577b400c423291789788ad6d27ca453",
+        "visit_3.final.json": "3fb5851d4c35c5c2f4f506172711a2a809686213c9f6ca13a5f844d08dbae7cd",
+        "visit_4.final.json": "188412888eaf603478bcfe0d22dba06acc1f6b66dc10b4a0b8b16793ed7a86f7",
+        "visit_5.final.json": "e4ad83ff06bb2f41f70921e61fd9007f26cc351773ff1400d70c8df5e4c17ec9",
+        "visit_6.final.json": "bd5527859ec12de36db319bd7b35e34bd317c6698be0c0f262989e1a9e1382a8"
+      }
+    },
+    {
+      "selection_rank": 31,
+      "patient_id": "pt_495fc7983dc59fa7",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "06c0da5705465740567ee0d7c8f87d2ca7802d3528d6a8d0d63059a3b6c8c857",
+      "files_sha256": {
+        "longitudinal_status.json": "932ba4daf830b763d83c919abbbfe748a0a1ac68c534fab51d2053aa43be40d5",
+        "visit_1.final.json": "f43f6f0e87f701cad69b1c191bf4cba555a1f04e8f1c0e068d1cf6670046402c",
+        "visit_2.final.json": "ffca111e583d840f998d535356e48f189b62891b5fef6067dd628630652484be",
+        "visit_3.final.json": "8aea22e1184ba0bc8af7012a485f026668d614406ea8ef06379a1433646073b5",
+        "visit_4.final.json": "07e3801643f98f79c1b5db4b0765f76207b5ed03eebcf8ba23989f5306d37f83",
+        "visit_5.final.json": "84148b054eb0fa8229a4d222546f5b80641a719c6569c836e1b04a7dfdeec906",
+        "visit_6.final.json": "0b6827d39d8aac5d61283cb8ab2a22bbbdfa7b64c2041db1a58cd74c7c2574b4"
+      }
+    },
+    {
+      "selection_rank": 32,
+      "patient_id": "pt_c81e0fad21bba1e1",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "072bb6a78f0df802916d63fc41416447bebdacf9d3fbb809f0b1c0bd9737c74b",
+      "files_sha256": {
+        "longitudinal_status.json": "17875ad11b0c1242888f644c7bded206956d8d00914912aaaa0de46c3e7a717a",
+        "visit_1.final.json": "f3c22ead9f5cdf561332b5b6e041123b0402605003a719b911fc243f1c6fce53",
+        "visit_2.final.json": "9c6cf5538f254ba167cba65aaaedce9e2aeaf2c2dc7761308d58e586803574d5",
+        "visit_3.final.json": "6c084689007344d02506e8e3082a51b15fb7b17cbee04ceee251f69144e08e91",
+        "visit_4.final.json": "0ef50cb0cd2191a7520070dd19a1558430d70c45abfb9af89941d7d9bd3ccdc0"
+      }
+    },
+    {
+      "selection_rank": 33,
+      "patient_id": "pt_dd3872863c83c716",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "07680cd10b623dab494632bd1b2d2c5db7c622636889d080703de142c05af38b",
+      "files_sha256": {
+        "longitudinal_status.json": "abfff72450d8d0411c08fb22acb91b0b9defba9925c5df93833da7e26e71ab68",
+        "visit_1.final.json": "0f004cd717f4dd3c4bdbd837daa003b7f4d6a96479a1c31f06f198bb33c04b09",
+        "visit_2.final.json": "d6e299e0019bd593be177fca28e322c26d7e3dc750aed498e8ad0c4b1312c43e",
+        "visit_3.final.json": "ec4886c42e519dea8db4d93eec9d8cd979b20bba2f496f117bdd466632054531",
+        "visit_4.final.json": "8a30fee10159b91e09876ab0c8007ebb6b1b1d0bae36f8638229872bbfcb9cce"
+      }
+    },
+    {
+      "selection_rank": 34,
+      "patient_id": "pt_0f011ec0e207469a",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "076ebd6a63fd8796285aae2fb8215f43d6220545f4389bd0bef46f0dfc36f509",
+      "files_sha256": {
+        "longitudinal_status.json": "77625ddfb4934a4ea23f2502f1ddde2773facabc05e715f777b48c4271ac6c0d",
+        "visit_1.final.json": "068c0f0d5dfd2747568ccc828790d039f91fe7294a587baf88ef5c11d1e209a9",
+        "visit_2.final.json": "b6efcde18b6a29eb5508d7628c5c1d02ac1ce7625ebf80e436079da71775d0ad",
+        "visit_3.final.json": "998f0863968ae905dfd7304f2b87e570e9c4a973bd8bcd97cc2d80b96b43c482"
+      }
+    },
+    {
+      "selection_rank": 35,
+      "patient_id": "pt_a6977ffeb3960294",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "07a24a780a3686dee259951a49c1518907f1711f01fd2d9cc1c1d12ca351cae3",
+      "files_sha256": {
+        "longitudinal_status.json": "b485a3094bc07944658a7e840c14308be42883b7cc47ffd581acd4f525fdda48",
+        "visit_1.final.json": "015c849d3523943fe727914362cee9c5dd19924b3ac80ce1c6502a565dbef83a",
+        "visit_2.final.json": "9d2ff20e63276b31cf523ae8190232a5a1566cfb643559c5e626969a788a58a0",
+        "visit_3.final.json": "91b545f98f7c7aa7d482c21b9f03b6f3b7457686f05f33376cc2e6575312f509",
+        "visit_4.final.json": "7cc2e26eb2c4e42cd80f0c069240e67d193d4a412234f8685802fcf557df2a16"
+      }
+    },
+    {
+      "selection_rank": 36,
+      "patient_id": "pt_9d381cf2695cb070",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "081bcea08f51e455746c6e8c2d0f47d24be5deba98e0c73e5bffbea2849970cc",
+      "files_sha256": {
+        "longitudinal_status.json": "e724db5485b023db1414ae2e6e3d975f3b218c0c60e819be88b9b2f6913ec688",
+        "visit_1.final.json": "3df78a6054664e6579cf6e625ea1d84687f5e47058b5c7e1a7242b2e0670fb09",
+        "visit_2.final.json": "7a98a64b9753d7fcf61d53ca8accef2ea539757942eb857e52cf7f4987c27c52",
+        "visit_3.final.json": "71733311c672248a1ae9a564a28b19437957de51b68d4fa35ad65100fb9c61a1",
+        "visit_4.final.json": "e9da09dd9c1655ba499f9f3b95e9a7736d093fdd62119e64877d0ce46533cad0",
+        "visit_5.final.json": "9f73300dcc86e50a08294e340e4282b894ba99cc8df72e099374eab2fc863ee3"
+      }
+    },
+    {
+      "selection_rank": 37,
+      "patient_id": "pt_912d70cb1dbed928",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "082d28ae163230d83a2dd2161b8f5751b1d71a5c18a4f241bb3819afac6a1c46",
+      "files_sha256": {
+        "longitudinal_status.json": "139472eb2bc7febb2186dce108366ad3cd9ba9e8a868ddc78e328bdb2c4aa0b8",
+        "visit_1.final.json": "9000b2a247387c7704b49d285eeae70d4c75ef620ac28f5b4570a2e8668235fa",
+        "visit_2.final.json": "519a26e8b66452ab2c3a4d030522816d7a8c163584e16db29feafee273866995",
+        "visit_3.final.json": "3a951b441db3816ed97111a27628e12e5634bb9c614d1d5e4d684f3c19af550d",
+        "visit_4.final.json": "26b39a7400150106a4668b97a0d9bda793843b357f6e2b4f10c8cd573c717712",
+        "visit_5.final.json": "bc8b04f1361612f0944a7fc86908638cdf33fea37d47bd7b4978f8c7dd38ccad",
+        "visit_6.final.json": "03c9b7e03e065f74e424d937441bfae3eca072db7c3b16d3890367bcef7702f2"
+      }
+    },
+    {
+      "selection_rank": 38,
+      "patient_id": "pt_b8b3cf2853dcd708",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "086eea2c860d5eaa6580585a98c6baf68a0eb4896ed09e085915ddc64aa4ac77",
+      "files_sha256": {
+        "longitudinal_status.json": "8fae4ba0a6b7e9c332c256b239bb38d27e4ca841d9da369db63fb3ab0aa8e9db",
+        "visit_1.final.json": "c276618de5d91c4e09004713001116b64b00577e793d7f05d5e3bb1520b8fb34",
+        "visit_2.final.json": "961ca5af530653596e9bbd64dfa4d631df410a5d84d8b2a485d1da9fa122a91c",
+        "visit_3.final.json": "ed08f11ab470aa13109af03339ec63d11242c72104bb1e8b660058175bb3c90d",
+        "visit_4.final.json": "32abebf0117b0343154ea841f4445d36effc090873368c6390f0c07a3aaaffe3",
+        "visit_5.final.json": "35463d2de30e89aa6b19a435d0041c478bdf199a3799a0246982ea3234a25200"
+      }
+    },
+    {
+      "selection_rank": 39,
+      "patient_id": "pt_0da89b9038862b7d",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0876ad7e32927af7dfcbd2665e5977a075a72103283183d82f8ea1f828258afe",
+      "files_sha256": {
+        "longitudinal_status.json": "7b952bcf2379a33e29a2962cc6da63c73e74f11fa0808ec62cf19251b673fd47",
+        "visit_1.final.json": "7259e1f177df6797d50ee996e0e4c553c21a2482f665bb11050bdd50f8595321",
+        "visit_2.final.json": "1651c23e31a66049b5319930272a910ba87afef8004cfffaf870801c38d0e6d7",
+        "visit_3.final.json": "39a0b49bb3cf7dd7eb5483db8edfbf6b975d561a5914421e731665e5c075bc47",
+        "visit_4.final.json": "55c4cf84b4b8daf64b5abaf43fa19aea37b67c4515f846ebfb251f41a1530721",
+        "visit_5.final.json": "e056fdc3faa2c7bc935fdc6ad293ba8a984d72002a27f7a599e497a183c6465c",
+        "visit_6.final.json": "26245e4b39f0b9edd9e3c582614d15d31e7952af99de0aebe86af36fbc78d7da"
+      }
+    },
+    {
+      "selection_rank": 40,
+      "patient_id": "pt_e9ad72aacc0f4bf7",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "08989f2b5521b8326a89460dbf42dcf84538e444a2f6815bbd6e9385fbe570b5",
+      "files_sha256": {
+        "longitudinal_status.json": "9a1c670994de964a0eeb553811747125bf3dfac9bacea6d259de606b490b2b02",
+        "visit_1.final.json": "3fe4d984d5d236b64b8f51a74cceaa2e15010b28a4d89a3158249c1c3fbba0f4",
+        "visit_2.final.json": "e2a9a71b94e839052bd7b178716e9bf872b3e0ca9ef0da047cad32696253f241",
+        "visit_3.final.json": "004e1762fa408643bb830fc9be71faa38cbef8c9543a433321fc74aa2da345d7",
+        "visit_4.final.json": "d5083baf1ebf6100fbd28fe28b88af5a66554ec5bc003231ac11840c52935654",
+        "visit_5.final.json": "55eb5209931081f3bb658bd2a94af2cfec168819dadf9b94a16e805f727a6f88"
+      }
+    },
+    {
+      "selection_rank": 41,
+      "patient_id": "pt_2e6e95cf0a2912c9",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "08d0416e3028510bc22777053e07b2aa72916b795ed4027c5d24c31d34b08c18",
+      "files_sha256": {
+        "longitudinal_status.json": "d88a0b3cb0fd4540b467961ad7b84a5b41b964ab78fd2e32a826a6e5979f85a6",
+        "visit_1.final.json": "d38dbc14decf9ae609072647b44d496882a07ba324d289cf12c295fab8c42348",
+        "visit_2.final.json": "8548ecfb76cb14a78ed8ae5a21e8ad8fbec98b5a3248fb9e316082b0b0578b95",
+        "visit_3.final.json": "dcb44964c6e71b77365c2b293794936d675fc997b85c0515354f78f1156d968f",
+        "visit_4.final.json": "3a5063f8c33f2120faa868906321525a52f3008b33b24cc0099c54bea8c7dc50"
+      }
+    },
+    {
+      "selection_rank": 42,
+      "patient_id": "pt_6ff0239cd2a5bbf8",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "08e104041603e227d8bbc06962b8e7c9b10e4f68d8ad2a6d680399fd7c24ab11",
+      "files_sha256": {
+        "longitudinal_status.json": "cb9ef11999f666b3ec0fbfc9c93ca14c811fc839e22b78b460402d002432b2bd",
+        "visit_1.final.json": "8110bb47737ebf2bacf6980b8376d9fa01ce9a5a8c514cbc0adad3d25acdaba9",
+        "visit_2.final.json": "cfbf54a6d1d41dbf538eeaa6e0d822abaf97c47d6d07bc8b6ab89e2635987932",
+        "visit_3.final.json": "91fa2a2c8c778ddfa5627b299bb42c0cf776d9867964f4f2ab497f8fa82a7743",
+        "visit_4.final.json": "0618c8d126c37f99efe337d16319d8bf9666de44cd0ffd754b19c43c1a4d76c7"
+      }
+    },
+    {
+      "selection_rank": 43,
+      "patient_id": "pt_18b35836a371716e",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "08e9b285cf757e096e9b5698c46214a41aa696cf4a2f1f77759a74b55b14bae6",
+      "files_sha256": {
+        "longitudinal_status.json": "c6fba5bdf33ef4d22ae03237f1b25ca339a9957429db4e209e5c736e5916c98d",
+        "visit_1.final.json": "537e0cf4ff2614cdd89afdcbe26ca484858adf876f77d3026749a6c75f97fa37",
+        "visit_2.final.json": "834707548b2113b804da1a17b88d3e2fbd8d8ad0f5c5cddabfb987695bcce861",
+        "visit_3.final.json": "3bd0c9cd8dc79c617b10ae42e1ed227ddbbf401a0910cef4e89c282334c3ad98",
+        "visit_4.final.json": "c67a661c8269480866f8797ae754f54e133440f2e4f6ce62291cdd8754ad8945"
+      }
+    },
+    {
+      "selection_rank": 44,
+      "patient_id": "pt_5006fc81dffadf7b",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "094ed65d59753b7510927274b9e8788b50a7cd15525b87b9a2ebda77278e3a90",
+      "files_sha256": {
+        "longitudinal_status.json": "ed53011441d5f646b2510aaa1cab63c50d2c49cc78284b16103b3996d13240c0",
+        "visit_1.final.json": "ebd7afe554ab5f42f16a7f12fa716b39e7481f3f3470a874344a3186836be4eb",
+        "visit_2.final.json": "f98705773ba1b8eba266c77ed1a1b14092caf2cf9bb347dcb5ccc6d9e48ca9db",
+        "visit_3.final.json": "16867e203aef0e8ffad59e2ef672aab5b96d313b70d7a5a756dfe68f22746c69"
+      }
+    },
+    {
+      "selection_rank": 45,
+      "patient_id": "pt_9df0eac518900a63",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "09c59a2ee5b06810c39068efe8e09f3eb865f0fb4dcecda325aa74d95ef436ea",
+      "files_sha256": {
+        "longitudinal_status.json": "8dd558a5d4c46266761a83158818a6dfe6fca296d7caf89fbb57c444702e45a1",
+        "visit_1.final.json": "8cc79a040bb963af39a9992709a14c30f72ca49aff650dc2bd5d7a2f599f7226",
+        "visit_2.final.json": "7a218b82c603bb920b9247bee915695ea98f5ce970dbcd26e8a76485dd838a29",
+        "visit_3.final.json": "0636bcc0eaca308ddfb6b3c35d6d6d809d19bb6d4343286def5a9b1df2c6410c",
+        "visit_4.final.json": "e7e43238f9c86ea100b599019b7dc695c9f16ba9bb426029292a32fc1cc4b0b4",
+        "visit_5.final.json": "f85d2fdfd101fc78776c3a749b50ffc96e958b42a41d451351e2734bbd895fda"
+      }
+    },
+    {
+      "selection_rank": 46,
+      "patient_id": "pt_03728706a9177873",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "09c9fe29c008478bfd61cc0ec03a9859625a809e03973d6e0f9feed8d789aadd",
+      "files_sha256": {
+        "longitudinal_status.json": "eddf16faea18aeb4c0681866e760206d5bc40a9fcfbcdd0316a9acfe745c7ad0",
+        "visit_1.final.json": "1663e14f4872f66bc3308cd71f3598008d84c9c0350f3eaf0f5fff9097621252",
+        "visit_2.final.json": "1598bb446331501e53938bb4505539061b8ba9dee31c13c8c272cba6c4c2472e",
+        "visit_3.final.json": "9a1121d4e0ea14ba09ad782cdd73ffffa79aedae188a451625502b6b684ddef9",
+        "visit_4.final.json": "187fbd6373868a81f702f95026f531e8cb71f23e66698a1b2edb613fe253e282",
+        "visit_5.final.json": "b6f8f8e1522c566291725d411412982d65323bf7e6a9bf4ae13d4d06cff49356"
+      }
+    },
+    {
+      "selection_rank": 47,
+      "patient_id": "pt_1434706369901370",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "0a47ef1ee8cda9569ed14224c41e7fc3d16d00eb34939ac78763ddd00ea04544",
+      "files_sha256": {
+        "longitudinal_status.json": "94130841d6e7700a6ebbdcefa3260de7a6fbc3aaf8386d98ba8aa83ad0fe2c38",
+        "visit_1.final.json": "8372889e6301550573c69ec1cf48e5e13231455fe25b9218e8a567d2438d09c7",
+        "visit_2.final.json": "aee5bc95cd2f2a312e704d9f943a23a3e1c28c5b5b3d999ad579c63da156dbfb",
+        "visit_3.final.json": "c299d27af1a11b94a2905d2d1f60f143e92cb120252ecd71fe66d856dc9f7a3c",
+        "visit_4.final.json": "93f6f5b3c3af7283eaf5f799491971dd6bd861eb9e3bc0a7719490f26e062c68",
+        "visit_5.final.json": "c89d0820f6e0a2db37f4335aa1e6e5a15f2233ba1cfee5c96262960bdbf8ad36"
+      }
+    },
+    {
+      "selection_rank": 48,
+      "patient_id": "pt_af44aa96dda26d8f",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0a5603ef47e0f85aa6f9bc2bc09451acab58971f45813403e80beaf374c2d7da",
+      "files_sha256": {
+        "longitudinal_status.json": "0b295360b738e62ebd009f84139b568197d1a3200a867ef477d4f7152f38941f",
+        "visit_1.final.json": "95fa4ff83daa61469171f7e37e04f78b7007cdde4bed543d33b88f59ca2036a2",
+        "visit_2.final.json": "a014a79c9f08f4db29f62951ea096b8250bd0d363cb2abd89c8b12cd8f5ec84e",
+        "visit_3.final.json": "ebb1c347b8dc85f85783c824700475937831f80ae86b4ffc78f1a2d8ad8754a5",
+        "visit_4.final.json": "8c40bf8b7b7214a58eca8be936be73f2fe933b86b512bdbaa0cdf6bfaef3852f",
+        "visit_5.final.json": "6602e965d101b26a9f8ab8c7356e66a80ea160c8b2aefe04c638d8979dd09dcc",
+        "visit_6.final.json": "2515e276ce9596abff042d2dc2468b3f883b0e9d2e926a051b719cfdd7c54753"
+      }
+    },
+    {
+      "selection_rank": 49,
+      "patient_id": "pt_08d1643af992f6c2",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0acf4e845728f9c65a29b9deefc0bc80379b9b22ec2fda060322add150a47bd1",
+      "files_sha256": {
+        "longitudinal_status.json": "8a53c1e7ecfc6095e2eab3c59546d3744908fdf4d2934bc0e5f9553abf48aa9c",
+        "visit_1.final.json": "9158da620b9d9f3d657899a576772850e02a5ae703195cce67a7234191fffcef",
+        "visit_2.final.json": "fde6c5b3867163029e7fd441db602b805040a9531cdf12be89cb60a73b7a07e1",
+        "visit_3.final.json": "16f408cf08f46a217ae45efe42137112c77d15d2330d96ae16965e0c68d02b4a",
+        "visit_4.final.json": "459d5aacd899fdabe4be172fef22b0f3fb6694905cbd006efa33416eafc29e48",
+        "visit_5.final.json": "0689f9e357ba1f041fa88fd54662fe3f182e71528a849f4fc3c44b727569d296",
+        "visit_6.final.json": "aef433ec97c02c768550546de9ebf181fb6d1a6e51b81f6001bd6876bc3dcb45"
+      }
+    },
+    {
+      "selection_rank": 50,
+      "patient_id": "pt_e7a448d266209a8d",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0b520e9e1ea96aac06b79bb7bd3806f910cd864c138488ad7e1387ce3eafc174",
+      "files_sha256": {
+        "longitudinal_status.json": "a438fb4b83b73b2a95a1d24b3f2e493393e7f73c40f3e4577db724ff6a31e936",
+        "visit_1.final.json": "953c90b225fdc052533734c5271ae683f6245937c6236e38af073831b3b09609",
+        "visit_2.final.json": "4d0d99ba6cf9dbe743f9aba69527f6e7b1931a2b7411ed431da1ca180a7bcefc",
+        "visit_3.final.json": "8ddfb4f532123bec48599457ddccccb91c97b6d93cf1042c8dd1db840e617672",
+        "visit_4.final.json": "59c0fb6fa409359adf67b859e2950ba3e882ed742ef8e14907e47e41e6d69057",
+        "visit_5.final.json": "6aa67d25228f19dda161f68a5059f260c032abf511b6a9bc4cda736119b33d98",
+        "visit_6.final.json": "29ce78b58747b0f0099e6f16883577edb3a9f78a6cf056e0e10c9cb072d96a0e"
+      }
+    },
+    {
+      "selection_rank": 51,
+      "patient_id": "pt_4225255ee9b17e4e",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0b56e2af5355416ce5b86fdc814f086806ac1bfc1dbf5233a930a36d41432779",
+      "files_sha256": {
+        "longitudinal_status.json": "eeacdd040fcb40121278080381284977da08c2c58223bf03fda81300e95aa358",
+        "visit_1.final.json": "ec7a322f438368c74ba03fca334787e28c38b8e51f990f48fc80d5a7ad7df77d",
+        "visit_2.final.json": "d1d4ae689c40986929ad23c9cb6c21284236d8db2e9cdc785cce3f590cc484c5",
+        "visit_3.final.json": "c7ca8135024ac9f5fb3ea5d75f9aeab983917c18197ad8f606d8e3d89248929d",
+        "visit_4.final.json": "977ff7730fa713e2ed886881729e0b512f3092ade3ff5b0fb44afb3083e0cb9c",
+        "visit_5.final.json": "e2adf8550df5eff8ab62a322a0537e83019740f0f6bce84306cb33cb5672e17b",
+        "visit_6.final.json": "1294fb7b187618e05d26e9a90a430f2e16b9a20b3f11508f2081a31543bb11c6"
+      }
+    },
+    {
+      "selection_rank": 52,
+      "patient_id": "pt_2f4f1c4b458af506",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "0b5fcab1ca06c0ad18ba1c9426af21f5d7d88afcf60de46def8eaad446a44ff3",
+      "files_sha256": {
+        "longitudinal_status.json": "b3141323897153188c48579284f3c28ff0e6f167795736c9e0c49f4f24ca5bef",
+        "visit_1.final.json": "cdb798a4b378aeacb9a8d93813de508d140ee9aef891e456ed08935d75c43c83",
+        "visit_2.final.json": "f994c0906982a7a7b9c5e6567b4775e68ed9807f3cd79b9847fa489fe6821277",
+        "visit_3.final.json": "f9751996d0c880ced5608381cf23cab1e3fc75c511e49b82de494420cc895ff6",
+        "visit_4.final.json": "5c96def8531fbe597de3e131dab4b6d1ec71c78054644500deadb41230ffa7eb",
+        "visit_5.final.json": "370eeeadf3fbff36870047c1a54e35a3aeb2bb4f0f1a5098ac825ea9bdc75741"
+      }
+    },
+    {
+      "selection_rank": 53,
+      "patient_id": "pt_2269d18d30a07688",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0b811e28b512bf36e0f3ee132d89f44ba7354d0d0cd6983e5b219dfef645da35",
+      "files_sha256": {
+        "longitudinal_status.json": "2fe6795bcaf4f9bf767a15535afd656dd093b18d19b98d4ec0d03d83642c981f",
+        "visit_1.final.json": "1e70d559b6db18b16dd07e3490d53e5a513aeef7a005209b1fd489bf07a0c375",
+        "visit_2.final.json": "a570375cfe2cd77738477ebc6c1489382b881d9be77ee25f0e98ef05de48222e",
+        "visit_3.final.json": "59e341c0656be50aeb37b344e08068d569f6c0652850683a9d95bcc4c09645b2",
+        "visit_4.final.json": "b0a6c6e1d7c6271685b6e53a74a588d73586f92d36e14642335c0adeea3e6940"
+      }
+    },
+    {
+      "selection_rank": 54,
+      "patient_id": "pt_cdd7c64f5b43f19d",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0b8a5108ed6d9d27afa36f3ddc866b267da0ef48830666b97698adbd1a7bebcb",
+      "files_sha256": {
+        "longitudinal_status.json": "673c9bc2b460747f204a965e584dd8b9db6ccf8671ceb12f7820352c4d9158c1",
+        "visit_1.final.json": "388d327352d5ac39dff29a123dc9fc84f963a2ab3fbb1afa80b21217ba5bb5b0",
+        "visit_2.final.json": "b7a2811fef5e224d264d29687666c9f2d67d1782eeda8be9e139dbcb36fd5c6e",
+        "visit_3.final.json": "d053077e03a9f643af369fb7f92df96f3a24684a78dcc3ac92b668676e545a11",
+        "visit_4.final.json": "4772bbb2dd094d521bf2928b14803fa0774af6157ed10309712af67cb8d759c1"
+      }
+    },
+    {
+      "selection_rank": 55,
+      "patient_id": "pt_644a6a3ee0122894",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "0ba93d6105d4296d98c47c1c6cdfa9abab7ae0a0883e8abb31f433fe2a0269ac",
+      "files_sha256": {
+        "longitudinal_status.json": "f4f531b271b7ce6a86621ec31acf0bb62168c719222379d246b54e117aff4271",
+        "visit_1.final.json": "b8aed67e2662d01903c4a79d2fb951a37d536ed0469c7b40e3d66243b2f3818b",
+        "visit_2.final.json": "1f48a950b11eae5271a4cf1760a7361b9eadd52911c3c11dd36053451ed4304e",
+        "visit_3.final.json": "f3f012255ab64370949ca3845627e84b64de8bbac960d74d09d6ce5a789b4f6b"
+      }
+    },
+    {
+      "selection_rank": 56,
+      "patient_id": "pt_6c8a75eafeea0c0b",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0bbd7fdcaa0df1fb01e6a4e05ec3262697da8956c8497dd1446621c592895888",
+      "files_sha256": {
+        "longitudinal_status.json": "ab221b118de60c0d8664ec1f90765c666b07ce0bba76b411134d87441a0ba6a7",
+        "visit_1.final.json": "bcd77d96aeed4ec3519ac9406d632a4b2bd5f0212ecc7a8eb5d32f98619e9c71",
+        "visit_2.final.json": "6e59f633420414f99ab136ecb7e79cd6255c5aa069230fbbaf41ab4f8c44df2d",
+        "visit_3.final.json": "6e41b9a5c1f2c7c891b67ee525a816243acc12d967de49a2ba207abcf861532a",
+        "visit_4.final.json": "8761f5f742af78f8b032c3d2fcfbea0cba64839e23562787f0df58033d03823e"
+      }
+    },
+    {
+      "selection_rank": 57,
+      "patient_id": "pt_db373469dc5b7c6b",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0c794ed1c29613f2f29e040f5f87b978ec46617f5f90f84aafd8c4cc6491a0ad",
+      "files_sha256": {
+        "longitudinal_status.json": "3d38d41ca34232bbae774320d554376ba0a0250d2981444cb3627d6693a0af52",
+        "visit_1.final.json": "e46b79343630ab4200024398bcd46c7d544e00e283381e13329d1c862b9cbbf3",
+        "visit_2.final.json": "a4852c7bb761c851da9cb1e4bb6dc260bfee99f47b75d4a6521def6ec8237d0a",
+        "visit_3.final.json": "562c95c986166528237f73f2d0b8234a3e4e965c713059f3f449e717eb5f5e79",
+        "visit_4.final.json": "fd3f6920062641239bc1933a4a36ac53f037d03396b912cb5c5862b68a01f8bc"
+      }
+    },
+    {
+      "selection_rank": 58,
+      "patient_id": "pt_c428cfbaf2da0388",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0c9068073fd9b5cda1af62b65f496c8f59c8d2bb2db2314f959920d9da57e6dd",
+      "files_sha256": {
+        "longitudinal_status.json": "ebb7b5209b882102057a860aa620c30953829354d1a4d3a562d6e779184a3c6b",
+        "visit_1.final.json": "cff7df0c6fa8d89a2bd69381df3a869125cb33fa9945ff3b4b0341054dce5228",
+        "visit_2.final.json": "39feeadb84b0569f79d1e40553f332508a93829f87f703f9c6187145c533c352",
+        "visit_3.final.json": "994b6e4886f83f0995dc406266a554288b431631d88fc0239e38668e6e9a1194",
+        "visit_4.final.json": "83315abf9f0c98a3f72bccca8ea44a1fdd8a95918a95cd54fd7433e1d6a706fe",
+        "visit_5.final.json": "4c44d061b7e7373e4550096cc11758b48e01d58eb8a69326b18c3fdb77da747c",
+        "visit_6.final.json": "af2078da3db4b38dd9033cb41dcdcdff2b7a81ae5ff2ac31c4014c50487bcb5c"
+      }
+    },
+    {
+      "selection_rank": 59,
+      "patient_id": "pt_123d1c667da0aa28",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0ca7a5059d1e89263852ff1d535823dc2913ac382077ab132e8b60102dd41eef",
+      "files_sha256": {
+        "longitudinal_status.json": "7c2c603a31564c11b3888af946caec32fec84a03096d179212731824866299f5",
+        "visit_1.final.json": "54315b8ac1594e3a5b90ab64ed01e5faf6330b6cfc0b7d654accfb5e95968a07",
+        "visit_2.final.json": "cfe59a1b13fe2f826c45c3d63346db31d194f806a294bb4ee2647fd2887f29ad",
+        "visit_3.final.json": "febc49c9a8635892c551677fe40b598b3e4037299563a87336c19a38673b1626",
+        "visit_4.final.json": "24f364d130f41be6ddfa9f4b69458a1e490d3478ece024e41486defccdafc25d",
+        "visit_5.final.json": "1fbf3b9c42ef09b0b2ccab01a92c41f4750e8183435461ab34dabbf26a7b955d",
+        "visit_6.final.json": "4ec03c22596ba93f5c5f77779cc7c06033f46ce62db760a15ff53dd2615e0dfb"
+      }
+    },
+    {
+      "selection_rank": 60,
+      "patient_id": "pt_1b4996ae7978ba54",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0cba7a852a281548b3893561bbbebde0260c1f8ca0d3868f6a26d9a8a8f31f48",
+      "files_sha256": {
+        "longitudinal_status.json": "3fc9d4ecb587fa0ada4f149ad34914d3b0773a0c855c1bc7b2f03da8896c646b",
+        "visit_1.final.json": "2b29da1a4dfffb8188173183b5c9c5607266c88918a9bec6291d145ff5e13029",
+        "visit_2.final.json": "6d69d7ff6d80e580073144f4672ad28fc2b616023a50f4194745b7acd40cceeb",
+        "visit_3.final.json": "1d6eae5083901645b99234dd15bdbe9416b4207355374a294595d4f04f20049a",
+        "visit_4.final.json": "cc978a4189419e135fc2a051cc6a66b5cf1fa05925f80c1b4a86734348fcefdb"
+      }
+    },
+    {
+      "selection_rank": 61,
+      "patient_id": "pt_8e8a17d354219e94",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "0ce8b95e45ac576c18bd2135cd10d8fadc9c6572b1820c4f7743bc91279444cb",
+      "files_sha256": {
+        "longitudinal_status.json": "c76c686a23623984c6d426d1546df7d7677c4fd6eda18da4c134848432371ff5",
+        "visit_1.final.json": "de307a87d9f422278414b0407d5e9c080b3b19e5eb03e8bdc1b27c965098ac9e",
+        "visit_2.final.json": "9a9647046e8e7041274d5cad70b88f5a187420d857baab6b96bd2ce0ad5c45d9",
+        "visit_3.final.json": "984c95fc87ae2ef3ac29f0c40e114a257622f0f3f1b1c7064fcecd64cf973b87"
+      }
+    },
+    {
+      "selection_rank": 62,
+      "patient_id": "pt_b4a503c312e330f9",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0d1f62dd36c2520494ca07c83ac7330d21c70d70a98fef48eb122833f7836c9b",
+      "files_sha256": {
+        "longitudinal_status.json": "fca40ba3508ca341fed6c138cf3e857ed08dae0b2f63cb1135ec9b96ef615b23",
+        "visit_1.final.json": "0439c981a3b7d8771201929486bf5522ffbe1b990f2cd7411c615feed6c90e2f",
+        "visit_2.final.json": "632b0525c838a7a3e48abe0cccff7d94c1564600302619a8d139db9c7ad932f5",
+        "visit_3.final.json": "82eed869d7053cd1dd132f790c7a5efd0f792219826db2926a1cc3be39084faa",
+        "visit_4.final.json": "a3cf5e48d44db282c345b90d3b40284bfd716a562dc71b7a9412d7406cea4770"
+      }
+    },
+    {
+      "selection_rank": 63,
+      "patient_id": "pt_98e93458c13d5de2",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0d5d22332382a07c18e787318cc480578e24aa8a21e08363fa1e335764a6bdee",
+      "files_sha256": {
+        "longitudinal_status.json": "6bddd67b4d218df886b345055c0182397d13079aca5e08b699bc278d28b073c1",
+        "visit_1.final.json": "6c4d6299a0e9539d361eec769bbb685a2071b487d8ef754e5c33fbb076c831e1",
+        "visit_2.final.json": "2a890b796302a79ec3e0ff736560954e877443fea2aca75cb5cd0f982702e43b",
+        "visit_3.final.json": "fa88a12b22f28a667c7490e6ef0fcb60727b3787bdb89991bbad2b92d7bf08cf",
+        "visit_4.final.json": "c334e699c1a4c4db9a03bb784634860f4798f10108444fd65d84d6a5a2a9f25b"
+      }
+    },
+    {
+      "selection_rank": 64,
+      "patient_id": "pt_ebe99cf290bb25b2",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0da31e6cbee4a26d36554328a7055cb42ebb097d40afa7b61b634edefa598ca9",
+      "files_sha256": {
+        "longitudinal_status.json": "33e4ae24fd8fe761144a783bfe789c6487b5eb37e4022fb989479d0b1a4d7f62",
+        "visit_1.final.json": "b1f75e37b5c69ed4675eab9531b34e7b5e5019b9d9177a03ad174b79a47b7971",
+        "visit_2.final.json": "1ac4e5e58446379761596b1b46cc77ac929acddb32d77c65ccb39c5cc982d54e",
+        "visit_3.final.json": "d6ebfbe39bc110cc3597ce68f98a0aa2d8e333a09ed4b366f4eba8efaf56e01d",
+        "visit_4.final.json": "2fb118a0b1051f1071dde62c73b782870652374ea726527622b41963203abbf3"
+      }
+    },
+    {
+      "selection_rank": 65,
+      "patient_id": "pt_3a3cafb2af256edf",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "0dbbbd66e59cc7622d5b19cc228212ba202cb07dbb3ecedde7b2e257a8a4d529",
+      "files_sha256": {
+        "longitudinal_status.json": "2f0bc3f9250b7e23d16393091cc877f88c7b5122bd03a17843ad8be62a7f333f",
+        "visit_1.final.json": "63311bb6b486a527397ba2337413cbf5be7669e1fa46c2e4bc91944614edc6f5",
+        "visit_2.final.json": "b446bafd4f6273ba11e4faf6eefb582f68a77696d06a05dfcee8fd18266466f9",
+        "visit_3.final.json": "016824c757085e999a46524441ff1aadd38a3932fc57623743e0de9feb1ba5cc",
+        "visit_4.final.json": "fe9a1036e68fedea7af6801890feaa7af2cb1da8a29a3219c5cfdf59d642ca84",
+        "visit_5.final.json": "87e01da9094e03b65a6a70592afc08ee2a3a53f9e8543611e2aec0e3f54c59bd"
+      }
+    },
+    {
+      "selection_rank": 66,
+      "patient_id": "pt_b2f0aa438d6e3a80",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "0e04dfdaeb4408e4713eab0d3a4f14ef5337cfc9784320a27cf4217de2f1874a",
+      "files_sha256": {
+        "longitudinal_status.json": "83cb099e28bfab207ff489673d4cdbf01c1a3ad4216272eeb48523e8304ba216",
+        "visit_1.final.json": "82af8d18d2bff965afb56dd71aaace4bc13a4a2fa24341956da33991fc2d79eb",
+        "visit_2.final.json": "cb628a819219b2fdefbdfdea3080d5752e29d436ffb154cbbe7527b1c8df109f",
+        "visit_3.final.json": "b38e3c3c2a8c0a36cd04e70f3fddb89595794b39b6055b1eea63d9894834dc93",
+        "visit_4.final.json": "2ec41336ff30680768a34aa7256d2cfc745c522e8e5fe0cc4e7a7b101657a5db",
+        "visit_5.final.json": "9d484df47393c809e226d98dc6cc18de6fd99bc9879a3a15310a04ad5c1307d4"
+      }
+    },
+    {
+      "selection_rank": 67,
+      "patient_id": "pt_dc36618318a21fde",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0e0a872bdc337c664a23631b3face079cdef9229fadefc8a6d936fbbb11d5301",
+      "files_sha256": {
+        "longitudinal_status.json": "da75705a52c90be1dcc08340404edd9f01bcd4603cdcd88d86c42700c714bfe1",
+        "visit_1.final.json": "ae8c01d430e89ec6392c814cf4d70d10634d1bd383f2ffea856e377b83e85643",
+        "visit_2.final.json": "29be29464aef99acfe2a8913e99def47cdea366bed0eca2efbfdde8954562d78",
+        "visit_3.final.json": "d67879c2201ad8460629321f78655ce43f471baa69d1652ac8c950aa731c24a3",
+        "visit_4.final.json": "1a15f9286db5c917ea0fd8568b5f0298feed9cbd37d9f17380a1f50f7dbe4731"
+      }
+    },
+    {
+      "selection_rank": 68,
+      "patient_id": "pt_1fa36a31f858934e",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0e0b2abd00ca6bc3789687c99187e6aedd6a6f22f11fc5df6d2c259c362bdd28",
+      "files_sha256": {
+        "longitudinal_status.json": "b000cc33f2ee228c0c92c5fe3e58b450792a59c75c9936b3cc31d674ff47433c",
+        "visit_1.final.json": "33e1b009ea9c754c53ffda8d166685aab8f7c17b1130e5896fb3a75a846db357",
+        "visit_2.final.json": "b8fa9890e8f3c4cff9a910ebb3abef62a2f03ca775656bee1433aeabd87ca4b3",
+        "visit_3.final.json": "67fe53438427327425576459043e95bc67c31d31749bd79e7cd98d9c6b792213",
+        "visit_4.final.json": "fb3615978bd2f5ff9222f79280fdd399f3f685760c3eafa42133252e94d4496f",
+        "visit_5.final.json": "2662c8a90a9c59f5db47897bc8b36a36e72b14366183380cd9398bf08efb8ebb",
+        "visit_6.final.json": "38468eaa2136daeb892ba8554f8e70a8daf4b9fd10de855bae325491d8e93cbe"
+      }
+    },
+    {
+      "selection_rank": 69,
+      "patient_id": "pt_62cc499b3e301daf",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0e1e53bc8785076d24c6249dc7c41be875e3450f7a94866d9ca968eadf0fab46",
+      "files_sha256": {
+        "longitudinal_status.json": "cd08ae6033bc347c5218b3b37f9a2be431b7b1e195868decb41f52391451246c",
+        "visit_1.final.json": "98cdfc899ab886c4c27336d2d67c3c9ab45e7fb93b4e551fcf7a34b2e98e207d",
+        "visit_2.final.json": "87f9a1c632398a20bc5f71abb2184d066bb354f6fb705e397d0c7715a848ba18",
+        "visit_3.final.json": "55925a0b7dac577e0900171bfc81ed7b257aaaf7a5e88461daf756dd3694e4ef",
+        "visit_4.final.json": "96fd032db7934e04aaf56960867ff2de64d52c28467a4afe4ff2ba2812822381",
+        "visit_5.final.json": "8cb731e0ca72825309a17a2550f55a19151bc88b414035a3caec319a81150f2a",
+        "visit_6.final.json": "481315892fcc14d80c0d3e4e4eb35ccbdedc6c83ace6880067a8f0f41ce13202"
+      }
+    },
+    {
+      "selection_rank": 70,
+      "patient_id": "pt_2949210e6ed26e9e",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "0e8b8a8eed2cf6087fe98f37db2a17f610065265d2afec5370b3caacd6be771e",
+      "files_sha256": {
+        "longitudinal_status.json": "da13ba8124a8e842f9248fbe9b5fa47089b02bf725b6a5b1650b5bddc1d29738",
+        "visit_1.final.json": "51c6d694486b22863ff5b866390e6c1ffa7b918b67c3e941fc373890018a268c",
+        "visit_2.final.json": "a1e5fca74f346de65d4d61713b1a0a0c82ec3144ba52747696719bd02533befb",
+        "visit_3.final.json": "e68b6b16a0cf50195a08b9976f01e5088c4c8c120c24994149f71cd34d152e37"
+      }
+    },
+    {
+      "selection_rank": 71,
+      "patient_id": "pt_e000ae84fa6ea78b",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "0eb65e4ac7237628f16b3096a3d7baedf1954ebd2efc5eae19f95f872050a788",
+      "files_sha256": {
+        "longitudinal_status.json": "c6d87549166031bfe6f3c1d98172177e9c1a81aad4af3172f9ea60fbc35953c9",
+        "visit_1.final.json": "b41cd20b2da3dcf8a31020b21a01d5b71c6a34057448f059aa8afc955b7e4900",
+        "visit_2.final.json": "15fabd068a31a74b8a0e31f019e6f3213314f3c48097924301fbc30d7f866cad",
+        "visit_3.final.json": "8296df5ebcbd9b4c19b0d1c439237aaef7fd088cbf39e5f077d629b3c74ceb04",
+        "visit_4.final.json": "d8d1891736aab0d41fad8588ebde0f6cf6b496f04a696feea8be43a29efbdfe6",
+        "visit_5.final.json": "1c65a710dc6729da09f8cf784a1665bfdb1cfa72138d305ef45fa3671c5c4d22"
+      }
+    },
+    {
+      "selection_rank": 72,
+      "patient_id": "pt_e66a93f1b6263fa5",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0ec90220089121b1536902b91251abc0d6d2838e43a129f4d49a4064cedf8088",
+      "files_sha256": {
+        "longitudinal_status.json": "c8a9dfb219513a756283a1a2e8ece0adf242504471a23afc4e11b350ce1c3ca1",
+        "visit_1.final.json": "48cb5e3c3f4721cf16ef996cddefede1c9c6c386976b516248b72af680a9e4ae",
+        "visit_2.final.json": "3b173d312eab1892d3c0f7cbcf210d8474adee06eacee2b8d3f3253b5284bb53",
+        "visit_3.final.json": "f43bf4b533a1e5c83835e6b439cd31b1c4240068b32d3c07b2b3d38bf155e0c8",
+        "visit_4.final.json": "ad7ce7b2dc7a5ad6ecb6fb3ecec0b9429d9bcf1970ea0586a593e4c84b0fd73a",
+        "visit_5.final.json": "fb86b7b9044b83d16556c7ee9a4d2eddea8745b058ed7b334819496e67567096",
+        "visit_6.final.json": "f0061f58bdcc62a5dc6e2c7ebe0677f70ed4624ef2c62daaabaf918ca5cd55a9"
+      }
+    },
+    {
+      "selection_rank": 73,
+      "patient_id": "pt_19ae9004c2c1c951",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0efd2a3e29949bce877895a8f5efe5aa60bacb7f6c7a765575d5bc4966326a4e",
+      "files_sha256": {
+        "longitudinal_status.json": "6f24e2391ee811359c060b6f13782d787efa78ffee33ab8b8f8bbb150b60ea95",
+        "visit_1.final.json": "fb816d76e2c7ab9595e923885ac311b1749b375b0f0777d49b5cd9efe8acd093",
+        "visit_2.final.json": "8bd3c830f7586c627c1bffbf8837ffc6b4053b9ae1de68f6a0b6e376bcd50103",
+        "visit_3.final.json": "e3572f6acfe9a38048e0153ecf9299f58b8b882fcdf9cdbe8d4f4b3f30a33ed5",
+        "visit_4.final.json": "14307415934d17cb2452ec9ea6c2f3447e1425b8145106f67dc96a41742de96c",
+        "visit_5.final.json": "80b22e98c7acdf450505fae5ff02a7fe1d4a66f8168b162c4d87f3715ab77267",
+        "visit_6.final.json": "fa037dfc83817f494fe9699d595e2a38018e9558f6a7ef5d90052ae6276b0068"
+      }
+    },
+    {
+      "selection_rank": 74,
+      "patient_id": "pt_aceb6bced4b9c975",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0f0ddcea9a74d33db325428e3ed4d358fb25869fbfbf7d92c45b38294cbecd63",
+      "files_sha256": {
+        "longitudinal_status.json": "ddc8728141407f3411613dd307ac4b606bb95d449c8d74075205345c8bf01ba0",
+        "visit_1.final.json": "73e9a4aba806944275326e5751d9cff8f476acb341854c967a59212a7ef4e061",
+        "visit_2.final.json": "01be5f64b44c09d68de1d357a5fe4be79470a9cdbdc3ea418c795690a3374734",
+        "visit_3.final.json": "a9af3eeeb4fad766fcd2f8c02ad12310fcb70ce54d5f1f5b45f0bd29ae742d60",
+        "visit_4.final.json": "8f537a40baae3641215c5f3604eb9c212ba00ead00eb35dfcabddeff10cae2ab"
+      }
+    },
+    {
+      "selection_rank": 75,
+      "patient_id": "pt_3eeb9e9f47dcbb7f",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0f0ece03ca03a78a091066a4ca10f4955611e6a3b07c2b7877e55149cfdbf753",
+      "files_sha256": {
+        "longitudinal_status.json": "bb33cdf6d7301054ea29b434d95a28d8ad346463e9c17f18eeb09929ceec1803",
+        "visit_1.final.json": "5eaf8c0c103ba22943e6c0e8586380e16bb27827638c7db363f5adddc5b36964",
+        "visit_2.final.json": "8953288642298fcb49c8ab5d4ea3ab6dc995b1ea2be0cf6df31ddfbc97eadaa9",
+        "visit_3.final.json": "534fabca143da1314b150fd244821d342add794b05386d3028968ebff7d46da9",
+        "visit_4.final.json": "f64a9b288847b3b4dd2a2bf42e9127d8d831b0cff842002d259684ea56e82f50"
+      }
+    },
+    {
+      "selection_rank": 76,
+      "patient_id": "pt_b14253aff347bdb1",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "0f3ec6ff3560f3df476d4c59771055f4bde0c4d18837274f782c7cf6e5cd448d",
+      "files_sha256": {
+        "longitudinal_status.json": "d9f4c235a1dd5a24eb8410759d7595d1d0a373e60e1322d105069681350e5f74",
+        "visit_1.final.json": "49668a11f546e96f4c8a6eb669f3d77d4246e734c90187633f3ff8a04408ab47",
+        "visit_2.final.json": "e6eb62f2e4e6705ea9359e2b3a35c9330256d7e35f2dd6eff51cc6206a4c5154",
+        "visit_3.final.json": "9693a7c23bcf362232938d78fd483286ef40eebfc2de70a8fde6764ff8ad950d"
+      }
+    },
+    {
+      "selection_rank": 77,
+      "patient_id": "pt_4be7b03c457caf37",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0f9a019338d107803df4f2be54ac225ae041f2c345119438413884270412fc0b",
+      "files_sha256": {
+        "longitudinal_status.json": "c2a09e219dc6a6f932539a7f3069e4e35d1003dbd11382de64574f32d1978b48",
+        "visit_1.final.json": "0bb2af1e8f8583c58ff72051afa034305557c143663afbfea7939471d4d3958e",
+        "visit_2.final.json": "f92dcd04c0d48034400006dd50f608f4b564bae746a85c91ea3a7e28c2627bf7",
+        "visit_3.final.json": "435f2c9980bf7f6ce01248af839e44be88dabb4463fda885cb1dc7f732a1914a",
+        "visit_4.final.json": "7b40bec83bdbf996a25c16789c8d5cff4928c7d7860c1bfb0d815cf629dc3d3d",
+        "visit_5.final.json": "e942c49fb83957b49cae7371d406c6c932f872c94b75dd9094b61443075947b9",
+        "visit_6.final.json": "b52845b89bc95b3197084ca17ea1a78c607efe8066f82657413a4387266f4530"
+      }
+    },
+    {
+      "selection_rank": 78,
+      "patient_id": "pt_15fa8af3e1809fe1",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "0fa0e3c4ad2bedacbdfe09f64ad338efa45a107c73c5c354c7b28b952b8d9fd5",
+      "files_sha256": {
+        "longitudinal_status.json": "dae655b95a34e9940e6ef0e3f803e847d2363b6bc979209a3424cc2177e69d64",
+        "visit_1.final.json": "9158aba42d1da900f3eab91d7d151a29fadffe3003eb34f319ad497f04952c10",
+        "visit_2.final.json": "37623f07e493e786c82e68eeee5226cc51f865b8f2da6c964084e66a2536bd15",
+        "visit_3.final.json": "40056080ba03d33498d30705b034dc7ea6e1686d0ae7c4956f1aa059426819a7",
+        "visit_4.final.json": "4a7c948566a51b470da0fa443ac38145f3a107acd3a5f43ecf04a968bd79193d",
+        "visit_5.final.json": "81bbd4188b418aa6de698171db438d7e66f1858f0a1a69f88124fcfcaa52b73a",
+        "visit_6.final.json": "5b52b53c38a5ca7de924242a615df180cddf508b4162ef0c2402feab15e5a83a"
+      }
+    },
+    {
+      "selection_rank": 79,
+      "patient_id": "pt_7ab3338c070b7072",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "0faf89dc70b93b500316e42ed309ea96f1fbab3a17a55be45d257dfe4b3d095a",
+      "files_sha256": {
+        "longitudinal_status.json": "afa292780d6e3ed7606d89cf710684175e96617e141c202286b5926013fa0ddc",
+        "visit_1.final.json": "693c52eff6116964cc0f612e0e7029ef967751899f58f347c0ddab772739e79b",
+        "visit_2.final.json": "d982edc501a0d7462a482d2b413b102fbf4e26ac257415176cb60207dff4ec8d",
+        "visit_3.final.json": "176ebbb4c13b8057ae211628ac846ca35325d0101c3b7ef072935a9dcd9fe947",
+        "visit_4.final.json": "066fe8dbcc7f28208799da07f8b9c7b05ca47012f16534bf205a3e7b5e5200e4"
+      }
+    },
+    {
+      "selection_rank": 80,
+      "patient_id": "pt_550bad67d7050a2f",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "104bf287b5b3a82ca82f16cfb057a47e143a7057c2a3ebef42125d23d9d47c65",
+      "files_sha256": {
+        "longitudinal_status.json": "34eb5f94167ee9aceb3a7fb16f0daa7d245d9c3290aaeaa6c85877ecb25f0ed0",
+        "visit_1.final.json": "c226ea60e57ceda69ae056aded961a339f034ee01ef3d25d3d70aa30b5b73865",
+        "visit_2.final.json": "83ec016e9dde6c5f9a51dc42f94aecc8dbd4bbd4e1e2d0abb3c940966c6c4de7",
+        "visit_3.final.json": "f445a615016c4f24ea56e8d87568f0dbc57dca9c05e9f706b26cafc248d6a51c"
+      }
+    },
+    {
+      "selection_rank": 81,
+      "patient_id": "pt_cb2a1c7672f6a4d8",
+      "difficulty": "medium",
+      "visit_count": 2,
+      "selection_hash": "10515710577086f1df66342170b1e67014874cff4ea9f676dcfbd16bb512f085",
+      "files_sha256": {
+        "longitudinal_status.json": "b30daf64455f09394e42981dd25ec9e681dbb6a9bdc4b8123fcccb4b7933f0dc",
+        "visit_1.final.json": "b7055d2c3cdbfd768580f24faee167d74abc37fd6863d028eaa5b0b0622a8f27",
+        "visit_2.final.json": "e7ab4c4cc34afd5a24a9107a849f6fe503d3c7ead50f07750a00c6cc25cbee9b"
+      }
+    },
+    {
+      "selection_rank": 82,
+      "patient_id": "pt_ed383cad1012661a",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "10916d95475b231a6c5deda1cfadc8a8505c1088eed43c335541fe5a856fcf26",
+      "files_sha256": {
+        "longitudinal_status.json": "f0b5c62e50f7a71dc33a0f2a4b03ba8c7133a672f02c918e54637da4671cde2a",
+        "visit_1.final.json": "fb876b3196f032457af4e3b09e4762e40a38f9ec977c0d06ff3b1b03fa2734e1",
+        "visit_2.final.json": "c9cec0591bd2adac2becc419d5d3bd9d87679647d277d278e4c7ddebcc0bb33a",
+        "visit_3.final.json": "b563c1921f64682db43a4094cae0f9872bf3484d0f6fc0d3487803f6910640f4",
+        "visit_4.final.json": "4f081e9bdc314a209fc3e9956d4f573a35f238098dab3e3a15debed7025ea0bd",
+        "visit_6.final.json": "83cb793ed0da2eb5585a5927ccfe7028604476ace0f049212142f3af4618a526"
+      }
+    },
+    {
+      "selection_rank": 83,
+      "patient_id": "pt_276af9f3be6b7e7e",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "10e14b04c72268ea9d3431477a2c96e1f7a2ce6a2d4340e561c684cfb5862f5c",
+      "files_sha256": {
+        "longitudinal_status.json": "744c04237e2ea1882d17a84ff518a562bceef8e20c8ac26b02fdf340b4aac489",
+        "visit_1.final.json": "9a69c0c13aafdbd72590f1de5aebe382f9d34fd6ceafa85afebf09752c4f8b79",
+        "visit_2.final.json": "950a4c0a18b9caecb655c355823019a9ac22afff44b6ecffbbc31c1c92cfdd7e",
+        "visit_3.final.json": "36b944e6d2d7d815e1d1a69dcd3a3c11b183aa1ccfb73ccc5e5ab176b4ba6004",
+        "visit_4.final.json": "1695bc8eff57cf613f98111bcc320ff926b8a4b97adb919973550328407cdbd4"
+      }
+    },
+    {
+      "selection_rank": 84,
+      "patient_id": "pt_53497c51b44818bb",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "10f274a246614ba1760571f85d72004c9ebfa33988da7040fe1a1959cdd0bbdd",
+      "files_sha256": {
+        "longitudinal_status.json": "b7f1d2eae167aacd571b9fdeecc1f3a989c0833f6e5437e5a51664a82d7b326e",
+        "visit_1.final.json": "a9e0c772bf008b2ad89490e840db96c08a8c32f9a98fb50fc8a3842d7c879ca1",
+        "visit_2.final.json": "b129fb4e1b127028882232135a1606d3dd599ff5fbd163cb45ba810f614eebde",
+        "visit_3.final.json": "c40725a48fe6ee465508455c751d17baa8d33722f6a876c7740d55b02f94a383",
+        "visit_4.final.json": "7f9b73fcaed5ba62bd9b3fe242da059ae1b4d36b7958eefe85b4583e77be9c80",
+        "visit_5.final.json": "98fa0aa361daba7e52b9bae7bc558beae8f087a4b33353e525ac394eca2792fc"
+      }
+    },
+    {
+      "selection_rank": 85,
+      "patient_id": "pt_1e219103f04427ec",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "10f69628f19f0ae0b27e5ad8b6527765fea89117944cfe75f4f93e241249b57f",
+      "files_sha256": {
+        "longitudinal_status.json": "b19a54fb584124c87ee226a32a516b022646622f75ad9104e84da66582b9653c",
+        "visit_1.final.json": "5acba67ffc6b833e4811048d3e185046bca1623c0c09ef55ecbf6c3b04e3c8b3",
+        "visit_2.final.json": "e9b644973a33cac42de4ec447b7816f880cf546189d84ef665b68e7d925415b4",
+        "visit_3.final.json": "a527f1703e5a8b1f546064efd100b0f2b4acd0a8f1af549368a8765c176dc0f4"
+      }
+    },
+    {
+      "selection_rank": 86,
+      "patient_id": "pt_9f4715b97d55ac64",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "10fc1f617be392ec29393053cd0079d4988c6c07e0459884c319b18eabe667c2",
+      "files_sha256": {
+        "longitudinal_status.json": "eac4d5a96a9b74d6912b345fb3e57926d9fc616f2611bab02650cee3574f782c",
+        "visit_1.final.json": "387d010c6c85eec32c77c0ada518947120ddf52820683cf486f556319b36c4ea",
+        "visit_2.final.json": "f12da64db23efb812a3ac9eddf2e19e9457073973fccd6c8399081f52c597c4b",
+        "visit_3.final.json": "e8c1fb80544572005215c21fa854d3c8a3718a6f86858e27cca4b19b0df4d3ac",
+        "visit_4.final.json": "591b72f6eac5b1059e09a3fddc17e00d6a544f48c259637940e696f720e11580"
+      }
+    },
+    {
+      "selection_rank": 87,
+      "patient_id": "pt_adf56917e5de6883",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "111843981b0dbd2f054c589b2291cb8a58e2c78faf1a6705f95ff0c22bd53422",
+      "files_sha256": {
+        "longitudinal_status.json": "091c0fb12a9301d54e712d747b93f0f0e50c9bb42ffa3859bea2875e19748a94",
+        "visit_1.final.json": "16f46edb5c0cf8c3b31900164bbfa471eb863887c2a9ba2470900823467ff2fc",
+        "visit_2.final.json": "2d9fdb82cdc7470b6c9dadf7bc1b2e5e31ce0a3cc21fa3097af39501e117bb0b",
+        "visit_3.final.json": "2f79a19b35a7d683d425a96191d0ba0b1b46e831f05855eac976e59eb89b60bd",
+        "visit_4.final.json": "5f6c48a4879fae8547a3e6d231ec4d3f9ad2483f546604a7cb6ad29ee83b6eec",
+        "visit_5.final.json": "de05cf37d999037f9ff9e5f9c0eb066a17202479c551e7070ac8164baf283ab1"
+      }
+    },
+    {
+      "selection_rank": 88,
+      "patient_id": "pt_0ec2d3ecad99621f",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "111d2d553a7544c4ba0feb2849c893484c3a4ea0313ceaa22047330c06b71da3",
+      "files_sha256": {
+        "longitudinal_status.json": "bcfe43ea864a542493591588c912b1997bed9a2cd1c78ff5e304dbaeb0809997",
+        "visit_1.final.json": "b5d30ae88b346dc6fbd386b1e4360ac3ea3038d03df0d4f1ff078f8bba038fc3",
+        "visit_2.final.json": "a902b3dff5744058f17716e6f53756f604fa7576ffeee81ffe85ba9762762538",
+        "visit_3.final.json": "93d33e5868dad9f43de82717dd8380469b3fa928d8e1e2a726d6ccfc2c7a6ccc",
+        "visit_4.final.json": "d27c2c375160a3b616447ce475d8726748ecac1b61f6daa193cfcca9bcaafcc2",
+        "visit_5.final.json": "9b674ad78b3e43e453e66a7db13675696d45b98bdad2dbf94336c2b76956004c",
+        "visit_6.final.json": "bedf755ba83f049324d5097a27e3c64b51ef26281065443dbe7e8168a34f6457"
+      }
+    },
+    {
+      "selection_rank": 89,
+      "patient_id": "pt_747949191cca4686",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "112635094210bd5bc32ac1a5023ae3b313ef31e5295cea1669ed5f1bad6a8194",
+      "files_sha256": {
+        "longitudinal_status.json": "ec10874b69ca922bdb212fc4b57ff308f33171bed290c9f02551e1afa79e47c9",
+        "visit_1.final.json": "549eceee80edddb9cc532bd9b341ec0286846bbc3b489084f7f161cbc12441a3",
+        "visit_2.final.json": "e38992eb710febeeb3c9806ccadf650067dd9e726f3f7b9259e983d29498cf48",
+        "visit_3.final.json": "c15347b804a23544d49bdcf0639dae1d35598bf08fc245ac1dabc97f9f47ba91",
+        "visit_4.final.json": "32b6eff1935673305822298fcdd679af37c8f1e8fad55e1e0dbff2b1c5f579d2",
+        "visit_5.final.json": "86d40802abacb3dd42c47ca7c7df1cae27c67952762fcee26767d6b78f2d9ec0"
+      }
+    },
+    {
+      "selection_rank": 90,
+      "patient_id": "pt_6ad19e1ac17d2b1e",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "11ba2b476e1891cd8f266bef82975a04050b228269cabf3bfb399d6aad50730b",
+      "files_sha256": {
+        "longitudinal_status.json": "1320704504e07ffe83c1b801b20703fdeeea94918ec036facee7bfd67b7b5ec0",
+        "visit_1.final.json": "9f92ef73ca4742a2efe2f84ea6354349fb277e63d8ebbd17e5439d003efba498",
+        "visit_2.final.json": "269f665d7737d63945c9af5f360268de203e9c2f5956f09d60afb34fb9e3cdd4",
+        "visit_3.final.json": "2356b724a4a172a16382d95a6c8495dadd6500dd5f5d663581fb5cf5dc895419",
+        "visit_4.final.json": "5dbf5639e845e8060682482a4bdedd7d71e60536e1c83f990a42f7e5355d4ac7",
+        "visit_5.final.json": "8ae3e32ba46fa5b4efc8119ef16c54f465a2d0035dca45acdadc4f807aad3e5c"
+      }
+    },
+    {
+      "selection_rank": 91,
+      "patient_id": "pt_92b6b68624f77fbd",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "11cca82cdf1206029335a4aaef832daa2985a17698f403d9615046e08c2a4a46",
+      "files_sha256": {
+        "longitudinal_status.json": "6397fde57c1b6dc30180ec1f0227302cbe945f3c6505cc3e491144a4350aeb68",
+        "visit_1.final.json": "5b97ac22916459f654a648126cabea55ca0c2805902e63f245a97eb6aab7bf60",
+        "visit_2.final.json": "40a5fddec7e47e0fbfe8d8d7ffe5f2b16900c53c445a073472615b6337e7d0d8",
+        "visit_3.final.json": "73da012569bb3d376c817831b95276f7523c2010063457649ef9d9dd313a9057",
+        "visit_4.final.json": "4d0463ba9bf479835832f34e58d391221e56b45198831ef6e508ddd1681e5e98",
+        "visit_5.final.json": "1f5eb1f3c18f90e0dcc8683c0eead86ecf93822ca2c809d7bfe07e2f435ec80b"
+      }
+    },
+    {
+      "selection_rank": 92,
+      "patient_id": "pt_6c473cafded5db15",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "122e3ecf09e380058fd998b42e5a3e75c3742d61c1e1f8eeb8a9c31c2c232861",
+      "files_sha256": {
+        "longitudinal_status.json": "2ab6fd737d87dc82ea7b4f05875dc9b84fe5d459826cc37220522535f13ede4d",
+        "visit_1.final.json": "ceea03b8ba201e775f394fc2f9265d17b8b90d07b372f026a1587cea7725c500",
+        "visit_2.final.json": "c71db803ef1e33f081013bf43ee2e46661458edc87a3e7fffec2728426561b99",
+        "visit_3.final.json": "e394894854a49aa6c6e4222af56e510097ca25e4e55c782123f4e6fbbbf89180",
+        "visit_4.final.json": "7388bc75c9c4fc09c920ca6b7194b465a27ffd9a8ab1de6a0fd9e763d82d64da"
+      }
+    },
+    {
+      "selection_rank": 93,
+      "patient_id": "pt_7a7d8864778ede79",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "124a5eea496c56556043343cf96b09d1ff496ef6f61d17ccb370f47e0fee3873",
+      "files_sha256": {
+        "longitudinal_status.json": "9c1b5c3d6130b8670f349b90112f7805f4db02e48719ce43aadb3c9035f5138c",
+        "visit_1.final.json": "29e1ed4df519a9900e44fef5a50c1abaa8b7267679e66c5db9d432594f43be15",
+        "visit_2.final.json": "ff3fcba3530f9b481ad860a02ad29986f49abeb109a65195bc400e2c0534c214",
+        "visit_3.final.json": "e27f9c52b06f0eae805658b9d285e5a79b9c7c686a8bb7632772d3db308f8408",
+        "visit_4.final.json": "f79bdcf61932577588af476f9de0adb8dbd392d243dd2809144e02e99d928265"
+      }
+    },
+    {
+      "selection_rank": 94,
+      "patient_id": "pt_deb03a0602111416",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1250963112e2ab8f13be47f7de8e38113952154b52debcfb7cffa8843d233e24",
+      "files_sha256": {
+        "longitudinal_status.json": "998330fe547fc06207809bff916470630d87535256eb4dba5c81c3d016192c18",
+        "visit_1.final.json": "85e3025008a35bb4ea866f16a2ade93f5b42d4a4e19cd5e01bde4fb162c68de5",
+        "visit_2.final.json": "d817c0f277b61900831b1b7345204c158ceb0526188b1e520bf3cfbb425c29c2",
+        "visit_3.final.json": "60e9d8a915c35c0c881794b80c268a5eb3e154af4c03aaf1a7b1df5daa9d209c",
+        "visit_4.final.json": "ae8d493320f4e6b52ef6f5ca337fb230cfcd9d00f61680b486052aef4ef3f039",
+        "visit_5.final.json": "14eef5439d98390f2cddde789533c8ca11364aef7328b42dbf7ea59164118497",
+        "visit_6.final.json": "cf5fb1469ea6138c83d999a596be7123f66292efbcaf52c714c4a92a289ebdb3"
+      }
+    },
+    {
+      "selection_rank": 95,
+      "patient_id": "pt_8d7c6816adfb702b",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1258ca2de40322588aacea4c7f9f14ddd60e81cf2f7d1e7f16388c982d498f9d",
+      "files_sha256": {
+        "longitudinal_status.json": "4db3792394dff21cc7ca05707c3c5944d0739e8b4cc98439b2d31427181c6155",
+        "visit_1.final.json": "476d9bf4f4153b6502d6553011d157662acd6c0e2d0e4ff01e6a1f93b8fd1da8",
+        "visit_2.final.json": "7b30e17bd5bd28b4f1e2bcd8657444c64cb2c3fb683408db290331b775366d4f",
+        "visit_3.final.json": "065f32a7362220c491061535d4eb368e3f4f0fb9cc2b8ad74d1e94493e399990",
+        "visit_4.final.json": "8291d429ba3e0d68e42d9bb2e366d05f263eed2341b40341da04689dcffab5cc"
+      }
+    },
+    {
+      "selection_rank": 96,
+      "patient_id": "pt_06849e4cfb17fb39",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "1296806a4d9dd2e883ec8721b18aa3f8f986fb3bad386150366f299f30c57abc",
+      "files_sha256": {
+        "longitudinal_status.json": "6029643355affd6274e18167132669785a32cb25aa7e8c774f11608cdd6f74af",
+        "visit_1.final.json": "b85a445621ab9a355e57999064a89c00d71eedc0875f1e547e0ddd5a7086b263",
+        "visit_2.final.json": "ccae1e8be749db23c857aceda83b47d239cf28d26668b8059c278865faf08c45",
+        "visit_3.final.json": "ac1a15651919db3837cd39873f4c19326e28a8b25b475e97b2fe737480c85c41",
+        "visit_4.final.json": "9620aac8005e63a3b63635e04f9681d74c1056cd0f83d2245ce3eae8ad2497d5",
+        "visit_5.final.json": "17e8916c1b463040091b44d76c0f9ef900126131d6ec1290bf2c10e549bacd6e"
+      }
+    },
+    {
+      "selection_rank": 97,
+      "patient_id": "pt_64e4ee9aa25ea68c",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "12cfef825363e1d21ed77b400c2600d8852dbf6a46564b6e7dfb1ff89be92baf",
+      "files_sha256": {
+        "longitudinal_status.json": "4a8c23ea62f256642a0c4e98984038532cded84866de7790534977537c48d9b9",
+        "visit_1.final.json": "7ebeacf350108c7eeeb7ce52613864963e023f5721641e172260b7a89ff94383",
+        "visit_2.final.json": "4e7fd0391cf29485e29d0fdaf42d38597853fa0a50236bd79e0539cad1ac0911",
+        "visit_3.final.json": "f7f5a957b58ba8c116e20989ee621312ee3f8cfd38eef6f8ab7322cc8cf158f3",
+        "visit_4.final.json": "c6e8c96d797e23c714f5e125ea6577c4ea070b6cc36ba41c584cbedce516d7f3",
+        "visit_5.final.json": "aebd3d5cfdf35a62ee1f1efdfa37223be289cf9218db408253234293a6629423",
+        "visit_6.final.json": "ad0d37bdc87b7f833d6706c816c732607de53d6b18825a8ce07e0b76f4af2c99"
+      }
+    },
+    {
+      "selection_rank": 98,
+      "patient_id": "pt_b5be2ccacef69899",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "12f8d278731cdb04c98d85de673f4152906a617515031f95836ed4ff662c5f16",
+      "files_sha256": {
+        "longitudinal_status.json": "967873468ed5fe64285b7c9e585448d1a27d5923ba9a71a368a11f75da6f5fac",
+        "visit_1.final.json": "31750bb8d66f8f20b18089625429498ac72cb5f7e29da718e9b9dd9e868b376d",
+        "visit_2.final.json": "b0959841d5bce614dc8538f66e60d290af59ecd7f182588720293938824cc57e",
+        "visit_3.final.json": "a5bbe5234ab86c58c54c1763456dcae399697b0e2ee85e72a38854d3e12b94e7",
+        "visit_4.final.json": "c09f61b4689fe1c55f1597fafc27d531c196804cd3cb1dd70cbd4766dd39b253",
+        "visit_5.final.json": "609297bcbe5a798a6b5602d57c4608d5a2aba06723df623a104de7c781027aa0",
+        "visit_6.final.json": "8e4c3eb95e22967cb3c0b59315e902533f02b1a84b590223e248fce61a6b3fc8"
+      }
+    },
+    {
+      "selection_rank": 99,
+      "patient_id": "pt_2b9da8752cd534db",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "132511eb5805fffdf1797e075b510ab351c64062b8613cab190f6ec400e5417c",
+      "files_sha256": {
+        "longitudinal_status.json": "6f2cce6782a7e353167e8b1b0065a4babac1f8ce63f7b8bd7a58f8459ceadc97",
+        "visit_1.final.json": "e68c346a7823c751a5deb4256e53e4aef7bf1969d092fd66d6f4f9f1dfaa63cb",
+        "visit_2.final.json": "dc3b5bca8533e7ad4f5a629671b9cb46fa041e2e50b82a4e298c5d30a228bf07",
+        "visit_3.final.json": "836dea990a5f9f2abda5cdb82df5d8a11c83973ced4dea011c6fe04d5ae26418",
+        "visit_4.final.json": "48d16075af5b76134105cf0fa6d6f51610c2656339467b9daa2331b2a8709ee2",
+        "visit_5.final.json": "1c7698472923934b9f9d2f2f34ebdb7de949f0a0ba651f22f6e4f920937ec50e",
+        "visit_6.final.json": "041a01bd5920258df552fac3a2060fb5f80288d3b5365757e91c64c79991b0d3"
+      }
+    },
+    {
+      "selection_rank": 100,
+      "patient_id": "pt_055300abda0d2f75",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "135f25d772f19b6d05e7bae6bb340c5b63a0f4dc1cf30f333a048979cc010ed5",
+      "files_sha256": {
+        "longitudinal_status.json": "f3e2c4d610bc0d467852e6901e183a1059ab3fa2a6cb4a641d1b0277d3305359",
+        "visit_1.final.json": "302bc46a3ebaa09d970472adfbe9149ed0535102d0bceb127fb6170f98e382d5",
+        "visit_2.final.json": "4f01d140053cc0b5bb7a5754eab0e2bd100556930cf87a908c971f28c8e21364",
+        "visit_3.final.json": "d61071b273f688c28e4d0b2d5a1d88f08eb36305e84f5352ba19ffcabedcba08",
+        "visit_4.final.json": "5c410d10f6e1b993fbfd0aa3687ef1d233d48264aa672ae0df3df99cf32699b0"
+      }
+    },
+    {
+      "selection_rank": 101,
+      "patient_id": "pt_6f77d47e6193a341",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1371379df407e698f12d3c0e7421bdb44c708561dd0b82135a5869408f73371b",
+      "files_sha256": {
+        "longitudinal_status.json": "a38be993c049f3c112a2675fb721ef1a1317370bc1eba7d2ed3822461296c3b5",
+        "visit_1.final.json": "6463c32776429ec1e94a17f506db276a8bf5ff52b1d5b6bd711c9ac9876a345c",
+        "visit_2.final.json": "fb3ac787610ebf45e36335247f69ef6e92333fa52381eb8b780528ef72298722",
+        "visit_3.final.json": "ec3dd954365ddacb0d6fe49061e320cd293466e3bac264f2de20671d78bbe91a",
+        "visit_4.final.json": "3fb8978a7cc174b769c6b51905778c04279f4859549a7b77428f3999c1ee6cea"
+      }
+    },
+    {
+      "selection_rank": 102,
+      "patient_id": "pt_8e09ebeefc07bfeb",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "13738cc9017832c586f2d828cfd751d5af881f89a6ff594affa7132a847b6533",
+      "files_sha256": {
+        "longitudinal_status.json": "e28bb5a0942dbf449141e93672d3ddab5d19bfae73cb00e5459831c8d268fa30",
+        "visit_1.final.json": "a5c5f6c04093bff2f65609a5cba4b84921b6a496e153be043b5ea0180c615b6c",
+        "visit_2.final.json": "211b0251846357248d19a3b7ee6d4be3a77f0148ce899d4ba255305f1866a6bf",
+        "visit_3.final.json": "c6d1ca4b7734015e2f3c79dac0013bf7c737589f9f10ef06c5674fe5dc07ec3d",
+        "visit_4.final.json": "eeb6362b8f962dd50ade19a9813234d437441d5eb93fcad987be0f0322169eb0",
+        "visit_5.final.json": "eaae195886d9581d3080f6bee7d781863475906e79bca8a170331a26a86b5096",
+        "visit_6.final.json": "01c2796f71495c44bf389fc323e0ab536b5ff7157d8b0e3960dc312428419a36"
+      }
+    },
+    {
+      "selection_rank": 103,
+      "patient_id": "pt_004c98f17c9ec22a",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "14a6b0b0fb67925beafa9b85ba871d3e06e73606a59f511301d80f91bba6830b",
+      "files_sha256": {
+        "longitudinal_status.json": "7b451a96163dce8cd1a556f2afae3da2f8679728bb0c2c9af3f757ee6e53b8d2",
+        "visit_1.final.json": "85598a9303a578d06ea9fe7a5746dcb664a0c74997fc818cfd5f96f81b20808f",
+        "visit_2.final.json": "5cb23433e6c6a20b81400bcef3d1061f6ac993f5f25426376b336d5752e1b0a0",
+        "visit_3.final.json": "bedb05c1bc6cc94fdc5c2097987957b190dbe2b47cb72e19303d0abeb37e147a",
+        "visit_4.final.json": "fae001b2b9ad9cc576997bce83fae6935fce9d4b4d61a03d0d64b9f2df881f83",
+        "visit_5.final.json": "76373d63bf9f96ff06dbd3661111f0e72afbc5a64bdb1051cf4c1da20eed7916"
+      }
+    },
+    {
+      "selection_rank": 104,
+      "patient_id": "pt_5e70fec5f1d21023",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "154745ef223f38e0f71d5da5bd7da554d715d4f52d91f83f9f9fd7bd516b248d",
+      "files_sha256": {
+        "longitudinal_status.json": "2146f5df4677dcc6a53ecf2ac1d89b0c01c340c6242908dc85ece08f5960273d",
+        "visit_1.final.json": "683997f2eb527f512313b43ffe1c83122de4c664edf00ab608cb5c9a72067827",
+        "visit_2.final.json": "6e3afa16342c9fe39bdaccbc3812412d29945626ea6bec2f2cc39ff84d8cce1a",
+        "visit_3.final.json": "b2dfc23e6ca049cc122ab9cb4dbbfc8de17e2614bec6daaf3f47b721c34f2b5d",
+        "visit_4.final.json": "6cc1a7de1bc4b27905956e2b07e4bbe7d42bda303e9297aa4346cd917b44c344"
+      }
+    },
+    {
+      "selection_rank": 105,
+      "patient_id": "pt_353c51736077f685",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "157e5564656eb7d571ec65c7c5031b3349b015095a519a44aad9c2c946942707",
+      "files_sha256": {
+        "longitudinal_status.json": "d69e0046170726ef665b4bea8de1b6214946f0c3cc3679e1aafff3e13b43f6a1",
+        "visit_1.final.json": "b2d523a9ec5e2fb6a0e59d7185eb795f04975f433cb7b40146b2933981d055d8",
+        "visit_2.final.json": "81670286559887da84c0378933863e4fcfb972a15615b7e9612a1792dca75efb",
+        "visit_3.final.json": "3e7ae508503a3625d4989823c396c351f4465b68b869120ede0f17d7fa4bd3fd",
+        "visit_4.final.json": "03df19ce96b728c92ae1a575662947183241ab85dfdc2679b25ffcf5ad7bf7e4"
+      }
+    },
+    {
+      "selection_rank": 106,
+      "patient_id": "pt_61746279aa9f5d7d",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "157f6330c1e2c26d0f1ac4fda488cc28aadfc912fe486076b4b90c2477b70715",
+      "files_sha256": {
+        "longitudinal_status.json": "3078124a015b0311c0496a96eb9e7fc4bc8e5e3c15e64a73c4a75460d161e24d",
+        "visit_1.final.json": "ddf8af97a3ea224471b51484edbf9b9e53808b6d7ffc93d9923a6ca4c62beec7",
+        "visit_2.final.json": "b35456ddc013d2922884cbb65885fcdfb055e24f5144cd5a11ec13bf2b02987c",
+        "visit_3.final.json": "76b3f4e57e9fea9684a71662c1fb4f087f65180768a6a011c161d89cc7f732b1",
+        "visit_4.final.json": "ca7ef59eb743b14beb7e8922f4f6d3fef21ec0852bd84e7a1506925e08440f64"
+      }
+    },
+    {
+      "selection_rank": 107,
+      "patient_id": "pt_04ed35c2cdfb683e",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "15d1728407e721270c2b8a867810892123c1cdb36626d9c24586c7fe6c3ed0e7",
+      "files_sha256": {
+        "longitudinal_status.json": "8bc45cdae62caacbceb8f1611314441123d9d24a3493ac9044a63236370ea760",
+        "visit_1.final.json": "21e516bfc340e6b471371de97547ad7d2dfe369988ce7065234cdbb273128ee3",
+        "visit_2.final.json": "dd54a59b4f761b1984a77df3db929e12c931b35ccb781357cf8d05a56306d853",
+        "visit_3.final.json": "1603b3c02ecab0ebea988ceac3bc9443a8ac8375ec078db2091e6b7b4bb4b4d4",
+        "visit_4.final.json": "ceb94a703fbb5ab8be0d0328c19800b400e8808c2582ad3d20d5ac782c7690ef"
+      }
+    },
+    {
+      "selection_rank": 108,
+      "patient_id": "pt_78d3c984efde8659",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "16022f98192927dacb31d2928caf65652f6d722c5d58b76b50d4026745deef0c",
+      "files_sha256": {
+        "longitudinal_status.json": "73f807121a1e440ef396b7c08170cf3024ca532d1a425a413c650797eb06bacb",
+        "visit_1.final.json": "d04def3545d1c047f96372b88ef81464f9a8478a3e55f2cbbbf8c312de730d11",
+        "visit_2.final.json": "3fe45f076b9ddd9bbe9c998137dc8b3726c6fa2c8f9943eef724a15275700ed2",
+        "visit_3.final.json": "4974c4700b5d7f22d5cc81bfca849dd2e37036754063146907f4cfd9d9e672c5",
+        "visit_4.final.json": "50cd1c8375294307a96de72e143b5a33c400bf144ab403e408684d67b9407b28"
+      }
+    },
+    {
+      "selection_rank": 109,
+      "patient_id": "pt_3ebac112de132f5a",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "160719c7325fa014e8084ac904b8a0a67fb9a88f0d449a7e9090a58397e2e08e",
+      "files_sha256": {
+        "longitudinal_status.json": "3cb88eb265c6fe2224a022a12b13333e395ca924a30795584790eaecbb0302eb",
+        "visit_1.final.json": "f0565878ca7bf56f49143460fd5234f223c5d5772d253de59cd325d3ab283e19",
+        "visit_2.final.json": "9735f8aaee061b4736b4dc528971eb09ea611d8e9c99825d0a520918b20a0035",
+        "visit_3.final.json": "2be3432166620dd1916b51c694550ee6a44868069a8ec7160440e61b76dfe55e",
+        "visit_4.final.json": "3355cdc5c6048ea741428ddb2f2b8e085ba508e161fa047207a56b857d56fd20"
+      }
+    },
+    {
+      "selection_rank": 110,
+      "patient_id": "pt_9a2195b6c5966cbe",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "16123eb04787e9d319f59f365339747baf178ffb4fd295be8a00539e2f0aee0e",
+      "files_sha256": {
+        "longitudinal_status.json": "e84291165ea1d0201fc4f0a3ef3f6503bf948891fbed3ea7e512d3de1f61d058",
+        "visit_1.final.json": "5834aa8a18410e7dc417723cc2bdfbbfcd824963899e7d529e47275049455a2b",
+        "visit_2.final.json": "25f793cb13789101492d204dae326c987d8284268dd3fe020e3d9bafb2f40a7b",
+        "visit_3.final.json": "cd44adf7dbeacaff8f0014b9da89660893e059883cd7f2e27be3090db9a36b41",
+        "visit_4.final.json": "53cba63ac815288d1cf65b2859e58d2e10b44182d6728b878f20286f49d33ec8"
+      }
+    },
+    {
+      "selection_rank": 111,
+      "patient_id": "pt_fe1a1cb77f34ded5",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1624a89312afb7d59a851708c68457186b71eaa62354949feda3180f67609e4d",
+      "files_sha256": {
+        "longitudinal_status.json": "2eccb50dd4d717a58c32d8df96bb12f9534b9f9d8ed31f9caffb2f6fd175a3ed",
+        "visit_1.final.json": "569fad92089400d2d27a5a8adc58987f55b48aaf043a73bd18c665549287429e",
+        "visit_2.final.json": "0ccf1c73241b58c7eb554aeb8b06697a694e4c4c5aec9199670411d47e2a43e1",
+        "visit_3.final.json": "8c272915aa6b3542c79ec5e8d3c34f82a5dca9b2030343126cc151e5668ec752",
+        "visit_4.final.json": "fe8f077913cddf4cc7d62e243846a3c861ff3473b8b9f8efbf22ad30e276174c",
+        "visit_5.final.json": "9a003faf5afb3cfbfe0964fd8f78bdeb11d194220f1699d4ea1417a29c3ef78a",
+        "visit_6.final.json": "26773394f8ee7368c20754118be3eb4952d1648dc2528c7b84e5f155c4dc2b02"
+      }
+    },
+    {
+      "selection_rank": 112,
+      "patient_id": "pt_df450635fdd9afd1",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "163a0d5d7b73dfa9dddaae6b474c917f6e066b6cb68fb1696382c7fade583762",
+      "files_sha256": {
+        "longitudinal_status.json": "d46ee53140e26e6b466d2b5857b7c96b0fa72da2b5787aba8c687c4f0516ad86",
+        "visit_1.final.json": "d4d70259cdac7ec621d78ebb4bd04acbd767813957eea66938ed53bc2e1cc4c3",
+        "visit_2.final.json": "60c5d5da4a967209b71a8ad3ef0b4fcc5501b0f7fb0edee995ff38f9a34d11bb",
+        "visit_3.final.json": "fababd40c18e26370b6fdccfd04ba9c5409e1f00a52f6b1ad5e51d6b58575b77"
+      }
+    },
+    {
+      "selection_rank": 113,
+      "patient_id": "pt_746e4db5c4789669",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1649beda3b18c80bf1e5d839ef639f07af3b9c7603877a29d92576c13ed89011",
+      "files_sha256": {
+        "longitudinal_status.json": "10d2b232fe9fe97448f835a71b438c519e8fcb4b9119a5cca19e7e372e9c8aa0",
+        "visit_1.final.json": "2633d29b907b4c2fa1c4f71ffef102df7764b655fd21233aa0f97acda50a626b",
+        "visit_2.final.json": "1d10f4ff8e28ffbdea52c3ac3abc5e6c046482869152b6b242fa0bebee2aac65",
+        "visit_3.final.json": "95aa6e018dfe6992ad3779157f20561367925ce89fc4e15227c8ff234b9b035a",
+        "visit_4.final.json": "6ef2c982cf35cd2bf1d1265eddf1cb6089bb70e5b655a1de4adc475d2aaa9993"
+      }
+    },
+    {
+      "selection_rank": 114,
+      "patient_id": "pt_0365c079be9f9592",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "164f8a89d1e8282a6265110bc4393694a64f5a51bd04008d782bfd4c15218b88",
+      "files_sha256": {
+        "longitudinal_status.json": "6fdd049e7c46d0870496425dbc05e8e9e321b4f663be0505832e6e828307a1de",
+        "visit_1.final.json": "a59ee2f84fd00b00fdad8c0b422b5672e4be242e9984038d8b8b57304f900667",
+        "visit_2.final.json": "d60e0f2e0a2bf2bd923ee742422bdaff5ab6a39f334a0fdf13fe0df5840dd750",
+        "visit_3.final.json": "43be701d4e5ef907aa57dc62ef823e6b56ab55e631f5e0f729703a903363bf88",
+        "visit_4.final.json": "7ae1f0e947babc95c1805b65c3ae1741b990c7880d3061a09d452cd8af4418ed",
+        "visit_5.final.json": "92cafc91b8d1d4d889f2055f30c8bc082342a1a3f5ac3a1a37e899c720b62277"
+      }
+    },
+    {
+      "selection_rank": 115,
+      "patient_id": "pt_21f22e1e9331beb6",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "169be544134c27b645ff858accd6e52a2943b26f60d90ad2ff3065b203d1cbc5",
+      "files_sha256": {
+        "longitudinal_status.json": "8e3e97d9b8ebb27ea484823c865942b1c89092393cc3cc48167d76925d576f4a",
+        "visit_1.final.json": "5ee28f1a9335b793ccfb3cf1d1d91f2c84eb4ad10d7406c7fd00062bc72cc427",
+        "visit_2.final.json": "2ebcc487d9eb57232550fabc9b28a78076f288c56f2acff20132b48d8a4743a5",
+        "visit_3.final.json": "4256974c91611c9125a69f639412745d4067ff5240462288ecc37a458f078303",
+        "visit_4.final.json": "7628350f68c313b79363701bce77bdf65ebd532279618dcc6141892eedbb80d2",
+        "visit_5.final.json": "5f936076494c7282e5494b5a4f2376f2979505e622d302fc354026b3d4b24075"
+      }
+    },
+    {
+      "selection_rank": 116,
+      "patient_id": "pt_c11b1dd1279e1ae7",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "16a3ebb3198facaf0d52a24ae5cbfb63a402c4c2c939d0739f702db57e969c25",
+      "files_sha256": {
+        "longitudinal_status.json": "e09b9044755d7183f5e9ce8b4ceceb6498e2ffc2467c63b8e8b23367c42c9d69",
+        "visit_1.final.json": "68f2af9df6bd757c8c49d6d86cfe8104ec32f0df4a15db7eed8cccbc72706e34",
+        "visit_2.final.json": "17da1553942d29fc32cafedfb4ddaa3d527fa5b681887935d2012a45388ac5c5",
+        "visit_3.final.json": "b1dc50dd951cbf55a725f4df50126ffca90064594ba886001540dd6699f266a5",
+        "visit_4.final.json": "b7a556c3bd23fd2396ada597cf77f77998bf582c5c6df9e5e1b925b3ffea31c1",
+        "visit_5.final.json": "463161d29168883d721706261749d6a3e008cf72bc16a66e5b53c8b098c77b41"
+      }
+    },
+    {
+      "selection_rank": 117,
+      "patient_id": "pt_85af2771dc73116e",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "16bf1ea69d307626e62b4909b9d5504b64569c3069385a93d6dd83f3de58a192",
+      "files_sha256": {
+        "longitudinal_status.json": "43544352f70a8d066b63d856d593e1c73b5b35b8919207a6a90fe71798d7925a",
+        "visit_1.final.json": "ce9f57adf524409638f47ab8d83d20040fa8c8352cee7e853ac2c7a04a4541e4",
+        "visit_2.final.json": "6a8b5ce991452c2632c45698c90b55bd01bd80d2aca09655894615b76a22a377",
+        "visit_3.final.json": "15e53fe34d1beee092af31226a07da74a5b145a3f744b5faced5c8a47238d156",
+        "visit_4.final.json": "083b0bb325b3fa92f0e0b6a9d771b025719f62cda8b7b1a85b1aed2f31090fa0",
+        "visit_5.final.json": "faff79d235afa0926562a1e2806817238f25cf6b1f5a302b1eb272323a0f1a7f",
+        "visit_6.final.json": "d2aaeec80c2cc4ae13b61fe925181a1b63ca54c99eaff93761b9eb508d4fb187"
+      }
+    },
+    {
+      "selection_rank": 118,
+      "patient_id": "pt_8fe06fa8a924e80c",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "16ebec10eee9cda934f2e48b64cf873e5e34c3028ce4d3abea56a3999a307075",
+      "files_sha256": {
+        "longitudinal_status.json": "954a3aedda46f3d84796aa326da1e86fa61a8dcf371cc6e34c172c86a3123af2",
+        "visit_1.final.json": "e93db95b09e6b9610c250a6e18bfa12e046f6b7d3ef4dc9cce1e2053d8ef27db",
+        "visit_2.final.json": "2ec7b2b5bbfb0bfbe0f33cab46e8948ef2f41b6c0ff1b6aff92ed352b7a649b0",
+        "visit_3.final.json": "107f06349f2b1758c5592ba6e4e8e2920b7e23f4f8afc1b13256b39d59c4d1ad",
+        "visit_4.final.json": "37793e8fe1235d5c1b83bdaf9ff2c8d35bbff6f7bdd754136b210980de621651",
+        "visit_5.final.json": "6e0091033d96c6acba96cff52c6dab0a025358257c04cd4537efa856b3bd3dd3",
+        "visit_6.final.json": "76e15324ac146c13d6a97d9d7b8c18071a76239be418c8147df7e30264073543"
+      }
+    },
+    {
+      "selection_rank": 119,
+      "patient_id": "pt_7d65ba66813f8d29",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "16f677dbd66899549a2cf79a0beb980331f1725a443d7f14786bbc9066e40373",
+      "files_sha256": {
+        "longitudinal_status.json": "80fa87d280874c6660855bc6658bdb61242e32b144f0a5d0c9ea516719c3970e",
+        "visit_1.final.json": "d486537856c4c3fbf18ba5713db149cfdb9e702fa32404a89ce091a1cab3e960",
+        "visit_2.final.json": "3796576beb5c84c64ff8334b26dd80ad60a5309acaab9859682ce288fe4575a8",
+        "visit_3.final.json": "3fb4a8b6bb484f351958d6f49aeb11c65fa955fa39cc0ac2192776085e055d92"
+      }
+    },
+    {
+      "selection_rank": 120,
+      "patient_id": "pt_20de78f1e1db47d0",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "172c66f1e4d49ade323da374a48aa56ee9926e7d161a80cd71665e87076550eb",
+      "files_sha256": {
+        "longitudinal_status.json": "1d54ed4ffc8dc0422f274d640fcd3107629b15245239c1ca8219d5ed15325cee",
+        "visit_1.final.json": "ddcedb6f364f198770e6d29f04a5fb9efbc18a6681a6698140de886574c6269c",
+        "visit_2.final.json": "15b522478505b9c42722892c56a0d5ea07079fd5de99dd3dc2e4c84e8d5308cc",
+        "visit_3.final.json": "8abe5445f64867c6a68339ab659dc9716bf21f6cacbd102edb3a02160075f8f1",
+        "visit_4.final.json": "e1b173320ee7a3a7bab54ea775b61391fa2fdbaff55feb14162d9d86becbe4f8",
+        "visit_5.final.json": "f1a09606062668991c3dec186c28f2838da5727c9c4d28166b2799e206532ed6"
+      }
+    },
+    {
+      "selection_rank": 121,
+      "patient_id": "pt_76d52dfb5e4deac9",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "175fad6d63f23e396164e70eafa518e954f463ef47a57d112bb0cb07138b61dc",
+      "files_sha256": {
+        "longitudinal_status.json": "f65fe9081983fa4014f5245d0897810909207ba80c9ceff0f51a8e704e6ae064",
+        "visit_1.final.json": "f7d23bcf0cfc8be61e3939886c5acd986a45ae729d7498fc85771156166c2b3c",
+        "visit_2.final.json": "e248c7c82f675d8ac64593e096175aedf8ef36d1273719767a6bb914e04e3261",
+        "visit_3.final.json": "a16fc2ac2cf01647511d326dc80e00e0976493cae88e0af72b6b03e2306b29a5",
+        "visit_4.final.json": "cd361dbd3913132f49070932f45533d8624f71b39d780d6843bd27c61c00bc6a",
+        "visit_5.final.json": "f306c5116f5a8e351dba0c4c1d52dc7691cc4e6a862eef3b54c1925c21ba3d8f"
+      }
+    },
+    {
+      "selection_rank": 122,
+      "patient_id": "pt_59ce19a1099b2b4f",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "176a5f42eeba5d744705f278ba973c54ecc1d39815fda8dd12d5dc8bb637337f",
+      "files_sha256": {
+        "longitudinal_status.json": "668fbf67ff347bf4118d81d0e942d54f380952695d1419a3c669055d6a7c0481",
+        "visit_1.final.json": "ce34af18260c888207451a6ea9e6383dadff1b33b9b164cfe792665aa214a277",
+        "visit_2.final.json": "bc2bfeb686dd994fc1246ffae5404082040f99db75b9b7d0005724a23b901df0",
+        "visit_3.final.json": "957b8f07262f0d2364bcfe9bb89e2769ae1627d30f79b4eb71d878aa871bf1fe",
+        "visit_4.final.json": "6ec3364cf5351bab38dc1c0325093363824cd1892180a63fd9d01d887120ef28",
+        "visit_5.final.json": "3171e3e654b64174b23d527542c5d480e32890306ea7d3fc1efb65aa5016f12b",
+        "visit_6.final.json": "2aa051e0d528a07b39d66496dbb938d593e78e36d3e6e8ca91fa8137c345e9bf"
+      }
+    },
+    {
+      "selection_rank": 123,
+      "patient_id": "pt_ae7187babb065efe",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "17cff244a44393afd44360c4f4604b11cd5e9b433057cf70ade3e12c051d77b3",
+      "files_sha256": {
+        "longitudinal_status.json": "1f56e87f8ff0bf5a4b8ce629943dec7d6f96585bca5324040a3f241a6f02b899",
+        "visit_1.final.json": "e258b2d8e51487c0855b0ed6db9e410f92dfb16a6c305aa5afb044dd2333b7cc",
+        "visit_2.final.json": "769c2c937e0b2a50439a2ddb3c103bafb81d973bcc83701ec033fd1b4217d020",
+        "visit_3.final.json": "c678d54d91f3989fd67c92def1c9a8cee2d57bdd44053323fca4e35603c99730",
+        "visit_4.final.json": "e7ef06c3d72c328642ac62498a4a66b9dc08ba0b45df966c173bcce1f5284345"
+      }
+    },
+    {
+      "selection_rank": 124,
+      "patient_id": "pt_423e0dfdf3916d6d",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "17f5e0f987ee361278ee31ea18601a568627d1a857228ffb00db6c414fdbebff",
+      "files_sha256": {
+        "longitudinal_status.json": "21ca9162097fe592527f624dbe1b02cfaf9b041ba9903ebeb6120c9816ae39c6",
+        "visit_1.final.json": "400a778bea37a5baf9036d58a109e83cf537d9baad925b27dcde019eb90fde63",
+        "visit_2.final.json": "1367b665438b448e2f9b852cc1d6169bad755ba3da35dc90158de77e9b0cf952",
+        "visit_3.final.json": "15b25bcd47f931fc97662df7b10a4989a126d7392eb893c61a722f33878fe62b",
+        "visit_4.final.json": "c25e902a0a53ea51c47c153e544bee5c8f0a2ea2360a865d59bc68c67385ead3",
+        "visit_5.final.json": "4082de96eeebe6299fb5c337e31d8095a695e1f605ac3dc4d7284f3289297644",
+        "visit_6.final.json": "e356a930e42564cda62f8ba8345dbefa97db7bdcbc3e9f5b086b0569377e042e"
+      }
+    },
+    {
+      "selection_rank": 125,
+      "patient_id": "pt_2f9c851a2252ded8",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "184ab437a8871aff64faef5bd7a6ae4d662477635af99841eea0dceb75e15f7a",
+      "files_sha256": {
+        "longitudinal_status.json": "812cc6b8bbba79c0592bb63330020f901af067f26d0932dc47721c4b24911a83",
+        "visit_1.final.json": "6477e0540fca5e5285b92efd5b9c72e0e1df42d7093809342ebd4592b613a97d",
+        "visit_2.final.json": "7e04a91542c146e0d87a638d5741aaf7ffbebb938d1c3ae3b0fead29b472ceff",
+        "visit_3.final.json": "39d738ded91a5e5cc88ace1b5fa5338a4e3133f102f5aa5c61709bde061ebbac",
+        "visit_4.final.json": "793c9305d8deba5bf244f1f5470a00d5a82437b7af0a69f53ae63d09a7a3a480"
+      }
+    },
+    {
+      "selection_rank": 126,
+      "patient_id": "pt_e5c67e3f62baa030",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "186f2b4f544d226c42f7b3e04c773618d68920b2891aed817751a50c8e57bf24",
+      "files_sha256": {
+        "longitudinal_status.json": "230b1517f166bbba532f0fb5b4a46aa3292e4b1133685c29c239f465ef9ed402",
+        "visit_1.final.json": "4769f096eb9b73902bebf72abfe9b09cf73d16171dc65bc1aac393bdad1de529",
+        "visit_2.final.json": "088f3eba60db7de808bf882db626707a77eb2e7afc9b2ae20b9736724cbe1489",
+        "visit_3.final.json": "3ddea75cdd3e7399ffc45ec8ff88989b9ae805a2c341af5ce8bff7e5e2c24e15",
+        "visit_4.final.json": "bd27d3d7e1198f00807043b83dd29a548f44d5e43274689eed90f8bb0614e329",
+        "visit_5.final.json": "171be9f90e53b7cf8b0f491a3c5890c62272a3acd9689128e20c0a76961f2600",
+        "visit_6.final.json": "7c539cd95fd3fc022b2caf4fe753ce736e0e063ad76b80288caf82536975c0e8"
+      }
+    },
+    {
+      "selection_rank": 127,
+      "patient_id": "pt_074dbdf7a94c72b7",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "188c385e2431862b82db2fc0a288f75c9ae99825c67bbb2d7adf83a28c44fea8",
+      "files_sha256": {
+        "longitudinal_status.json": "50c6f8d1641e0c75e6731c22d7059befaf215e419576ed6c868551a0c8f94324",
+        "visit_1.final.json": "f009aba376919fe7e315aeaf267fc48fadd4170dec474f716cf0f28abc500d9d",
+        "visit_2.final.json": "c8eb2b90d258941291e94fb3b0d05dd3e6586d45915be93d91a2302a7a984168",
+        "visit_3.final.json": "5778dbf226104ae546b5d468c0940a5616a56867cd366ff55a012ea2fd68f1c4",
+        "visit_4.final.json": "bf15428dd1f8be52e9323d09e4a5684cd752791a50883ea417c18730ae38c1da",
+        "visit_5.final.json": "6aa2dec39726dd1cb0af056d121590368236825e1a194e032bb1b12476455106"
+      }
+    },
+    {
+      "selection_rank": 128,
+      "patient_id": "pt_4b2b7afbe71c51f2",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "18aab8eac9d67b19f7ff59a0578474cd6bb6bfeef5c4f784bb2575d9bd6c11ab",
+      "files_sha256": {
+        "longitudinal_status.json": "e2b667199070392e3ba78b609d3cdf20637db9d8d4bf8e81d1537f3e17897496",
+        "visit_1.final.json": "be7e36216e2429760e107ef2777e6132b42defa8c070a2be05670c8e09100697",
+        "visit_2.final.json": "05d7cc3c904e3a75d2dfd052a413208bc8373366ff08539a56082199ea9d30d8",
+        "visit_3.final.json": "38e9c134e1fbe891939d0630b7b252cfcda299d28766a112d6ae68f8779da77c",
+        "visit_4.final.json": "9fb4209dd28058515ca005d6d881cca1d9eaf9ca40bca0c18ab52a9d32e74536"
+      }
+    },
+    {
+      "selection_rank": 129,
+      "patient_id": "pt_e45046dca12a6358",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "18b4971ae0b70380ea4f8953d9ea53abbbb3bf72415f6516af88cd8bbf2b6682",
+      "files_sha256": {
+        "longitudinal_status.json": "dcf1d0adc6bef9bc528ce646bbfd7d6e4c9c82d850cfbeba76f29bbd9544383d",
+        "visit_1.final.json": "a87d6c756606f82ba8371f34e2ce9ab326d891ea62fb908be48f9fa02a10a9bf",
+        "visit_2.final.json": "1029cb3e292ca01b8acc297015af2e03c7c35df9829ae25d1636f2c5ffa05c93",
+        "visit_3.final.json": "c528a779e4647614b2e19f4e4bd3469362287d79997c269a63f5d281ae6d2deb",
+        "visit_4.final.json": "80f62d7c5b6041359dfb93f30dfcbfcead0f7641eb29070aca681aa13840fcdd",
+        "visit_5.final.json": "7b2eedb65ccd8a0444fcba462bda3f8c175b2e352eee107e328e3c99701a8cd9"
+      }
+    },
+    {
+      "selection_rank": 130,
+      "patient_id": "pt_51ac6013aef3603c",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "18b86edd5e523b4da797046dadd6def5be292a73637b927554d8fbaf635222ef",
+      "files_sha256": {
+        "longitudinal_status.json": "5fe0bc3b3fcb1d2908b148540dafdf5f579c47fc63301806f36c403dd80301d5",
+        "visit_1.final.json": "f81e56a5159c313318a72589187d2c27d8177fc1213314a22a4d85fc07914312",
+        "visit_2.final.json": "172100d48eee3950c03e35fff5f65f7558c45b24062fec952051178b95ea85a8",
+        "visit_3.final.json": "5adc9b900a66a0e437c7da33044515cda96d00d2df60e45ebde4ede147190c85",
+        "visit_4.final.json": "e782e05c25e5814c8f46f9b323ab3bfce0a5ee3e4a6bb0ad3d8296ed9b446a34",
+        "visit_5.final.json": "a4220fef41649a26dde76767db72f71158469183bf71e37958053c60afaf3be3"
+      }
+    },
+    {
+      "selection_rank": 131,
+      "patient_id": "pt_849a1cf56d99aac8",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "190698446bcc02afe70913c658952c856c076a2db9130f04e9f05c590d11b736",
+      "files_sha256": {
+        "longitudinal_status.json": "ac4da8d09e504d55107572fa22d97b32ae9cc36e1bb36513df4878c9974de5ce",
+        "visit_1.final.json": "a54a6e624dbb17777543f485848a06afdb4e74f8347d92b77a221c7e484fd925",
+        "visit_2.final.json": "d66966243cc6fec100bc1b2ec9e5c51801e1df20c1286424bfadba9f1ca42b46",
+        "visit_3.final.json": "0679349f57f825262601a81f8a5ca4267deb402405ad92542424cba2a4689549"
+      }
+    },
+    {
+      "selection_rank": 132,
+      "patient_id": "pt_13d2406e96093e60",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "190b2f638900943f7cefac27300496cc3a6a7fd9267ea84a922e41d05c49c7ed",
+      "files_sha256": {
+        "longitudinal_status.json": "e60988c99159e70fea5e37e70d8f34075ff335a81adbd4c70ad05f33af7ee530",
+        "visit_1.final.json": "ed30aa0521c5ebe6d35f4ac23a217cb9e4f8915c4b59203ae1e6dde66af52d24",
+        "visit_2.final.json": "2147a549465ca190159cd8ee9adc349ecb62bff8899be78b07401dd1ee9ce31b",
+        "visit_3.final.json": "0a0aede28778cdbf3ce822bddf4e5b1de151cc16b7fb61a433159b9f58b73d99",
+        "visit_4.final.json": "df7150f6342dc11c97f71155ef8caf6337f85b64db82b123d2b2afc563b70498"
+      }
+    },
+    {
+      "selection_rank": 133,
+      "patient_id": "pt_f9ea87fd64b6374c",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "19207f434b40b27eae35707d9b8c0b3537cacc6ccb4be90dc030ee69ee9c072b",
+      "files_sha256": {
+        "longitudinal_status.json": "570dfbb30de1de765e95a2bf80c4f11a41ba12e8d21e04ef373a5f951d78022b",
+        "visit_1.final.json": "5b1ed67178d0c92cb8b7b9b30581719d5471e7043b4d2522787477600abb013f",
+        "visit_2.final.json": "c4f33c0c279663a887b3103c1299fe77ceebc87cbe36dd498845c5e330998cb7",
+        "visit_3.final.json": "7caf0aa186e041f180a69750b0c642768ddeac2444e2f665b62b7a7657bcbbbd",
+        "visit_4.final.json": "042ca7e3ae6b8ed19ee355f312acf7ef8c3c8e96421a0a50914dc5650cbc9d44"
+      }
+    },
+    {
+      "selection_rank": 134,
+      "patient_id": "pt_64c7941cadab76da",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1935cf4ce4352ecc4038539a599cbbd7e46834811bd2747673696cfce2c65b6e",
+      "files_sha256": {
+        "longitudinal_status.json": "1e02361e6498e1a934a896a12732ed1f8efb8deb7c3fad285f3c61e1af3a45ef",
+        "visit_1.final.json": "5b7656100dbc2c69b9945f5c746fe33ff585432e17dd4ef0bf1bc196dd3cd49c",
+        "visit_2.final.json": "8478e1e3f3ab6f80d014d6e957c1e134a61cdfe4d4675d06508d281f03569968",
+        "visit_3.final.json": "a48c243fe9482e915f24ac3011655db52622cf17bdc8381d36aee4cdb3c193e5",
+        "visit_4.final.json": "65332e24ed7ebcf5beb5044c2943e96647e9ce6a0f1b5de81249a14e009abb24"
+      }
+    },
+    {
+      "selection_rank": 135,
+      "patient_id": "pt_8d293d1f3d46d3b5",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "194cd2ba2b2e8a5cc5fd7cff972b3521e3d3a8a156d7e0afd8083bcf586faa5a",
+      "files_sha256": {
+        "longitudinal_status.json": "39c3c62ac831e00d0fcd7c92faf0acd57ef9d2caf5acd38903044249c06e0913",
+        "visit_1.final.json": "669320b3f7310719fd2d15ed1aa386b2bd53dd3d09f8f0155cf01bef9a5ab948",
+        "visit_2.final.json": "4e6a594779a8bdb62f6d33947421a2998daea2929b01ad5f7975dd2c49638438",
+        "visit_3.final.json": "eed51fd6305f5a9529ee94a0f0a2d4c035ed8e09143cced3b741a48f70aad6c2",
+        "visit_4.final.json": "ed8040ec104e3aa8717b72918ec011b5d230ffd4dabe3f7801f2c3ad55c5ad48",
+        "visit_5.final.json": "676920c1c982f65b66b1b22e7e38373c9c3b5afafd08990aef236bac6d625d34"
+      }
+    },
+    {
+      "selection_rank": 136,
+      "patient_id": "pt_392daf039d0d4393",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1982f892d93ac89959be37ae46dbc95d0d5c1455296527295a84c9de81a533ec",
+      "files_sha256": {
+        "longitudinal_status.json": "f8690462097d007551bad42a231ac250570b1cf7a61707422ac07825aab0f5c5",
+        "visit_1.final.json": "3dca94a5a4b64fdd4e606b2034f911953966fe92a48f1eaf75b85d7e437c3495",
+        "visit_2.final.json": "6bef56c6e42f3c4326f2cfc00018102760ac425e5c0f42579fc59336c7be3f48",
+        "visit_3.final.json": "6b249082dd4108f37bf4d2f3b21b298b8edb75b64216f1f2bb4d4e54869648a2",
+        "visit_4.final.json": "7962f7b0585487eb949a25030c1a49ad0be8a3f313917d26d39435e298d4aeb5"
+      }
+    },
+    {
+      "selection_rank": 137,
+      "patient_id": "pt_f55a65f77829a946",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "19c4ef27dca81a351cbc18587819b95abf0192afbd81c7314ee24fdc78c21091",
+      "files_sha256": {
+        "longitudinal_status.json": "0c3578da37a94d2fed2b4e29c1561b4a5626d7137c991dfe25c886eb32e98a89",
+        "visit_1.final.json": "a1b4b67cabc75b14f09000b2bad33a4fd1aad0189558d0c916d704190b64f4d5",
+        "visit_2.final.json": "16264aa29858c88f6af14082483cba0bfff3bd5e4e15ee6b51b695cf4cb1bb59",
+        "visit_3.final.json": "74d882769b13bcd9735b4652e80858b43e5ff0429069a2b91c025ca0ce8373f7",
+        "visit_4.final.json": "e4c15400cb599c4df770c5da93e4e6ac9f83b8040bce090d0e3cdb552b896cb0",
+        "visit_5.final.json": "9dd5d285a41cf8d41b06facfadfdbde341eb6e5e08f95d0233d34778c1426af3",
+        "visit_6.final.json": "50e3d6dee8be326f85daf8e0913f826324e786bb4283e63a63ed6c51f22430da"
+      }
+    },
+    {
+      "selection_rank": 138,
+      "patient_id": "pt_2bbdea50e8438040",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "19f6a3cc08d04a3dfdc89e7cf09fbd9474ee85f6171d4eb24272ebe93993eb6e",
+      "files_sha256": {
+        "longitudinal_status.json": "8d980c5d88bd415df1b83b54d6e3ba69a85773197e25aaa52ea8bf2c8704be7c",
+        "visit_1.final.json": "a95cbe93644d15c8cccd9a0f10d2fc56b568277003404ae6558813c427206712",
+        "visit_2.final.json": "f0e0ebe0f8c66b9e0a5e21f58449bca5e0381baedc0036d63a23f7075c635288",
+        "visit_3.final.json": "85637e45546d6978b64f69d8eb3d8b1f0243deff0f549c34b9994476bbfb3cc1",
+        "visit_4.final.json": "f4b1a14938c174f13b8319a296f1e7ef8ea1933d5e3087c0bf2ba1ba1c4fbef9",
+        "visit_5.final.json": "e1f3e08593dd8a35ca179c4457fe3ec18cfa3b5729e9be177c819c4318dcffc5",
+        "visit_6.final.json": "9fc28d4bacd5bc7c5a3571b2d08957b1290f277b461a9076459e238bdd27f4c5"
+      }
+    },
+    {
+      "selection_rank": 139,
+      "patient_id": "pt_7e93cb8832731a9d",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1a206dfa29164c524b108e4147d78ec7147e885fa690e5ff1fe2887be07cf153",
+      "files_sha256": {
+        "longitudinal_status.json": "e8d6b3347edf39c00664f9299d30e04e7b9f26d5ce30153cd90264e66c694b4e",
+        "visit_1.final.json": "a11123b34caf4d505f3eb30572e5de4a8b16aa5a5476ac615955b79b31ede463",
+        "visit_2.final.json": "52bf060836df3128863271ac13e20d91b8398d4ac0593ca4f47dc288da7b5445",
+        "visit_3.final.json": "1349a314db78bd49e11153a804a383e6730d6982f3217d768507c9cccd1875c6",
+        "visit_4.final.json": "6b1a93d321d4f7a02f0b7127d696bc4e60bcbdeef1b2b3b5fc716f8b40978362"
+      }
+    },
+    {
+      "selection_rank": 140,
+      "patient_id": "pt_3163b6bb70f314e0",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1a3ecdeecd042cdd662a326d28d646da8998b44f6c48cf9f896854d1338062d3",
+      "files_sha256": {
+        "longitudinal_status.json": "fa4c56545361790068e14f32a08059c436ddc4326813ef7d27d88776c373f699",
+        "visit_1.final.json": "dc17cc348b987a922c1043a7e34cfcceb9ec9b761701cf48a402d8f20541a6b0",
+        "visit_2.final.json": "7864435a6c8ecb5ac80c57ff1c4291b34eacbe8723cec1f0be16f961f8a7fcd4",
+        "visit_3.final.json": "ce9ae0ad9e8d4fe5f2d56cf17cf26660e1bd203ce674fc63aa5de2704af53b7b",
+        "visit_4.final.json": "b8bb006fbc8ba95b76ef9a8950997b8c04545b641965a3d9a7f8b03d76a775c4",
+        "visit_5.final.json": "24ec5c472cef5c464dc635e4e708b4e4ab661c8196506b72c22ec3fc577f97fb",
+        "visit_6.final.json": "525a3547fef6e586fea1d577aa4daca8e2ba98608b2072ffc67f72a9b05e97b2"
+      }
+    },
+    {
+      "selection_rank": 141,
+      "patient_id": "pt_013f7236e6e4d9f1",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "1a8c3c52ff1bf66a157c4c3ae1cff76cdb670434315876e3e320719927638e3d",
+      "files_sha256": {
+        "longitudinal_status.json": "013acfb9b162ee3df107e9063960d08f4da05469ad7edbbfa8ba40c734c96a76",
+        "visit_1.final.json": "e67acd13e87310fe242964f5b83b098a6e7961eaade0f5539508745a2a5cb4c9",
+        "visit_2.final.json": "53cf4b009da7cf5b9e8edbd89f7aee96b48849351fbd359ff85326864e7626e1",
+        "visit_3.final.json": "aa45170a4236b31adf91ac6ed098629c95f9c0a4fc0c08d1712eff76e665a0d9"
+      }
+    },
+    {
+      "selection_rank": 142,
+      "patient_id": "pt_191ce7e15a1f5008",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1aa2f00094b0ce0cf2afa0ad5e5c76722b7c717c1496b455a6594b26ca8a878b",
+      "files_sha256": {
+        "longitudinal_status.json": "2d4361f790d3222a20a3962d947695318dbb38566039ed1e5be6fa03927179ea",
+        "visit_1.final.json": "f9dae6db34c9c30c5be5138e94741686c129f6d77ae92b5aea057c84b7073982",
+        "visit_2.final.json": "901d6d755848aa8db5ccec8b381b4d3e1a32680fcf91f705e2ec823d2e133273",
+        "visit_3.final.json": "e4ac7a0b0b1ba74faaa5f83bafaab9e326139adf923708096d809804ce58559a",
+        "visit_4.final.json": "ecad4808bcec0d70de41c71d3cd98b202c5f8375498465f2d053143423fc9ee9"
+      }
+    },
+    {
+      "selection_rank": 143,
+      "patient_id": "pt_6495530ca1c8e9ed",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1aa4f15a49aa5e07062017b6cfd2cb66c3aff7fc5a34cb953212648eab5d6a5c",
+      "files_sha256": {
+        "longitudinal_status.json": "68951315c3595fd355cafb66fe3e2d0788b01bb3d57e336f09a04efa548dac16",
+        "visit_1.final.json": "cae955aa6f4e1913bde8b6102601ccb7f410e62b4662c8ea802b8f1ff2a3ec9c",
+        "visit_2.final.json": "6fa812af75246bac1e7b83cdee6e6c06c4d84a211bd07fb0b60f494f942916fb",
+        "visit_3.final.json": "f6ce675f7ba5c88f99cca463851b46b48cdc52ae6be2dc2d17c8c116dc4c7485",
+        "visit_4.final.json": "94a3b3b2171ba7909e67b54dc4dc25f9309b0cf67d04e5ca8171c657c4dc9470",
+        "visit_5.final.json": "d526ce752ad59515fd7bc38bef1d99597b496c45fb2ac76d9ffa03e6136f6067",
+        "visit_6.final.json": "2597670bb57244c933ed2cb28377b7b2e5164e5120d543f989ef211a7edc519e"
+      }
+    },
+    {
+      "selection_rank": 144,
+      "patient_id": "pt_91f94e9ff05b4b1a",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1ab217df8a4ea9825c89a7ab44e00cf151367c3c459aeaf53af60e51140530e2",
+      "files_sha256": {
+        "longitudinal_status.json": "96dff6fd9c462064ff1ba1d13e017347ac7cdbe14a45ebea52ed00ef6d93659b",
+        "visit_1.final.json": "0f129d54f090f3e9b30b3d21868bdb964f1f5d9b7f0d2bdce7fe5c06e6196852",
+        "visit_2.final.json": "0e1e8c617391a2d1e694abaa43d9f8355d04af5f4f8f2dc478db2edec9a88dba",
+        "visit_3.final.json": "d59e41a3e5ff1a00189e639e8c773496e3432a0a921f17701fd2c212126fe4d0",
+        "visit_4.final.json": "077d376edc5b88b05c51c1642ce278944a66f056530e88755bbbf206304b315f"
+      }
+    },
+    {
+      "selection_rank": 145,
+      "patient_id": "pt_57bdc066dd7cd7af",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1ad856befbebba2d5419fadcbc68a584a34d8edda2e0f1cccf35ed80ff61d2b8",
+      "files_sha256": {
+        "longitudinal_status.json": "0082a2f0ebaa9d436a853c33ed954b238a83fa5aa83bb028e670c7914da754ec",
+        "visit_1.final.json": "a2e1627586b400b34bba8b439781648ea2c3e9e882a5b8812c34bdd9bba66652",
+        "visit_2.final.json": "6e6a9b4ede23e13a27fe19f5046fc91d4aa038c970ce58a0af99176e0dd0f63e",
+        "visit_3.final.json": "9bac199dbaf5ef255a777b69f25e9a03ca8ad19528575bee7b34f1fe71ccfa36",
+        "visit_4.final.json": "962b04738988bd1089894b1ce68701f871a5bb018261a193c6a60725692b8117"
+      }
+    },
+    {
+      "selection_rank": 146,
+      "patient_id": "pt_166eb04ffd642a7c",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1b449d4db1c80cc89f12c414df010648db05a9950e570c5916f35bb864c0f4c9",
+      "files_sha256": {
+        "longitudinal_status.json": "14f0a1c44541257ab5fcb2778d8ec9eecba644847f63eb0cc484728aea68ce34",
+        "visit_1.final.json": "dc12fead398bda8e5eff1505779ef979c2bbdc6f220972ffbaa8d98c5483fd39",
+        "visit_2.final.json": "69c3b52ba7a0a57f29f47d9f6b46f8548ba1a940e23b5a1f955fe0f425334993",
+        "visit_3.final.json": "b58c8f1b3d9e77aae128b1c232ad71acce33c2af602a827507093eadb797e454",
+        "visit_4.final.json": "6f073218ea728bd421ed19649fd2955a8049c9f439e0234bb38c6e7f83961b10"
+      }
+    },
+    {
+      "selection_rank": 147,
+      "patient_id": "pt_d9c124c3ed001785",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "1b4b87708490654d47a37c23df698dc5c57277655e1c8a6a49edc4f23648a6d0",
+      "files_sha256": {
+        "longitudinal_status.json": "4acf8041046190bbb7985c306b6b6179c5ca80af633f147cc1f1f70dd2f1c5cb",
+        "visit_1.final.json": "d79a96424261e13b7f5741c9127e467606c929035ffd31c917bcfe81df2de0c4",
+        "visit_2.final.json": "f51320a85326e9973b7892eb7b286d3b18c5c13b18c594a8ec92395d479ea6d4",
+        "visit_3.final.json": "844ecde55c76916f2a9f5fce68972078a8161e1f3bee01963018ef77c8ecdd18",
+        "visit_4.final.json": "7d156bd10aff9ab9c42e9e2fbcdf217bc95b3ddd0d0226708961e93a83c66290",
+        "visit_5.final.json": "aaf9796912205544b640a85276014b556c04b03aea04b04c2b6215c76c160cb8"
+      }
+    },
+    {
+      "selection_rank": 148,
+      "patient_id": "pt_76944826ef99d45b",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "1bc77fc7c4d749befc0d44aaf897e6320b03447d35f7195e4ea749bb9c3c40fc",
+      "files_sha256": {
+        "longitudinal_status.json": "afc12762e5302f34697f96601215c6418810ebb2a6ecb6c5487348cb48c7e34a",
+        "visit_1.final.json": "ddf421a008fd89c1e772cca38a1c794bf1d7227cebdaa3cf2925cdf771c27898",
+        "visit_2.final.json": "7605dfed3654c54a66442a1628a5827d48433616d3be7655138d31ec0835422c",
+        "visit_3.final.json": "3581212d2e06d7c5a0c4ed0024a108162a01b19764480d391da19f28a15ce804",
+        "visit_4.final.json": "70c1226b8f7e6ff209290079f8f676dd2a1df5f66438fb32e1b1eed1ff5f0c19",
+        "visit_5.final.json": "7120799c87f5c04c38e1d95e49d2cf1b65a22c90d4a85722955f5749f1bd3e07"
+      }
+    },
+    {
+      "selection_rank": 149,
+      "patient_id": "pt_f3cbec171c3e8bfe",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1bcab14deaed48a7df8c63b59a9855c8d33bd551b8f62b675bc168d411566754",
+      "files_sha256": {
+        "longitudinal_status.json": "408445f3c7ea4b7408686fbca770994e322568019a1c64b70e937d094d2a8d71",
+        "visit_1.final.json": "f1c0e5200a430628d0aee82512935e80f83b3fbb9459a2603fab770371dde688",
+        "visit_2.final.json": "59aedc42bf1f7040f7049c7c9f21526f290f83217f402b131612abf21d155e00",
+        "visit_3.final.json": "12a7f9a9f71126f216b36e1f735240c683d0207dbb0ac2e825096a7c423b25af",
+        "visit_4.final.json": "52bc82c904796b31919d093eff1a783e966ec7941c1b33aa1e394030cfa240d9"
+      }
+    },
+    {
+      "selection_rank": 150,
+      "patient_id": "pt_6c48853b7dd1a04d",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "1c237f8726e38551c92b77732a1538d79fd8074fa8942a4ac5b1f4e863ae30a3",
+      "files_sha256": {
+        "longitudinal_status.json": "3208f9e53c188ff0350bf24a3161ee2cd74fab9cb9c26c3eb7c1c41f7512f200",
+        "visit_1.final.json": "86428270497a40adcfadfc28ea5a39cc97028cc5ea8471770d0692a2b37be900",
+        "visit_2.final.json": "bd2c7d9100ca659f4177f2fd37e82f1a244ee5b9c598038024a58db5e120743d",
+        "visit_3.final.json": "5dd4ab77cd514277de7735cc730f1d3744fc77f1792f6789f32ae75dc7cae27a"
+      }
+    },
+    {
+      "selection_rank": 151,
+      "patient_id": "pt_2f968a10ca53b8b4",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "1c35bfbd9a8e853cb8e577afc2467a9fb938345c47466c90361c04c5cf1445fe",
+      "files_sha256": {
+        "longitudinal_status.json": "0a928a43c16ed4f8f2a0fb8036c44aabed1e5e89268e044c9b2b37d1bc44dde4",
+        "visit_1.final.json": "9b066e5a796593deedfe8c4133cfdc938d85825e328037f2ee82bad5e7c2a8c5",
+        "visit_2.final.json": "724955d6daac93bc8207121abd699830fdb40cbcf79bdeef8b3e9ae757213c40",
+        "visit_3.final.json": "5206dcb66e8225c1530bc7dd3c65bbf52f90dd560ea1a242071170549e43beac",
+        "visit_4.final.json": "de069b5bda2227427397ab1a94731160abc4efb0eca1a90119bd8b9106e8b597",
+        "visit_5.final.json": "e9a4ccf85172235dd794a4fd260e7274e8825dbf523d2ee55b34a98420060e29"
+      }
+    },
+    {
+      "selection_rank": 152,
+      "patient_id": "pt_3ad488b805734c34",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1c374bbadc2bdd2235055b3ce6bba7c94bb71ffe9021aa7e63b0ade01faf53c2",
+      "files_sha256": {
+        "longitudinal_status.json": "4958fcd833bbd8af52a3667e0bdd7e9cc8ee5477c2a1fa37c438ccc7745b88cb",
+        "visit_1.final.json": "9420eefb47b90d7d39695f88b82c81576dff465f98a19fa3687f376f149c12bf",
+        "visit_2.final.json": "8ab10e1ae838df6205296d448fef2a20f0e368fe5c4e150f3002274bf0a79f88",
+        "visit_3.final.json": "d1dcdbe79ebf69e7cb311aadc6165ca4a7b4c48f1b08c2813150689091ce4da1",
+        "visit_4.final.json": "363bca16349c85782c64b08ba94a5930fedca3fad78c24813200a0173cc50558",
+        "visit_5.final.json": "b4128738075934a852d36d3efae047cf7ae09e4f9d245d1286770e0fdb7dfa3f",
+        "visit_6.final.json": "3fc244d0b6ae29ef8f905f50d4819536750eee35c25ef895029ee008de630beb"
+      }
+    },
+    {
+      "selection_rank": 153,
+      "patient_id": "pt_25dbd3bc8660be5f",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1c626ddd94ad7f71b6d43129cdf12fae5d7fdb0fa1961bff892d7797f7829bcd",
+      "files_sha256": {
+        "longitudinal_status.json": "54f1b1469be906b860b5ed4c795f8f32f147c22d93da87b266e3735f992e3f57",
+        "visit_1.final.json": "10dacf3724a50619cf7b5582f02d9a5082e6637284868f7df1a0a736471cd241",
+        "visit_2.final.json": "97323d4c7d9442b68277217072ca9e83f086af2ee4023bc3a2dd2e4945837486",
+        "visit_3.final.json": "3f75e5bbdb6b37d877bf9112430d55387bf4bbf5affb5608057cb3036be80237",
+        "visit_4.final.json": "88067581352cd23cd08f0c5b2db42db6a3c80ceba88ebe1c24bd2615e1823d09",
+        "visit_5.final.json": "b50ea8660224135b4ccecd47e168ff62a39155ba7e3183250e94237064dbbab7",
+        "visit_6.final.json": "56e6af7ec6a909f09801386666dba9422eeba9af25d84484d23a26e4e613311d"
+      }
+    },
+    {
+      "selection_rank": 154,
+      "patient_id": "pt_436bdef7f6e686f2",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1c7f001b6e0d0df8c0a1927983523a4b58e9716517a94447fa8c48f82fe9bcea",
+      "files_sha256": {
+        "longitudinal_status.json": "2c8f3f73299dd8326fe4be695254d27f04096bef1e2a8eca941ca39d3c5c75ad",
+        "visit_1.final.json": "648e2265aadbe8f675fa338737b4c8ecaf4e900066ed67af9552ec0bbfb09bd8",
+        "visit_2.final.json": "b6960c47a5150650c6fa7bf32733a28262482889fe6cf9e331ddc4f637adb56c",
+        "visit_3.final.json": "5bf79ad376b0680006581a5a82ec2c89b97dacc85e3de207ed466ebd3c6c43f2",
+        "visit_4.final.json": "a8339c8c0a6cb43c638cee31e11fe35d7c884ea75d25acb2d2617eb40e07628a"
+      }
+    },
+    {
+      "selection_rank": 155,
+      "patient_id": "pt_f0229f4423ebe35e",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1cbcbf4c50464e0f964716605c289c4bc933c6a7e7eab6cf8648567bfad9b923",
+      "files_sha256": {
+        "longitudinal_status.json": "280ac23da914d15547de4920357528da2f14da2b43f154d620636ef4b6288611",
+        "visit_1.final.json": "764600e3f7c1c9523cf7a727d464da47d7e0ab17e3676de185d62429cd148073",
+        "visit_2.final.json": "b3659104b8f8b04fe69c29b60004984ef749b9b886a88f80d5502d726b3dc5fb",
+        "visit_3.final.json": "374bf82a47511e79386088b8db2668b5cc45f908fc3431b96ddf75fc8fd53421",
+        "visit_4.final.json": "7121553d2d367471455129b9919c797294bcc171cb4df931a4053313127557fa"
+      }
+    },
+    {
+      "selection_rank": 156,
+      "patient_id": "pt_54b46d03b944cf78",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1d0caaab12ed6cfe6721eb8c8d37386569b0d4a04b9107eaf1f64a399247702b",
+      "files_sha256": {
+        "longitudinal_status.json": "409b1ae38846e32dc93e6bd6e332c1f67a88aa9abf103c52a5505160166636a2",
+        "visit_1.final.json": "93d2560148684da9dd709a83da7635b4a8dbba63fcc6b4bcdce59fc020948dae",
+        "visit_2.final.json": "4afda0b478b0f80faba331d21f10d173b15ad05dc4b43b26e8f3751e0afcd66e",
+        "visit_3.final.json": "7b8e18c750842e37df318aa27582eb5ea5dfa2269a570d4c464f7aa77fe6b45b",
+        "visit_4.final.json": "e86722fa9d749cb482374f3aab253b3e7fc0847bb155cc8bce3af2ae23027063"
+      }
+    },
+    {
+      "selection_rank": 157,
+      "patient_id": "pt_e0eb05130c68a2f0",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1d28af8ca7e017fee588d72b5d4ea5b8dbd4f30e0d8cc0d3805f87449076a0f3",
+      "files_sha256": {
+        "longitudinal_status.json": "f02653c6895820cfc13e78b70ba5c5d6c66504cd7d095d87858075045c24174d",
+        "visit_1.final.json": "b0363cc2a0ec029fa84984d6b56f66fcad51e1fbea857ffcc3493167c80c890c",
+        "visit_2.final.json": "3a7e5eed36a00d19163a935830385dabb1f8363b2238faf687ed610dc940bed2",
+        "visit_3.final.json": "903575e3608d4ae2b06961a6ab9db6bc71172c7faaf61181b3b945736e7a10b4",
+        "visit_4.final.json": "3aea122c5a5b3acddffe66e413290a3b8f6db9355ea5807e4c9e3b1db41e7f5b"
+      }
+    },
+    {
+      "selection_rank": 158,
+      "patient_id": "pt_52ac77240a71cc5e",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1d757e2947b07f2645159107d065c41406796aa63b3c339c622deb05745423fc",
+      "files_sha256": {
+        "longitudinal_status.json": "3913e08bbbd8a551fc1397d33569cccd565cb6e640559b3c1ebb5c5845df49fd",
+        "visit_1.final.json": "b0eeb0a5605014b072e2e321cccb75b1f59a75e81a03bc8038e5eda23045e0dd",
+        "visit_2.final.json": "7cd8e4fadfb078cac20987b5b0c20e1b28c1c265d50d77be8c10d06cfe37bd2e",
+        "visit_3.final.json": "593f6698d7417ba1e1b5e73cedebd588ba1ab573714c3fa2c4b41878b40466ff",
+        "visit_4.final.json": "b885beb8e69b6af9216a53c7cffb4e91766b214a30e35dd7b516af56b186d656",
+        "visit_5.final.json": "aea3f462dd374d25624a39d5ebf26f5bdb6cfb17c77a581aeb1b68b80d536cfb",
+        "visit_6.final.json": "09d0149aa7e5aac1cf6c963133dbe35298fcd2452b0701fb14516b19c87608a7"
+      }
+    },
+    {
+      "selection_rank": 159,
+      "patient_id": "pt_fbce55365c20d1f7",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "1dcfe8c3bd85b56c9fae29eeabcddefc68e1593fee234a88c58434cbab0e0f75",
+      "files_sha256": {
+        "longitudinal_status.json": "f88af2780a8600c61e0768e376ddbb4266fe8e516fb6222bbf509d144acb31c5",
+        "visit_1.final.json": "97e9d07b570add6f7767f710d76fd560b60cb3164e010d23ff27aedcc530e35a",
+        "visit_2.final.json": "f41e752945789462a48d9627b42523d804405e31e0c70138118ac6b082da482d",
+        "visit_3.final.json": "98f38f65d8afdf90580381dc92104b31b3c8468d7c7d12eb54a7dbf737e7e557"
+      }
+    },
+    {
+      "selection_rank": 160,
+      "patient_id": "pt_d3179c8289f4ff79",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1e030aadb836c5ceb72172b7c0ebfd20be57c447ba39763070e6797e4ecbfebd",
+      "files_sha256": {
+        "longitudinal_status.json": "15c43c24c6ac0568a795a89713878252f7450fe74eb742d6b6bcf9442a94dabd",
+        "visit_1.final.json": "52a435d673baae4125903ff2ec4f1f8d195ff1c353f8cfc9b16d5136d2e16e7d",
+        "visit_2.final.json": "bcec78093e9c149a4f960021a71203c00fd9dd0606a2292feb79354d8e1f35ce",
+        "visit_3.final.json": "ebca16a2cb494b8ed73bb17149b745516611a389a224352b7c53e547d7364436",
+        "visit_4.final.json": "9f8ef5ba68c96d562b08c777108086d2e9c79a9774daa399b47cb0b975403dc8",
+        "visit_5.final.json": "73fe0013444441f2d6c0c1ff34bf27961ca8f88fc5f45bf4698555d6121856eb",
+        "visit_6.final.json": "63a45a1b216c40080260b575c1c43b6a497e64db001c62efd91990f58bf56795"
+      }
+    },
+    {
+      "selection_rank": 161,
+      "patient_id": "pt_0abf7ae383284daf",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1e06c65b1771b84a482b314ad364974fd838029524302f67dc654ca9f34daac6",
+      "files_sha256": {
+        "longitudinal_status.json": "3c5619ba12c0d1d60377316265548a77e20375d7c8472217d6ed13c5239667ff",
+        "visit_1.final.json": "4c59e1fce51575b5655dd8c755b7732b138818c3d70a6884225011d6a05854c9",
+        "visit_2.final.json": "bf4ec3e79e3034fe2f209c94e06c68d48aff7778d982830bf715f73813e8c91e",
+        "visit_3.final.json": "a51e3998b06aa7995fbcaa124b8788cde5008a0e411e6a0cf2c5aa7828cf1185",
+        "visit_4.final.json": "ef6520bc65809aaa3b26254f3bd7e9a471697c930f65d22a0d68ffb70a8c4c0b",
+        "visit_5.final.json": "af1c512bb41d3997fe3b729993ac6610db1b561189cd7b8a6b5c810df7ee4f48",
+        "visit_6.final.json": "9ab602d13a0de9c5f71cd475cbdc678bbefe0b858fc8b38d6359600456fc553c"
+      }
+    },
+    {
+      "selection_rank": 162,
+      "patient_id": "pt_761c42d03dcaa02e",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1e1179da66ff46c77c5e4e55d3e4a5bd670e18a8751105a1f93d21e504689ec7",
+      "files_sha256": {
+        "longitudinal_status.json": "62a6a23cf294fe52aad6e91c72c2b2b789c4d0758318737b13edf854ef4c4952",
+        "visit_1.final.json": "8789e3c04e97651a7168c31cb99cf5268e558af3efea04955d9243782f3b20bf",
+        "visit_2.final.json": "2569afdab7dc26e4e2e0e07c52ae8cbbb61f1bd20df14aa83af8e1bbb99a0e3d",
+        "visit_3.final.json": "fc01e2ff89bb850749a9f3ae72db1ba6b8ed523c29d4da68c961a9c3904ee27d",
+        "visit_4.final.json": "e9145d1f704f419107998428cc7632e011e7b54409da3b8aec6295733e2ca0fe"
+      }
+    },
+    {
+      "selection_rank": 163,
+      "patient_id": "pt_deef4a0a5a631f0b",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "1e27f3d706238d6cf620c01f606102ba395de5a3157f6f6dd90b4dca9fda81a9",
+      "files_sha256": {
+        "longitudinal_status.json": "77e1790581b65ae8f7eb5f70632b3d3ef87355d533fe322dfeaaea6dc4a58d74",
+        "visit_1.final.json": "4c93d7f06ddba76b5955b7ab471fb6d8fbb5db920a402347a77132c59b1c97ae",
+        "visit_2.final.json": "92dc9ff72f4d3c7cb04dcbdfcd20025b925fd4b0553935430fc8d43af658c498",
+        "visit_3.final.json": "3f553a8a0287e15d37d2375d913869cec4b524f31d4fed5efe4c9f8a3295cae2",
+        "visit_4.final.json": "b365bfba5575683a6705439a13458b3500a507885edc76304c3a865b62d52379",
+        "visit_5.final.json": "fe25c5a2f0249d531a9ea504364cb17b72b36a0069d2005205b49914e51efdb3"
+      }
+    },
+    {
+      "selection_rank": 164,
+      "patient_id": "pt_5aefcd778689e955",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "1e2c05d3abf72a320d33fa70aa7f10aa8a3cb3b0fd06b4a7ac78105ab12713a0",
+      "files_sha256": {
+        "longitudinal_status.json": "e22afbd5dbac15bdd247553104d7505d26cc9b435258febecef14900b2f5a8d6",
+        "visit_1.final.json": "ed13f330417b22939d6262b15493048d345410a60a4781b80de1460a09928966",
+        "visit_2.final.json": "698c87364d5bda0b3b06925edd2526821fa743f65fa516a833aa4f836942366c",
+        "visit_3.final.json": "636329f05886ffd1c6ca6d9b96945b760e26e44e1f6a06f3189ca23855b579b4"
+      }
+    },
+    {
+      "selection_rank": 165,
+      "patient_id": "pt_c9711af808d8957a",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1eb765e2f1d4ed06e6b40f34cf2f1283749b729b60cc8b8ea65542cda78ddcdb",
+      "files_sha256": {
+        "longitudinal_status.json": "a0635ae6ad8e66ce3b54047665d883b1a04f0e7ebb53a339f4c3e63bf87cd6ac",
+        "visit_1.final.json": "b988f32f751d927e8c13d38a73edb3084a0a451eb84c2f433ce43c07eab48d36",
+        "visit_2.final.json": "17fd4eae731bef3dd403fc3ad854f9026e2fb0696feddc722838a32d63311240",
+        "visit_3.final.json": "0a4372c899912b257e195836ddcd298c1085b8b685e5bcce88bcea024cb14a0c",
+        "visit_4.final.json": "43a38df19755879c9e207fa667dedc9e260057641e9bae62bf57b2c35199ae33"
+      }
+    },
+    {
+      "selection_rank": 166,
+      "patient_id": "pt_8e6be6fcbab4ae8a",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1eebf06dbcfcd1bde523795368c0569ee4aaeeaae63f67de1092f36e6ca9b63c",
+      "files_sha256": {
+        "longitudinal_status.json": "55a080e34c9b4fa61d00035c87a0cf86d8d397062a1f10e21dc7776c4d41c2a9",
+        "visit_1.final.json": "c59a94031c354ffecb0e64878c56b1114a0e75497e575ff0231f57cb7f40dec9",
+        "visit_2.final.json": "a2f0f0769362aa34312000fa61c84bb9c10bb4259100ea7c128667b4ed3df473",
+        "visit_3.final.json": "7591ec3a8ea8b4edfcb2ec78a18ebee51d1e8c1717674c16833a9855c895dbb2",
+        "visit_4.final.json": "33316af5794c9a44cebf8803e585d6e910bc4dc83449769f15deb0e78727315f"
+      }
+    },
+    {
+      "selection_rank": 167,
+      "patient_id": "pt_963190a85d2e05b7",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1efa39ef44d7b40d47caa4f3ce5b69ac7117238a3ddee419ad969abada15e7de",
+      "files_sha256": {
+        "longitudinal_status.json": "d2f5e4657141504d669fd602230ac408e3ff5b61bd85e9e3b468c98c29364f40",
+        "visit_1.final.json": "c218f3f1da25b35f6b88a08f00a2be12c2cdaf4c428b71c82552ba87d19f7daf",
+        "visit_2.final.json": "1adc8460f7ec0ed04e3e3b7e0fb9b252fb44e049c883746eba0fc033ddc3cea8",
+        "visit_3.final.json": "c0f939d0fab7720d0d0419380a2ed4dd9a7e0ad8571822961b83aa2af41a1bfa",
+        "visit_4.final.json": "b3c0bc8296fbab43e7ed263bebe88ed423daf3cdc04bd877f45dd0d24042d02e",
+        "visit_5.final.json": "a0409c987c054ed826bf6c13e5733d4bebcc447f6417dd202586169637f21365",
+        "visit_6.final.json": "c5506543fa4fce9f2c73198c68703173413643b0e56761d0202cae69407cc061"
+      }
+    },
+    {
+      "selection_rank": 168,
+      "patient_id": "pt_f2a19a06a0f05135",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1f2c7a5c53752bd0b1927ca97c789ba389829261b456b6e61c35496c69f731ac",
+      "files_sha256": {
+        "longitudinal_status.json": "af2daedf32500944b2a8c2c255574f9625fc1f7665b9fe8f32623df163946a7b",
+        "visit_1.final.json": "138ac0780c492cbc6804b1f3cc3aed2cfd159ae30eb3d0ac65b7a6ba21a0f218",
+        "visit_2.final.json": "1d8fcab567050911e1e22277ea853658f6e0b1e52cf01b4c7a785ad3a8b958a5",
+        "visit_3.final.json": "c07ab249a4ad9578022f8ba9254f630fbd514e459d88a5cd75db99e5bb7a50ed",
+        "visit_4.final.json": "c6935a8c7c6284a650370c8c8bd064af9174ceaca2c93369b16588be9be59d51"
+      }
+    },
+    {
+      "selection_rank": 169,
+      "patient_id": "pt_5b340b5a658c1625",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1f765e83d3f961b56d59d307bf6871584e8b3054cab7319b051df3ba7d330806",
+      "files_sha256": {
+        "longitudinal_status.json": "6adcea5fda9e45f7a8e1e8e1722df17c8152af62b98ad714e8d063b6b355dce5",
+        "visit_1.final.json": "4d52483ebeaa93fa74bcd2cc9aec5646953e60b342112d196645ad34b7bdc3f0",
+        "visit_2.final.json": "1288d3344d60a6095ff948a3f81589b05fa62ba3a5652cb379757ee778afa912",
+        "visit_3.final.json": "baa1b420055010bd3b1bd696382a50604fcfc67284d88973e0230c0d72c39034",
+        "visit_4.final.json": "2452e734eea1764f1ca1140c95e9e72ac11d9a1b8e0652e91c75ff6002477296"
+      }
+    },
+    {
+      "selection_rank": 170,
+      "patient_id": "pt_c793e4bb89077e4e",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "1f8fa32501d1829907e86b20351ecff86f802134c5f7697c34f78b056f2822eb",
+      "files_sha256": {
+        "longitudinal_status.json": "7302ec4d68c01aa39fafacdabb570b9830f264128f58ea9e5582fa38bd51fc3e",
+        "visit_1.final.json": "846d6e6bec0da92cc8936525aa0954585519d42ed4d62fdad80c19871454ba90",
+        "visit_2.final.json": "e86f7766bc7486a9547cbd77ad8f28f120f4249a367752d6b39bc5736995b831",
+        "visit_3.final.json": "86f1c81f3c3326280a1ddaa68e6e6773a4b0a0f460ebff420d617f0984f8096d"
+      }
+    },
+    {
+      "selection_rank": 171,
+      "patient_id": "pt_29dedb5e8b29d596",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "1f9b6b9e150d13fdb86f363b1f9df475b2acf26d2a781a65c32842a3d6678523",
+      "files_sha256": {
+        "longitudinal_status.json": "f6c00f2fad229e78c75de4dee83064215335bf4947069b2e170cfdce7a0ba240",
+        "visit_1.final.json": "5dc26c6185861031d5b805aa3bf057a8fc5ed0221818fba15e4598eeca932ef3",
+        "visit_2.final.json": "bf1a151dbe2820532e6a0b64aff11fbc4d76c3b436788e3940374d8dc8cb52fe",
+        "visit_3.final.json": "834a3e9cbbc84143e79bb107b2b6666c01a1c04476ec3e0f1edd7ec09b98bee8",
+        "visit_4.final.json": "05ad059cbae3feb47c162cbde8f472e67b9531a7b1fab7d8544f4f698a249ffa"
+      }
+    },
+    {
+      "selection_rank": 172,
+      "patient_id": "pt_097d7fe65c5585a6",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1fc68906571afe639a0e8dd58405c3007f1a2d451fba8039baba9b3fd71ed03b",
+      "files_sha256": {
+        "longitudinal_status.json": "d9ba0b56d2eba94f77e7051f99df7520828f0d51b41838f046f52bd9ba8c6eae",
+        "visit_1.final.json": "ecf35bbf9e613fae91e03fe41ddb9f9c2870d70f00841626e46210843f893d23",
+        "visit_2.final.json": "ade7409c97f70796e7143aab7347e188b3cf6c6b39e030afb90146ffe05f9e70",
+        "visit_3.final.json": "9eb94cf176ee84f82e4c921ea4d59c0a9c1e5baa5894965273b21b1b1fac4483",
+        "visit_4.final.json": "69dbee4c101f3206e6c0ee6a34e1f7e2640604143ccc0b819d9862976ee9b07e",
+        "visit_5.final.json": "1c0d713b03b3cff9b46a46a041fd21d21e9087d24257b9ada04844684cfbcdc1",
+        "visit_6.final.json": "fdde0dd7b24cff43699755dd5f2856a654b6be3610f6c7cdc7765f0d3f6eb327"
+      }
+    },
+    {
+      "selection_rank": 173,
+      "patient_id": "pt_d1f43aa470a3372e",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "1fe428d2cd5dfcf4f384567c80c345e4434b62ac3d7d14ce6d8207bfa45eed07",
+      "files_sha256": {
+        "longitudinal_status.json": "909041cccfe93bf5113893d0aedf5bb9b3a6c03d7bf4a5df489245c43dcdf832",
+        "visit_1.final.json": "f35182581953cf5665f7658b400dc032f3d300995c43424127602b6dab69af70",
+        "visit_2.final.json": "13651818db6ff7caf58e5094e2c0e2942fd1b7d94596c825dd4e9e19af7bdd40",
+        "visit_3.final.json": "710066b118aba549c3ae2b5c0b705a0fb3a6ed6c3aec0007fa269283aaf0d3fc",
+        "visit_4.final.json": "30407c021013d89ddf83f2a0a7d265722ea67da0041f03c72118af8361ed4a12",
+        "visit_5.final.json": "a3cd15846efff55f9c4e19232ec5b4871a6f266705077daf81c0ecde677df742",
+        "visit_6.final.json": "09146199eb19cbfc0e6305a2631e6afb9d51c694f8e8d079df601f08c74f2804"
+      }
+    },
+    {
+      "selection_rank": 174,
+      "patient_id": "pt_130ddae3357fbe03",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "2007afcad5435b3b3bc6eef569d56e864a3c1a063812e2172e830b39459a142f",
+      "files_sha256": {
+        "longitudinal_status.json": "44cff83d04a2302ea5c3aa309082a2fd4fd2c42e44b32fb82812a0bfc2eaa832",
+        "visit_1.final.json": "1a70c697ed723c82e68f7785ae38e7b2d13463371934b00f8e93582cf1ad1373",
+        "visit_2.final.json": "be9de168723ed1526a72f54a8eacc00ccb5c6a14ccfc809ac43b102fa879b790",
+        "visit_3.final.json": "7b7effca2aab65fc88a374966d5dd6bdf16b284ce76d3f84763ba7ab2dac7cda",
+        "visit_4.final.json": "355fcf872cee3e7eeff64c1190e6030af1aa22f134135897d4972562ebfda478",
+        "visit_5.final.json": "1d8300837a36e69f7dbb478a70129a0d1205e798a743e4774d0f79229062324c",
+        "visit_6.final.json": "ccf51a74ffbf3c4a510f0c204e1f8c5588bba49e47d99bf882878c4a96c88f22"
+      }
+    },
+    {
+      "selection_rank": 175,
+      "patient_id": "pt_df017d9254fed96b",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "20274c658d8a4349107e3248d5067f97f356bccaaf51ffccf677cc36acc49016",
+      "files_sha256": {
+        "longitudinal_status.json": "96a8317a82b4cbb142b9d0d1383aff182d6260952f2bc9431a5943cc660f3c10",
+        "visit_1.final.json": "b637ff96a8964c741ae7369076fa387c2fc223309a74a3a6d83a38c55a7fd30f",
+        "visit_2.final.json": "4c0bdc54e68f4f731e2eb1d74807834e7c5195e42b4dc9cf2444dde4140e4b9d",
+        "visit_3.final.json": "19d40befe8b7fec5c7abcd115b7f3359bdce391e03f21ef1434be53680de1876",
+        "visit_4.final.json": "7c25cb4c2e4439c7ce56745b835745e575f23cd537addd108f6aa963173455cf",
+        "visit_5.final.json": "2fb0d6d0121f84353fb955a50b62903624f8791654d86d249e825ceb6c9424ff"
+      }
+    },
+    {
+      "selection_rank": 176,
+      "patient_id": "pt_ffe5cd7bb29fc919",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "205062e5b5e6c2e8c24b69795c9a249730b369860ec7450f7a2310db502b1005",
+      "files_sha256": {
+        "longitudinal_status.json": "dc4da83254bc62e2c4c73c6461d1c1b8bc1d15684aa9d118a968db0ec3bb0f8b",
+        "visit_1.final.json": "e9c39f1f43fb47d753ea913aaf7f53cfc9f73546196363ed8e3a8699293cd527",
+        "visit_2.final.json": "ffd7ac6713e1339247f66f20f06e0daa039e006936e48497f74a601864fe8680",
+        "visit_3.final.json": "42bdce6ec0ad09197a5a6907472b3479a23d4490e8def54443e1270c4b0c2f66"
+      }
+    },
+    {
+      "selection_rank": 177,
+      "patient_id": "pt_b9672db78a8da3e5",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "2064e82e7893a8d9103a838602ace3b1bea3eeb89ae0d1f9a97d46e190d83725",
+      "files_sha256": {
+        "longitudinal_status.json": "268ea83f020f22d4697d538b3cc1b6b9782077fed6a5f1349133b573dd67ccb7",
+        "visit_1.final.json": "9d9029ed98e4cd20ca3953c01a6c410b88b9017682a7ae63daff79b0b322fa0e",
+        "visit_2.final.json": "45b4d6545967f8a9e475ca2c498d3d170b9801a76913092323a23a6c6ffb8bc3",
+        "visit_3.final.json": "185c3feac7738cc06fac38a535be8acb86f1dfc620d5cd3b1ad648d212e67142",
+        "visit_4.final.json": "68e58690a7e45d00b598b95cfb16f1f1dde50e380a684fbd0254d5ead5b1470f",
+        "visit_5.final.json": "fcc6823c8919ec7d40b37a7c4bc45a330b58d6f10b34684638b906f88f93dbbd"
+      }
+    },
+    {
+      "selection_rank": 178,
+      "patient_id": "pt_ec9ef54e1331a3da",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "20c2fd000b6affd040983be49a13298b9e5d6c58e0dc1c49f7c650dacc5c7565",
+      "files_sha256": {
+        "longitudinal_status.json": "04f68b09a97b536daab776eb6c74b6c3a0bc314b77e513c1152ff53bcf1afab8",
+        "visit_1.final.json": "8667c87ea34102ed75e9a244fcb11fe9c8861470bf318d0f8122479c895a2cab",
+        "visit_2.final.json": "4c1da8a0c2cf1240004422e094dce22c0ad7284839b9bc147167a9bceb8fa833",
+        "visit_3.final.json": "7d1317fd3ab450ceeec8585db3db5bce7fdc05159c7c833e5ccf02d7150c8612",
+        "visit_4.final.json": "dec62ac451b42b0155e1ad02b705aee4fdcc8f753373c3a822fbd1453d3dc859",
+        "visit_5.final.json": "9eaa7b0fc93fd68359027aff0da93942b749ce7982db54b30fc9dde1015d585a"
+      }
+    },
+    {
+      "selection_rank": 179,
+      "patient_id": "pt_89912cf711f53626",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "20c430306bacb5874e6f8d29c509aebf13ec6a05936afc9005a813d57651cddc",
+      "files_sha256": {
+        "longitudinal_status.json": "30d9c1fd08f399f2e9f7a40722be0c0c7dbc03860b576e597a9898828d56c67e",
+        "visit_1.final.json": "70f39cf59016c94a73b8975d13cfb7c97e626ab62ab79d655b519132c1fa4080",
+        "visit_2.final.json": "b568433708390ffa07d284e2bb6026e447d5df376d56caf214d1f8894b4f1ded",
+        "visit_3.final.json": "e6544fa7eb23b7d7938be995025ca56f8cdc04f9b1cb3d02f51518e5eedc0b6d",
+        "visit_4.final.json": "bf7eb8986561689e20fd1068aa47d2e5e4de3d5ad410086e0e48e72b03c3590d",
+        "visit_5.final.json": "2661f6d60d6b7ccd334d3e663cde8f41326a88f35fde4e69c53640864649dcfe",
+        "visit_6.final.json": "b9da8c82f79b7b1939b6c8187ea047a4df28701ae834af581ccba5015503f7be"
+      }
+    },
+    {
+      "selection_rank": 180,
+      "patient_id": "pt_aa58bd734fec3733",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "20fdbb76d84e33b1584302d3395a93c7b01c8db2f82317ee29929663d911adae",
+      "files_sha256": {
+        "longitudinal_status.json": "a286a66beb25b69c66db2a2fdeda2b815fa7484c68c2aca55993d4cd95cf5741",
+        "visit_1.final.json": "8738b7f3b08712f612006565d2a92faf928f41f26ee8e3cf5d9dca236520bdc1",
+        "visit_2.final.json": "ddf5ecc3fe98e7aeeb71564e3f0eb869ff2b59161f7157b8c5139987c46956e8",
+        "visit_3.final.json": "853b9346e92f8056b23728e71d72e3582faadae2117cc29a85cf72aaf21c6327",
+        "visit_4.final.json": "207743d55813b4665d9f3fca1a3bb60e7b72b057c09918bd95af49585e7b212a",
+        "visit_5.final.json": "ed5a412336160f4b3568ec522837c360bcdb755b8c96ca58a251865d64ea3b1a"
+      }
+    },
+    {
+      "selection_rank": 181,
+      "patient_id": "pt_e2111a86d864c067",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "2113917341e7c724028d98df2760a6ebc6d4d6c11818f3a8a11c0ce97307a71a",
+      "files_sha256": {
+        "longitudinal_status.json": "5e428373a3a2d46f24339068f93a2c5feba9f0cd3cacc500afbd1e1f8f722cbe",
+        "visit_1.final.json": "248c260a90c8e05607d5823355857050d760795619f3f357bc8c3cc313d4689c",
+        "visit_2.final.json": "9bfa7bc7cec836b7b15733a9ee944fa709d0d468c56db883095d277f341f7519",
+        "visit_3.final.json": "e59a1f8947c676f76097aacd716076994c51695597b2d5063a6de96c7772d058",
+        "visit_4.final.json": "a96b535a07342139aa173849cd47e946f3e04b3558f87d5e768d41edc83316c8",
+        "visit_5.final.json": "293e38fa1b8689e27d9a76869d9692d59c9a28efb1a5986e8b28dddd1f485fb8"
+      }
+    },
+    {
+      "selection_rank": 182,
+      "patient_id": "pt_aa0171ed1b282dee",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "21635996ba9c0a632dd1e8cc7bdf3a04cd642d341d9903846717d67f4c26afb7",
+      "files_sha256": {
+        "longitudinal_status.json": "07113204c570509144d7632551007065988b66f4287624a8acf86911f826eeb4",
+        "visit_1.final.json": "4c87f24bc359ad929989df0bb1aa2a266c4b05914bf0bda518bfe52db2dc47e6",
+        "visit_2.final.json": "e497160f1f1c0a4f1ed8d6232aba113ff957837d4dc61bfff5b30e8a54c8661b",
+        "visit_3.final.json": "721745dfbbd17996a28ea913e6c8a22e38d8a93146f7f2719e9f74b4edb6c35e"
+      }
+    },
+    {
+      "selection_rank": 183,
+      "patient_id": "pt_3a9efd6e5b760cd2",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "2177deb44c2f01f75c22820ccd441a9bd3d604d28aca4c1c9bfb0c83a184b626",
+      "files_sha256": {
+        "longitudinal_status.json": "0efdcf45cfbb27b0b49b89260cf5139a98479a0e6c4bf9774a4a7a81dca3ba25",
+        "visit_1.final.json": "c1c8c077b95aa750f68b187fb0c2f49433413d994d9f0cba2b42fe4fd13d5444",
+        "visit_2.final.json": "d2de7576e26f2209db90bfa7910f6fa3c88be893ec3bb600d211d906c3ccb084",
+        "visit_3.final.json": "e789edaaa072047acf278610626bf95e0dfc1218ea2406747dc75729e35943d8",
+        "visit_4.final.json": "84e44b8bfb226ccb4e90a2c4b1cc9c0a370b483303ddcdfeab8e948121f12c3a",
+        "visit_5.final.json": "33817a2a90ed9a2fa869ff7094030b4ebf55236b3413f631292b1d32befd7e58",
+        "visit_6.final.json": "56f608e6442377ad1f7cd59e578ab5f12567ed5a9f60d964c9622fb818693e5c"
+      }
+    },
+    {
+      "selection_rank": 184,
+      "patient_id": "pt_412c0c87e36eb0cd",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "217da738eba7bf6410e5e3c926b11aaec0b2000c1889681486ac3ad6991e5d77",
+      "files_sha256": {
+        "longitudinal_status.json": "54924418f366e2e63e1d72c2ddb6c7bcf1158b00a10e72a98ad32875951f847b",
+        "visit_1.final.json": "3337f17090e073717b1b08340801d8d64284de442712711417caae67a5f49c84",
+        "visit_2.final.json": "b30b68b48af66fb35f515b4a7ff77e8b01fda18f53c9db9bf7129593a40c30c7",
+        "visit_3.final.json": "cb49c4a0acd296dba33e0001f2e4c5d13a3088fc1c08fdb9676ca85f74f334a7",
+        "visit_4.final.json": "85f55f2ac846abaf33f705562bebc7a9cb2bea5a73ea73121293f66e1d3e7f2c"
+      }
+    },
+    {
+      "selection_rank": 185,
+      "patient_id": "pt_574d329a587f6f2a",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "21c59ce051e0ca3e081a32bb450c1a863f9f0ea03a555f079fae7e82d70de71d",
+      "files_sha256": {
+        "longitudinal_status.json": "4034fd21476f2aa8253d9f5ea389f8d6a2121555f2688477afb36ffb074af100",
+        "visit_1.final.json": "0697cb27b4c7198afdf7d37b28b81d69fd2483abde8f468ed2cc25bf0cc887e1",
+        "visit_2.final.json": "9a05b6be6684827f9ec9e883e854f65401d2cafecb6692728b5ebb9c235521b4",
+        "visit_3.final.json": "66c2c5b35ac2e91589c2db2b4b6ae8ca61d884acc0526782eb4238be5dceaa35",
+        "visit_4.final.json": "b74612f27d38912d64afae324f99f41c0d86423235989fba1c436ed775b4b819"
+      }
+    },
+    {
+      "selection_rank": 186,
+      "patient_id": "pt_e13db536a47942ac",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "21f8f184ea3de4b7f9a41b0c921f9f3a0dcd46e668df7806723612c71e9295d7",
+      "files_sha256": {
+        "longitudinal_status.json": "6b158b661affee1755819deb37cd915e2148db7dfd8ab78388c28ad7b13fd823",
+        "visit_1.final.json": "ae0f443c65aacb20d61a41fa4b2398441d3dd738871e3f09beb4feeed6022633",
+        "visit_2.final.json": "4bacb21f6c82d3c4e1e09b42189f56739f6c8efd56fab72e6559ac5e097b9234",
+        "visit_3.final.json": "2eed805a9459ce6cd4a0458f2e5241d51fb0570c092973b75275c0f9e1521528",
+        "visit_4.final.json": "9d4116e8d500b71ee744969103f56d4f2c5b2269571f6faeb85f549880f1758e"
+      }
+    },
+    {
+      "selection_rank": 187,
+      "patient_id": "pt_869cb0b5379b1388",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "22121db43cd25f87bd01b8cde4856fd4a6f19ee3e94161ee26ea8e77b1df8294",
+      "files_sha256": {
+        "longitudinal_status.json": "ed24a8dbc04aaf21bb9e0d7b86345bfa8e2e3fd22c6ecf4c7cdeca9265cc18d0",
+        "visit_1.final.json": "def12e16cc709f0828b4c591f275c47061a004513e0b487012c050a62b2e458c",
+        "visit_2.final.json": "b312e7b5091d0063877249e2f79f2cece1d03d67d7f71525d48383d0ae2f7755",
+        "visit_3.final.json": "6fb669822c4bb9fc1b402dd7d7a26340d595ba37dbd5dfc473e2241e6fcc715f",
+        "visit_4.final.json": "b25f8cad91a4c584b04925fecaebba1169eaeb98a4ca04638165a49650766c34"
+      }
+    },
+    {
+      "selection_rank": 188,
+      "patient_id": "pt_317ee599d16589f0",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "221e0494a6b0ee3696c2f7860dec8591c48ea9fac120629ebdc6aa317f3ab6bc",
+      "files_sha256": {
+        "longitudinal_status.json": "ae2a2630dce220b69cbcd0e2ff5160acc21a4ea5829046515c391aa9a89fd215",
+        "visit_1.final.json": "bc0faeabe7e5b4f28e33891d503c75f2b83c95bfefc4831b7ae2448fd3dac8c1",
+        "visit_2.final.json": "38ee95196a1adec0d8d64e0b101d2ddf320b32c9ddb9569eff73ab9e4c7ca215",
+        "visit_3.final.json": "a47e973cff3c48859e110442277c460a95fc54980b295fe3c92f320c6929f3aa",
+        "visit_4.final.json": "ee709b2827fa58fe3b97e8da90f90a3fe4c81a1a7df047af55182f67d446c9fb",
+        "visit_5.final.json": "495039cd8ecdc5e69dc522be5e85866b575ae15ac2493542c070ff6bf392b28d",
+        "visit_6.final.json": "8d9975c8eac094606ef56509a78455d5be15850d16fa59d4acb560b1dcdf3994"
+      }
+    },
+    {
+      "selection_rank": 189,
+      "patient_id": "pt_27fdb58fcf9f90de",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "22351f8adbe12abd618be513fb021c7d2df49489567e2a878e2eecfe7928e0c8",
+      "files_sha256": {
+        "longitudinal_status.json": "c9981fe0c9fd4a1431ed81d67be029605da2fd5a52fd08ab87501c425f72100a",
+        "visit_1.final.json": "60630ba2fbb592ba84f94c2ff512879634f6904445d415d200794008e6cfc2b9",
+        "visit_2.final.json": "cf9b5ecdf86b078e9f24e5e2fd4e2e89c3bcb968b5568ed84a96cb5d826c249c",
+        "visit_3.final.json": "0b5329f1330d1116eafbcc7f67a22bc1168a20f862ee2069f0aab4eabb0d9ed7",
+        "visit_4.final.json": "090fb300545199c5568715fe1b94a842852ccc61b6e0abc4edf48988af269227"
+      }
+    },
+    {
+      "selection_rank": 190,
+      "patient_id": "pt_401a27bccd22d600",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "224c8966f1833291f162585a3f2d90df43d781219789b37e2a60042717ba99b2",
+      "files_sha256": {
+        "longitudinal_status.json": "fdc24ed5e5bef45cbec40776ebaa930c3b4336df6830e6b9c1ed45221efa2ace",
+        "visit_1.final.json": "cd64ecd96fa6a14ce9d098ffb53b2f833a10d934bd39b486f984ebcd0419e4ca",
+        "visit_2.final.json": "f3c0054302be85ad307cb6a0cd396e471e23f2f56fbf2d626332b7f3454b3ffe",
+        "visit_3.final.json": "dae3e384819f6f237ae5262c8b5f88d91e73f8da4df5a9fd91689d398b49e590",
+        "visit_4.final.json": "61daa1800f1c6128f984903e54c86184d40f422b0ecec58e1cd5cd2af636d7b0"
+      }
+    },
+    {
+      "selection_rank": 191,
+      "patient_id": "pt_ade3a32db6461ddc",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "225801d31ef93028d9410139e0eb07da3e0f3ff3968384e1e35de5fdd02e75e8",
+      "files_sha256": {
+        "longitudinal_status.json": "c517fac258ae78a94f33930b2a1af8a317e2bee4c8c43e58614e72e7ff04aec8",
+        "visit_1.final.json": "28005d3ec186da0da051bd3fa5126f4333687cfb20b4974c67e79389ff9296ea",
+        "visit_2.final.json": "ee2852fb2795cfe481bc74407203860d0262c5e3c35a51fb06fc611c134badd8",
+        "visit_3.final.json": "4bf3ef0b84a2959ab08475902fc6a522f0808b11495ad12c4b35336c9be910ca",
+        "visit_4.final.json": "e42ef6e49890a48d9c770a97d3834a6e9307eb164f77d01e4c314f88f34f710d",
+        "visit_5.final.json": "afd8e602b2ec9ea7768c923d16db1157f09b378d88c248be217f9a7509052630"
+      }
+    },
+    {
+      "selection_rank": 192,
+      "patient_id": "pt_1acc240b3272942c",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "22a34a711fbb4e4f452f62045c63f8a7e686e2a8cc20535a2fcf757826e39e93",
+      "files_sha256": {
+        "longitudinal_status.json": "91ad8153330e3c517b8ad19b1ac5c184a7d1e0e61376090616dca3ff5a8382a1",
+        "visit_1.final.json": "5cecc8a6f8cbb7f83b0a9e3d2843f90ed66916f902bfa764aaf27cc834e64084",
+        "visit_2.final.json": "a5bfdd77acc8874627575bbe066558da2e8784c49820436fe72c033da0d73308",
+        "visit_3.final.json": "6701bb09d385ca3b6580df65feda07d39d647db8e36d086084033ffa444720d5",
+        "visit_4.final.json": "0a502633e490e1d9a827f4511dc6f00456018c40ecec233ddc80ca1c87a089c1",
+        "visit_5.final.json": "6b865e831a28f61e4eefb9a450bb738d8d484f6cfe90e0bc4c93d467abe7ead7",
+        "visit_6.final.json": "08abb3941043b13bfc8191dea1780c2cec1444ffe55a199c17d4fca90f5bc0b4"
+      }
+    },
+    {
+      "selection_rank": 193,
+      "patient_id": "pt_9245bdaddec6d327",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "22f5b3453a06878fbaf092aad51cd828f6b9698b8781b7078b23aae563a69e78",
+      "files_sha256": {
+        "longitudinal_status.json": "97ef3c69390a7fbdaaf302dca7f0e56f923a7a977ef4233331a4885972910e02",
+        "visit_1.final.json": "d9f9a3f903e66a66d887202405c4852735ce28a46a3617b5bce136f9a8412dea",
+        "visit_2.final.json": "f081d9d1ce7e0ee40603208d1796c0e391d59f536bbe43decf858e6407fe5b37",
+        "visit_3.final.json": "1cceed56c1ed1638d7ecc4fdeaee81443b9fb9ee7985a59b5f890eb27d0831d3",
+        "visit_4.final.json": "2c27138b29dffcca87214effa29a908a212f0461984de1cdb27c488f1f222602",
+        "visit_5.final.json": "55d84feebdb8c4e5e64c89f9913cc637976ce7a54efdf0f4d078c5c21a1f0ef0",
+        "visit_6.final.json": "01112cc7acc481133f232e1f53307d924122fa4f6e803c34779bbdb87e70aa93"
+      }
+    },
+    {
+      "selection_rank": 194,
+      "patient_id": "pt_98dd8208e58563c4",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "22fd6e3a25e5d58b50c7690992ec27099fcab53eafdd1380e149576f27235cea",
+      "files_sha256": {
+        "longitudinal_status.json": "ec670bbc327d7c5b52b7b528422b6466ec3d6e0779bf05a415831be1a5e5f026",
+        "visit_1.final.json": "1fd2f53efe4b1db3adfab5f00526f1105045acd0fe69b060c837ee8d9f942f56",
+        "visit_2.final.json": "765344c9a8efa21c1c73eab1b4c62cc23da2a6b1b438cd5a471ec73d87e3004f",
+        "visit_3.final.json": "89531b1fc08f4c368d722484643e71d6df08e23c8bbd56c7cd97f1a5cea28583",
+        "visit_4.final.json": "92eca8698390f3b381fab8d1419ffbcf5258de41a26081b31c00f23ebfa05a50",
+        "visit_5.final.json": "28886218c7961e7cdaa0093496d439c0bda058b06fa67b021df521909f3fb593",
+        "visit_6.final.json": "caff89a3cd20fce5d4330543ba02c7e15eb9729453be414c6df4566c8abb120c"
+      }
+    },
+    {
+      "selection_rank": 195,
+      "patient_id": "pt_1514b6f51539fd0c",
+      "difficulty": "hard",
+      "visit_count": 5,
+      "selection_hash": "233213f7d7f2f5e378a82ad54e60165f812182d5e4ed7f746beb27250eee864b",
+      "files_sha256": {
+        "longitudinal_status.json": "166d48254b5fde05eb77a9b857ab9e09a360fc056bc0db8471b84161d907c7b2",
+        "visit_1.final.json": "91777ad369ac1b0eb9f5242d3c6ed1de1aad50fed60649ecde056fc6b05a8d98",
+        "visit_2.final.json": "0ccbbb871381bce6987712dba1b4df7b9d047a41c899e26cf311475bc34ec3e6",
+        "visit_3.final.json": "fdd4c31e589131c77c409c7aad8512feb92929f2d59fa1cff4a60bb85bbcac74",
+        "visit_4.final.json": "b9fe9dfce315fadb47bca215e6dfd808a1c1b1dd0b944cc0a9691af683e1f475",
+        "visit_5.final.json": "776a80048a0ea2f604fb07d92a9000083c24032fdec75ffeccac608ef07d9283"
+      }
+    },
+    {
+      "selection_rank": 196,
+      "patient_id": "pt_e0b253828bbd8b98",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "23516c427d01711511b833abb175ce59d963ae69a55264a3e308afcc27a39868",
+      "files_sha256": {
+        "longitudinal_status.json": "b09af124bcd55861f95a9d77ed1099972b63579e34aa5971f4ce219ef57b217b",
+        "visit_1.final.json": "b47941f5061afed357d5aa01d204d797b9904f7cfd39fc45786fa46a55e48f57",
+        "visit_2.final.json": "20ef776e701b8fe48b240d68eac360924553743ecc391ef5db8a1c9e3a9c26e6",
+        "visit_3.final.json": "5a31ee40f7f7d78a49e7eaa915e8c44f8c51ba3ea31cbe701fae5d9196201713",
+        "visit_4.final.json": "142c5dbc5c8d35f20fc6db13ba0743da9d2a197e6990e879213431f66ef5cdc8",
+        "visit_5.final.json": "30e415a8b6ba5fa3f42eefdd99b0524a6243dcdac92212592056a8121dab08de",
+        "visit_6.final.json": "6b0eff20f0a7504945551059dadee3998cfa517db769a2b84f1aa0404e4b0568"
+      }
+    },
+    {
+      "selection_rank": 197,
+      "patient_id": "pt_51ec1727f3e28571",
+      "difficulty": "hard",
+      "visit_count": 6,
+      "selection_hash": "2352f422cb954210cfbd0ef10e79c73309672b1929003d1e35aef40e50f15d28",
+      "files_sha256": {
+        "longitudinal_status.json": "f8c3de69bbbe75a6038eed062b3b7cd23971eb74683c0e6cddff669d863c61da",
+        "visit_1.final.json": "49b43458de1fb57d1734804283c013c3355dd772e6b5fc88ee9769b760ea078d",
+        "visit_2.final.json": "fee60338641ca0759c9f3e48052af3595efada9b6519f1d06fcee779ceb1daba",
+        "visit_3.final.json": "330590e5cb583148676f6d3476bc7a7a725838b908583c2ae5bd781a94faacbb",
+        "visit_4.final.json": "e0efb366bde62012ecd5417baf98a487d02795d03350c8d5dffa5408766bd39a",
+        "visit_5.final.json": "fe043cb85cae73ff0c6086f5316ccc969c187454f36e45afe3d74e0097826780",
+        "visit_6.final.json": "feedd0698398d3afbbd9bff526cd17efe1a83cc3a2f2846528378f9b19723df1"
+      }
+    },
+    {
+      "selection_rank": 198,
+      "patient_id": "pt_b82857e13670772f",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "2355555957e7c0522fac60060d6772781311242191b5e886c7868040d74b5cf9",
+      "files_sha256": {
+        "longitudinal_status.json": "89bc3f6abfbdfbb3b05affc7ab8e4befd5eee2768b9f32017eff4f4a4f259447",
+        "visit_1.final.json": "1b729959dd32cbdb3735a947e50a4533082a89cdbc3e2f95d1d05c9728dbc5fc",
+        "visit_2.final.json": "9c13f77b0e70ee8422c99d1b3e6efbc1707243fbdf7da42c023a275ec7254854",
+        "visit_3.final.json": "d4f99411adb50c5133ad7bffccd1eea944051578187f617edfc63245a093aa6e",
+        "visit_4.final.json": "6c3bd3a36af07fdd5aa90adf917c2d1cbf39adff3876b93d9056940ef3bc2d94"
+      }
+    },
+    {
+      "selection_rank": 199,
+      "patient_id": "pt_714fd8353282740d",
+      "difficulty": "medium",
+      "visit_count": 4,
+      "selection_hash": "236a1c97e4073781dbc363bc1d82a362a8d1ec9a04022fa6b8a14bbd62ced3a0",
+      "files_sha256": {
+        "longitudinal_status.json": "a74264cf58a9c1dc10daaef9e86c7efebb18ee946b84cc8bab93e8a04f66c6f3",
+        "visit_1.final.json": "cfb261045a56ac162e82d69edbcd9784cfa5069120576e85fbb525177f86ac4f",
+        "visit_2.final.json": "4098b4e4c0580a3fccf10e9ff8f9095d5aacb007be17d019b1117b4ec24b5bce",
+        "visit_3.final.json": "b3cfb465d3a1296809dd3034343d93e6cd84f11fa169dd8701644aa44dd8fce5",
+        "visit_4.final.json": "2d969917631810a13bb555540e37585f36c0bdd58b771a2bfff393ac1acfbbbd"
+      }
+    },
+    {
+      "selection_rank": 200,
+      "patient_id": "pt_6b7093f995f24d44",
+      "difficulty": "easy",
+      "visit_count": 3,
+      "selection_hash": "237996921196c4524cfd77d0c5a4243547592cc9eff2864a86013c8c55266fcd",
+      "files_sha256": {
+        "longitudinal_status.json": "f0d96fca14a08cb8618812cf5e868f925fab5fddc167285074c004ff0f9a2da0",
+        "visit_1.final.json": "deaffa7454ea658d951bc96058b05291e7fdda439fa933cd2596d2c9cfc171cf",
+        "visit_2.final.json": "af0c758dbd1805071228af0977aa5ab6df21cef65f5aa8bae7a1de6023e67b16",
+        "visit_3.final.json": "43b9bbb955ae48e204b96b2bbd53bfb4eef213957f1720a9b651619b3b8fbe89"
+      }
+    }
+  ]
+}

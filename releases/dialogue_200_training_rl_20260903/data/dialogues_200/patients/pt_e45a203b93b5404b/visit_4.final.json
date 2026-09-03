@@ -1,0 +1,157 @@
+{
+  "patient_id": "pt_e45a203b93b5404b",
+  "profile_id": "pt_e45a203b93b5404b",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Welcome back. How have smoking and the rest of daily life been going since we last met?",
+      "exchange_id": "v4_e01",
+      "patient": "Mostly pretty steady. I did smoke one cigarette, though. I haven't kept smoking since then.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent experience would be most helpful to understand today?",
+      "exchange_id": "v4_e02",
+      "patient": "Probably that one cigarette. It was early in the morning at home. I had a drink and there was a little gap before I moved on with the usual stuff. My legs were restless, and I felt off somehow—I couldn't really put a name to it. The cigarette was right there, so I smoked it. It didn't seem to do anything. I went on with the morning, and the same concern was still hanging around.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "Tell me a little more about where you were and what was going on around you.",
+      "exchange_id": "v4_e03",
+      "patient": "I was home, early in the morning, having a drink. Nothing unusual was happening. There was just a short pause before the next part of my routine.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "Walk me through what you did once the cigarette caught your attention.",
+      "exchange_id": "v4_e04",
+      "patient": "I reached over, picked it up, and smoked it. Then I got on with what I normally do.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "How did the rest of that morning unfold after the cigarette?",
+      "exchange_id": "v4_e05",
+      "patient": "The restless legs and that uncomfortable feeling were still there. I didn't have another cigarette. Getting through the rest of the morning without smoking was manageable, even though I could still feel whatever it was.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_setting",
+      "doctor": "Go back to the start of the moment, before you reached for it. What were you noticing?",
+      "exchange_id": "v4_e06",
+      "patient": "I was sitting there with my drink, between one ordinary thing and the next. My legs wouldn't settle, and there was this vague discomfort. It wasn't a sudden, sharp urge. More like something had been building.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_action",
+      "doctor": "What happened from there?",
+      "exchange_id": "v4_e07",
+      "patient": "The cigarette was close, so I took it and smoked it during that gap. After that I carried on. There wasn't a second one.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_effect",
+      "doctor": "What did you notice immediately after smoking it?",
+      "exchange_id": "v4_e08",
+      "patient": "Honestly, no obvious difference. My legs were still restless, and I still felt uncomfortable. I just moved on with the morning. Maybe something else changed, but I couldn't tell.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What were you wanting the cigarette to do for you then?",
+      "exchange_id": "v4_e09",
+      "patient": "I suppose I wanted it to calm me down a bit. Or maybe just fill that empty minute and give me something to do. I wasn't thinking it through very clearly. It didn't seem to help with either.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Let me organize what we know. Since the last visit, there was one cigarette, smoked at home during an early-morning pause while you were having a drink. Your legs were restless, an uncomfortable feeling had been building, and the cigarette was easy to reach. We can say the cigarette did not deliver the immediate effect you wanted, but we cannot yet say exactly why you reached for it or what this single event means for your current smoking beyond your report. Have I understood it accurately?",
+      "exchange_id": "v4_e10",
+      "patient": "Yes, that's right. I'd only add that it was already very easy to grab, and the feeling had crept up rather than hitting all at once. Other than that, yes.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would treat the earlier plan as not initiated here, not as a plan that was tried and failed. It was designed for a naturally occurring pause at a gathering, and this happened at home. Because one cigarette was smoked, the smoke-free endpoint was not reached in this episode. The optional gathering break itself is still untested.",
+      "exchange_id": "v4_e11",
+      "patient": "That makes sense. I wasn't at a get-together, and I didn't step away for a break. The cigarette was beside me, I took it, and then I went on with the morning.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "Even though this cigarette did not ease the feeling, what still matters to you about having access to that kind of quick pause?",
+      "exchange_id": "v4_e12",
+      "patient": "I do like being able to pause for a minute when I'm restless or my head feels cloudy. It gives me something to do. I know the cigarette didn't actually settle anything this time, but I still want the pause.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "What worries you about these moments continuing in the same pattern?",
+      "exchange_id": "v4_e13",
+      "patient": "I don't want to grab a cigarette without thinking just because it's sitting there. A short break is fine. I just don't want it ending with me smoking something that doesn't even make me feel better.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "My recommendation is to keep the home response very simple: when restlessness or fog appears during a pause, leave the cigarette where it is and move directly into the next ordinary part of your routine. This recommendation avoids adding an exercise or turning breaks into a new home routine. At a gathering, the brief step-away can remain optional when a pause occurs naturally. How does that approach sit with you?",
+      "exchange_id": "v4_e14",
+      "patient": "That sounds about right. I don't want another thing I have to perform. At home I'd rather just get on with whatever comes next and not touch the cigarette. If I'm at a gathering and a pause happens on its own, I could still step away, but I don't want to manufacture one.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "So the boundary is this: at home, you do not create a special break; you continue your usual activity and leave the cigarette alone. Stepping away remains an optional choice only at a gathering where a pause already exists. Is that the limit you want?",
+      "exchange_id": "v4_e15",
+      "patient": "Yes. No planned break at home—just keep going and don't pick up the cigarette. At a gathering, stepping away is only there if the moment comes up naturally.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "For the home situation we discussed, the cue is a pause with restlessness or fog while a cigarette is within reach. Your response is to leave it in place and begin the next normal part of your routine. There is no added exercise, planned pause, analysis, or tracking. At a casual gathering, you may briefly step away if a natural pause is already happening, but otherwise you simply carry on. The outcome we will judge is whether you remain smoke-free, not whether you take a break.",
+      "exchange_id": "v4_e16",
+      "patient": "Right. At home it's leave it there and get on with the next thing. If I'm with people and there's already a natural gap, I might step out for a minute, or I might not. What matters to me is not smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "When you picture the next home pause, what is most likely to interfere with leaving the cigarette alone?",
+      "exchange_id": "v4_e17",
+      "patient": "It's being right there. If that feeling has been building and my legs are jumpy or my head is foggy, my hand might go for it before I've even worked out what's happening.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you catch your hand already moving toward it, use one simple backup: put the cigarette back and go straight into the next usual activity. You do not need to identify the feeling or restart anything; the purpose is only to keep the automatic reach from becoming smoking. Would that be workable?",
+      "exchange_id": "v4_e18",
+      "patient": "I think so. Putting it back and moving on feels realistic. I definitely wouldn't want to stop and examine the feeling first. I'd need to go straight to the next thing.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "Moving your hand away and resuming the routine are helpful steps, but the endpoint is getting through the home pause and the following activity without smoking. Last time, you resumed your morning and had no second cigarette, but smoking the first one meant that particular episode was not smoke-free. At a gathering, stepping away is also only a possible aid; the endpoint is remaining smoke-free through the gathering or next activity. Does that match how you want progress evaluated?",
+      "exchange_id": "v4_e19",
+      "patient": "Yes. I want to look at whether I got through the pause and what came after without smoking. Stepping away at a gathering might help, but taking that break isn't the achievement by itself.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "How would you describe what you intend to do when this happens at home, including what will count as success?",
+      "exchange_id": "v4_e20",
+      "patient": "If I get restless or foggy and notice the cigarette, I'll leave it alone and start the next normal thing. If I've already reached toward it, I'll put it back and keep moving. I've done what I wanted if I get through that pause and the next activity without smoking. I don't need to take a break.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "That is the plan you are choosing: at home, leave the cigarette untouched and move into the next ordinary activity; if you notice an automatic reach, put it back and continue. At a gathering, stepping away remains optional and only when a pause occurs naturally. You can revise or abandon this approach whenever you wish. At the next visit, we will review whether you stayed smoke-free, what happened during any home pauses, and whether a gathering break occurred and felt manageable. Does this remain acceptable to you?",
+      "exchange_id": "v4_e21",
+      "patient": "Yes, it does. I may not catch my hand every time before it gets there, but if I notice it happening, I can put the cigarette down again and get on with things.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You are choosing to protect the progress you have made without turning pauses into another required routine. At home, you will leave the cigarette alone and continue with the next ordinary activity. At a gathering, you may step away only when a natural pause makes that useful. You remain free to change or stop this approach, and next time we will review what happened and how manageable it was.",
+  "patient_close": "Yes, that's still what I want to try. I might not always notice my hand moving soon enough, but when I do notice, I can put the cigarette back and carry on."
+}

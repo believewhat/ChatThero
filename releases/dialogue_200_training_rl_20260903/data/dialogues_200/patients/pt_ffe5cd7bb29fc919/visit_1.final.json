@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_ffe5cd7bb29fc919",
+  "profile_id": "pt_ffe5cd7bb29fc919",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening_and_current_status",
+      "stage": "opening_and_current_status",
+      "doctor": "Welcome. What would you like us to work on today?",
+      "patient": "Smoking, mainly. I have stopped before, but recently the cravings have been wearing me down. I am smoking again, and I had my last cigarette about an hour ago."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_smoking_pattern",
+      "stage": "current_smoking_pattern",
+      "doctor": "Please describe what your smoking usually looks like over the course of a day.",
+      "patient": "Most days, it is five or six cigarettes. A bad day at work can push it closer to eight. The first one is usually thirty to forty-five minutes after I wake up, though I sometimes smoke sooner if the morning is very stressful. Cigarettes are the only tobacco or nicotine product I use. I do not smoke cigars or use chewing tobacco, nicotine pouches, or anything similar."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "craving_and_irritability",
+      "stage": "craving_and_irritability",
+      "doctor": "What do you notice when you wait longer than usual to smoke or try to smoke less?",
+      "patient": "The craving starts nagging at me and does not let up much. I get fidgety and keep wondering when I can smoke. I am a little sharper with people too. Yesterday I snapped at my partner, and afterward I felt awful about it."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "withdrawal_and_functioning",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "That sounds exhausting, especially when it affects someone you care about. How do those periods affect you physically and mentally?",
+      "patient": "I sleep about the same. When the urge is strong, I lose my place and have to read things again. It is not constant, though, and I still finish my work. I have not noticed a definite appetite change. Maybe I snack a bit more, but I am also sitting at my desk a lot."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "mood_functioning_and_safety",
+      "stage": "mood_functioning_and_safety",
+      "doctor": "How have you been doing overall, including your mood, responsibilities, and sense of safety?",
+      "patient": "I am embarrassed and frustrated that I started again. Still, I am working, keeping up with what I need to do, and handling things at home. I am not falling apart. I am just tired of cigarettes taking up so much space in my head. I have not felt hopeless, I have not thought about hurting myself, and I feel safe. Mostly I am disappointed and afraid I will keep going through the same cycle."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "prior_quit_attempts_and_aids",
+      "stage": "prior_quit_attempts_and_aids",
+      "doctor": "Please walk me through your earlier efforts to stop smoking, including how long they lasted and whether you used medication or nicotine replacement.",
+      "patient": "Both times I quit all at once instead of cutting down. The first lasted a few weeks. The second was around six weeks, as far as I remember. I did it cold turkey. I did not use a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion. In general, I would rather not use medication for this."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "prior_attempt_effects",
+      "stage": "prior_attempt_effects",
+      "doctor": "What seemed to help during those periods, and how did you begin smoking again?",
+      "patient": "Going for a walk was useful. Water took the edge off sometimes too. The first quit attempt sort of drifted away. The second one ended after a terrible workday. I smoked one cigarette, and buying a pack felt much easier after that."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "recent_lapse_timeline",
+      "stage": "recent_lapse_timeline",
+      "doctor": "Tell me about the timing of your most recent effort to quit and the moment when smoking returned.",
+      "patient": "That was about two weeks ago. I went roughly ten days without smoking, and then I had one cigarette after work on Friday."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "recent_lapse_context",
+      "stage": "recent_lapse_context",
+      "doctor": "Please take me through what was happening around you and inside you that Friday.",
+      "patient": "I was still at work, out by the back entrance. Something was behind schedule, and I was trying to get it finished. I had skipped lunch. By then I was tired, hungry, tense, and restless. I felt stuck with the work and wanted to get away for a few minutes."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "recent_lapse_meaning_and_access",
+      "stage": "recent_lapse_meaning_and_access",
+      "doctor": "What happened between wanting that break and smoking the cigarette?",
+      "patient": "I kept thinking, 'I just need five minutes.' It was not about feeling like a bad person. I wanted out from under the pressure for a moment. A coworker was outside smoking and offered me one. I said yes almost right away. I had not been drinking."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "recent_lapse_effect",
+      "stage": "recent_lapse_effect",
+      "doctor": "What did the cigarette change for you in the moment, and what was waiting for you afterward?",
+      "patient": "I smoked it pretty fast. For a little while, the craving settled down, and being outdoors felt like an actual break. I was less wound up for maybe ten minutes. Then I had to go back in. The unfinished work was still there, and I was still tired and hungry. So it gave me quick relief, but the hard part of the day had not gone anywhere."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "recent_lapse_escalation",
+      "stage": "recent_lapse_escalation",
+      "doctor": "How did your smoking change during the days after that cigarette?",
+      "patient": "It crept back over a couple of days. At first I told myself that one cigarette did not matter much. The next morning I bought a pack. I had two or three that day, and by the day after that I was back to five or six."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "lapse_and_relapse_education",
+      "stage": "lapse_and_relapse_education",
+      "doctor": "After ten smoke-free days, seeing one cigarette lead back to a pack can make the entire effort seem lost. It is useful to separate those events. The first cigarette was a lapse, meaning a slip. Buying the pack and returning to several cigarettes each day marked the move back toward your former regular pattern, which is often called relapse. The lapse was important, but it did not erase those ten days or make the effort meaningless.",
+      "patient": "I usually see that first cigarette and think I have ruined everything. Separating it from what happened next does make sense to me."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "warning_signs_and_previous_coping",
+      "stage": "warning_signs_and_previous_coping",
+      "doctor": "As you look back now, what stands out before the risk became highest?",
+      "patient": "Missing lunch was a big sign. I had wanted a cigarette for a while, and I kept delaying a proper break. I also knew that coworker usually smoked out there, so getting one would be easy. Before Friday, walking around the block had helped more than I thought it would. Water got me through the first few minutes sometimes. I texted my sister once or twice too, but not every time."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "additional_cues",
+      "stage": "additional_cues",
+      "doctor": "When else do you notice smoking pulling at you?",
+      "patient": "Coffee in the morning can set it off. Being home alone sometimes plays a part. Still, it is much stronger when I am overwhelmed or when I have not eaten."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "current_smoking_pathway",
+      "stage": "current_smoking_pathway",
+      "doctor": "In your own words, how do you usually get from the first uncomfortable moment to reaching for a cigarette?",
+      "patient": "A lot of the time, the body craving seems to start it, and then I want a pause. When I am behind at work, I feel cornered, and smoking gives me a reason to step out. But honestly, I cannot say it always happens in that order."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "ambivalence",
+      "stage": "ambivalence",
+      "doctor": "What makes stopping feel difficult even though part of you wants it?",
+      "patient": "I really do want to quit. I hate arranging my day around cigarettes. At the same time, I am worried about the cravings and about taking my irritation out on people. Smoking works fast, even if the relief is gone again pretty soon."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "tentative_summary",
+      "stage": "tentative_summary",
+      "doctor": "You currently smoke about five or six cigarettes most days and closer to eight on some difficult workdays. Coffee, time alone, smoking coworkers, and the back entrance are also cues, although we do not yet know how consistently coffee and being alone affect you. What needs correcting in that summary?",
+      "patient": "That is pretty accurate. Some days the body craving comes first. Other days, work gets on top of me before I notice the craving. Coffee and being alone count, but they are not nearly as strong as being hungry, worn out, and overwhelmed all at once."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "formulation_confirmation",
+      "stage": "formulation_confirmation",
+      "doctor": "That variation is important, and I do not want to force everything into one fixed cause. Two processes seem linked here. Your body can generate a persistent craving, while an overloaded, hungry, or tired situation makes smoking appealing as a rapid escape. The cigarette briefly affects the urge and tension, but it leaves the practical strain untouched. Does this explanation fit your experience?",
+      "patient": "Yes, it does. I do not want this made into some deep problem with who I am. The craving and what happens at work feel real and specific."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "working_case_formulation",
+      "stage": "working_case_formulation",
+      "doctor": "My current understanding is that treatment needs to address both the conditions that allow pressure and hunger to build and the moment when an urge, an offer, or an automatic cue can lead to smoking. It also needs a boundary that interrupts the move from one cigarette to buying a pack. We can revise this understanding if your experience does not support it, but focusing on only one part would leave the other part exposed.",
+      "patient": "That seems fair. I probably need help earlier in the day and something for the moment when I am about to smoke."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "initial_upstream_plan",
+      "stage": "initial_upstream_plan",
+      "doctor": "The options discussed were one brief next action or question about the work message in your usual system and responding only to coffee or meal cues that arise naturally. No diary, detailed tracking, timer, monitoring, or report is required. Next time, we will review what fit and what got in the way. What is your reaction to this recommendation?",
+      "patient": "I understand why food and workload matter, but this sounds like more work to keep track of. On deadline days I already miss lunch. I can imagine missing these steps too and then feeling like I failed at one more thing."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "initial_proximal_plan",
+      "stage": "initial_proximal_plan",
+      "doctor": "For the immediate smoking sequence, move cigarettes and the lighter away from automatic reach. At a strong work urge or offer, decline, leave the smoking area, and take a ten-minute non-smoking walk; if walking is not possible, use the nearest non-smoking place for five minutes. Nobody monitors you, and contact with your sister is optional. If you smoke, try to stop there and avoid buying the next pack. How does this plan land with you?",
+      "patient": "I cannot see myself walking around the block every single time an urge hits at work. And I do not want my coworker or my sister watching me or checking whether I did it."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "objection_acknowledgement",
+      "stage": "objection_acknowledgement",
+      "doctor": "Those limits are reasonable. A plan that feels like another test, depends on a long predictable lunch break, or requires someone else to supervise you would recreate the pressure we are trying to reduce. Requiring you to leave work for every urge could also make the plan least usable when your workload is greatest. I do not see your objection as a lack of motivation. I will remove the new tracking worksheet, the expectation of ideal breaks, and any required involvement from a supervisor, coworker, or your sister. We can preserve the clinical goals while simplifying the timing, setting, and fallback.",
+      "patient": "Yes, simpler would be better. I might be able to do it if it works on a messy day and does not rely on anybody else."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "revised_upstream_plan",
+      "stage": "revised_upstream_plan",
+      "doctor": "Here is the revised work recommendation. Limit the trial to two difficult workdays during the next week, and use only the calendar or task system you already have. If the schedule falls apart, eat at the first feasible pause and return to the single task you selected. If that task remains too large, reduce its scope or move the nonessential part rather than trying to repair the whole workload. No supervisor, coworker, or family member is involved. How does that plan sound to you?",
+      "patient": "That version sounds a lot more doable at work."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "revised_proximal_and_lapse_plan",
+      "stage": "revised_proximal_and_lapse_plan",
+      "doctor": "The options discussed were one brief next action or question about the work message in your usual system and a safe, available walk or indoor non-smoking break. The plan remains private unless you choose otherwise. This limited trial is not a promise to quit. Next time, we will review what fit and what got in the way. What do you think of this narrower trial?",
+      "patient": "This feels more manageable. I can test the work piece on two hard days and try the indoor place when the first strong urge comes. I can choose a quit day sometime in the next week. I can try it without predicting the outcome."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "limited_acceptance_and_review",
+      "stage": "limited_acceptance_and_review",
+      "doctor": "That is a meaningful and appropriately limited commitment. You are agreeing to test the revised work plan on two difficult days, use the revised response at the first strong urge, and select a quit day within the next week. We will review whether hunger and work overload changed on the two test days, whether you remembered the first-urge response before smoking, how cigarette offers and coffee cues affected smoking, whether any lapse led to a pack purchase, and whether either part felt useful, impractical, or pressuring. Does that plan sound workable to you?",
+      "patient": "Okay. I can try it on those terms. I am still not sure what will happen on the really difficult workdays."
+    }
+  ],
+  "doctor_close": "It makes sense that you are uncertain. Today gives us a plan to test, not a promise of immediate success. The important sequence we identified includes hunger and overload, needing a pause, easy access or an offer, short-lived relief, and the danger of buying a pack after one cigarette. When you are ready, choose your quit day within the next week, test the work plan on two difficult days, and use the earlier indoor non-smoking response at the first strong urge. If your mood worsens or you no longer feel safe, seek prompt clinical help. Otherwise, we will review what actually occurred and adjust the plan without judging you.",
+  "patient_close": "All right. I am willing to try the simpler version and see how it goes."
+}

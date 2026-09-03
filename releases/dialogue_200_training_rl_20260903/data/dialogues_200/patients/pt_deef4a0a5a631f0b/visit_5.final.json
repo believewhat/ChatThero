@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_deef4a0a5a631f0b",
+  "profile_id": "pt_deef4a0a5a631f0b",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "current_smoking_and_timing",
+      "doctor": "Tell me what has happened with your smoking since we last met, including any change in when you first smoke after waking.",
+      "exchange_id": "v5_e01",
+      "patient": "I am still smoking, and I never started trying to quit. I barely used the revised steps. The amount seems about the same, around a pack most days and sometimes more when work is rough, but I did not count. I usually have the first one within twenty or thirty minutes of waking. Sometimes it is sooner because I wake up already thinking about it.",
+      "stage": "current_smoking_and_timing"
+    },
+    {
+      "controller_key": "craving_withdrawal_and_functioning",
+      "doctor": "Describe what you notice when a cigarette is delayed and how it affects your day.",
+      "exchange_id": "v5_e02",
+      "patient": "After two or three hours, I start feeling restless and wound up. The physical pull comes in waves. I get tense, irritable, and stuck watching the clock. Then I tell myself I will finish one more thing first, but I cannot think about much besides smoking. I lose my place and read the same things again. I still get my work and responsibilities done, but it is harder while the urge is strong. Sleep is mostly fine, though I toss around more when I am holding off. My appetite has not really changed.",
+      "stage": "craving_withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Did anything during this interval raise an immediate concern about your safety or ability to function?",
+      "exchange_id": "v5_e03",
+      "patient": "No. I kept functioning and did not feel unsafe. I had no thoughts about hurting myself or anyone else. Nothing unsafe happened while I was driving or working.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "body_wave_plan_review",
+      "doctor": "What happened with the planned response to strong cravings outside work?",
+      "exchange_id": "v5_e04",
+      "patient": "I cannot honestly say that three clear chances came up. There might have been one or two strong urges at home, but I caught them late or was already set on getting relief. I did not stop and think of them as times to use the plan. I did not purposely relax my jaw, shoulders, hands, and arms or keep going with the activity for two or three minutes while the feeling was there. I carried on for a while and smoked once I made up my mind. I did not use a timer, notes, a worksheet, or any make-up practice.",
+      "stage": "body_wave_plan_review"
+    },
+    {
+      "controller_key": "body_wave_plan_burden_and_outcome",
+      "doctor": "What got in the way of using it, and what did you notice as a result?",
+      "exchange_id": "v5_e05",
+      "patient": "It was one more thing I had to remember right when I wanted a cigarette. Maybe I noticed too late. Maybe I just wanted the fastest relief. I am not completely sure. Since I did not go through the steps, I do not know whether they would have helped. I did not become dizzy or upset, but that is because I hardly did anything.",
+      "stage": "body_wave_plan_burden_and_outcome"
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "body_wave_plan_burden_and_outcome_followup_1",
+      "stage": "body_wave_plan_burden_and_outcome",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not want to keep facing it like some exam I can mess up."
+    },
+    {
+      "controller_key": "empathy_and_work_plan_opportunities",
+      "doctor": "That means the body response was not tried in a way that lets us judge its effect. It also tells us that remembering a sequence during a strong craving may be a poor fit, not that you lack interest in quitting. What happened with moving the pack before difficult afternoons at work?",
+      "exchange_id": "v5_e07",
+      "patient": "That sounds right. I knew what I was supposed to do, but it did not come to mind in a useful way once the urge was there. Several afternoons were difficult because a meeting or unfinished work pushed back my usual cigarette. I rarely moved the pack beforehand. It mostly stayed in my jacket, and I never really found out whether there was a particular closed place I was allowed to use.",
+      "stage": "empathy_and_work_plan_opportunities"
+    },
+    {
+      "controller_key": "work_plan_steps_and_outcome",
+      "doctor": "How did those work afternoons unfold after the pack stayed in your jacket?",
+      "exchange_id": "v5_e08",
+      "patient": "I kept doing my job as usual. I did not create an extra break or try a long set of steps. I sometimes took the normal break when it came, but I was not connecting it with moving the pack. Once the craving got strong, I reached into my jacket and went to smoke.",
+      "stage": "work_plan_steps_and_outcome"
+    },
+    {
+      "controller_key": "work_plan_barriers_and_appraisal",
+      "doctor": "Because the pack usually was not moved, the environmental step was generally not started, so we cannot attribute the usual smoking pattern to the step being ineffective. What made it difficult to start early?",
+      "exchange_id": "v5_e09",
+      "patient": "I do not have one clear answer. I forgot on busy days, and once the urge got strong, my hand was already going toward the jacket before the plan crossed my mind. I smoked the same way I usually do. Nothing about it caused trouble with my work or safety, but I could not rely on remembering it. I understood the idea, and I have not given up. I just cannot promise that I will think of it, know where storage is allowed, or want an extra job when I am craving a cigarette.",
+      "stage": "work_plan_barriers_and_appraisal"
+    },
+    {
+      "controller_key": "lapse_and_relapse_clarification",
+      "doctor": "You continued smoking and never first stopped as part of a quit attempt. That means there was no lapse or relapse during this interval, and the same-day recovery plan was never triggered. Does that match what happened?",
+      "exchange_id": "v5_e10",
+      "patient": "Yes. I never reached a point where I had stopped smoking. I kept smoking in the usual way, so I had no reason to use the same-day steps.",
+      "stage": "lapse_and_relapse_clarification"
+    },
+    {
+      "controller_key": "medication_and_nicotine_product_history",
+      "doctor": "Please update me on any nicotine product or prescription quit-smoking medicine since the last visit, along with anything else you remember about the older product.",
+      "exchange_id": "v5_e11",
+      "patient": "I have not started anything new. Years ago, I used something that might have been a nicotine patch or nicotine gum, but I still cannot remember which one. I only used it for a few days. I did not like it, and I cannot tell whether it helped. I do not remember a particular side effect. I still do not think I have ever taken varenicline or bupropion.",
+      "stage": "medication_and_nicotine_product_history"
+    },
+    {
+      "controller_key": "recent_smoking_chain",
+      "doctor": "Walk me through one recent cigarette from the first sign that something was changing until you finished smoking.",
+      "exchange_id": "v5_e12",
+      "patient": "One happened at work in the afternoon. A meeting had pushed my usual cigarette later, and I was trying to finish a task. I first felt restless, tight, irritated, and unable to focus well. Then I started looking at the clock and telling myself to finish one more thing. I was thinking, \"I need one to get through the afternoon.\" By the time I reached for my jacket, I was pretty much decided. The pack was in the jacket, and nobody gave me the cigarette. When the available break came, I went outside and smoked the whole thing.",
+      "stage": "recent_smoking_chain"
+    },
+    {
+      "controller_key": "recent_smoking_effects_and_prior_coping",
+      "doctor": "Compare what the cigarette changed with what happened to the coping habits that had helped during your earlier quit.",
+      "exchange_id": "v5_e13",
+      "patient": "For about ten minutes, I felt less wound up and got away from the screen. The work was still sitting there unfinished, though, and later I wanted to smoke again. It was fast relief, not a fix for the afternoon. Walking, staying occupied, and reminding myself that an urge passes had helped when I quit before. This time I was tired and wanted whatever worked fastest, so I did not do those things. I cannot separate how much came from being tired, having the break delayed, or craving nicotine. The physical pull seemed strongest.",
+      "stage": "recent_smoking_effects_and_prior_coping"
+    },
+    {
+      "controller_key": "underlying_pressure_and_social_risk",
+      "doctor": "What do you understand now about what drove that episode, including whether anything new in the social setting contributed?",
+      "exchange_id": "v5_e14",
+      "patient": "Mostly, my body wanted a cigarette and felt wound up without one. Work gave that feeling somewhere to go, and getting away from the screen mattered too. I do not think the stress at work started it, and I do not see some deeper feeling hiding underneath.",
+      "stage": "underlying_pressure_and_social_risk"
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "underlying_pressure_and_social_risk_followup_1",
+      "stage": "underlying_pressure_and_social_risk",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "There was no new social situation or offer this time."
+    },
+    {
+      "controller_key": "historical_barbecue_pathway",
+      "doctor": "How does the older barbecue episode compare with this interval?",
+      "exchange_id": "v5_e16",
+      "patient": "That was different and happened during the old quit. A friend offered me one cigarette at the barbecue, and after I smoked it, I thought I had ruined everything. A couple of days later, I bought a pack and went back to smoking regularly. Nothing similar happened this week. I still cannot remember exactly how many months I had been quit back then.",
+      "stage": "historical_barbecue_pathway"
+    },
+    {
+      "controller_key": "goal_and_boundaries",
+      "doctor": "Where are you now on stopping smoking, and what boundaries should guide our next step?",
+      "exchange_id": "v5_e17",
+      "patient": "I still want to stop. I have not abandoned that. I am also not going to promise that I will smoke nothing, get through every bad urge, or remember a plan each time. If I keep smoking or forget the steps, I do not want anyone deciding that I failed or that I do not care.",
+      "stage": "goal_and_boundaries"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is that you remained near your usual smoking level and did not begin a quit attempt. The body response was not tried deliberately, and the early pack move was usually not started, so neither plan received a usable test during this interval. Work and easy access make smoking easier to carry out without appearing to be the original cause. What needs to be changed in that understanding?",
+      "exchange_id": "v5_e18",
+      "patient": "No, that is close to how it feels. The physical pull is the main part. I barely used either plan, so I cannot tell what would have happened if I had. Work and having the pack in my jacket make it easier to smoke, but they do not create the first feeling. I still do not think there is some hidden emotion behind it. I also do not want the whole thing turned into a measure of how hard I am trying.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_bounded_options_and_patient_objection",
+      "doctor": "I do not recommend searching for a hidden emotional explanation or demanding more proof of motivation. If clock-checking, bargaining, or jacket-reaching begins, do not start an exercise or create a special break. A naturally available break may include a screen-free pause and a return to one defined ten-minute piece of work, but that is optional and will not be used to evaluate the pack move. How does that recommendation land with you?",
+      "exchange_id": "v5_e19",
+      "patient": "It still feels like two assignments, and I do not want another test hanging over me. The part about my body sounds like an exercise again. I do not want a daily routine, and I definitely do not want a sequence to remember at work.",
+      "stage": "initial_bounded_options_and_patient_objection"
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "initial_bounded_options_and_patient_objection_followup_1",
+      "stage": "initial_bounded_options_and_patient_objection",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I cannot guarantee that there is an approved place for the pack. I also do not want the break to become something I am supposed to make happen. Nobody should be watching me or using a cigarette as proof that I blew it."
+    },
+    {
+      "controller_key": "revised_body_plan",
+      "doctor": "Your concern is valid. I will simplify the recommendation instead of asking for more effort. Outside work, the body component will be reduced to one brief movement response rather than a formal sequence. It is not required at work. I will consider it a poor fit if it becomes a performance task, causes distress or dizziness, interferes with returning to the activity, or repeatedly adds no room to wait or choose. How does this smaller version sound?",
+      "exchange_id": "v5_e21",
+      "patient": "That is easier to picture. If a strong urge comes up naturally when I am outside work, I can try moving through it that way. I might notice too late or skip part of it. I am not saying I will wait before smoking or that the feeling will become weaker.",
+      "stage": "revised_body_plan"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "At work, only one environmental action will be active. If clock-checking, bargaining, or jacket-reaching starts, do not add a special break or a craving sequence; keep working safely until the next permitted break. A suitable existing break may still be used for a screen-free pause followed by one defined ten-minute work segment, but it is optional and will not count toward evaluation of the pack step. What is your reaction to that work plan?",
+      "exchange_id": "v5_e22",
+      "patient": "I could move the pack on a day when I know the place is allowed and it is easy enough to do. I may forget, and the workplace might not allow it. A useful break might not show up either. I cannot say it will delay anything, stop me from smoking, or keep me from having a cigarette.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "limited_acceptance_and_status",
+      "doctor": "The agreement, then, is one limited seven-day plan with two setting-specific pieces rather than a quit commitment. You may use the brief movement response during as many as three naturally occurring opportunities outside work, and you may move the pack early at work when permission and practicality are clear. There is no daily assignment, required break, monitoring, reporting, catch-up work, or pass-fail interpretation. Is that the full extent of what you are willing to accept?",
+      "exchange_id": "v5_e23",
+      "patient": "Yes, I can agree to the smaller version with those limits. I can use the movement idea if the right moment comes up away from work. I can move the pack when I know the location is allowed and practical. I can try the agreed step, but I may still smoke. I may not use it every time. If I smoke, I do not want it treated as me failing.",
+      "stage": "limited_acceptance_and_status"
+    },
+    {
+      "controller_key": "conditional_lapse_safety_net",
+      "doctor": "The same-day recovery plan remains separate and inactive because no quit attempt has begun. It would be triggered only if you started trying to quit and then smoked a cigarette. Its purpose would be to prevent one cigarette from automatically becoming a return to regular smoking. It does not apply to your continued smoking now. Is that boundary still clear?",
+      "exchange_id": "v5_e24",
+      "patient": "Yes. It has nothing to do with the way I am smoking right now because I have not started quitting. If I do start and then have one cigarette, I could use it to avoid sliding straight back into my old smoking pattern.",
+      "stage": "conditional_lapse_safety_net"
+    },
+    {
+      "controller_key": "review_and_close",
+      "doctor": "This is enough for the coming week: one limited plan with a brief non-work movement response and one early work-access step. For the movement response, we will review whether it was tolerable, whether you noticed the physical wave any earlier, whether you could stay with and return to the ordinary activity, and whether you had any additional room to choose, regardless of whether you smoked. What stands out to you about what happened?",
+      "exchange_id": "v5_e25",
+      "patient": "That is okay with me. I can try the small pieces within those boundaries. If I smoke or the right chance never comes up, that does not mean I blew it.",
+      "stage": "review_and_close"
+    }
+  ],
+  "doctor_close": "This is enough for the coming week: one limited plan with a brief non-work movement response and one early work-access step. For the movement response, we will review whether it was tolerable, whether you noticed the physical wave any earlier, whether you could stay with and return to the ordinary activity, and whether you had any additional room to choose, regardless of whether you smoked.",
+  "patient_close": "That is okay with me. I can try the small pieces within those boundaries. If I smoke or the right chance never comes up, that does not mean I blew it."
+}

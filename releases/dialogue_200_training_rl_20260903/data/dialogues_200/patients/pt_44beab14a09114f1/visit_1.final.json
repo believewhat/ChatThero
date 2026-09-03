@@ -1,0 +1,290 @@
+{
+  "patient_id": "pt_44beab14a09114f1",
+  "profile_id": "pt_44beab14a09114f1",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Good to see you. What would be useful to work on today?",
+      "exchange_id": "v1_e01",
+      "patient": "Just one useful thing for when I want to smoke. I don't want some huge program.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "why_now",
+      "doctor": "Keeping it small matters to you. What makes this the right time to work on it?",
+      "exchange_id": "v1_e02",
+      "patient": "Well, I'm smoking again. Before that I made it more than a day, and I'd rather talk about an actual moment than smoking in general.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "Where do things stand with smoking now?",
+      "exchange_id": "v1_e03",
+      "patient": "I'm back to smoking now. There was that stretch of over a day when I didn't.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_amount",
+      "doctor": "Roughly how much do you smoke on days when you smoke?",
+      "exchange_id": "v1_e04",
+      "patient": "Honestly, I couldn't say. I don't keep count, and every day is different.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "history_became_regular",
+      "doctor": "What do you remember about smoking becoming a regular thing?",
+      "exchange_id": "v1_e05",
+      "patient": "It sort of crept up. There wasn't one point where I noticed it had changed.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "history_access_pattern",
+      "doctor": "What do you recall about how available smoking was as it became more regular?",
+      "exchange_id": "v1_e06",
+      "patient": "Nothing consistent, really. I can't say availability was the reason. It could've been something else.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "sustain_help",
+      "doctor": "As you consider changing this, what would you want to preserve?",
+      "exchange_id": "v1_e07",
+      "patient": "Some of the cravings have settled down already. I don't want to mess up whatever is helping with that.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "sustain_story",
+      "doctor": "You've had some relief already, and you don't want working on smoking to take over everything.",
+      "exchange_id": "v1_e08",
+      "patient": "Right. Making it more than a day told me I can go for a while without smoking. I just don't want this to turn into a project.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "most_reluctant",
+      "doctor": "What are you least willing to give up in order to make a change?",
+      "exchange_id": "v1_e09",
+      "patient": "I don't want my whole day arranged around dealing with every urge.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_cost",
+      "doctor": "When would managing an urge start to feel like too much effort?",
+      "exchange_id": "v1_e10",
+      "patient": "If I had to drop what I'm doing each time. That could be more annoying than the urge.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "future",
+      "doctor": "Three months from now, if you had more say over smoking, what ordinary situation would be different?",
+      "exchange_id": "v1_e11",
+      "patient": "I'd get through normal waiting without smoking. And it would still feel like my decision.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "double_reflection",
+      "doctor": "You want more freedom during those waits, without signing up for a routine that follows you all day.",
+      "exchange_id": "v1_e12",
+      "patient": "Exactly. More control, yes. A demanding routine, no.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "clarify_contradiction",
+      "doctor": "Although some cravings have eased, what happens when one still gets through?",
+      "exchange_id": "v1_e13",
+      "patient": "They're not all gone. Sometimes I still end up smoking.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "current_pattern",
+      "doctor": "What have you noticed about when this happens during your day?",
+      "exchange_id": "v1_e14",
+      "patient": "Evenings are more predictable. Mornings aren't. Beyond that, I can't really make sense of a pattern.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_1",
+      "doctor": "Walk me through a recent evening when smoking crossed your mind.",
+      "exchange_id": "v1_e15",
+      "patient": "Sometimes it's a pretty ordinary evening. I'm making a drink, maybe glancing at a short news piece, and the thought pops up.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_2",
+      "doctor": "What other recent moment stands out?",
+      "exchange_id": "v1_e16",
+      "patient": "The more recent one was during an errand, while I was standing in a queue. I don't know if the waiting had anything to do with it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "select_event",
+      "doctor": "Which of those moments would you prefer to examine more closely?",
+      "exchange_id": "v1_e17",
+      "patient": "The queue. It's fresher in my mind.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_before",
+      "doctor": "What do you remember from just before you thought about smoking?",
+      "exchange_id": "v1_e18",
+      "patient": "I was already in line for some ordinary errand. I can't remember where exactly, or how long I'd been waiting.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_1",
+      "doctor": "When did the thought first enter your awareness?",
+      "exchange_id": "v1_e19",
+      "patient": "I'd been there a bit, and then I started thinking about having a smoke.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_2",
+      "doctor": "What happened immediately after that?",
+      "exchange_id": "v1_e20",
+      "patient": "I left the line, smoked, and came back afterward. I don't remember the exact time.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_effect",
+      "doctor": "What happened next after you smoked?",
+      "exchange_id": "v1_e21",
+      "patient": "The urge backed off for a little bit. But I'd lost my place and had to line up again. Why I wanted one then, I don't know.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "We can identify the sequence: the urge appeared, you left the queue, and smoking followed. We cannot tell from that episode what caused the urge.",
+      "exchange_id": "v1_e22",
+      "patient": "Yeah. That's about as much as I can say for sure.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_after",
+      "doctor": "What stands out from the time after you got back in line?",
+      "exchange_id": "v1_e23",
+      "patient": "Not much. I really don't remember what the urge was doing after that.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "recent_skip",
+      "doctor": "Tell me about another recent occasion when smoking came to mind and what you did.",
+      "exchange_id": "v1_e24",
+      "patient": "There was an evening when the thought came up, but I carried on making my drink. I didn't smoke. No idea how long the thought stayed around.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Smoking became regular gradually, without a clear access pattern. Some cravings have eased, yet smoking still happens. In the recent queue episode, you left and smoked, so you did not reach your goal of getting through that wait without smoking; the urge eased briefly, but you lost your place. On a different evening, you continued making your drink and did not smoke. Continuing the activity may have helped, but one episode cannot establish that, and we still do not know why the queue urge began.",
+      "exchange_id": "v1_e25",
+      "patient": "That fits. It built up slowly, and in the queue I walked off to smoke and had to come back. I can't explain why it hit me there.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "patient_elaboration",
+      "doctor": "So the queue gives us a useful sequence to work with, while the cause remains uncertain.",
+      "exchange_id": "v1_e26",
+      "patient": "Yes. Maybe it was the wait, maybe not. I just don't know.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "How do you feel about trying one small action the next time an urge starts in a queue?",
+      "exchange_id": "v1_e27",
+      "patient": "I'd be up for one thing, as long as it's simple.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What small idea has occurred to you for that moment?",
+      "exchange_id": "v1_e28",
+      "patient": "Maybe pull up a short news item while I'm still in line.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "That builds on the evening when you stayed with an activity and did not smoke, without assuming the same thing will happen in a queue or that waiting caused the urge. What would keep your idea from becoming burdensome?",
+      "exchange_id": "v1_e29",
+      "patient": "Just one article, and only a little of it. I don't want a whole checklist.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "scope_preference",
+      "doctor": "You want this contained rather than turned into a routine. What scope feels acceptable?",
+      "exchange_id": "v1_e30",
+      "patient": "One time in one queue. Then I'll see how it goes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "What would you hope to accomplish in that one situation?",
+      "exchange_id": "v1_e31",
+      "patient": "Stay in the line, finish the errand, and not smoke. That's what I'm after.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "May I turn what you've described into one specific, limited recommendation?",
+      "exchange_id": "v1_e32",
+      "patient": "Sure. One suggestion is fine.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "For one queue episode only, my recommendation is this: if an urge starts, remain in line, open one brief news item, read a small amount, and continue until the errand is complete without smoking. It fits your preference for a brief action and lets us observe whether staying occupied is useful, while making no claim about what caused the urge. What's your reaction?",
+      "exchange_id": "v1_e33",
+      "patient": "That sounds manageable if it really stays with that one moment.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "easy_concern",
+      "doctor": "What concern do you have about carrying that out?",
+      "exchange_id": "v1_e34",
+      "patient": "My energy can be low. Even a short article might feel like too much then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "easy_revision",
+      "doctor": "Then I would reduce the reading to only the first few lines, so low energy does not turn it into another task. How does that revision sit with you?",
+      "exchange_id": "v1_e35",
+      "patient": "Yeah, the first few lines sounds better. I could probably do that without having to finish it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "The revised recommendation is to open one brief item when the urge begins, read only its first few lines, stay in the queue, and complete the errand without smoking. What might interfere with getting started?",
+      "exchange_id": "v1_e36",
+      "patient": "Remembering soon enough, mainly. And I don't want it to become more work than standing there.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to make the opportunity pass before you begin?",
+      "exchange_id": "v1_e37",
+      "patient": "I might forget. Or the line could move fast and the moment would be gone.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you miss the opportunity, how would you like to handle that without judging the entire day?",
+      "exchange_id": "v1_e38",
+      "patient": "I wouldn't write off the day. I'd wait and try the same small thing at the next queue urge.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine you are in the queue, the urge begins, and you remember the plan. What happens next?",
+      "exchange_id": "v1_e39",
+      "patient": "I open the short item, read the first few lines, and keep my place while I finish the errand.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We've agreed on one limited experiment: during one queue episode, if an urge begins, you will open one brief news item, read only the first few lines, remain in line, and complete the errand without smoking. This follows your own idea, asks little of your energy, and does not assume the queue caused the urge. If you forget or the line moves too quickly, that does not define the whole day. Are you willing to try it once on those terms?",
+      "exchange_id": "v1_e40",
+      "patient": "I'll give it one try in a queue and see whether I can finish without smoking.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’ve kept this to one small attempt on your terms. Next time, we’ll review whether you remained in the queue and finished the errand without smoking, what happened to the urge, and whether the action felt manageable.",
+  "patient_close": "I’ll try it once and see if I can stay in line without smoking. I still don’t know whether waiting was what brought the urge on."
+}

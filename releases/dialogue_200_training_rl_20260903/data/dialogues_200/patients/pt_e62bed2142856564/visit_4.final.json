@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_e62bed2142856564",
+  "profile_id": "pt_e62bed2142856564",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_overview",
+      "doctor": "How has your smoking been since we last spoke?",
+      "exchange_id": "v4_e01",
+      "patient": "It has not changed much. I smoke one or two cigarettes on most days, although I sometimes go a whole day without smoking. The cravings are still there. I would like things to change, but I am not sure I am ready to quit now.",
+      "stage": "opening_and_interval_overview"
+    },
+    {
+      "controller_key": "current_smoking_and_vaping_pattern",
+      "doctor": "How does smoking usually unfold over the course of your day?",
+      "exchange_id": "v4_e02",
+      "patient": "I start getting cravings fairly soon after I wake up, and they come and go during the day. When I smoke, it is usually later, especially if work is stressful. I do not know the exact kind or strength of the cigarettes or how much nicotine I get from them. I have not decided to quit.",
+      "stage": "current_smoking_and_vaping_pattern"
+    },
+    {
+      "controller_key": "withdrawal_craving_and_functioning",
+      "doctor": "What do you notice when you put off having a cigarette?",
+      "exchange_id": "v4_e03",
+      "patient": "The craving can reach about seven out of ten, especially when I am trying to concentrate or work feels tense. If I keep waiting, I get irritable, restless, wound up, and impatient. I sleep about six or seven hours instead of my usual seven or eight. I still get my work done and take care of myself, but I reread things, lose my place, and get distracted. I snack more too, and I can be short with my partner.",
+      "stage": "withdrawal_craving_and_functioning"
+    },
+    {
+      "controller_key": "safety_and_physical_review",
+      "doctor": "Since our last visit, what changes have you noticed in your physical health, mood, or safety?",
+      "exchange_id": "v4_e04",
+      "patient": "I have not noticed any new physical problems related to smoking. My mood has not changed badly, and I have not felt hopeless. I can still look after myself. I have not felt unsafe or thought about harming myself or anyone else.",
+      "stage": "safety_and_physical_review"
+    },
+    {
+      "controller_key": "medication_and_nicotine_product_review",
+      "doctor": "Please update me on any current or previous use of quit-smoking medicine or nicotine replacement.",
+      "exchange_id": "v4_e05",
+      "patient": "I have not started anything new, and I am not using quit-smoking medicine or nicotine replacement now. During an earlier quit, I wore a nicotine patch for about three weeks. It helped somewhat with morning cravings, but it caused vivid dreams and made my skin itch where I put it. I began taking it off at night and eventually stopped using it. I still do not know how much it helped me stay quit. I tried nicotine gum once or on a few separate occasions. I did not like the taste, and it made my jaw tired.",
+      "stage": "medication_and_nicotine_product_review"
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "medication_and_nicotine_product_review_followup_1",
+      "stage": "medication_and_nicotine_product_review",
+      "doctor": "What did not work as well?",
+      "patient": "It might have helped for a few minutes, but I did not continue with it. I have never used lozenges, varenicline, or bupropion."
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "Please describe what happened when there might have been a chance to use the work setup.",
+      "exchange_id": "v4_e07",
+      "patient": "There may have been two times when I could have used it, but I am not sure either one was early enough. I opened deadline work during a normal part of the day, but I did not deliberately choose the item, put in the first action and a possible blocker, or start the planned fifteen minutes. I did not mark anything as blocked or switch to work I already knew how to do. Once or twice, I briefly thought about a possible next step, but I did not go through the rest. By the time I noticed I was stuck or rereading, everything already felt urgent.",
+      "stage": "work_plan_review"
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "work_plan_review_followup_1",
+      "stage": "work_plan_review",
+      "doctor": "How workable did that part feel?",
+      "patient": "I do not want that to sound as though I did not care or was not making an effort."
+    },
+    {
+      "controller_key": "work_plan_appraisal",
+      "doctor": "The work setup did not actually begin, so I cannot judge whether its separate steps would have helped. It relied on you recalling it as the pressure rose, and it has remained unused across two consecutive reviews. I am therefore ending the reminder-based version instead of asking you to put in more effort. When did it usually come back to mind?",
+      "exchange_id": "v4_e09",
+      "patient": "I usually thought of it only after the work had become urgent. By then, the pressure was so high that one more step felt impossible. The biggest problem was remembering too late.",
+      "stage": "work_plan_appraisal"
+    },
+    {
+      "controller_key": "access_and_break_plan_review",
+      "doctor": "Please tell me what happened with cigarette access and the private non-smoking break.",
+      "exchange_id": "v4_e10",
+      "patient": "I reached for my cigarettes automatically several times, and at least once I started heading toward the nearby shop. I also noticed myself thinking that one cigarette would not matter. I do not remember a coworker clearly offering me one this time. I did not consistently keep cigarettes out of my bag or pocket. I never deliberately went to the private non-smoking place, took the three-to-five-minute break, or turned away from where I was heading. Water may have been available once, but I did not use it as part of the plan.",
+      "stage": "access_and_break_plan_review"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "access_and_break_plan_review_followup_1",
+      "stage": "access_and_break_plan_review",
+      "doctor": "What would you keep or change about that step?",
+      "patient": "I did not bring anyone else into it. Before the pressure built, stepping away seemed possible, but once the deadline was pressing, it felt extremely difficult. I honestly cannot tell whether I remembered too late or whether leaving really was impractical."
+    },
+    {
+      "controller_key": "access_plan_appraisal",
+      "doctor": "The private break was not used enough for me to determine whether it would have changed what happened. I also cannot yet separate noticing the opportunity too late from truly having no practical chance to leave. This plan, like the work setup, depended too much on an internal reminder after pressure had risen. Does that fit your experience?",
+      "exchange_id": "v4_e12",
+      "patient": "Yes, that fits. By that point, there may not have been a real chance to leave. I do not want every missed opportunity treated as though I did something wrong.",
+      "stage": "access_plan_appraisal"
+    },
+    {
+      "controller_key": "lapse_recovery_review",
+      "doctor": "What did you do after you finished the cigarette?",
+      "exchange_id": "v4_e13",
+      "patient": "I went back inside and returned to my work. I did not stop to call it a slip, think about what it had done for me, or deliberately restart the recovery steps. As far as I remember, I did not buy a pack that day, but I cannot say the recovery plan was the reason.",
+      "stage": "lapse_recovery_review"
+    },
+    {
+      "controller_key": "lapse_recovery_appraisal",
+      "doctor": "I consider that cigarette a lapse within an ongoing return to smoking. You did not intentionally use the complete recovery response, although you stopped after one cigarette, went back to work, and do not recall buying a pack. I cannot attribute those outcomes to steps you did not use. What helped you avoid seeing that cigarette as the loss of all your earlier progress?",
+      "exchange_id": "v4_e14",
+      "patient": "I reminded myself that one cigarette could not erase the eighteen months when I did not smoke. That still helps me. I cannot promise that I will always stop after one cigarette or that I will never buy a pack.",
+      "stage": "lapse_recovery_appraisal"
+    },
+    {
+      "controller_key": "recent_episode_reconstruction",
+      "doctor": "Please walk me through a recent cigarette, beginning with what was happening before the craving became strong.",
+      "exchange_id": "v4_e15",
+      "patient": "It was late in the afternoon at work. I had an unfinished task, and the deadline had changed again. I had missed lunch and my usual break. I kept reading the same material over and over. My shoulders tightened, and I felt restless, frustrated, and trapped. I was thinking, \"I cannot deal with this right now.\"",
+      "stage": "recent_episode_reconstruction"
+    },
+    {
+      "controller_key": "episode_meaning_and_function",
+      "doctor": "What were you hoping to get from the cigarette and the time outside?",
+      "exchange_id": "v4_e16",
+      "patient": "I could not see a small step I could take, and I wanted a reason to stop looking at the task for a few minutes. It was about unfinished work, another deadline change, and not knowing where to start. It was not about what I am worth. I do not connect it with childhood or trauma, and I do not want anyone forcing a deeper meaning onto it.",
+      "stage": "episode_meaning_and_function"
+    },
+    {
+      "controller_key": "episode_access_and_action",
+      "doctor": "What happened between first feeling stuck and smoking the cigarette?",
+      "exchange_id": "v4_e17",
+      "patient": "The cigarettes in my bag were easy to reach, and the shop was close. I first reached toward my bag. Then I thought a cigarette would give me a reason to go outside. I walked to the shop, bought one cigarette, smoked the whole cigarette outside, and went back to work.",
+      "stage": "episode_access_and_action"
+    },
+    {
+      "controller_key": "episode_effect_and_uncertainty",
+      "doctor": "What changed immediately after you smoked?",
+      "exchange_id": "v4_e18",
+      "patient": "For a few minutes, I felt as though I had taken a break, and some of the tension went down. I still cannot tell how much came from nicotine and how much came from stopping work and going outside. The task was still unfinished, the deadline had not changed, and I was still behind when I returned.",
+      "stage": "episode_effect_and_uncertainty"
+    },
+    {
+      "controller_key": "early_cues_and_previous_coping",
+      "doctor": "Looking back, when was the earliest point at which something helpful might still have been workable?",
+      "exchange_id": "v4_e19",
+      "patient": "The first signs were missing lunch and my usual break. After that, I started rereading, my shoulders became tight, and I felt trapped. Walking around the building helped me once before, and tea helped on a different occasion. When work gets intense, I do not reliably think of either one. Once everything feels urgent, waiting ten minutes does not seem realistic.",
+      "stage": "early_cues_and_previous_coping"
+    },
+    {
+      "controller_key": "other_contexts",
+      "doctor": "What role did anything outside work have in the smoking you noticed during this period?",
+      "exchange_id": "v4_e20",
+      "patient": "Nothing outside work stood out this time. Alcohol was not involved, and I did not notice a social reason for smoking. Those things might matter at another time, but as far as I know, they were not part of this week.",
+      "stage": "other_contexts"
+    },
+    {
+      "controller_key": "formulation_check",
+      "doctor": "My current understanding is that your smoking remains about the same, usually one or two cigarettes on most days with some days without a cigarette, while cravings continue. The work setup and private break never properly started, so their effects remain unknown. Because reminder-based steps have remained unused across two reviews as pressure rises, I am dropping that version of the plan. What needs correcting in that summary?",
+      "exchange_id": "v4_e21",
+      "patient": "That is mostly right. If I have to remember something while the pressure is rising, I usually think of it too late. The problem is the work and feeling stuck, not a hidden belief about me. The eighteen months still count. I can try the agreed step, but I may still smoke.",
+      "stage": "formulation_check"
+    },
+    {
+      "controller_key": "two_distinct_behavioral_approaches",
+      "doctor": "I recommend a limited seven-day plan with two separate parts because the recent cigarette involved two distinct problems. The second begins by keeping cigarettes out of your bag and pocket at the start of work and using one private non-smoking break when you first notice yourself moving toward smoking; its purpose is to interrupt the quick path from easy access to a cigarette. How does the proposal strike you?",
+      "exchange_id": "v4_e22",
+      "patient": "I can see why they are separate. One might help me begin the work, while the other might slow down how quickly I end up smoking. I still worry that having both could feel like two more things hanging over me.",
+      "stage": "two_distinct_behavioral_approaches"
+    },
+    {
+      "controller_key": "initial_work_option",
+      "doctor": "For the work part, use the first normal opening when you have one genuine deadline item and the situation is not yet critical. Enter one clear first action and one possible blocker, and then spend about fifteen minutes starting that action rather than rereading the whole item. If it is blocked, mark it and move to familiar work until the next normal break. This requires no worksheet, diary, message, or disclosure about smoking. What concerns you about this part?",
+      "exchange_id": "v4_e23",
+      "patient": "It is better than having a worksheet to complete. Even so, if I am already behind, setting it up and then spending fifteen minutes on it could feel like one more job.",
+      "stage": "initial_work_option"
+    },
+    {
+      "controller_key": "initial_access_option",
+      "doctor": "For the access part, keep cigarettes out of your work bag and pocket whenever that is safe and practical. At the first workable sign that you are heading along your usual path toward smoking, go to the chosen private non-smoking place for only three to five minutes and stay away from the work surface. Next, return to the next work activity when doing so will not cause a separate problem. What feels most difficult about this part?",
+      "exchange_id": "v4_e24",
+      "patient": "Keeping it private makes it easier. I still cannot promise that I can leave for even three minutes on the worst deadline days. I also do not want every cigarette afterward to feel like proof that I failed.",
+      "stage": "initial_access_option"
+    },
+    {
+      "controller_key": "patient_objection",
+      "doctor": "I understand that two continuing routines could feel like two extra demands when the deadline already seems unmanageable. You do not want essential work delayed, your smoking made visible, or coworkers, friends, your partner, or anyone else involved. You are also not agreeing to reset the work or leave at the worst point of a deadline, prevent every cigarette, or quit immediately. Have I understood your limits?",
+      "exchange_id": "v4_e25",
+      "patient": "Yes. I want to try something, but I do not want two constant duties over my head. When work is at its worst, I cannot promise to reset the task or walk away. That is outside the plan I am willing to try.",
+      "stage": "patient_objection"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "I will therefore limit the work part to one specific opportunity rather than an ongoing routine. During one genuine normal opening in the next seven days, choose one real deadline item. If no realistic next action exists, mark the item as blocked instead of inventing one, and move to familiar work until the next normal break. If you miss the opening or the work is already critical, do not try to make it up. How does that plan sound to you?",
+      "exchange_id": "v4_e26",
+      "patient": "That changes it in an important way. Trying it once before everything becomes a crisis is easier to picture. It also helps that I do not have to make up a missed chance after the work turns urgent.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "revised_access_plan",
+      "doctor": "I will limit the access part to one specific opportunity as well. At the beginning of the work period, keep cigarettes out of your bag and pocket when doing so is safe and practical. At one workable early sign during the next seven days, take a genuine three-to-five-minute break in the chosen private non-smoking place away from the work surface. If leaving is unsafe, impractical, noticed too late, or likely to delay essential work, do not force the break. How does that plan sound to you?",
+      "exchange_id": "v4_e27",
+      "patient": "That sounds more manageable because I would do it only when there really is enough room. I do not want anyone expecting me to step away when leaving would cause a different problem.",
+      "stage": "revised_access_plan"
+    },
+    {
+      "controller_key": "lapse_recovery_preservation",
+      "doctor": "I recommend preserving the non-all-or-nothing recovery response as an optional backup rather than treating it as a third task. If you smoke a cigarette, we can view it as a lapse rather than evidence that the entire effort is ruined. Stop after that cigarette if you can, avoid buying another pack that day when possible, and notice the earliest sign and what the cigarette seemed to provide if you remember. Return to the effort at the next opportunity instead of waiting for a new start date. Nothing has to be written down or shared with anyone. The eighteen months without cigarettes still count.",
+      "exchange_id": "v4_e28",
+      "patient": "I want to keep thinking about it that way. I cannot guarantee that I will always stop after one cigarette or avoid buying a pack. I just do not want one cigarette to wipe out everything that came before.",
+      "stage": "lapse_recovery_preservation"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Are you willing to try the work setup once during a normal opening and the private break once at a workable early sign over the next seven days, while leaving either one unused if it is too late, unsafe, or impractical?",
+      "exchange_id": "v4_e29",
+      "patient": "Yes, I can try each one once within those limits. I will use the work setup during a normal opening, and I will try the private break only when there is truly enough room. If I forget, still smoke, or find that either one adds pressure, I will tell you. I can try the agreed step, but I may still smoke.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "We will review each part after its first genuine opportunity and again in about seven days. If you smoke, we will discuss whether you stopped after one cigarette when able, avoided another pack that day when possible, noticed the earliest sign or what the cigarette provided, and returned to the effort without waiting for a new start date. How does that plan sound to you?",
+      "exchange_id": "v4_e30",
+      "patient": "That sounds fair. I can come back and tell you honestly what happened without watching myself every minute or bringing anyone else into it.",
+      "stage": "review_plan"
+    }
+  ],
+  "doctor_close": "We have not resolved your smoking today, and I am not describing this as treatment success or a smoking-cessation outcome. Because the reminder-based plan went unused across two consecutive reviews as work pressure increased, I am ending it rather than asking you to try harder. Over the next seven days, the plan is limited to one work setup during a normal opening, one private non-smoking break at a workable early sign, and the optional recovery response if you smoke a cigarette.",
+  "patient_close": "This plan feels more manageable. I will try each limited part when there is genuinely enough room and tell you honestly what happened. I can try the agreed step, but I may still smoke. I will seek help if I develop a new physical symptom or a safety concern."
+}

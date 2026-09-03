@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_8c885cdeea2f3ba0",
+  "profile_id": "pt_8c885cdeea2f3ba0",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Welcome back. Tell me how smoking has gone and what happened when the work step came up.",
+      "patient": "I am still smoking every day. I did parts of the work exercise twice, although it did not go the same way both times. It helped a little once, but there was too much to remember. I have not tried to quit. One evening I also came close to smoking more than usual, but I stopped before it went any further. I can tell you how the work step fit when it came up."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Tell me about your current amount, the timing of your first cigarette, and any other nicotine use.",
+      "patient": "Most days are still around ten or twelve cigarettes. On two difficult workdays, I was closer to thirteen, so there has not been a large increase. I usually smoke the first one within forty minutes of waking, and it can be earlier when work starts early. I do not vape or use cigars, chewing tobacco, or nicotine pouches."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "work_plan_first_trial",
+      "stage": "work_plan_first_trial",
+      "doctor": "Please walk me through the first occasion when you used the work exercise.",
+      "patient": "I had just returned from lunch and found an email. I told myself to open it and answer the first question rather than deal with the whole thing. I spent about ten minutes on that, and then I chose to go out for a cigarette. I did not skip the cigarette."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "work_plan_first_trial_effect",
+      "stage": "work_plan_first_trial_effect",
+      "doctor": "After you began that first piece, what did you notice about the work and the cigarette?",
+      "patient": "Getting into the email was slightly easier. Because I had already worked on it for ten minutes, smoking afterward felt more like something I decided to do. The cigarette still gave me the usual break. I smoked the same total amount that day, though, so the only real difference was that I got started a little more easily."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "work_plan_later_opportunities",
+      "stage": "work_plan_later_opportunities",
+      "doctor": "That first use helped with starting one task but did not change the day's smoking. What happened on the later workdays?",
+      "patient": "The next time, I was returning to a project after lunch. I named the next step, opened the revision list, and glanced at it, but I did not stay with it for ten minutes. I started feeling pushed to get on with everything, then went outside and smoked without much thought. That cigarette was back to feeling automatic. On another day, several urgent things arrived at once. I left the exercise alone because there was no sensible opening, and I did not try to make it up later."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "Skipping it during a genuinely chaotic day was within the plan. Looking back, what helped and what got in your way?",
+      "patient": "Picking one small action was useful because the whole project felt like too much. The ten minutes helped on the first occasion. Still, I had to remember the wording, select the action, do the time, and then think about the cigarette. That was a lot when I was busy. By the second occasion, it felt like one more job, and I only really got something from it once."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "lapse_plan_review",
+      "stage": "lapse_plan_review",
+      "doctor": "The separate recovery plan was meant only for a period of not smoking or a deliberate reduction attempt. Tell me whether its starting conditions occurred and whether you used any part of it.",
+      "patient": "They did not. I was not trying to stop or deliberately cut down, and I did not follow the steps. I did not change whether I bought a pack because of the plan, and I did not stop to go over the whole sequence."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "near_escalation_setting",
+      "stage": "near_escalation_setting",
+      "doctor": "Please describe the evening when you almost smoked more than usual.",
+      "patient": "It was late in the afternoon at home after a rough workday. I was by myself, and another message about revisions had come in. I had already smoked the amount I normally would, and I was sick of staring at the work. The pack was sitting on the kitchen counter, right where I could grab it."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "near_escalation_experience_and_action",
+      "stage": "near_escalation_experience_and_action",
+      "doctor": "What was happening for you as you reached for that cigarette?",
+      "patient": "My shoulders were tense, and I felt fed up, but I was not panicked or extremely upset. I mostly wanted five minutes away from the revisions. Smoking gave me a reason to stop and go outside; I did not expect it to fix the work. Nobody handed me a cigarette. I took one from the counter, went to the balcony, and realized only afterward that I had barely decided anything."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "near_escalation_effect_and_warning",
+      "stage": "near_escalation_effect_and_warning",
+      "doctor": "Walk me through what the cigarette changed and how the possibility of further smoking appeared.",
+      "patient": "For a few minutes, it felt like a proper break. Going through the familiar routine settled me enough to return inside. The revisions had not gone anywhere, though, and I was still tired and unwilling to face the message. Then I thought I might as well smoke another one and go out for more. The pack in front of me and the thought that one more made no difference were the points when I noticed where it was heading."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "near_escalation_interruption",
+      "stage": "near_escalation_interruption",
+      "doctor": "You caught the movement from your usual smoking toward another cigarette and a possible trip to the shop. What happened next?",
+      "patient": "I stayed home instead of going to the shop. I went back inside and made tea. I was not thinking through the recovery plan or doing all of its steps, but the tea broke up that moment. The following day, I smoked as I normally do."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "Because no abstinence or reduction attempt had started, this was an ordinary smoking episode that began moving toward escalation, not a lapse from abstinence. During a future smoke-free attempt, one cigarette would count as a lapse: an important slip that would not erase the attempt. Relapse would be the return to regular smoking over the days that followed. How well does that distinction fit this evening?",
+      "patient": "It fits. This was not like the cigarette after the six weeks because I was not trying to stop this time. I nearly used one usual cigarette as a reason to have several more. I also do not want staying away from the shop once to be turned into a claim that everything has changed."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "current_withdrawal_and_craving",
+      "stage": "current_withdrawal_and_craving",
+      "doctor": "What do you experience now when a cigarette is delayed?",
+      "patient": "Smoking starts taking up space in my head, and I have less patience. I can get restless and lose focus, especially when I am trying to finish something. It is not a huge craving on every occasion. Sometimes I begin the usual routine and only then notice the urge. I am generally sleeping normally now, and my appetite is normal while I smoke. When I try to go without a cigarette, I tend to snack more."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "Tell me how smoking has been affecting your daily functioning and safety since our last meeting.",
+      "patient": "I am still doing my job, driving safely, and keeping up with normal responsibilities. The smoking breaks cut into work a bit. My partner remains annoyed about the smoking, but there has not been a major argument or anything unsafe. My mood has not changed severely, and I have no thoughts of hurting myself or anybody else."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "concrete_underlying_pressure",
+      "stage": "concrete_underlying_pressure",
+      "doctor": "When smoking gives you permission to stop, what is the immediate pressure in that kind of moment?",
+      "patient": "A lot of it is moving from one thing to the next. I have either just finished something or have an unfinished job waiting, and the cigarette puts a clear space between the two. That space is more tempting when I am tired or dealing with difficult work alone. Still, work is not unpleasant all the time. Some cigarettes happen because coffee, lunch, or the next break makes smoking feel like the obvious next thing."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "alcohol_social_and_cannabis_history",
+      "stage": "alcohol_social_and_cannabis_history",
+      "doctor": "Please describe how alcohol, being around other smokers, and cannabis fit into the current picture.",
+      "patient": "I drink about once or twice each week. After a few drinks, I might have two or three cigarettes beyond my usual amount, and I think about them less. I can also smoke more when other people around me are smoking, although that does not happen every time. Nobody has offered me a cigarette recently. I do not use cannabis now. I stopped smoking spliffs several years ago, but I cannot remember the exact month or year."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "smoking_exposure_history",
+      "stage": "smoking_exposure_history",
+      "doctor": "Tell me what you can recall about your smoking history and earlier periods when you stopped.",
+      "patient": "I began sometime in my late teens or early twenties, but I cannot pin down the exact age. Most of the time, I have smoked about ten to twelve cigarettes a day, with heavier stretches during stressful work or drinking. I do not know the pack-year figure. Six weeks was the longest I went without smoking. The other times lasted anywhere from a few days to roughly two weeks."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "medical_history_and_historical_aids",
+      "stage": "medical_history_and_historical_aids",
+      "doctor": "For history only, bring me up to date on medical problems, regular medicines, and your past experiences with the patch and gum.",
+      "patient": "I cannot think of any new medical problem or regular medicine. Nothing has changed about what I remember from the patch or gum. I wore the patch for about five days, but it made my skin itch and did not seem to help. I used the gum for only two or three days, mostly after the craving was already strong, and I disliked the taste. I have never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "Let me check that I have this right. You are willing to examine the pattern, but you have not chosen abstinence, quitting, or a defined reduction attempt. The cigarette briefly supplied a break without changing the work or your tiredness. That interruption was not a quit attempt and does not show a broader change. What needs correcting?",
+      "patient": "That is close, provided the one useful work occasion does not get made into something bigger. My smoking amount is basically unchanged, and I was not trying to quit during the evening at home. Sometimes the cigarette really is just the next part of the routine. Drinking also makes me pay less attention to how much I am smoking. The break and having permission to stop do matter."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "prior_plan_status",
+      "stage": "prior_plan_status",
+      "doctor": "You began the step, although the situation did not allow you to carry it through. One full use produced a small, task-specific benefit, the second use stopped after the first step and was followed by automatic smoking, and the chaotic day offered no workable opportunity. It did not reduce overall smoking. The future lapse-recovery plan was neither activated nor tested because you did not begin abstinence or a defined reduction attempt. Is that an accurate record?",
+      "patient": "Yes. It helped me get into the work once, but my smoking did not go down. The recovery steps are still something that would only come up if I later chose to stop or cut down. I have not made that choice now."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "treatment_transition",
+      "stage": "treatment_transition",
+      "doctor": "Your boundary remains the same, so I am not recommending a quit date, immediate abstinence, disposal or broad removal of cigarettes, partner monitoring, a diary, medication, nicotine replacement, or plan for drinking and social smoking today. Based on what happened, I recommend one narrowly limited preparatory plan with separate triggers for the work transition and the home escalation signal. It would not require skipping a cigarette or promise a reduction in urges or smoking. May I explain the specific revision?",
+      "patient": "Yes. I am willing to hear it if it stays that limited and does not quietly turn into an agreement to quit or cut down."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "initial_work_approach",
+      "stage": "initial_work_approach",
+      "doctor": "A smaller plan fits what you described better. When work starts looping, choose one visible next task in your usual system and begin there. If the step is not practical or safe, skip it rather than force it. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. How does that sound for the next week?",
+      "patient": "I could work with starting one concrete task without reorganizing everything. I want to leave the rest of the plan unchanged."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "initial_home_approach",
+      "stage": "initial_home_approach",
+      "doctor": "That concern is important. At that point, I recommend using an ordinary end-of-work transition by going to the living room, changing out of your work clothes, and washing your face before making the next decision. This would not cover drinking, social settings, or ordinary cigarettes, and it would not be called a lapse when no quit attempt had begun. What concerns remain about the plan as a whole?",
+      "patient": "The work part could still turn into one more thing on my list. I am willing to consider the experiment without deciding to quit or cut down."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "You’re right that the earlier version asked too much, so let’s simplify it. When it is practical, place the cigarettes or device far enough away to interrupt the automatic reach. If the setting gets in the way, skip the plan that time instead of adding pressure. Next time, we’ll review whether it was usable and what happened with smoking. What would you change to make that workable this week?",
+      "patient": "Moving the pack is the part that does not fit for me. Before we choose another option, I need one usable step rather than a list of ideas."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out moving the pack or changing access. Before considering anything else, what would make the next plan feel usable?",
+      "patient": "When I have very little room to think, I need a step that does not depend on extra tasks."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "confirmed_plan_status",
+      "stage": "confirmed_plan_status",
+      "doctor": "You can leave the plan open, or consider adding another work task because it fits the limit you just set. Let’s focus on one workable change for the next week. When the work pressure builds, name the next practical task and begin only that task. When the step would create a problem, do not force it; simply notice that it did not fit. At our next conversation, we’ll review how well it fit and what happened afterward. Could you see yourself trying that when the cue comes up?",
+      "patient": "The part I am willing to try is using my usual work list for one clear next step. I would rather learn from that one piece first."
+    }
+  ],
+  "doctor_close": "We can pause the work here. Keep the experiment limited to the one practical action. We’ll review whether the step fit the moment.",
+  "patient_close": "The smaller version makes sense to me. I can use the one work step when it is practical. We can see next time whether it belonged in the situation at all."
+}

@@ -1,0 +1,276 @@
+{
+  "patient_id": "pt_353c51736077f685",
+  "profile_id": "pt_353c51736077f685",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "follow_up_and_current_smoking",
+      "doctor": "Welcome back. Please describe how smoking has been since your last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "Things have eased since the worst days, but I still smoke on most days. I usually smoke about six or seven cigarettes, and I smoke more when work is especially difficult, although I am not keeping an exact count. My last cigarette was about an hour before this visit. Cigarettes are all I smoke. These plans were easier to use than the earlier ones, but they did not change everything.",
+      "stage": "follow_up_and_current_smoking"
+    },
+    {
+      "controller_key": "delayed_cigarette_experience",
+      "doctor": "Please describe what you notice when you put off a cigarette.",
+      "exchange_id": "v3_e02",
+      "patient": "The urge gets loud and takes over much of my attention. I become edgy, restless, and more likely to snap at someone. I can stand it without losing control, but smoking stays on my mind until I have a cigarette.",
+      "stage": "delayed_cigarette_experience"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite_and_mood",
+      "doctor": "Please update me on your sleep, concentration, appetite, and mood.",
+      "exchange_id": "v3_e03",
+      "patient": "My sleep has not changed much. Concentrating is harder when work becomes chaotic, but I cannot tell whether that comes from work or from waiting to smoke. I eat more snacks when I delay a cigarette. I feel tired and frustrated, but I have not felt unusually depressed or anxious.",
+      "stage": "sleep_concentration_appetite_and_mood"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "Please describe any effects these urges have had on your responsibilities or safety, including while driving.",
+      "exchange_id": "v3_e04",
+      "patient": "I am still handling what needs to be done at work and at home, although smoking breaks interrupt me. I sometimes want a cigarette while driving home, but I do not handle cigarettes, my phone, or anything else while the car is moving. I have not felt out of control or thought about harming myself.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "historical_medication_and_nicotine_product_review",
+      "doctor": "Please review your current and past use of medication or nicotine replacement for smoking.",
+      "exchange_id": "v3_e05",
+      "patient": "I have not started anything since the last visit. Years ago, I wore a nicotine patch for about two weeks. It may have eased the urge a little, but it made my skin itch, so I stopped using it. I tried nicotine gum only a few times because I did not like the taste, and it made me feel queasy or gave me hiccups. I have never used lozenges, varenicline, or bupropion.",
+      "stage": "historical_medication_and_nicotine_product_review"
+    },
+    {
+      "controller_key": "review_frame_and_prior_plan_history",
+      "doctor": "I will review each current plan by looking at when it was available, what you were able to do, what made it difficult, and what happened afterward. Partial use, forgetting a step, or finding that a step does not fit tells me to reassess the plan rather than blame your effort. The three-minute crisis exercise was hard to remember and assumed you could stop when work did not allow it. We also removed the demands to stop after one cigarette or immediately move cigarettes out of reach. How does that plan sound to you?",
+      "exchange_id": "v3_e06",
+      "patient": "Yes, that is accurate. I could use some parts of the newer plans, but they did not solve everything. I do not want difficult or impossible steps counted against me, and I do not want the earlier demands added back.",
+      "stage": "review_frame_and_prior_plan_history"
+    },
+    {
+      "controller_key": "work_plan_opportunities_and_first_use",
+      "doctor": "Please describe what occurred on the two workdays covered by the revised task-list plan.",
+      "exchange_id": "v3_e07",
+      "patient": "Both opportunities happened. The deadline changed again on the first day, and an urgent request came near the end of the second day. I noticed the problem before the backlog took over on the first day, but the second day was already getting out of hand when I caught it.",
+      "stage": "work_plan_opportunities_and_first_use"
+    },
+    {
+      "controller_key": "work_plan_exact_steps",
+      "doctor": "Please walk me through exactly what you did on the first day.",
+      "exchange_id": "v3_e08",
+      "patient": "The task list was already open, so I picked one task for that work period and marked one item that could wait. There was a real question about the deadline, so I asked that specific question. I did not contact my manager merely to report that I was having a difficult day.",
+      "stage": "work_plan_exact_steps"
+    },
+    {
+      "controller_key": "work_plan_fallback",
+      "doctor": "Please describe how you used the fallback on the second day.",
+      "exchange_id": "v3_e09",
+      "patient": "I did not invent a stopping time when work was not going to let me stop. I chose the single task that had to come next and left the others for the following work period. It was not as orderly as the first day, but I no longer had to keep every unfinished task in my head at once.",
+      "stage": "work_plan_fallback"
+    },
+    {
+      "controller_key": "work_plan_effect_burden_and_smoking_outcome",
+      "doctor": "Please describe how the work step affected the workload, the burden of the plan, and your smoking on those two days.",
+      "exchange_id": "v3_e10",
+      "patient": "It helped me see what deserved my attention next. On the first day, I finished the task I had chosen before leaving, which delayed the cigarette until after work. On the second day, I still smoked around the end of the workday. The amount of work did not decrease, and I still had no dependable time when I was allowed to leave. The step was manageable when I noticed the problem early, but it felt like one more task after everything became urgent. It changed the timing slightly, but I still smoked.",
+      "stage": "work_plan_effect_burden_and_smoking_outcome"
+    },
+    {
+      "controller_key": "work_plan_interpretation",
+      "doctor": "My assessment is that you completed the full step when an early opportunity appeared and used the fallback properly when it did not. The plan organized the immediate work and delayed one cigarette, but it could not reduce the workload or give you permission to end the day. Those are limits of the plan and the workplace, not failures on your part. Please tell me whether that matches your experience.",
+      "exchange_id": "v3_e11",
+      "patient": "Yes, it does. The plan helped me decide what to do next, but it did not change why I was staying late or make the workday end.",
+      "stage": "work_plan_interpretation"
+    },
+    {
+      "controller_key": "work_exit_opportunities",
+      "doctor": "Please tell me what occurred during the seven days of the coworker-offer and work-exit plan.",
+      "exchange_id": "v3_e12",
+      "patient": "I had several urges, and coworkers offered me cigarettes three times. I did not immediately follow the usual smoking route. When I was allowed to leave, I used the regular exit that was not part of that route. I took the ten-minute walk on two days. On a different day, I remained stuck at the office, so I did not force myself to walk. When I could finally leave, I went directly home.",
+      "stage": "work_exit_opportunities"
+    },
+    {
+      "controller_key": "work_exit_privacy_safety_and_access",
+      "doctor": "Please describe how the exit routine fit your circumstances on the days you used it.",
+      "exchange_id": "v3_e13",
+      "patient": "The walk was safe, allowed, practical, and private on both days. It felt like a real break between work and home. It could not help while I was still trapped in the office, and I was not going to act as though I could leave when I could not. I kept the cigarettes in their usual fixed place at home instead of carrying them when I left work, which made it harder to light one automatically. I still thought about them, but I was less irritable and preoccupied than when I had tried keeping the pack completely away.",
+      "stage": "work_exit_privacy_safety_and_access"
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "work_exit_privacy_safety_and_access_followup_1",
+      "stage": "work_exit_privacy_safety_and_access",
+      "doctor": "What happened with smoking after that?",
+      "patient": "I also kept my hands off cigarettes and everything else while driving."
+    },
+    {
+      "controller_key": "work_exit_target_effect",
+      "doctor": "Please tell me how the routine affected the familiar smoking route and the timing of cigarettes.",
+      "exchange_id": "v3_e15",
+      "patient": "I stayed away from the usual route after all three offers. Each of the two walks delayed a cigarette, and on one of those days I waited until I reached home. I still smoked later on some days, so the routine helped a little without solving the whole problem.",
+      "stage": "work_exit_target_effect"
+    },
+    {
+      "controller_key": "work_exit_interpretation",
+      "doctor": "My assessment is that the walk interrupted the familiar route and delayed smoking when you were free to leave. Its privacy made it acceptable, but it could not remove the urge or help while work kept you inside. Please tell me whether that interpretation fits.",
+      "exchange_id": "v3_e16",
+      "patient": "Yes, that fits. Having privacy mattered, but a walk cannot help much when I am still unable to leave the office.",
+      "stage": "work_exit_interpretation"
+    },
+    {
+      "controller_key": "same_day_lapse_response",
+      "doctor": "Please describe what you did after the first cigarette in the episode we have been reviewing.",
+      "exchange_id": "v3_e17",
+      "patient": "I handled it better than I had before. I did not decide that the whole effort was ruined. Because I already had cigarettes at home, I did not buy a replacement pack on the way home that day. I smoked another cigarette later, but I treated it as a separate choice instead of telling myself that the first cigarette made the rest of the day pointless.",
+      "stage": "same_day_lapse_response"
+    },
+    {
+      "controller_key": "lapse_response_appraisal",
+      "doctor": "Please describe how that response felt afterward and what limits it had for you.",
+      "exchange_id": "v3_e18",
+      "patient": "It felt manageable and did not cause much shame. I can try it without predicting the outcome. On that particular day, I was able to pass up buying one on the way home. I still smoked later, but I did not treat the first cigarette as proof that I had failed at everything.",
+      "stage": "lapse_response_appraisal"
+    },
+    {
+      "controller_key": "lapse_and_relapse_language",
+      "doctor": "A single cigarette can be called a lapse or slip, while a return toward regular smoking can be called a relapse. Those terms do not erase the roughly ten months when you did not smoke. Please tell me how well that wording describes your experience.",
+      "exchange_id": "v3_e19",
+      "patient": "It mostly describes it, but I do not want relapse to sound as though everything is fixed and permanent again. I am smoking regularly, but the amount has varied and has fallen since the worst stretch.",
+      "stage": "lapse_and_relapse_language"
+    },
+    {
+      "controller_key": "recent_episode_setting_and_body_signals",
+      "doctor": "Please describe the beginning of a recent episode that ended with smoking.",
+      "exchange_id": "v3_e20",
+      "patient": "An urgent request had turned the day into another late one. Unfinished work kept piling up, and there was no real time when I was allowed to finish. I had barely eaten and was tired. It was not as severe as the worst stretch, but I still felt trapped near the end of the day. My jaw and shoulders tightened, and I felt hungry, restless, and annoyed that people kept adding work. I also felt a strong physical urge for a cigarette, and I honestly do not know which part came first.",
+      "stage": "recent_episode_setting_and_body_signals"
+    },
+    {
+      "controller_key": "recent_episode_need_and_meaning",
+      "doctor": "Please tell me what you wanted from the cigarette beyond relief from the physical urge.",
+      "exchange_id": "v3_e21",
+      "patient": "I wanted a few minutes when nobody expected an answer from me. I wanted to stop carrying all the unfinished work in my head and have some private time to leave the day behind. The urge for nicotine was real, but being alone and finally feeling allowed to stop mattered just as much.",
+      "stage": "recent_episode_need_and_meaning"
+    },
+    {
+      "controller_key": "recent_episode_access_action_and_effect",
+      "doctor": "Please describe how the cigarette became available and what happened after you smoked it.",
+      "exchange_id": "v3_e22",
+      "patient": "That day, I took the walk and then went home, where the cigarettes were kept in their regular fixed place. I still wanted one, so I smoked instead of waiting longer. On separate days, a coworker offered me a cigarette before I left work. Smoking made me feel calmer for a few minutes and gave me the private pause I wanted. It did not finish the work, change the deadline, give me food, or make me less tired.",
+      "stage": "recent_episode_access_action_and_effect"
+    },
+    {
+      "controller_key": "recent_episode_warning_signs",
+      "doctor": "Please tell me what warned you that you might smoke again after the first cigarette.",
+      "exchange_id": "v3_e23",
+      "patient": "The workday still had no endpoint, I had not eaten enough, and the urge was taking almost all my attention. I also noticed myself thinking that it was only one cigarette. Because cigarettes were available at home, having a second one was easy.",
+      "stage": "recent_episode_warning_signs"
+    },
+    {
+      "controller_key": "helpful_coping_and_prior_smoke_free_support",
+      "doctor": "Please describe what has helped recently and what supported the earlier ten months when you did not smoke.",
+      "exchange_id": "v3_e24",
+      "patient": "Walking after work still helps me settle down, and making tea helps too. Talking with my partner can calm me, but I do not want my partner checking whether I smoked. During those ten months, not having cigarettes around also helped. Now, simply hiding them makes me think about them more.",
+      "stage": "helpful_coping_and_prior_smoke_free_support"
+    },
+    {
+      "controller_key": "morning_and_after_dinner_patterns",
+      "doctor": "Please describe how the morning and after-dinner cigarettes differ from the cigarettes connected with work.",
+      "exchange_id": "v3_e25",
+      "patient": "They still feel like separate patterns. I usually have the morning cigarette within thirty to forty-five minutes of waking, and it feels as though my body expects it. The after-dinner cigarette happens almost automatically, even after a calm day. I do not know how much is habit and how much is craving. Neither cigarette was included in these plans.",
+      "stage": "morning_and_after_dinner_patterns"
+    },
+    {
+      "controller_key": "current_appraisal_and_uncertainty",
+      "doctor": "Please describe what you understand about the earlier increase in smoking and the decrease that followed.",
+      "exchange_id": "v3_e26",
+      "patient": "The pressure is usually strongest when I am overloaded, hungry, or exhausted and want a break that nobody can question. I want quiet and a way to leave the workday behind. My body wants nicotine too, but I cannot tell whether that urge starts first or builds as the pressure rises. I smoked more when deadlines changed, urgent requests arrived, I missed meals, and I stayed late. I smoked less when work became somewhat calmer and leaving the office did not lead so automatically to a cigarette.",
+      "stage": "current_appraisal_and_uncertainty"
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "current_appraisal_and_uncertainty_followup_1",
+      "stage": "current_appraisal_and_uncertainty",
+      "doctor": "What made the result mixed?",
+      "patient": "I still do not feel as though I deliberately regained complete control."
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "My current assessment is that you smoke on most days, usually about six or seven cigarettes, after a brief increase to about ten or eleven a day. The task list helped you choose the next job and delayed one cigarette when you noticed the problem early, but it could not reduce the amount of work. The walk fit better than a visible workplace pause because it gave you privacy when you were allowed to leave, although it could not help while you remained stuck in the office. What would you change in that summary?",
+      "exchange_id": "v3_e28",
+      "patient": "Most of that is right, but I want the small improvements kept in proportion. The list helped me choose the next task, and the walk gave me privacy, but neither changed my job. I cannot follow a plan that assumes I can leave whenever I want a cigarette. I still do not know whether stress or craving comes first, and I want the morning and after-dinner cigarettes kept separate from the work problem.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "planning_explanation",
+      "doctor": "I recommend keeping two plans because they address different parts of what you described. The work plan is meant to ease the strain of holding an expanding day in your head by sorting what requires attention now, what can wait, and whether a real decision is needed. You may change or stop either plan, and neither requires a promise not to smoke. Please tell me how you feel about keeping the plans separate. How does that plan sound to you?",
+      "exchange_id": "v3_e29",
+      "patient": "I understand why they address different problems, but I worry that they could become two more things people say I did wrong.",
+      "stage": "planning_explanation"
+    },
+    {
+      "controller_key": "initial_work_option",
+      "doctor": "My first draft of the work plan would apply to two late or unusually overloaded workdays during the next two weeks. You would note a deadline or scope issue only if one truly existed, ask one specific question if needed, and return to the task. If the list were closed or the situation were already too advanced, you would choose the single next task and leave everything else for the following work period. Please tell me where this draft may not fit your workday. How does that plan sound to you?",
+      "exchange_id": "v3_e30",
+      "patient": "It could help if the list is already open and I notice the problem early enough. Once an urgent request has taken over the day, sorting things can feel like one more job. I cannot promise to stop and do it after the day has already started falling apart.",
+      "stage": "initial_work_option"
+    },
+    {
+      "controller_key": "initial_work_exit_option",
+      "doctor": "My first draft of the work-exit plan would last seven days. Once work allowed you to leave, you would use the ordinary nonsmoking exit and take a private ten-minute walk. When feasible, you could pass up buying a replacement pack on the way home that day. There would be no quit date, immediate demand to stop smoking, promise of no cigarettes, forced disposal, explanation to coworkers, coworker assistance, or partner monitoring. How does that plan sound to you?",
+      "exchange_id": "v3_e31",
+      "patient": "I cannot count on being able to walk because I am sometimes still stuck at work. Keeping cigarettes away has made me think about them more in the past. I also do not want buying a pack to become something I can fail at. I am willing to try something, but I cannot promise that it will work.",
+      "stage": "initial_work_exit_option"
+    },
+    {
+      "controller_key": "objection_and_material_revision",
+      "doctor": "Your concerns identify where the drafts do not fit your circumstances; they do not mean you need to try harder. I am removing the timed pause during a work crisis and any requirement to open the task list. The work-exit plan will retain the ordinary exit and private walk because they helped when available, while going directly home will be a genuine fallback. Tea will be optional, and there will be no firm rule about access to cigarettes or buying a pack. How does that plan sound to you?",
+      "exchange_id": "v3_e32",
+      "patient": "Yes, they address my main concerns. I do not want to force the work step after the day has already fallen apart, pretend that I can always walk, or let buying a pack decide whether I did well.",
+      "stage": "objection_and_material_revision"
+    },
+    {
+      "controller_key": "brief_rehearsal",
+      "doctor": "Let us briefly rehearse the revised starting points. If your task list is already open when a deadline changes, mark one item for now and one that can wait. Raise a deadline or scope question only when a real decision is needed. Use the ordinary exit and walk when doing so is safe and practical. If work keeps you there, leave when permitted, go directly home, and make tea only if it gives you the privacy you want.",
+      "exchange_id": "v3_e33",
+      "patient": "Yes, this is closer to what I can actually do. I do not have to stop and build a plan in the middle of a mess, and going directly home is a real choice when walking is not possible.",
+      "stage": "brief_rehearsal"
+    },
+    {
+      "controller_key": "final_work_problem_solving_plan_v4",
+      "doctor": "The final work recommendation is version four and applies to two late or unusually overloaded workdays within the next two weeks. Use it at the earliest clear deadline change or urgent request while your current task list is already open and before the backlog fully develops, if such an opening occurs. On that list, mark one task for the present work period and one item to postpone. If a real question exists and asking it is feasible, ask one specific question and return to the current task. How does that plan sound to you?",
+      "exchange_id": "v3_e34",
+      "patient": "I can try it on two days that truly qualify. I can use it when the list is already open, and I can choose the next task if the day has gone too far. I am not saying that it will reduce the workload, give me a real stopping time, or stop me from smoking.",
+      "stage": "final_work_problem_solving_plan_v4"
+    },
+    {
+      "controller_key": "final_private_transition_and_lapse_plan_v4",
+      "doctor": "The final work-exit and lapse recommendation is version four and will continue for seven days. The plan has no quit date, immediate promise to stop smoking, guarantee of no cigarettes, disposal requirement, promise never to buy a pack, partner checking, coworker disclosure, diary, medication, or new nicotine replacement product. The goals are to interrupt the familiar route when possible, create a private break between work and home, and possibly delay or separate smoking from leaving work. How does that plan sound to you?",
+      "exchange_id": "v3_e35",
+      "patient": "I am willing to try it for seven days. I can walk when it is truly safe and possible, and I can make tea at home when I want it without turning it into a rule. I cannot promise that work will always let me leave, that I will quit smoking, that there will be no cigarettes, or that I will never buy a pack.",
+      "stage": "final_private_transition_and_lapse_plan_v4"
+    },
+    {
+      "controller_key": "separate_formulation_only_patterns",
+      "doctor": "For now, I will continue treating the morning and after-dinner cigarettes as separate patterns that we are still trying to understand rather than adding them to the current plans. We remain uncertain about how much either one reflects routine, nicotine craving, or both, and adding instructions now could create too much pressure. I am not adding a plan for either cigarette. Please tell me whether this respects the separation you requested.",
+      "exchange_id": "v3_e36",
+      "patient": "Yes, it does. That is outside the plan I am willing to try.",
+      "stage": "separate_formulation_only_patterns"
+    },
+    {
+      "controller_key": "follow_up_review_and_revision_rule",
+      "doctor": "At our next visit, we will review what you remember without requiring a diary. For the seven-day plan, we will separately review the coworker offers and urges you remember, the usual smoking route, whether leaving and walking were safe and practical, whether you went directly home, whether tea helped, every first or later cigarette, and each pack purchase. How does that plan sound to you?",
+      "exchange_id": "v3_e37",
+      "patient": "Yes, it feels fair. I can tell you what I remember without writing down every detail. If part of the plan does not help, or if I manage only some of it, I want us to change the plan instead of treating me as though I failed.",
+      "stage": "follow_up_review_and_revision_rule"
+    },
+    {
+      "controller_key": "safety_and_follow_up_timing",
+      "doctor": "Continue keeping your hands off cigarettes, your phone, and all other objects while driving. If an urge interferes with safe driving, pull over in a safe and lawful place. I am not starting medication or a new nicotine replacement product. We will meet again in about two weeks while leaving the roles of missed food, fatigue, work pressure, nicotine craving, and the separate automatic cigarettes unresolved. Please confirm your understanding of this follow-up plan.",
+      "exchange_id": "v3_e38",
+      "patient": "I will continue following the driving rule. I understand that we are not starting medication or a new nicotine replacement product and that we still do not know exactly how those parts fit together.",
+      "stage": "safety_and_follow_up_timing"
+    }
+  ],
+  "doctor_close": "We will treat these as two limited trials: version four of the work plan on two qualifying days and version four of the private work-exit and lapse plan for seven days. Helpful, mixed, or unhelpful results will guide what we keep or revise; they will not be used to judge whether you can quit. At the next visit, we will return to the work pressure, your need for privacy, the uncertainty about craving, and the separate morning and after-dinner patterns.",
+  "patient_close": "That feels fair. I will try version four of the work plan on two days that fit and version four of the work-exit plan for seven days, even though I may still smoke. I do not want mixed results or completing only part of a plan to be treated as failure."
+}

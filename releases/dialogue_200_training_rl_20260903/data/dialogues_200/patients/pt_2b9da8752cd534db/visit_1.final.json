@@ -1,0 +1,269 @@
+{
+  "patient_id": "pt_2b9da8752cd534db",
+  "profile_id": "pt_2b9da8752cd534db",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would you like us to work on today?",
+      "exchange_id": "v1_e01",
+      "patient": "I need help stopping smoking. I went without cigarettes for a few days last month, but I started again. I keep coming back to the idea of quitting.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Tell me about your smoking today and on a typical day.",
+      "exchange_id": "v1_e02",
+      "patient": "My last cigarette was about an hour ago, so I am still smoking. Most days I have around 18 cigarettes. It can be more when my anxiety gets bad.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "dependence_and_other_nicotine",
+      "doctor": "Walk me through your nicotine use starting from when you wake up.",
+      "exchange_id": "v1_e03",
+      "patient": "I usually have my first cigarette within 15 or 20 minutes of waking. Cigarettes are the only tobacco or nicotine product I use.",
+      "stage": "dependence_and_other_nicotine"
+    },
+    {
+      "controller_key": "main_barrier",
+      "doctor": "What do you experience when you put off smoking or try to stop?",
+      "exchange_id": "v1_e04",
+      "patient": "The craving is the worst part. It gets so strong that smoking feels like something I have to do immediately. I become restless and edgy, and my hands need something to do. My anxiety ramps up, and I lose my temper faster.",
+      "stage": "main_barrier"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite",
+      "doctor": "How are your sleep, attention, and eating affected during those attempts?",
+      "exchange_id": "v1_e05",
+      "patient": "I sleep less, usually about five hours and occasionally six. I still get my work done, but I have to read things again. I eat about the same, though I might snack a bit more.",
+      "stage": "sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "functioning",
+      "doctor": "How much do those changes interfere with your everyday responsibilities?",
+      "exchange_id": "v1_e06",
+      "patient": "I keep going to work and handle what needs doing, but everything takes longer. I also get into more arguments at home. Driving and basic daily tasks are still manageable.",
+      "stage": "functioning"
+    },
+    {
+      "controller_key": "mood_and_safety",
+      "doctor": "How have your mood and your sense of safety been recently?",
+      "exchange_id": "v1_e07",
+      "patient": "I have Bipolar II and severe anxiety. At night I sometimes feel hopeless, but I have not had suicidal thoughts or made a plan. I do not want to hurt myself.",
+      "stage": "mood_and_safety"
+    },
+    {
+      "controller_key": "proportionate_safety_followup",
+      "doctor": "Thank you for telling me directly. How are your safety, sleep, and energy today?",
+      "exchange_id": "v1_e08",
+      "patient": "I can keep myself safe today. I have not had a period where I needed much less sleep and felt unusually energized. I feel tired and wound up, not full of energy.",
+      "stage": "proportionate_safety_followup"
+    },
+    {
+      "controller_key": "prior_attempts",
+      "doctor": "What has your history of serious attempts to stop smoking been like?",
+      "exchange_id": "v1_e09",
+      "patient": "There have been several. I think three were serious, although I cannot remember all the dates. The longest I went without cigarettes was about two months.",
+      "stage": "prior_attempts"
+    },
+    {
+      "controller_key": "recent_attempt",
+      "doctor": "Please take me through your latest attempt, including how cigarettes came back into the picture.",
+      "exchange_id": "v1_e10",
+      "patient": "I made it five days without smoking. Then I had one cigarette, and before long I was back to smoking again.",
+      "stage": "recent_attempt"
+    },
+    {
+      "controller_key": "relapse_chain_setting",
+      "doctor": "Let us look closely at the day of that first cigarette. What had been going on before it happened?",
+      "exchange_id": "v1_e11",
+      "patient": "I was working. I had barely slept, I was behind on a task, and my anxiety was already high.",
+      "stage": "relapse_chain_setting"
+    },
+    {
+      "controller_key": "relapse_chain_body_and_thought",
+      "doctor": "What were you noticing physically and mentally at that point?",
+      "exchange_id": "v1_e12",
+      "patient": "My chest was tight, and I could not settle my hands. I felt really keyed up. The main thought was, \"I can't deal with this right now.\" I am not sure whether I thought that before the craving got very strong or afterward.",
+      "stage": "relapse_chain_body_and_thought"
+    },
+    {
+      "controller_key": "relapse_chain_access",
+      "doctor": "How did you get access to the cigarette?",
+      "exchange_id": "v1_e13",
+      "patient": "A coworker offered it to me while we were outside. I had not brought cigarettes with me. I said yes almost automatically.",
+      "stage": "relapse_chain_access"
+    },
+    {
+      "controller_key": "substance_context",
+      "doctor": "What part, if any, did alcohol, cannabis, or another substance play that day?",
+      "exchange_id": "v1_e14",
+      "patient": "I had not used alcohol or cannabis that day. I am trying to stop cannabis too, but it was not involved when this happened.",
+      "stage": "substance_context"
+    },
+    {
+      "controller_key": "relapse_chain_effect",
+      "doctor": "In the minutes after you smoked, what felt different and what did not?",
+      "exchange_id": "v1_e15",
+      "patient": "For a few minutes, I was calmer. Smoking kept my hands occupied and gave me an excuse to get away for a moment. The job was still waiting, though, and the anxiety did not actually disappear.",
+      "stage": "relapse_chain_effect"
+    },
+    {
+      "controller_key": "relapse_chain_escalation",
+      "doctor": "How did things unfold after the first cigarette?",
+      "exchange_id": "v1_e16",
+      "patient": "Later, I went out again when that coworker did and smoked another one. The next day I bought a pack. By the weekend, I was back to my normal amount.",
+      "stage": "relapse_chain_escalation"
+    },
+    {
+      "controller_key": "warning_signs",
+      "doctor": "When you look back now, what early warning signs stand out?",
+      "exchange_id": "v1_e17",
+      "patient": "I kept watching for people to head outside. I was also telling myself that one cigarette would not make a difference. I let the urge build until it was really hard to ignore.",
+      "stage": "warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What had ever helped you get through even part of an urge before it became overwhelming?",
+      "exchange_id": "v1_e18",
+      "patient": "A walk around the block took the edge off for a little while. It also helped to text my sister. Sometimes cold water and waiting ten minutes got me through it.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "current_cues",
+      "doctor": "When does smoking usually fit into the rest of your day?",
+      "exchange_id": "v1_e19",
+      "patient": "I smoke with my coffee in the morning and after I eat. Work stress brings it on too. At night, I tend to smoke when I am by myself.",
+      "stage": "current_cues"
+    },
+    {
+      "controller_key": "patient_meaning",
+      "doctor": "Without judging it, what did smoking provide for you during that work moment?",
+      "exchange_id": "v1_e20",
+      "patient": "It let me stop wrestling with the craving for a minute. It also gave me a fast way to step away from all the pressure.",
+      "stage": "patient_meaning"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "What experience have you had with nicotine patches, nicotine gum, or nicotine lozenges?",
+      "exchange_id": "v1_e21",
+      "patient": "I have tried a nicotine patch and used a small amount of nicotine gum. I have never tried nicotine lozenges.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "patch_history",
+      "doctor": "Tell me what you noticed while using the patch and why you stopped it.",
+      "exchange_id": "v1_e22",
+      "patient": "I wore the patch for about four days. It might have softened the craving a little, but I honestly could not tell. My skin was itchy, and my dreams became strange or much more vivid, so I quit using it.",
+      "stage": "patch_history"
+    },
+    {
+      "controller_key": "gum_history",
+      "doctor": "How did the nicotine gum go for you?",
+      "exchange_id": "v1_e23",
+      "patient": "I only used one or two pieces. The taste bothered me, and I felt slightly nauseated. I did not continue with it.",
+      "stage": "gum_history"
+    },
+    {
+      "controller_key": "prescription_history",
+      "doctor": "Have you ever taken varenicline or bupropion to help you stop smoking?",
+      "exchange_id": "v1_e24",
+      "patient": "No. I have never taken varenicline or bupropion.",
+      "stage": "prescription_history"
+    },
+    {
+      "controller_key": "medication_attitude_history",
+      "doctor": "What concerns have held you back from trying those medicines?",
+      "exchange_id": "v1_e25",
+      "patient": "The side effects worry me most. I already have mood and anxiety problems, and I am uncomfortable adding something when I do not know how it might affect me.",
+      "stage": "medication_attitude_history"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "Those five days without smoking remain meaningful. The first cigarette after stopping is a lapse or slip. The later return to the previous regular pattern is the relapse. In your case, the second cigarette, the pack purchase, and the return to usual smoking made up that later progression. The first cigarette mattered, but it did not wipe out the five smoke-free days or make the rest inevitable.",
+      "exchange_id": "v1_e26",
+      "patient": "Once I smoked the first one, I acted as if I had blown the whole thing. Then continuing seemed like it did not matter anymore.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "ambivalence_and_support",
+      "doctor": "That all-or-nothing response made it easier for one difficult lapse to lead to more smoking. What feels most frightening about another attempt?",
+      "exchange_id": "v1_e27",
+      "patient": "I worry that the cravings and irritability will become too much and I will not be able to function. One part of me wants cigarettes out of my life. Another part still sees them as the fastest way to calm down.",
+      "stage": "ambivalence_and_support"
+    },
+    {
+      "controller_key": "social_context",
+      "doctor": "How do the people around you affect your efforts to stop?",
+      "exchange_id": "v1_e28",
+      "patient": "My sister knows I have been trying. Several coworkers smoke, and sometimes they offer me a cigarette.",
+      "stage": "social_context"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Here is my understanding so far. Delaying nicotine brings strong craving, restless hands, irritability, poorer sleep, and some trouble concentrating. During the recent attempt, little sleep and work pressure left you strained. Smoking brought a brief pause and short-lived relief without removing either the work or the anxiety. Walking, cold water, a ten-minute wait, and contact with your sister have occasionally helped for a short time. What needs correcting in that summary?",
+      "exchange_id": "v1_e29",
+      "patient": "Most of it fits. The craving was a bigger problem than the work itself. Still, smoking gave me a break for a minute; it did not fix anything.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "That correction is important. I see two linked parts of the problem, not a lack of willpower. The first is the recurring craving and keyed-up physical state that appears when nicotine is delayed. Anxiety and poor sleep may amplify it, but not every anxious sensation can be labeled withdrawal. The cigarette supplies a short pause and brief relief while leaving the original pressure intact. How well does this way of separating the targets match what you lived through?",
+      "exchange_id": "v1_e30",
+      "patient": "It matches. Sometimes my body is demanding a cigarette, and sometimes I just need to get away from what I am doing. They often hit at the same time, but they do not feel exactly the same.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "planning_root_option",
+      "doctor": "Since you want to stop but do not want to choose a firm quit date yet, I recommend beginning with a small preparation trial rather than an all-or-nothing commitment. One part will address the keyed-up physical state. You may use it before a difficult task if the opportunity arises, but that extra use is optional. We should reconsider it if it increases panic or dizziness, worsens unfamiliar chest symptoms, or becomes another task you feel compelled to perform perfectly. How does that plan sound to you?",
+      "exchange_id": "v1_e31",
+      "patient": "I understand the point. I am not sure I could manage it twice every day, especially if one of those times had to happen when I was already behind at work.",
+      "stage": "planning_root_option"
+    },
+    {
+      "controller_key": "planning_work_option",
+      "doctor": "The work part of the same trial will target the break-and-offer sequence directly rather than trying to settle your entire body. If leaving the task is impossible, use the water and brief pause at your desk instead of abandoning the whole plan. If you then find yourself heading toward buying a pack, one text to your sister is available as optional support; she will not supervise the plan. What is your reaction to this recommendation?",
+      "exchange_id": "v1_e32",
+      "patient": "It fits the work situation better. I do not want coworkers questioning me, though, and there are times when I genuinely cannot step away from a task. I would also feel watched if I had to text my sister whenever this happened.",
+      "stage": "planning_work_option"
+    },
+    {
+      "controller_key": "objection_response",
+      "doctor": "Those limits make sense. A plan intended to reduce pressure should not add another burden, require personal disclosure, depend on access to a special room, or make your sister responsible for enforcing it. The timing also needs to remain simple and early, before the craving reaches its peak, rather than demanding a complicated routine when you are already overwhelmed.",
+      "exchange_id": "v1_e33",
+      "patient": "Yes. It has to be private and easy to remember. I also cannot say that I will be able to leave my work every time.",
+      "stage": "objection_response"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Then I will revise the recommendation around those boundaries. If sitting still and attending inward makes you more agitated, use the slow movement version instead of forcing yourself through it. We will change the cue, location, support, fallback, or replacement if the pause does not provide a genuine break, privacy becomes harder, coworker pressure increases, essential work is repeatedly disrupted, you only remember the strategy after the urge is urgent, or smoking still consistently leads to a second cigarette or a pack. Do these revised boundaries feel realistic?",
+      "exchange_id": "v1_e34",
+      "patient": "Yes, they are more manageable. I can probably do the morning exercise once a day and keep water at my desk. I may try one different break at work. I can try it without predicting the outcome.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "I hear a specific and limited agreement, and I will not expand it. For seven days, you are willing to try the four-minute morning practice once daily, keep cold water at your desk when practical, and use one private non-smoking break during one selected workday. If you smoke, that event will matter but it will not cancel the time you went without smoking or require you to have another cigarette or buy a pack. Is that an accurate account of what you are willing to do?",
+      "exchange_id": "v1_e35",
+      "patient": "Yes, I can try those parts. I still do not know how well I will cope with the cravings, but I am willing to find out what happens.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "review_point",
+      "doctor": "We can meet again in about a week if that still works for you. We will review whether you remembered the morning practice and what you noticed afterward, what occurred during the chosen work break, whether you accepted an offer or smoked, whether smoking was followed by another cigarette or a pack purchase, and whether the redesigned break met your need to step away. We will consider sleep, concentration, anxiety, mood, and general functioning separately so that one result does not get used to explain everything. What stands out to you about what happened?",
+      "exchange_id": "v1_e36",
+      "patient": "A week works for me. I would prefer to talk about what really happened instead of making a huge commitment now.",
+      "stage": "review_point"
+    },
+    {
+      "controller_key": "close",
+      "doctor": "We have a modest starting trial without claiming that the larger problem is settled. You are still smoking, your cravings remain strong, and you have not agreed to a firm quit date or a fully smoke-free day. For now, we are learning whether the morning practice and one redesigned work break create a little space for choice before the urge becomes urgent.",
+      "exchange_id": "v1_e37",
+      "patient": "All right. I can begin with the morning practice and one different break at work.",
+      "stage": "close"
+    }
+  ],
+  "doctor_close": "We have a modest starting trial without claiming that the larger problem is settled. You are still smoking, your cravings remain strong, and you have not agreed to a firm quit date or a fully smoke-free day. For now, we are learning whether the morning practice and one redesigned work break create a little space for choice before the urge becomes urgent.",
+  "patient_close": "All right. I can begin with the morning practice and one different break at work."
+}

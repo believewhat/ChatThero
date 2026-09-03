@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_f2a19a06a0f05135",
+  "profile_id": "pt_f2a19a06a0f05135",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Tell me how your smoking and the two small plans have gone since our last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "I used both plans. I still smoke every day, usually nine or ten cigarettes, although I get closer to eleven on especially rough workdays. My last cigarette was about forty minutes ago. I still usually have my first one within thirty minutes of waking and before coffee. I did not stop smoking, but each plan helped a little in a different way.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "Please walk me through what happened on the two workdays when you used the morning setup.",
+      "exchange_id": "v3_e02",
+      "patient": "On the first day, I spent about three minutes looking at my calendar and inbox before I opened the whole backlog. I chose the figures, wrote down the next step, and set aside a normal fifteen-minute block. I used most of that block. The figures were a little clearer afterward, and I felt slightly less boxed in. I still took my usual break and smoked. On the second day, I chose a different unfinished item and wrote down the next step.",
+      "stage": "work_plan_review"
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "work_plan_review_followup_1",
+      "stage": "work_plan_review",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "A new message interrupted me, so I marked the item as waiting for information and left a question in the system I already use. I never reached the fifteen-minute block, and I did not make up the time. Writing down the question stopped me from going around in circles for a few minutes, but the pressure returned when more messages came in. I cannot say that I smoked less."
+    },
+    {
+      "controller_key": "work_plan_burden_and_appraisal",
+      "doctor": "How manageable did that work plan feel overall?",
+      "exchange_id": "v3_e04",
+      "patient": "The three-minute start was easier than trying to remember the old steps when I was already overwhelmed, but it still took effort. The saved work block sometimes felt like one more obligation hanging over me. It did not make me late or seriously agitated. I could manage it, but it was not effortless. Making one item clearer helped a little, although it did not solve the work pressure or change my smoking. When the message interrupted the block, I left it alone and carried on.",
+      "stage": "work_plan_burden_and_appraisal"
+    },
+    {
+      "controller_key": "body_plan_opportunities",
+      "doctor": "Tell me what happened when you used the movement plan at home.",
+      "exchange_id": "v3_e05",
+      "patient": "I used it in both situations we had discussed. One evening, when things were calm at home, I stood because that felt comfortable. I noticed the pull in my mouth and hands and the tightness across my shoulders. I moved my shoulders and upper body in a comfortable way, kept moving slowly while breathing out for longer, and then noticed how I felt. The other time was at home after coffee, when I was not driving and nothing urgent was happening. I did the same thing for about five minutes, and then I smoked right away.",
+      "stage": "body_plan_opportunities"
+    },
+    {
+      "controller_key": "body_plan_effects_and_burden",
+      "doctor": "How did the movement affect you while you were doing it?",
+      "exchange_id": "v3_e06",
+      "patient": "After the quiet evening use, my shoulders felt a little looser, although I do not know whether that came from moving or simply calming down. After coffee, the urge was less sharp for a short time, and I felt a little less trapped. My mouth and hands still wanted the cigarette. I smoked immediately afterward, and it gave me the usual brief relief. The movements were comfortable and easy enough to remember at home. Stopping to do them took effort, but it did not feel like punishment or like someone was secretly making me quit.",
+      "stage": "body_plan_effects_and_burden"
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "body_plan_effects_and_burden_followup_1",
+      "stage": "body_plan_effects_and_burden",
+      "doctor": "What happened with smoking after that?",
+      "patient": "I would not want to do it every morning or whenever I want a cigarette. Knowing that I could still smoke afterward mattered a lot."
+    },
+    {
+      "controller_key": "recent_warning_moment",
+      "doctor": "Describe any recent time when your smoking felt harder than usual to keep within its normal pattern.",
+      "exchange_id": "v3_e08",
+      "patient": "One morning, I decided to wait until after my first work call before smoking. I had not decided to quit or picked a quit date. I was only curious about whether I could wait longer. After about an hour and a half, I was extremely restless and wanted to stop waiting immediately. I smoked one cigarette. I did not buy another pack afterward or smoke more than I normally do. It felt as though the morning could have gone badly, but it did not turn into a whole day of extra cigarettes.",
+      "stage": "recent_warning_moment"
+    },
+    {
+      "controller_key": "concrete_craving_sequence",
+      "doctor": "Waiting that long after poor sleep while work pressure was building sounds very difficult. Please take me through that morning from before the urge started until after you smoked.",
+      "exchange_id": "v3_e09",
+      "patient": "I had slept badly and was alone at home drinking coffee before the call. A new work message appeared, and my mouth and hands immediately wanted a cigarette. Then I became restless and short-tempered, and my shoulders tightened. Another demand made me feel trapped. I remember thinking, \"I just need five minutes.\" The pack was in my coat pocket, so I did not need to go anywhere or ask anyone. Once I lit the cigarette, the urge fell fairly quickly. I felt less boxed in for a few minutes, but the message and the call were still waiting.",
+      "stage": "concrete_craving_sequence"
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "concrete_craving_sequence_followup_1",
+      "stage": "concrete_craving_sequence",
+      "doctor": "What happened next?",
+      "patient": "I was no more ready to deal with them than I had been before."
+    },
+    {
+      "controller_key": "meaning_and_prior_coping",
+      "doctor": "What did you want those five minutes to give you?",
+      "exchange_id": "v3_e11",
+      "patient": "I wanted a little space between the work and me, even if it lasted only a few minutes. I knew the cigarette would not fix the work. During my earlier quit attempt, walking around the block helped, and texting my sister sometimes broke up the moment. That morning, going for a walk felt like one more job. I also did not know whether my sister would be free, and I did not want her checking up on me.",
+      "stage": "meaning_and_prior_coping"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "I would not call that cigarette a lapse from abstinence because you had not started an attempt to remain smoke-free. A lapse means a cigarette or brief slip during an actual quit attempt, while relapse means returning toward the earlier regular smoking pattern. I understand this as a warning moment while you were seeing how long you could wait, and it did not lead to more smoking. Does that description fit?",
+      "exchange_id": "v3_e12",
+      "patient": "Yes, that is closer to what happened. I was seeing how long I could wait, not trying to quit. The craving became strong enough to worry me, but afterward I went back to my usual amount instead of smoking more.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "withdrawal_review",
+      "doctor": "What happens when you go longer than usual without a cigarette?",
+      "exchange_id": "v3_e13",
+      "patient": "It starts with a physical pull in my mouth and hands. If I keep waiting, I become restless and more irritable with people. My shoulders also begin to tighten. When the urge is strong, I reread messages or forget what I was doing. I sleep well enough most nights, although two nights this week were poor. I sometimes eat more snacks, but my appetite has not changed much overall.",
+      "stage": "withdrawal_review"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "What effect has smoking had on your daily life and safety?",
+      "exchange_id": "v3_e14",
+      "patient": "I am still getting my work and other necessary tasks done. I arrange my breaks around cigarettes, though, and I become irritated when I cannot take one. It gets in the way, and I feel embarrassed about it. I have not felt unsafe, and I have not had thoughts of harming myself. I still never smoke while driving.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "other_nicotine_and_aid_history",
+      "doctor": "Have you started or gone back to any quit-smoking medicine or nicotine replacement since our last visit?",
+      "exchange_id": "v3_e15",
+      "patient": "No, I have not started or gone back to nicotine gum, a lozenge, a patch, varenicline, bupropion, or any other quit-smoking medicine. Those experiences were all during my earlier attempt. I wore a patch every day for about four days and then stopped. It made me itch, caused vivid dreams, and seemed to interfere with my sleep. The craving may have been slightly less sharp on the first day, but I was never sure. I tried nicotine gum once. I disliked the taste and stopped before I had used enough to know whether it helped.",
+      "stage": "other_nicotine_and_aid_history"
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "other_nicotine_and_aid_history_followup_1",
+      "stage": "other_nicotine_and_aid_history",
+      "doctor": "What did you notice about the urge itself?",
+      "patient": "During that earlier attempt, I also spent several days smoking cigarettes while I was trying not to use cannabis. I felt as though I kept chasing nicotine, and the cravings seemed to last longer. I have never used a nicotine lozenge, varenicline, or bupropion."
+    },
+    {
+      "controller_key": "changed_context",
+      "doctor": "Those earlier quit aids caused real problems, which helps explain why you are not using them now. How has the rest of your life been since our last appointment?",
+      "exchange_id": "v3_e17",
+      "patient": "Work is still the main source of pressure. I missed lunch once because I was behind. I slept badly on two nights, but otherwise my sleep has mostly been okay. I had an occasional drink over the weekend, and I know alcohol can make me less careful. I still have not paid enough attention to cannabis to know how much it matters now. My sister and partner know that I am having a hard time, but I have not asked either of them to watch me. I am not sure that either one would be available when things became difficult.",
+      "stage": "changed_context"
+    },
+    {
+      "controller_key": "readiness_and_boundaries",
+      "doctor": "Where do you stand now on the possibility of stopping smoking?",
+      "exchange_id": "v3_e18",
+      "patient": "I am still thinking about stopping, but I cannot promise a quit date or say that I am ready to stop completely. I am tired of arranging my day around cigarettes, and I hate the cost and the smell. I do not want these small things turned into rules for every cigarette. Doing them does not mean that I should already be ready to quit.",
+      "stage": "readiness_and_boundaries"
+    },
+    {
+      "controller_key": "remaining_uncertainty",
+      "doctor": "What are you still unsure about?",
+      "exchange_id": "v3_e19",
+      "patient": "I still cannot tell whether my shoulders tighten because I have waited to smoke, because I am frustrated, or because both are happening. Nine or ten cigarettes might be a slight drop, but it could just be my usual ups and downs. I have not paid attention to cravings through an entire day or compared workdays with days off. I also do not know how much cannabis is involved right now. My sister or partner might not be available during a hard moment, although I would not want either person watching me anyway.",
+      "stage": "remaining_uncertainty"
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "remaining_uncertainty_followup_1",
+      "stage": "remaining_uncertainty",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "We still have not worked out exactly how long I have been smoking every day at this level."
+    },
+    {
+      "controller_key": "formulation_confirmation",
+      "doctor": "My current understanding is that you completed both limited plans, although neither was effortless. The early timing worked better than the dropped plan used during peak pressure, but the optional fifteen-minute block sometimes felt like another demand and was interrupted once by a new message. On the morning when you waited, poor sleep, coffee, a work message, and the physical craving appeared first. The reason for the shoulder tension remains uncertain. What have I missed or misunderstood?",
+      "exchange_id": "v3_e21",
+      "patient": "That is mostly right. The physical pull comes first, and work makes it much harder to wait. Both plans gave me a small amount of relief, but neither fixed much. That difficult morning was not an attempt to quit, and I did not smoke more afterward. I want the cause of the shoulder tightness left open because I honestly do not know what causes it. I also want it clear that the plans were manageable but still took effort. I was not refusing to do them.",
+      "stage": "formulation_confirmation"
+    },
+    {
+      "controller_key": "prior_plan_interpretation",
+      "doctor": "I agree, and I want to describe the earlier plans accurately. The earlier work plan involving the pack and a walk also remains closed. Moving the pack gave you only a brief and irritating pause, while the walk felt punitive, was impractical during urgent work, and might have made you late. The lapse plan remains available only if you make a future quit attempt, and the recent warning moment did not activate it. Does this account match your experience?",
+      "exchange_id": "v3_e22",
+      "patient": "Yes. I do not want the old walk at work brought back as something I have to do. The newer plans showed me a little about what I can manage and what helps for a short time. They did not mean that I am ready to quit, and they did not clearly reduce how much I smoke.",
+      "stage": "prior_plan_interpretation"
+    },
+    {
+      "controller_key": "work_pressure_v3",
+      "doctor": "Because the early work setup was manageable and brought some clarity, I recommend keeping the early timing while removing the fifteen-minute block that became an extra obligation. On two ordinary workdays during the next two weeks, before you open the full backlog and before the pressure peaks, spend about three minutes using the calendar, inbox, or project system you already have. Add one ordinary next step or one specific question. How does this recommendation sound to you?",
+      "exchange_id": "v3_e23",
+      "patient": "It sounds more manageable if it really stops after three minutes and does not lead into another block of work. I can do it on two workdays. That is outside the plan I am willing to try. I also need to be free to smoke afterward without anyone treating that as a failure.",
+      "stage": "work_pressure_v3"
+    },
+    {
+      "controller_key": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding another work task as the main plan, so I am leaving moving the pack or changing access out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "exchange_id": "v3_e24",
+      "patient": "For me to choose the step myself, the next action should stay small and flexible.",
+      "stage": "shared_decision_keep_selected_plan"
+    },
+    {
+      "controller_key": "home_after_coffee_walk_v1_revision",
+      "doctor": "Your concern is reasonable. Repeating the old pack-and-walk setup at home would keep the same features that made it burdensome. I am removing the pack relocation, any planned delay, any requirement to walk before smoking, and any repeated record of cravings. My revised recommendation is one optional after-coffee walk at home during the next two weeks, preferably on a day off or when you are not driving and have no urgent task. Is this narrower version acceptable?",
+      "exchange_id": "v3_e25",
+      "patient": "Yes, provided those limits stay in place. I might take one walk at home if the moment comes up and it feels manageable. I am only trying the step itself, without a smoking or tracking target. If the walk feels like one more burden, I may skip it. I do not want to write it down, make it up later, or have anyone check whether I did it.",
+      "stage": "home_after_coffee_walk_v1_revision"
+    },
+    {
+      "controller_key": "limited_acceptance_and_scope",
+      "doctor": "Our final agreement is therefore two separate and limited behavioral tests. The second is one optional familiar walk during a selected after-coffee craving at home, but only if it feels manageable. At follow-up, I will review how manageable each plan was, how much effort it took, what happened with work clarity, craving, shoulder tension, the trapped feeling, your sense of choice, and your smoking. Is that the agreement you are accepting?",
+      "exchange_id": "v3_e26",
+      "patient": "Yes, that is what I am agreeing to. I can use the three-minute work step twice as long as it stops there. I may take one walk at home if it feels manageable. I am only trying the step itself, without a smoking or tracking target. I want to leave tracking and reminders out. For now I am only trying the small step, and I may still smoke.",
+      "stage": "limited_acceptance_and_scope"
+    }
+  ],
+  "doctor_close": "You are leaving with two small, separate tests rather than instructions to quit. The work test keeps the early three-minute setup that gave you some clarity and removes the fifteen-minute block that added pressure. The optional home walk draws on something that helped before without moving your pack or making the walk a condition for smoking. You may smoke afterward, skip either test, miss a planned use, or stop if it becomes burdensome.",
+  "patient_close": "That works for me. I will use the three-minute work step twice, and I may take one walk at home if it feels manageable. Neither one means that I have chosen a quit date, and I do not want a small change made out to be more than it is."
+}

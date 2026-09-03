@@ -1,0 +1,178 @@
+{
+  "patient_id": "pt_3483baa39d4db29c",
+  "profile_id": "pt_3483baa39d4db29c",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Tell me how the past week went with smoking, urges, and the plans we made.",
+      "exchange_id": "v2_e01",
+      "patient": "I did not smoke. I could use the plans, but none of it felt easy. Coffee is still the biggest trigger. There were also a couple of afternoons when I wondered whether I would make it through work without smoking.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "current_smoking_and_nicotine_state",
+      "doctor": "What is your current smoking status?",
+      "exchange_id": "v2_e02",
+      "patient": "I still have not smoked since I quit. Cigarettes were the only tobacco product I used.",
+      "stage": "current_smoking_and_nicotine_state"
+    },
+    {
+      "controller_key": "craving_review",
+      "doctor": "Describe how the urges showed up this week.",
+      "exchange_id": "v2_e03",
+      "patient": "They came and went in waves. The bad ones lasted around five to ten minutes, I think. Coffee brought them on most strongly, especially after work. Pressure at work made them feel more urgent too. They were not there all day, but they felt very real when they hit.",
+      "stage": "craving_review"
+    },
+    {
+      "controller_key": "withdrawal_review",
+      "doctor": "How has quitting been affecting you physically and mentally this week?",
+      "exchange_id": "v2_e04",
+      "patient": "I am not as irritable as I was in the beginning. I still get impatient when I am tired or stressed, though. A strong urge makes me feel restless in my body. Sleep was normal most nights, with one or two rough ones. My focus has improved a little, but sometimes I still read the same thing more than once. I have been eating more snacks at night, but it has not gotten out of hand.",
+      "stage": "withdrawal_review"
+    },
+    {
+      "controller_key": "functioning_and_safety_review",
+      "doctor": "How have your daily functioning and safety been affected?",
+      "exchange_id": "v2_e05",
+      "patient": "I am still working, driving, cooking, doing errands, and spending time with people. Work went more slowly on two days, but I managed well enough. Driving has been fine. I have also stayed away from the smoking area at work. I have felt frustrated, but I feel safe. There has not been a major mood change, and I have not thought about hurting myself or anyone else.",
+      "stage": "functioning_and_safety_review"
+    },
+    {
+      "controller_key": "recent_strong_craving_setting",
+      "doctor": "Take me through the latest strong urge from the beginning.",
+      "exchange_id": "v2_e06",
+      "patient": "It happened Thursday after work. I had spent most of the afternoon stuck on a work problem, and I had barely eaten. I wanted coffee before the drive home. I forgot to choose my route before I left, so I wound up at the shop I usually use.",
+      "stage": "recent_strong_craving_setting"
+    },
+    {
+      "controller_key": "recent_strong_craving_chain",
+      "doctor": "That put several strong cues together at once. What happened from the time you reached the shop until you left?",
+      "exchange_id": "v2_e07",
+      "patient": "My shoulders felt tight, and I was all wound up. I was impatient and wanted to get away from the work situation. Part of it was a body craving, but part of it was wanting a break. I thought smoking would give me a reason to stop for a few minutes and help me face the drive home. I knew it would not fix the problem. I just wanted to be away from it briefly. Nobody offered me a cigarette. I went inside, saw the display, and started walking toward it. Then I remembered the route plan, turned around, and left without buying anything.",
+      "stage": "recent_strong_craving_chain"
+    },
+    {
+      "controller_key": "recent_strong_craving_coping",
+      "doctor": "You remembered the plan after moving toward the display and still got yourself out without buying cigarettes. What happened after you left?",
+      "exchange_id": "v2_e08",
+      "patient": "When I was safely outside and away from the shop, I walked for ten minutes and had some water. The craving dropped enough for me to drive home without smoking. It was manageable by then, and I neither bought cigarettes nor smoked. I was still tired, the work problem had not gone anywhere, and I still wanted a break. Coffee was still a trigger too.",
+      "stage": "recent_strong_craving_coping"
+    },
+    {
+      "controller_key": "coffee_plan_opportunity_review",
+      "doctor": "Tell me what happened across all of the coffee situations covered by the plan.",
+      "exchange_id": "v2_e09",
+      "patient": "There were four after-work coffee stops where the route could have taken me to the display shop. On three days, I made the decision before leaving work and went another way. Thursday was the day I forgot, entered the shop, remembered, and walked back out. After I was safely away, I walked for ten minutes. On a different day, I went straight home, so the situation never came up. I drank my morning coffee at home, where there was no cigarette display.",
+      "stage": "coffee_plan_opportunity_review"
+    },
+    {
+      "controller_key": "coffee_plan_availability_and_burden",
+      "doctor": "How workable was the coffee plan when you had to carry it out on your own?",
+      "exchange_id": "v2_e10",
+      "patient": "My partner could not respond on Thursday, but I was still able to leave and walk. That made it clear to me that I do better when an answer is not required. The plan kept me from buying cigarettes and got me away from standing there looking at them and picturing myself smoking one. The walk brought the urge down and felt like an actual pause. Still, it took more time, and the longer route was a nuisance on one of the days. I do not want to write down every craving.",
+      "stage": "coffee_plan_availability_and_burden"
+    },
+    {
+      "controller_key": "coffee_plan_appraisal",
+      "doctor": "Taking both the benefit and the inconvenience into account, how did the coffee plan fit you?",
+      "exchange_id": "v2_e11",
+      "patient": "I could use it, and it helped me turn away before I bought anything. I am not convinced it would feel manageable on the worst kind of workday. Coffee still sets off the craving, but now I know that getting away from the display and walking can help me get past that moment.",
+      "stage": "coffee_plan_appraisal"
+    },
+    {
+      "controller_key": "work_plan_opportunity_review",
+      "doctor": "When did the work pressure reach the point we had chosen as the cue for the plan?",
+      "exchange_id": "v2_e12",
+      "patient": "It reached that point on three afternoons. Another day was hectic, but I never had the same buildup, so I did not do the step that day.",
+      "stage": "work_plan_opportunity_review"
+    },
+    {
+      "controller_key": "work_plan_use_review",
+      "doctor": "Walk me through what you did on those three afternoons.",
+      "exchange_id": "v2_e13",
+      "patient": "On Tuesday and Wednesday, I spent about two minutes picking one thing to do next. I also named the problem that was outside my control. Then I worked on the chosen task for fifteen minutes and took a five-minute break somewhere away from the smoking area. On Friday, I picked the next task and identified the blocker, but an urgent call came in before I finished the work period. I never got to the planned break that time.",
+      "stage": "work_plan_use_review"
+    },
+    {
+      "controller_key": "work_plan_trial_interpretation",
+      "doctor": "The hectic day without the agreed cue was not an opportunity to use the plan. Tuesday and Wednesday were completed uses, while Friday was partial use because you started the sequence but the urgent call prevented the work block and break. What difference did you notice across those occasions?",
+      "exchange_id": "v2_e14",
+      "patient": "On the first two days, I stopped going in circles about the entire project. Getting one small piece done made it easier to let myself take a break, and I stayed away from the smoking area. The project was still behind, and I still felt pressure. Friday was different. Picking the next task helped a bit, but I stayed wound up because the break never happened.",
+      "stage": "work_plan_trial_interpretation"
+    },
+    {
+      "controller_key": "work_plan_burden_and_appraisal",
+      "doctor": "You were able to begin the sequence even on the interrupted day. How well did the work plan fit overall?",
+      "exchange_id": "v2_e15",
+      "patient": "The two-minute decision was easy enough. The fifteen-minute part was harder when the urgent call came up because stepping away made me feel guilty. I was glad it did not become a worksheet and that I did not have to contact the project lead or bring anybody else into it. Most of the time, it helped me get unstuck and take an ordinary break. I do not think it would be enough on its own during a terrible day. It made smoking feel less like my only excuse to stop, but the pressure was still waiting afterward.",
+      "stage": "work_plan_burden_and_appraisal"
+    },
+    {
+      "controller_key": "lapse_status_and_boundary",
+      "doctor": "Because you did not smoke, the same-day recovery plan was not needed. How do you feel about relying on it if the need arises?",
+      "exchange_id": "v2_e16",
+      "patient": "Having it spelled out helps, especially the rule about not buying a pack that same day. I cannot honestly promise that I would manage every step after smoking. I will not really know unless that situation happens.",
+      "stage": "lapse_status_and_boundary"
+    },
+    {
+      "controller_key": "underlying_pressure_and_smoking_function",
+      "doctor": "Describe what is usually going on when work pressure sits underneath the urge.",
+      "exchange_id": "v2_e17",
+      "patient": "Usually I am stuck, tired, and sometimes running on no lunch. My whole body feels keyed up. What I want is permission to stop for five or ten minutes. Smoking seems like the fastest excuse to get away. Then coffee brings in the old routine, so the thought appears sooner.",
+      "stage": "underlying_pressure_and_smoking_function"
+    },
+    {
+      "controller_key": "uncertainty_and_correction",
+      "doctor": "What parts of that explanation still feel uncertain to you?",
+      "exchange_id": "v2_e18",
+      "patient": "I do not know of some deeper reason underneath it. Bad sleep and missing a meal definitely make things worse, but I do not think there is a hidden issue I can name. With coffee, the craving feels more like my body and an old habit taking over. At work, it is more about wanting to escape the project for a while.",
+      "stage": "uncertainty_and_correction"
+    },
+    {
+      "controller_key": "historical_medication_boundary",
+      "doctor": "After the walk on Thursday, what parts of the situation had not changed?",
+      "exchange_id": "v2_e19",
+      "patient": "The urge had settled enough for me to drive, but I was still tired and wanted a break. The work problem was still there, and coffee still felt connected with smoking.",
+      "stage": "historical_medication_boundary"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is that you have remained abstinent despite continuing cue-linked cravings. The work plan was completed twice and helped on those days; on Friday, it was only partly carried out because the urgent call prevented the longer block and break. The treatment goal is to protect abstinence by addressing access to cigarettes and the need for a real work break without demanding perfect use or the disappearance of cravings. What needs correcting in that summary?",
+      "exchange_id": "v2_e20",
+      "patient": "That sounds close. Coffee hits me in a more automatic, physical way. Work is different because I mainly want out of the project for a few minutes. The work steps helped me settle on something I could actually do, but they did not make me feel ready for a truly awful day. Smoking gives me an excuse for a break; it does not really calm me or fix anything. I am still afraid that one cigarette on a bad day could turn into buying a pack and smoking regularly again. I do not see it as a hidden self-worth problem.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_plan_proposals_and_objection",
+      "doctor": "Based on what happened this week, my initial recommendation is one seven-day plan with a separate response for each pathway. Once safely stationary and away from the shop, you would use ten minutes of walking or ordinary movement and then continue your coffee or drive-home routine without buying cigarettes. If an urgent call interrupted the work block, you would identify the next task after the call and take the first available non-smoking break rather than count the day as a failure. What feels unworkable about that recommendation?",
+      "exchange_id": "v2_e21",
+      "patient": "I do not want to lose my after-work coffee routine, and I definitely do not want an even longer route. The display plan already costs extra time. On a day full of urgent calls, I cannot promise to work for fifteen minutes before doing anything else. That is exactly when taking time away makes me feel guilty. I also do not want this to depend on every step happening in order, my partner replying, another coffee shop being open, or me writing things down.",
+      "stage": "initial_plan_proposals_and_objection"
+    },
+    {
+      "controller_key": "revised_coffee_plan",
+      "doctor": "Your concerns rule out the home-first requirement and any plan that depends on extra travel, a different shop, your partner, or records. As you leave work, take a route that does not involve entering the display shop. Apply this at predictable after-work coffee cues for the next seven days. The purpose is to interrupt access to cigarettes while preserving the coffee routine when feasible, not to make the craving easy. How does this revision fit your limits?",
+      "exchange_id": "v2_e22",
+      "patient": "That works better for me. It keeps what helped without making me give up coffee after work, wait for my partner, hunt for a different shop, or record every urge. I expect it will still take effort. I am not expecting the craving itself to become easy.",
+      "stage": "revised_coffee_plan"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "For the work pathway, I recommend changing the order because the evidence suggests that the break itself is the function smoking has been serving. If an urgent call prevents the sequence, choose the next action after the call and take the first available non-smoking break rather than treating the interruption as a failure. Use this no more than once daily and only when the defined escalation occurs during the seven-day trial. What is your reaction to this break-first version?",
+      "exchange_id": "v2_e23",
+      "patient": "This order makes more sense to me. I can try taking a regular break first and then picking one manageable thing to do. It helps that fifteen minutes is just the limit, not something I have to finish, and that an urgent call does not ruin the whole thing. I still cannot promise that I will complete every part on a very bad day.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "The limited seven-day recommendation is therefore to leave or bypass the display shop at the after-work coffee cue, use ten minutes of ordinary movement only after you are safely stationary and away from the shop, and continue the routine without buying cigarettes. No detailed records, partner response, alternative coffee shop, workplace involvement, or perfect order is required. How willing are you to try the plan within those limits?",
+      "exchange_id": "v2_e24",
+      "patient": "I am willing to try it for the week with those boundaries. I am still unsure what I will manage on a really bad workday, but I know the steps. I can also use them without waiting for my partner.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "You remained abstinent through several genuine opportunities to smoke, including Thursday's close encounter with the cigarette display. The coffee sequence prevented purchase and smoking, although it took effort and added some inconvenience. This week does not require confidence, perfect order, disappearance of cravings, or a solution to the work problem. At follow-up, we will review completed and partial uses separately and change any part that proves to be a poor fit.",
+  "patient_close": "That feels manageable. A terrible workday still worries me, but I understand what I am trying. I also know the plan does not depend on my partner being available."
+}

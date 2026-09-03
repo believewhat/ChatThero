@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_e45046dca12a6358",
+  "profile_id": "pt_e45046dca12a6358",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_nicotine_state",
+      "doctor": "Tell me what has happened with your nicotine use and the two limited steps since our last visit.",
+      "exchange_id": "v5_e01",
+      "patient": "Very little has changed, honestly. I did not really do either step. A couple of times I caught myself reaching, but I did not move the supplies or send a question at work. I still use the vape off and on through much of the day. I do not know how much I use or what the nicotine concentration is. My first use is usually after coffee, probably within half an hour of waking, but I have never timed it. Cigarettes are not an everyday thing, and there are days when I do not smoke one.",
+      "stage": "opening_and_current_nicotine_state"
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "opening_and_current_nicotine_state_followup_1",
+      "stage": "opening_and_current_nicotine_state",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not think I have gone back to regular cigarette smoking, although I cannot account for every cigarette with complete certainty. I have not seriously tried to quit or cut down. I am still using nicotine, and this is not a quit attempt."
+    },
+    {
+      "controller_key": "work_plan_review_and_fit",
+      "doctor": "Walk me through what happened when the work cue appeared.",
+      "exchange_id": "v5_e03",
+      "patient": "It came up once. I was rereading an email and thinking that I could not deal with it, but I was already behind and could not find even three workable minutes. I left the email open. I did not send a factual question, add a clear action to my work queue, or close the email. I did not stay late to catch up either. Mostly, it felt like one more thing I had to remember when I was already struggling to keep up. I did not want it turning into another assignment. The email remained delayed, and just thinking about adding the step made me a little more tense.",
+      "stage": "work_plan_review_and_fit"
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "work_plan_review_and_fit_followup_1",
+      "stage": "work_plan_review_and_fit",
+      "doctor": "What else stood out to you?",
+      "patient": "Since I never did it, I have no idea whether it would have changed the pressure later or affected my nicotine use."
+    },
+    {
+      "controller_key": "work_plan_interpretation",
+      "doctor": "You noticed the cue, but there was no usable opening and the step already felt burdensome, so you did not start it. We still do not know whether it would help in a better-timed moment. What made that moment such a bad match?",
+      "exchange_id": "v5_e05",
+      "patient": "I was tired by then and already scrambling to catch up. I was not trying to refuse it. It simply did not fit into that day.",
+      "stage": "work_plan_interpretation"
+    },
+    {
+      "controller_key": "home_plan_review_and_safety",
+      "doctor": "Please tell me what happened with the home setup on the evening when you were alone and drinking.",
+      "exchange_id": "v5_e06",
+      "patient": "There was one evening like that. I did not put the vape and bong away before the first drink. I had a vague sense that I was supposed to change where they were, but I never acted on it. After I had been drinking, I did not rearrange anything or try to make myself pause. The vape stayed easy to reach, and I used it. I cannot tell whether I truly forgot or just did not want one more thing to handle. I was tired, and by then it sounded like a chore.",
+      "stage": "home_plan_review_and_safety"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "home_plan_review_and_safety_followup_1",
+      "stage": "home_plan_review_and_safety",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "Nothing was moved, so I do not know whether more distance would have changed the reach, the urge, or how much nicotine I used. I stayed inside, did not drive, and did not walk outdoors. There was no argument or separate safety problem."
+    },
+    {
+      "controller_key": "home_plan_interpretation",
+      "doctor": "The sober setup was not started, so we do not yet know its effect on access or nicotine use. At the same time, you did meet the safety goal by staying indoors and not driving or walking outside after drinking. How did it feel to retrieve the vape from its usual location?",
+      "exchange_id": "v5_e08",
+      "patient": "Nothing unusual happened because I had never moved it. I do not know whether going to a different place would have annoyed me or made things worse. That evening, I simply did not want to deal with the setup.",
+      "stage": "home_plan_interpretation"
+    },
+    {
+      "controller_key": "recent_episode_sequence",
+      "doctor": "Take me through one recent episode from the beginning, before you reached for nicotine.",
+      "exchange_id": "v5_e09",
+      "patient": "It followed a bad workday. When I got home, there was still a message waiting for a decision. I kept opening it and looking at it, but I did not want to choose where to start. I was by myself, I had been drinking, and the vape was nearby. My body felt tight and restless. I was tired and irritated too. I kept rereading the same message and thinking, \"I cannot deal with this today.\" Later it became, \"I cannot deal with this tonight.\" Eventually I reached the point where I just thought, \"Whatever.\"",
+      "stage": "recent_episode_sequence"
+    },
+    {
+      "controller_key": "recent_episode_function_and_effect",
+      "doctor": "You were carrying an unresolved decision while tired, irritated, alone, and drinking. Tell me what happened from the moment nicotine seemed appealing through the next morning.",
+      "exchange_id": "v5_e10",
+      "patient": "I wanted an escape more than anything. I wanted the feeling to quiet down, and I did not want to think about the message for a while. Nobody offered me anything. The vape was easy to get, and being alone after drinking made it easier to ignore the work problem. I remember using the vape. I think that was all, but I cannot promise that a cigarette did not happen too. There was a quick buzz, and I felt calmer for around fifteen or twenty minutes. The message still had no answer, and the work issue had not gone anywhere.",
+      "stage": "recent_episode_function_and_effect"
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "recent_episode_function_and_effect_followup_1",
+      "stage": "recent_episode_function_and_effect",
+      "doctor": "What did you notice from there?",
+      "patient": "The pressure returned, and I felt bad the next morning."
+    },
+    {
+      "controller_key": "lapse_relapse_and_withdrawal_boundary",
+      "doctor": "The remembered vape use is definite, while a cigarette remains uncertain. I will preserve that uncertainty. If one cigarette occurred and remained isolated, it looks like a lapse rather than a relapse to regular smoking. I also will not label the episode definite withdrawal without stronger information. Does that recording respect your concern?",
+      "exchange_id": "v5_e12",
+      "patient": "Yes. I do not want one cigarette that may or may not have happened used as proof that I am smoking regularly again. Please leave it uncertain, and do not decide that the whole episode was withdrawal.",
+      "stage": "lapse_relapse_and_withdrawal_boundary"
+    },
+    {
+      "controller_key": "warning_signs_coping_and_underlying_pressure",
+      "doctor": "Looking back, what stands out about the build-up to that reach and what you were trying to get away from?",
+      "exchange_id": "v5_e13",
+      "patient": "I had already been avoiding the work issue, and that message had been hanging over me. Drinking was a major warning sign. Being alone mattered, and so did having nicotine close by. At other times, walking, staying occupied, leaving the room, or putting some distance between me and nicotine has helped. That night I did not feel safe going outside after drinking, and I did not want to do much of anything else. The immediate problem was the message. I did not know what to answer first, and I did not want to pick a starting point.",
+      "stage": "warning_signs_coping_and_underlying_pressure"
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "warning_signs_coping_and_underlying_pressure_followup_1",
+      "stage": "warning_signs_coping_and_underlying_pressure",
+      "doctor": "What else stood out to you?",
+      "patient": "I was trying to get away from that decision for a while. I do not think there has to be some deeper reason."
+    },
+    {
+      "controller_key": "nicotine_gaps_and_functioning",
+      "doctor": "What do you notice during gaps of several hours without nicotine, including how those gaps affect your usual functioning?",
+      "exchange_id": "v5_e15",
+      "patient": "The craving can get pretty strong. I become edgy, irritable, and restless, and sitting still gets difficult. My focus is worse, so I sometimes read the same thing repeatedly. I still cannot separate nicotine withdrawal from stress and habit. My sleep is generally fine, and my appetite has not changed in any meaningful way. I continue working and running errands. I do put things off, though, and I can be short with people. I am still able to function.",
+      "stage": "nicotine_gaps_and_functioning"
+    },
+    {
+      "controller_key": "current_safety_and_alcohol_boundary",
+      "doctor": "How are you doing from a safety standpoint now and during that recent episode?",
+      "exchange_id": "v5_e16",
+      "patient": "I feel safe now, and I have not thought about harming myself or anybody else. After drinking, I did not drive or go walking outside. I have not handled nicotine or my phone while driving either. I do not want to do a separate alcohol review today. I honestly do not know the broader pattern well enough to describe the frequency, amount, or consequences.",
+      "stage": "current_safety_and_alcohol_boundary"
+    },
+    {
+      "controller_key": "prior_cessation_history",
+      "doctor": "For historical context only, tell me about any smoking-cessation medicines or nicotine-replacement products you have used and any previous efforts to stop or substantially reduce nicotine.",
+      "exchange_id": "v5_e17",
+      "patient": "I have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion. I have not tried any other nicotine-replacement product for stopping either, so I have no benefits or side effects from them to report. Prescription tablets still do not interest me. I have made several attempts on my own to stop or cut back a lot. The longest time without nicotine was roughly three or four weeks. Stressful events were usually what pulled me back toward it. Sometimes walking and keeping myself busy helped.",
+      "stage": "prior_cessation_history"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "My current understanding is that neither planned action was started during this interval. The vape produced a quick buzz and around fifteen or twenty minutes of calm, but it did not settle the message or prevent the pressure from returning. Habit and possible withdrawal during longer gaps could also contribute, but this episode does not let us rank those influences or call the discomfort definite withdrawal. What needs to be corrected?",
+      "exchange_id": "v5_e18",
+      "patient": "Most of it sounds right. Drinking and having the vape right there mattered at least as much as the work stress. Mostly, I did not want to decide what to do with the message. I do not want that turned into a deeper problem. I barely did either planned step, so I cannot know whether either one would help. Please do not call this definite withdrawal or say I have gone back to smoking cigarettes regularly.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "initial_planning_and_objection",
+      "doctor": "Your report suggests that work pressure and home access need to remain separate areas to address, with neither one judged by whether you use nicotine afterward. Before I revise the details, tell me what still feels wrong about the work route and the home route.",
+      "exchange_id": "v5_e19",
+      "patient": "A work question might move the email along, but I still do not see why it would change my nicotine use that night. The nicotine is doing something different for me. After drinking, I probably would not remember a break, and I might not care by then. I do not want one more assignment. I also do not want to feel judged because I used nicotine after trying something.",
+      "stage": "initial_planning_and_objection"
+    },
+    {
+      "controller_key": "work_v6_revision_and_limited_acceptance",
+      "doctor": "Across two consecutive reviews, repeated rereading was noticed only after you were already behind and did not start the intended handoff. If the next action is already obvious, place that single action in your existing work queue. There is no broader analysis, planned closeout, requirement to finish the item, or late catch-up work. Any effect on later pressure will be reviewed cautiously, while nicotine use remains a separate outcome. What is your reaction?",
+      "exchange_id": "v5_e20",
+      "patient": "I could try one small handoff if the missing fact or next action is already obvious and there is actually room for it. I am not going to force it, finish the entire item, or stay late. I can try it without predicting the outcome. I have not tried this version yet.",
+      "stage": "work_v6_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "home_v6_revision_and_limited_acceptance",
+      "doctor": "The memory-only instruction to move the supplies sometime before drinking also failed to start across two consecutive reviews, so I am stopping that cue as a bad match. On one feasible high-risk evening, when you settle into your usual seat and set down the first drink, move the vape and bong into one existing closed place farther away before taking the first sip. Do this only while sober, physically safe, and able to move them easily. How does this revised setup sit with you?",
+      "exchange_id": "v5_e21",
+      "patient": "I can probably move the vape and bong once when I sit down with the first drink, as long as it is simple and safe and I have not started drinking. That is outside the plan I am willing to try. I may still go get the vape and use it. I am not saying the move will lower the urge or make me stop, and I have not tried this version.",
+      "stage": "home_v6_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "plan_boundaries_and_follow_up",
+      "doctor": "Neither revised route is a quit attempt, a commitment to reduce, an abstinence promise, or something you must prove works. There is no quit date, nicotine count, formal log, diary, app, reminder system, supporter involvement, family disclosure, medication plan, nicotine-replacement plan, or separate alcohol review today. At the next visit, we will use ordinary memory to reconstruct whether a suitable opportunity occurred and what you actually did. Does this preserve your limits?",
+      "exchange_id": "v5_e22",
+      "patient": "Yes. I am not ready to quit. I can try the agreed step, but I may still smoke. I am only willing to consider these two small steps within those limits. I do not want tracking, monitoring, another person involved, an alcohol review today, medication, or a nicotine-replacement product.",
+      "stage": "plan_boundaries_and_follow_up"
+    }
+  ],
+  "doctor_close": "Neither revised version has been tried. If no real chance to try it appears or either route feels wrong, we will discuss that and revise or stop using it rather than call it failure. Next time, we will review the work item, home access, nicotine use, and safety as separate outcomes.",
+  "patient_close": "I feel safe now. I can try the agreed step, but I may still smoke."
+}

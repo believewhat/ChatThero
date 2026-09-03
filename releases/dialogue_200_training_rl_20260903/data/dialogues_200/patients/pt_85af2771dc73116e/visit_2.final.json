@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_85af2771dc73116e",
+  "profile_id": "pt_85af2771dc73116e",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_and_interval_review",
+      "stage": "opening_and_interval_review",
+      "doctor": "Welcome back. Tell me how smoking has gone and what happened when the work step came up.",
+      "patient": "I did a little, but not much changed. I am still smoking blunts, and I am not saying that I am ready to stop. I used the work step when the situation allowed it."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "What has your smoking generally looked like since then?",
+      "patient": "It is still happening most days. Usually, I smoke one blunt, though some days it is more, and there are days when I do not smoke at all. It is mostly after work, but weekends can be earlier. I cannot give you an exact amount because I still do not count."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "new_nicotine_exposure_check",
+      "stage": "new_nicotine_exposure_check",
+      "doctor": "What, if anything, has changed in the nicotine products or quitting medicines you use?",
+      "patient": "Nothing has changed. I have not smoked cigarettes by themselves or used chewing tobacco. The nicotine still comes only from the blunt wraps. I have never used nicotine patches, nicotine gum, nicotine lozenges, varenicline, or bupropion, and I have not started any new nicotine product or quitting medicine."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "prior_upstream_plan_review",
+      "stage": "prior_upstream_plan_review",
+      "doctor": "Tell me about any time you came home from work, found chores waiting, and tried the small task-start we had discussed.",
+      "patient": "There was one time. I came in tired and wound up, and the laundry was sitting there. I really did not want to touch it, but before I sat down, I put some clothes into the washer."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "prior_upstream_steps_and_effect",
+      "stage": "prior_upstream_steps_and_effect",
+      "doctor": "Take me through what happened after you started the laundry and what you noticed along the way.",
+      "patient": "I had not picked a stopping point, so I kept at it longer than I meant to. Then I got annoyed and quit. For a few minutes, coming home did not feel quite so abrupt, but it also felt as if I had to earn the right to relax by doing a chore. I still wanted the blunt, and I made one afterward. I was still tired, and the rest of the chores had not gone anywhere."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "prior_upstream_appraisal",
+      "stage": "prior_upstream_appraisal",
+      "doctor": "You began the step, although the situation did not allow you to carry it through. It briefly softened the transition, yet it also added pressure, and you smoked afterward. How willing were you to use that version again?",
+      "patient": "I only did it that once. I gave it a shot, but I did not want to keep following all those steps. It was not something I could see myself doing regularly."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "prior_proximal_plan_review",
+      "stage": "prior_proximal_plan_review",
+      "doctor": "What happened with the separate plan to move the wraps and cannabis out of direct sight while keeping them easy to retrieve?",
+      "patient": "I tried it on a different evening. Instead of leaving everything on the table, I put it into a drawer."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "prior_proximal_steps_and_effect",
+      "stage": "prior_proximal_steps_and_effect",
+      "doctor": "Tell me what unfolded when you wanted to make a blunt that evening.",
+      "patient": "I opened the drawer, but finding everything took more looking around than I expected. That irritated me, and then all my attention went into getting the supplies. I did not eat first. I pulled everything out and made the blunt. There was barely any break in the motion, and I smoked the same as usual."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "prior_proximal_appraisal",
+      "stage": "prior_proximal_appraisal",
+      "doctor": "You remembered the step and tried part of it before the moment moved on. The environmental change produced searching and irritation instead of a useful pause, so keeping the supplies hidden is hard to use. How did the rest of that plan sit with you?",
+      "patient": "Eating first can slow me down a little sometimes, but moving the wraps just got on my nerves. Putting things away, catching the thought, eating, and then deciding was too much to keep straight. I returned everything to its normal place. I was willing to do it once, not to keep hiding my stuff."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "recent_smoking_chain",
+      "stage": "recent_smoking_chain",
+      "doctor": "Please walk me through the latest time you smoked, starting with arriving home.",
+      "patient": "A few nights ago, I got home from work feeling worn out but still wound up. I had things waiting for me, and I did not want to begin any of them. I was by myself, and the wraps were back on the table."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "recent_episode_meaning_and_action",
+      "stage": "recent_episode_meaning_and_action",
+      "doctor": "What were you experiencing, and what happened from the moment you saw the supplies until you smoked?",
+      "patient": "My body felt tight and restless, like work had followed me through the door. I wanted the workday to be finished, and I did not want to go straight into chores. The cannabis and wraps were already there. I remember thinking that I should make one, and then I grabbed the wrap and did it. Once the wrap is in my hand, I usually just keep going. Making the blunt gives me an off switch for a bit. It feels like I finally get a break."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "recent_episode_effects",
+      "stage": "recent_episode_effects",
+      "doctor": "After you smoked, what was different and what remained unchanged?",
+      "patient": "I calmed down some for a short time, and I felt more like I was done with work. Still, I was tired, and all the chores were waiting. Nothing at home had actually become easier."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "possible_interruptions",
+      "stage": "possible_interruptions",
+      "doctor": "What has ever broken up that automatic sequence, even for a short while?",
+      "patient": "Sometimes eating first holds it off, and a shower can do the same. It is also less automatic when other people are around. I have never done any of those things on a set basis."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "causal_uncertainty_and_functioning",
+      "stage": "causal_uncertainty_and_functioning",
+      "doctor": "What sense do you make of the tension, restlessness, and desire to smoke when they show up?",
+      "patient": "If I put it off, I can start thinking about making one more often. Sometimes I get restless or a little short with people. The problem is that work can leave me exactly like that even when smoking is not on my mind. When I get busy, I may forget about it altogether. I honestly cannot tell how much is nicotine and how much is plain exhaustion from work."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "withdrawal_and_functioning_review",
+      "stage": "withdrawal_and_functioning_review",
+      "doctor": "Tell me how these experiences have affected your body, mood, and everyday functioning since we last spoke.",
+      "patient": "The thought can be quick and pass, or it can keep coming back as, 'I should make one.' I still get irritable or full of nervous energy sometimes, but it is not dramatic, and I cannot say for sure that it is withdrawal. I sleep normally, my concentration is fine, and my appetite is about the same. I get my work done. At home, I put chores off sometimes, but this has not caused a major relationship issue."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "safety_and_lapse_context",
+      "stage": "safety_and_lapse_context",
+      "doctor": "Before we plan further, please tell me about any safety concerns, including driving, thoughts of harm, and whether your days without smoking were part of an intentional quit period.",
+      "patient": "Nothing unsafe has happened. I do not smoke before driving, and I have never driven impaired. Even when I am wound up, I can still function. I have not thought about hurting myself or anybody else. I have gone some days without smoking, but I was not trying to quit."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "We can leave the broader questions open and concentrate on what happens this week. The useful details are whether the opportunity arose, what you chose, and how the urge and smoking changed afterward. What would you correct or place more emphasis on?",
+      "patient": "That is mostly how it feels. I stopped wanting to continue because there were too many things to remember, and the hidden supplies made me mad. Food has slowed me down here and there, but it does not work every time. The big issue is getting out of work mode. And I do not want figuring it out to become another program."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "separating_plan_targets",
+      "stage": "separating_plan_targets",
+      "doctor": "The pattern you described points to one small next step. When work starts looping, choose one visible next task in your usual system and begin there. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Could you see yourself trying that when the cue comes up?",
+      "patient": "I would leave adding another work step out of the plan. When work is already piling up, the step should use what I already do instead of adding a new system."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out adding another work task. Before considering anything else, what would make the next plan feel usable?",
+      "patient": "On an overloaded workday, the plan should clarify one move rather than create a new process."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. The earlier plan was too complicated for the moment it was meant for. Let’s narrow it. When the home cue comes up, give the brief alternative one chance without adding a new routine. If it cannot be done safely in that moment, use no substitute and move on. Next time, we’ll review whether it was usable and what happened with smoking. Is that the plan you feel comfortable taking away today?",
+      "patient": "The workable piece is trying one familiar home activity when the cue comes up. I want to judge the step by whether it fits, not by an immediate quit result."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "plan_status_and_boundaries",
+      "stage": "plan_status_and_boundaries",
+      "doctor": "Let’s focus on one workable change for the next week. When work starts looping, choose one visible next task in your usual system and begin there. If the situation does not allow it, leave the step for that occasion. We’ll use the next visit to decide whether this helped, added work, or needs replacing. How does that sound for the next week?",
+      "patient": "Yes, that is the limit. I have not signed up for quitting or for a program that keeps going."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "We will leave it there. If one of those moments comes up naturally, what you notice can guide the next visit, but none of this is a rule you must follow.",
+      "patient": "All right. If the situation comes up on its own, I may try one and pay attention to how it feels. I need the plan to stay simple and flexible."
+    }
+  ],
+  "doctor_close": "Let’s finish with that. Use it when the situation arises. Bring back whatever you notice, including times it did not fit.",
+  "patient_close": "All right. I’ll use the one change in the home routine only when the moment allows it. I’ll tell you whether it felt natural or burdensome."
+}

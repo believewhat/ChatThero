@@ -1,0 +1,129 @@
+{
+  "patient_id": "pt_b2f0aa438d6e3a80",
+  "profile_id": "pt_b2f0aa438d6e3a80",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to see you. What has the time since our last visit been like?",
+      "exchange_id": "v3_e01",
+      "patient": "Kind of uneven. I’m still having cigarettes, maybe four most days. I haven’t stopped, and I really haven’t been watching the evening pattern much.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Is there one recent moment that would be helpful to examine today?",
+      "exchange_id": "v3_e02",
+      "patient": "I remember noticing an urge one night, but the rest is blurry. There isn’t one scene I can lay out clearly. Some days I smoked more, some less, and nothing in particular stands out.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "Did you have a recognizable evening urge by the screen when you could have tried going to the spare room?",
+      "exchange_id": "v3_e03",
+      "patient": "Not one I can point to. My smoking varied, but I don’t remember a clear screen urge where I got up and tried the spare-room idea.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "We don’t have to manufacture a detailed episode when you don’t remember one. What have you noticed about your smoking overall?",
+      "exchange_id": "v3_e04",
+      "patient": "Mostly that it goes up and down. It’s generally about four cigarettes a day. I can’t pull out a specific new incident, especially not one evening that was different from the others.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "In the moment when you smoke, what do you get from it?",
+      "exchange_id": "v3_e05",
+      "patient": "It gives me an actual stopping point. I’ve been up doing things, then I sit down for the night, and the cigarette marks that change. Maybe it’s the smoking, or maybe it’s just that I finally stop moving. I’m not sure. But with the cigarette, the break feels definite.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is how I’m putting it together. You are still smoking, generally around four cigarettes a day, although you are not keeping an exact count. You cannot identify a clear screen-related evening urge since our last visit, and you did not use the spare-room plan. The plan was not started; it does not tell us that the plan is ineffective. Smoking does give you a distinct pause and helps mark the transition into the evening. We still cannot tell whether that comes from the cigarette, from sitting down at last, or from the combination. Have I represented your experience accurately?",
+      "exchange_id": "v3_e06",
+      "patient": "Yes. I’m still smoking, and there wasn’t a clear night when I got up and did the spare-room thing.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "So the prior plan falls into the not-started category. There was no clearly recognized matching urge and no attempt, which means we have no outcome yet for either smoking or the quality of the pause. That is different from completing the plan and finding that it did not help.",
+      "exchange_id": "v3_e07",
+      "patient": "Right. I never got as far as trying it, so I don’t know what would’ve happened.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "Although the cigarette’s exact role is still uncertain, the pause itself clearly matters. What feels most important to preserve in that part of your evening?",
+      "exchange_id": "v3_e08",
+      "patient": "That clear stop. I want to feel that I’m done being up and busy and can settle in. I worry that without a cigarette, it’ll just feel like I sat down—not like a real break.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "You do not want a change in smoking to cost you that genuine sense of stopping. What worries you about continuing in the same pattern over time?",
+      "exchange_id": "v3_e09",
+      "patient": "I don’t like needing a cigarette just to sit down and feel finished for the day. I’d like to get that break without it. I just don’t want some substitute that feels staged, like someone is running my evening for me.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I recommend retaining the existing experiment without adding a replacement ritual: for one clear evening urge, step away from the screen and make the smoking decision in the spare room. An earlier move away from the usual setting did interrupt the automatic reach, while this specific spare-room plan has not yet been tested. Adding another technique now would blur what we learn and could make the pause feel imposed—the very problem you want to avoid. What is your reaction to keeping the experiment this limited?",
+      "exchange_id": "v3_e10",
+      "patient": "I could probably manage that. It’s small, and it doesn’t take over the whole night. I’m not completely sold on getting up from the screen, but I’d rather try one simple thing than pile on some fake-feeling routine.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "The boundary is one evening and only the first clear urge. You would leave the screen area, decide about smoking in the spare room, and remain free to return or to smoke afterward. You would not have to repeat the move for the rest of the night. Does that preserve the limit you want?",
+      "exchange_id": "v3_e11",
+      "patient": "Yes. I can get up for that first urge and decide in the other room. After that, I can come back, and I can smoke if I choose. I don’t want the entire evening turned into a program.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Then the plan is this: choose one evening. Once the screen is on, notice the first clear urge and, before reaching for a cigarette, go to the spare room. Make the smoking decision there. The target is to pass through that single urge without smoking, with no requirement to remain away or repeat the process later. If awareness comes late, move at the next clear moment. If you never move, I will record the plan as not started, not as a failed attempt.",
+      "exchange_id": "v3_e12",
+      "patient": "Okay. One night, one urge. When I catch it, I’ll get away from the screen before grabbing a cigarette and go to the spare room. I’ll decide there. If I catch it late, I can still get up then. And it ends with that urge—it’s not for the whole night.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with getting up and making it through that urge without smoking?",
+      "exchange_id": "v3_e13",
+      "patient": "I may not notice until I’m already settled and the cigarettes are right there. Once I’ve started having my break, standing up feels like breaking the break. I might just smoke so I can get back to watching the screen.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you become aware of the urge after you are already settled, I recommend using that moment of awareness as the cue to stand and go to the spare room. There is no need to recreate the original moment or compensate for missing it. This keeps late noticing from ending the experiment while preserving its narrow scope. How workable does that fallback seem?",
+      "exchange_id": "v3_e14",
+      "patient": "That seems doable. If it dawns on me late, I can stand up then. I’m not going back and pretending I caught it earlier, though, and I’m not making up for it all night. Just the one urge.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For clarity, the tobacco-use outcome is getting through that one urge without smoking. Moving away from the screen and reaching the spare room would show partial use, but those steps alone would not meet the endpoint. If you go to the spare room and then smoke, the plan was carried out but did not reach its smoking goal. If you never move, it was not started. A cigarette later that evening would not erase success on the selected urge. Does that definition match the experiment you are agreeing to?",
+      "exchange_id": "v3_e15",
+      "patient": "Yes. Getting to the room is part of it, but what I’m aiming for is letting that urge pass without a cigarette. If I smoke later, that doesn’t change what happened with this one.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "To make sure I explained it clearly, what will you do when you notice that first urge after the screen is on?",
+      "exchange_id": "v3_e16",
+      "patient": "I’ll get up before I reach for a cigarette and go into the spare room. Then I’ll choose what to do, and I’ll try to get past that one urge without smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "This is your choice to run one small, private experiment, and the decision in the spare room remains yours. At our next visit, we will review whether you moved, whether you smoked in response to that urge, how the urge and the sense of a real pause unfolded, and what affected your ability to begin. Does that reflect the choice you want to make?",
+      "exchange_id": "v3_e17",
+      "patient": "Yes, that’s what I’m choosing. I’ll give it a try with one clear urge on one evening. I still might notice too late, and I don’t know if the break will feel genuine without smoking.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing to test this for yourself in a private, straightforward way, limited to one clear urge on one evening. Next time, we’ll review whether you moved, whether you smoked for that urge, and whether you still experienced a genuine pause. We’ll treat that information as specific to the experiment, not as a verdict on the rest of your evening or your day.",
+  "patient_close": "Yes, that’s what I want to try. One clear urge on one evening. I’m still unsure whether I’ll catch it soon enough or whether the break will feel real without a cigarette."
+}

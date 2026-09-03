@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_6eab99494179eb9a",
+  "profile_id": "pt_6eab99494179eb9a",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It is good to meet you. What would you like us to spend our time on today?",
+      "exchange_id": "v1_e01",
+      "patient": "I keep thinking that I should stop smoking. I have never made a real attempt, though, and I do not know if I could do it.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Please describe your current smoking pattern, including how many cigarettes you usually have and how long it has been this way.",
+      "exchange_id": "v1_e02",
+      "patient": "I smoke every day. Most days it is five or six cigarettes. If work gets rough, it can be seven. Daily smoking has been going on for about six years.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "first_cigarette_and_other_tobacco",
+      "doctor": "What does your tobacco use look like from the time you wake up, including any tobacco use besides cigarettes?",
+      "exchange_id": "v1_e03",
+      "patient": "I think the first cigarette is about forty-five minutes after waking. It is usually later on weekends. Sometimes I mix a little tobacco into a joint, but that is not daily. I do not vape, smoke cigars, or use any other tobacco product.",
+      "stage": "first_cigarette_and_other_tobacco"
+    },
+    {
+      "controller_key": "dependence_and_craving",
+      "doctor": "What do you notice when you have to wait longer than usual for a cigarette?",
+      "exchange_id": "v1_e04",
+      "patient": "The idea keeps circling back. I tell myself I will smoke when I finish whatever I am doing. There is some tension, and I do want one, but it is not unbearable. I do not panic. If I need to wait, I normally can.",
+      "stage": "dependence_and_craving"
+    },
+    {
+      "controller_key": "withdrawal_and_general_symptoms",
+      "doctor": "When more time passes without smoking, what changes do you notice in your mood, body, sleep, attention, or eating?",
+      "exchange_id": "v1_e05",
+      "patient": "I can get a little short with people, mainly at work. I do not really get restless. My anxiety seems more tied to having too much work, so I cannot tell if nicotine contributes. I sleep normally. My concentration is generally fine, except that stress can leave me stuck on something. My appetite has not changed.",
+      "stage": "withdrawal_and_general_symptoms"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How has smoking affected your daily functioning, your sense of control, and your safety, including whether thoughts of harm have come up?",
+      "exchange_id": "v1_e06",
+      "patient": "I still get my work done and handle the things I need to handle. Smoking can interrupt me because I step outside or delay something, but I am still functioning. I have not felt out of control. I have not thought about hurting myself or anybody else, and I feel safe.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "reason_for_visit",
+      "doctor": "Why has changing your smoking started to feel important now?",
+      "exchange_id": "v1_e07",
+      "patient": "It has become automatic, and I hate how much money I spend on it. Nothing dramatic happened. I am just fed up with feeling dependent on cigarettes.",
+      "stage": "reason_for_visit"
+    },
+    {
+      "controller_key": "previous_attempts_and_aids",
+      "doctor": "Before coming here, what had you actually done about changing your smoking?",
+      "exchange_id": "v1_e08",
+      "patient": "Honestly, I had only thought about it. I have never set out to stop or made a planned attempt.",
+      "stage": "previous_attempts_and_aids"
+    },
+    {
+      "controller_key": "medication_attitude",
+      "doctor": "What has kept you from taking a first step before now?",
+      "exchange_id": "v1_e09",
+      "patient": "It is mostly my own hesitation. I want to understand what I am doing and why before I commit to a method. I have not really investigated the options.",
+      "stage": "medication_attitude"
+    },
+    {
+      "controller_key": "confidence_and_concern",
+      "doctor": "What feels most worrying when you imagine trying to stop?",
+      "exchange_id": "v1_e10",
+      "patient": "I worry that I will announce it and then cave almost immediately. I do not have anything from my own experience that tells me I can stick with it.",
+      "stage": "confidence_and_concern"
+    },
+    {
+      "controller_key": "recent_episode",
+      "doctor": "Your concern about following through matters. At the same time, because you have never made a deliberate attempt, there is no past attempt showing either that you would fail or that you would succeed. Tell me about one recent cigarette that seemed automatic or linked to pressure.",
+      "exchange_id": "v1_e11",
+      "patient": "There was one at work yesterday. I had a long email open, and I could not work out how to reply.",
+      "stage": "recent_episode"
+    },
+    {
+      "controller_key": "episode_trigger",
+      "doctor": "Walk me through what was going on immediately before you chose to smoke.",
+      "exchange_id": "v1_e12",
+      "patient": "Several other things were waiting too. I read the email over and over, looked at the time, and got more frustrated.",
+      "stage": "episode_trigger"
+    },
+    {
+      "controller_key": "episode_body_emotion_and_thought",
+      "doctor": "What was happening in your body and mind as the cigarette came into the picture?",
+      "exchange_id": "v1_e13",
+      "patient": "My shoulders tightened up. I felt annoyed and stuck, but I was not extremely anxious. I thought I could deal with the email after a cigarette. Smoking gave me an excuse to stop staring at it for a few minutes.",
+      "stage": "episode_body_emotion_and_thought"
+    },
+    {
+      "controller_key": "meaning_correction",
+      "doctor": "What did being stuck with that email mean to you at the time?",
+      "exchange_id": "v1_e14",
+      "patient": "It did not feel like a judgment on me. I was not telling myself that I was useless or anything. The task was difficult, and I simply did not want to face it right then.",
+      "stage": "meaning_correction"
+    },
+    {
+      "controller_key": "access_and_action",
+      "doctor": "What happened from that point until the cigarette was finished?",
+      "exchange_id": "v1_e15",
+      "patient": "The pack was already in my jacket pocket. Nobody offered me a cigarette. I went outside by myself, lit one, and smoked all of it.",
+      "stage": "access_and_action"
+    },
+    {
+      "controller_key": "immediate_effect",
+      "doctor": "Afterward, what was different and what had not changed?",
+      "exchange_id": "v1_e16",
+      "patient": "I was less wound up for a few minutes. Getting away and thinking about something else helped. Still, the email was there when I came back, along with the rest of the work, and I had to answer it anyway.",
+      "stage": "immediate_effect"
+    },
+    {
+      "controller_key": "warning_signs_and_existing_coping",
+      "doctor": "Looking across this episode and similar workdays, what do you notice before smoking, and what has sometimes helped you begin the work without smoking immediately?",
+      "exchange_id": "v1_e17",
+      "patient": "The early signs are reading the same lines again, checking the clock, and starting to reach for my jacket. I noticed the shoulder tension, but I did not think of it as an urge. Sometimes making tea gets me moving. Asking a colleague one clear question can help too. I have never tried either one when the pull to smoke felt strong.",
+      "stage": "warning_signs_and_existing_coping"
+    },
+    {
+      "controller_key": "episode_context_and_pattern",
+      "doctor": "How does this episode compare with the way smoking usually happens for you at work?",
+      "exchange_id": "v1_e18",
+      "patient": "I was alone at work, and alcohol was not involved. There was no other smoker or social situation. The pack was just easy to grab. That particular email was unusual, but using a cigarette to let myself take a break happens quite a lot. I honestly do not know whether I want the cigarette first or whether I use it as permission to step away.",
+      "stage": "episode_context_and_pattern"
+    },
+    {
+      "controller_key": "other_automatic_contexts",
+      "doctor": "We can leave that uncertain for now rather than forcing an answer. Where else do you notice smoking happening almost automatically?",
+      "exchange_id": "v1_e19",
+      "patient": "It happens after meals. Boredom can bring it on too. Work is still the most obvious setting.",
+      "stage": "other_automatic_contexts"
+    },
+    {
+      "controller_key": "lapse_and_relapse_education",
+      "doctor": "Since you have not begun a deliberate quit attempt, your present smoking is not a relapse. If you later stop and then smoke one cigarette or have a brief slip, I would call that a lapse. Relapse refers to returning toward the previous regular pattern. A single cigarette would be important to understand, but it would not cancel the time before it or automatically end the attempt.",
+      "exchange_id": "v1_e20",
+      "patient": "That helps. In my head, one cigarette would mean I had ruined the whole thing. I know that is how I imagine it, even though I have not actually tried to stop.",
+      "stage": "lapse_and_relapse_education"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "Here is my current understanding, and it is a working explanation rather than a diagnosis. You have smoked daily for roughly six years, usually five or six cigarettes and occasionally seven when work is difficult. The strongest pattern we have identified combines habit, easy access, a blocked task, and permission to pause. The cigarette and the trip outside provide a short interruption, while the unfinished work remains. What in that summary should I correct?",
+      "exchange_id": "v1_e21",
+      "patient": "Most of it fits. The confidence issue is the biggest part for me. I am not even sure the cigarette settles me very much. It may mostly let me feel allowed to stop for a minute. I also do not want someone deciding that I must secretly think badly about myself. The work pattern and my worry that I will not follow through are what feel true.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "readiness_and_boundaries",
+      "doctor": "Given what we understand so far, what feels manageable to try now, and where do you want to set limits?",
+      "exchange_id": "v1_e22",
+      "patient": "I could try something small at work. I am not ready to set a date for stopping, and I do not want to write down every cigarette. I also do not want a small experiment to be treated as a hidden promise that I will quit.",
+      "stage": "readiness_and_boundaries"
+    },
+    {
+      "controller_key": "initial_options_and_objection",
+      "doctor": "The work episode suggests that the task block and the automatic route to a cigarette are linked, so my first recommendation would be one limited workday routine that addresses both. When you notice yourself rereading or reaching toward the jacket, you would make tea, set a ten-minute timer, and use a separate planning sheet to name one unresolved item, the result you need, what you can do yourself, and one clarification you may need from a colleague. This would not require abstinence, and it would be used only on a small number of occasions rather than for every cigarette. How does that recommendation strike you?",
+      "exchange_id": "v1_e23",
+      "patient": "The work issue is real, but this already sounds like one more thing I could fail to do. A separate ten-minute exercise could turn into a test of whether I perform properly. When I am stuck, I will not remember a whole chain of steps before my hand goes to the jacket. I probably will not make tea and set a timer either. I can try something at work, but I will not track every cigarette, choose a quit date, or agree to something that quietly counts as a promise not to smoke.",
+      "stage": "initial_options_and_objection"
+    }
+  ],
+  "doctor_close": "Your objection is practical, and I do not hear it as unwillingness. We should change the work component if it becomes extra administration, gives you a new way to avoid the email, requires authority or information you do not possess, or raises pressure without advancing the task. If you do, we will look at whether the changed pack location interrupted the automatic reach, whether the five minutes felt like a genuine break, whether you returned to the work, and whether the cigarette still felt necessary afterward. How does this narrower version sound to you?",
+  "patient_close": "I can try the work version on my next two workdays. If I catch myself automatically reaching after a meal, I can try that version once too. I can try the agreed step, but I may still smoke."
+}

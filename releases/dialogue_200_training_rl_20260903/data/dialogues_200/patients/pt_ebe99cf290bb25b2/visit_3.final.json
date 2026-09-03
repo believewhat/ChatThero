@@ -1,0 +1,178 @@
+{
+  "patient_id": "pt_ebe99cf290bb25b2",
+  "profile_id": "pt_ebe99cf290bb25b2",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Welcome back. Tell me how smoking has gone and what happened when the home step came up.",
+      "patient": "I put the pack away and sat in the living room for a bit, but I smoked afterward. It was a small pause, really, not much more. I barely looked into the optional support. I can tell you how the home step fit when it came up."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Please tell me about your smoking pattern lately, including the usual daily amount and timing.",
+      "patient": "I am still at about six a day. It can be five, and sometimes it reaches seven. My latest cigarette was around 8:15 this morning. The first one is usually after breakfast, about an hour to an hour and a half after I wake up."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_functioning_and_safety",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "What happens to you physically, emotionally, and in your everyday functioning when you wait longer for a cigarette?",
+      "patient": "It is manageable. It feels more like habit pulling at me than some huge craving. I fidget and get a bit snappy while I wait. I am sleeping and eating normally, concentrating at work, and getting the usual things done. I have not felt very low, panicked, unsafe, or out of control. Nothing dangerous related to smoking has happened."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "medication_and_nicotine_history",
+      "stage": "medication_and_nicotine_history",
+      "doctor": "Since our last conversation, have you used any quit-smoking medicine or nicotine product?",
+      "patient": "No. Cigarettes are still the only tobacco product I use. I have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion, and I have not started any quit-smoking medicine since our last visit."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "after_work_plan_opportunity",
+      "stage": "after_work_plan_opportunity",
+      "doctor": "Walk me through the occasion when the after-work situation came up, beginning when you first noticed that you were tired.",
+      "patient": "It came up once last week. I got home late and could feel how tired I was before I reached the kitchen. The bill was waiting there. I put the cigarettes in the closed cupboard outside the kitchen, then went into the living room."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "after_work_plan_exact_steps",
+      "stage": "after_work_plan_exact_steps",
+      "doctor": "Please continue through exactly what you did from there.",
+      "patient": "I had noticed the tiredness, moved the pack without throwing it out, and left the kitchen. I switched on a radio program I knew. I stayed there for maybe four or five minutes, not the full ten. I did not shower or make tea, and I left the bill alone during those minutes. Then I went back, took out a cigarette, and smoked it."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "after_work_plan_effect_and_appraisal",
+      "stage": "after_work_plan_effect_and_appraisal",
+      "doctor": "What difference, if any, did those steps make during the evening?",
+      "patient": "Putting the pack away made me stop for a moment. The radio gave me a few quiet minutes too. The cigarette came a little later, but not much later, because I knew exactly where the pack was. I smoked after the break, and I still had about the same number that day. I remained tired, and the bill had not gone anywhere. The cigarette eased the tension for a few minutes, but the bill and the money worry were untouched."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "after_work_plan_burden",
+      "stage": "after_work_plan_burden",
+      "doctor": "How workable did the sequence feel once you were actually doing it?",
+      "patient": "Moving the pack was fine. Being in the living room was better than hovering in the kitchen. Still, turning on the radio and making myself stay for ten minutes felt like several little jobs when I was worn out. It was becoming one more task, so I did not force myself to finish. I still will not throw away cigarettes I paid for. I also do not want showers or tea turned into things I have to do every evening."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "nonfailure_review",
+      "stage": "nonfailure_review",
+      "doctor": "You used the part that fit, but the rest was not workable then. It created some delay and also felt burdensome. How does that fit your experience?",
+      "patient": "That seems reasonable. I did some of what we discussed and stopped when it was getting annoying. I just do not want those few delayed minutes held up as a reason that I now have to quit."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "portable_fallback_review",
+      "stage": "portable_fallback_review",
+      "doctor": "Did an urge away from home create an opportunity to use the portable non-smoking break?",
+      "patient": "No, nothing like that happened away from home. I did not walk for an urge, and I did not try anything while driving. The situation it was meant for never came up."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "support_access_plan_review",
+      "stage": "support_access_plan_review",
+      "doctor": "What happened when you considered the optional check for clearly free or low-cost remote support?",
+      "patient": "I never had a calm ten minutes for it. I remembered during a rushed break at work and looked very briefly, but it was not the kind of check we had talked about. I did not open an account, give payment information, enroll, arrange an appointment, or search again. I still have no idea whether a clearly free option exists."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "support_access_appraisal",
+      "stage": "support_access_appraisal",
+      "doctor": "What led you to stop that brief search?",
+      "patient": "I was short on time, and I did not want to begin something that might lead to a fee or an appointment. The search made no difference to my smoking. I might look at something if the price and requirements are obvious from the start, but I am not paying or getting drawn into signing up."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "concrete_access_and_cost_sequence",
+      "stage": "concrete_access_and_cost_sequence",
+      "doctor": "Tell me about a recent occasion when money or access to cigarettes shaped what you did.",
+      "patient": "A few days ago, I was down to two cigarettes. The bill already had me worried about money. I was tired and tense on my way home from work, and the shop near the bus stop was open. At first I thought I could make the two last until payday. Then I saw the shop and knew I had enough cash for a pack, so I went in and bought one. No one offered me a cigarette."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "access_cost_chain_completion",
+      "stage": "access_cost_chain_completion",
+      "doctor": "Take me through what you noticed, did, and experienced after deciding to buy the pack.",
+      "patient": "I felt restless, and my shoulders were tight. I kept thinking that I needed a break and could leave the bill until later. Once the pack was in the house, getting a cigarette was easy. I smoked before I started on the bill. For a few minutes, things felt quieter and I was a little less tense. Afterward, I was still tired and still worried about the money and the bill. Buying the pack made the next cigarette convenient. There was no bigger meaning to it for me."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "warning_signs_and_previously_helpful_coping",
+      "stage": "warning_signs_and_previously_helpful_coping",
+      "doctor": "What did you notice early in that sequence, including anything that has sometimes made the evening easier?",
+      "patient": "It started with checking my money, noticing only two cigarettes were left, being tired on the way home, and seeing that the shop was open. At other times, tea or a shower has put off a cigarette for ten or fifteen minutes. Sitting quietly can help too, as long as I am not in a rush. Once there are too many steps to arrange, I usually will not bother."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "What seems to be driving these evenings most strongly, and where are you still uncertain?",
+      "patient": "Being tired and worrying about the bill seem to matter most. Getting home is when the whole thing starts, and cigarettes being close by makes it easy to act without thinking much. I cannot really rank those pieces. Mostly, I want a break and do not want to start an unpleasant job."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "How have you understood the fact that you smoked after the evening break?",
+      "patient": "For a while, I wondered whether it counted as a lapse because I had said I would try, and I was disappointed in myself. Then again, I had been smoking all along. I had not actually stopped."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "lapse_relapse_interpretation",
+      "stage": "lapse_relapse_interpretation",
+      "doctor": "Your disappointment is understandable because you intended to test the plan. A lapse refers to smoking during an effort to remain smoke-free, while relapse means returning to regular smoking after a sustained smoke-free period. Neither description fits here because you had not begun a quit attempt or stopped smoking. You began the step, although the situation did not allow you to carry it through. Does that distinction make sense?",
+      "patient": "Yes, it does. I was disappointed, but I had not quit and then started again. I only did some of the plan and then smoked as usual."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "current_reasons_and_ambivalence",
+      "stage": "current_reasons_and_ambivalence",
+      "doctor": "How are you weighing what smoking gives you against what bothers you about it now?",
+      "patient": "My job is manageable, but I arrive home tired. With the bill, the money worry felt harder to ignore. A cigarette lets me pause and delay whatever I do not want to deal with. I hate spending the money, though, and I do not like feeling that the next cigarette already has a place in my day. Even so, six cigarettes does not seem like a massive problem to me."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "current_reasons_and_ambivalence_followup_1",
+      "stage": "current_reasons_and_ambivalence",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not feel enough urgency to promise that I will stop for good."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "stage": "tentative_formulation_and_patient_correction",
+      "doctor": "What I’m hearing is that you remain at roughly six cigarettes daily without a deliberate quit attempt or sustained smoke-free period. Fatigue, financial pressure, and an unpleasant bill increase your wish to pause and postpone the task. The portable fallback had no matching opportunity, so it remains untested. What needs correcting?",
+      "patient": "Most of that fits. I can consider it as long as it stays private. I am not ready to make quitting or cutting down the goal."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "planning_options",
+      "stage": "planning_options",
+      "doctor": "Let’s focus on one workable change for the next week. When the home cue comes up, give the brief alternative one chance without adding a new routine. When the step would create a problem, do not force it; simply notice that it did not fit. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. What would you change to make that workable this week?",
+      "patient": "I can discuss another option, but I would drop a new home routine. When the step stops feeling flexible, I would rather use something already familiar."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "You’ve identified too many moving parts. Let’s keep only the most workable step. Keep the nicotine product out of arm’s reach when the situation allows it. If the step is not practical or safe, skip it rather than force it. At our next conversation, we’ll review how well it fit and what happened afterward. Does that feel simple enough to test once or twice?",
+      "patient": "I am willing to try using my usual work system for one clear next action. I will need to see whether it adds pressure."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "limited_acceptance",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Let’s make sure the plan stays easy to remember. Keep the pack or device out of immediate reach when doing so is easy, private, and safe. When it does not fit, do not replace it with another exercise. Next time, we’ll review whether it came up and what happened afterward. Does that feel workable?",
+      "patient": "I could move the pack or device out of immediate reach when it is practical. For now, I want to try only the step and leave the quitting decision open."
+    }
+  ],
+  "doctor_close": "We can pause the work here. Use the small plan as agreed. At the next visit, we’ll see whether it was useful or burdensome.",
+  "patient_close": "The smaller version makes sense to me. I’ll treat the small change in where the pack is kept as the only action for now. We can use the next visit to decide what to do with it."
+}

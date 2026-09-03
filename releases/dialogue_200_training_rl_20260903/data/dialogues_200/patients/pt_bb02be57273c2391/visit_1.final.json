@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_bb02be57273c2391",
+  "profile_id": "pt_bb02be57273c2391",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "I am glad you came in. Where would you like us to begin today?",
+      "patient": "It is the smoking. I keep telling myself I should stop, but then I think about the cravings and put it off again."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_use",
+      "stage": "current_use",
+      "doctor": "Walk me through what you have been using recently, including the last time you used anything.",
+      "patient": "I still use the nicotine cigarette. I last used it this morning, about twenty minutes before coming in. I do not use regular cigarettes, cigars, chew, or nicotine pouches. The nicotine cigarette is the main thing. Sometimes I use what I call a dab pen, but in my mind that is separate."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "dependence_markers",
+      "stage": "dependence_markers",
+      "doctor": "What does your smoking pattern look like from the time you wake up until you go to bed?",
+      "patient": "I have never counted the puffs. It stays within reach most of the day, and while I am awake I use it every few minutes. I go through roughly one pod in a day to a day and a half. The first use is usually ten or fifteen minutes after I wake up. Some mornings I reach for it before I get out of bed."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "recent_reduction_and_craving",
+      "stage": "recent_reduction_and_craving",
+      "doctor": "You tried to hold off yesterday. Tell me how that went.",
+      "patient": "I meant to wait until lunch, but I lasted around forty-five minutes. After that, it was on my mind constantly, and I ended up using it. The craving felt like an eight out of ten. I was wound up, tapping my foot, and snapping at my partner that morning."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "withdrawal_like_symptoms",
+      "stage": "withdrawal_like_symptoms",
+      "doctor": "Holding out for forty-five minutes with an urge that strong took effort. How did waiting affect the rest of your body and your day?",
+      "patient": "Last night was rougher for sleep. It took me longer to drift off, and I got about six hours instead of closer to seven. At work, I kept reading the same things again. My appetite was mostly normal, although I tend to snack more when I am trying not to smoke."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How has this affected your ability to function and stay safe, including any thoughts of harming yourself or someone else?",
+      "patient": "I am still managing. My work gets done, but it takes more effort, and I am keeping up with chores and taking care of myself. I can drive safely. I have not felt out of control or unable to function."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "functioning_and_safety_clarification_1",
+      "stage": "functioning_and_safety_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "Waiting makes me tense, but I would not call it depression, and nothing has felt severe. I have not thought about hurting myself or anybody else. Mostly I worry that I cannot make it through an ordinary day without using it."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "other_inhaled_product",
+      "stage": "other_inhaled_product",
+      "doctor": "Tell me what you know about the dab pen and how its use fits into your day.",
+      "patient": "I call it a dab pen, but honestly, I am not completely sure what is inside it. I use it on some evenings and more when I am stressed. It is not what I reach for every few minutes. That is the nicotine cigarette."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "prior_attempts_and_aids",
+      "stage": "prior_attempts_and_aids",
+      "doctor": "Tell me about your past efforts to stop or cut down and anything you used to help.",
+      "patient": "There was one serious try about six months ago, when I stopped for two days. I have made smaller promises to myself, but that was the only real attempt. I used a nicotine patch. I never tried nicotine gum or lozenges, and I have never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "patch_history",
+      "stage": "patch_history",
+      "doctor": "What do you remember about using the patch and deciding to stop it?",
+      "patient": "I wore it for about two days. Maybe it softened the craving a little, but I could not really tell. I felt nauseated, and my dreams became very strange, so I quit using it. I never tried the patch again."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_relapse_chain_setting",
+      "stage": "prior_relapse_chain_setting",
+      "doctor": "Let us go back to the end of those two days without smoking. Describe where you were and what had been happening before the first hit.",
+      "patient": "I was at work, and a project had fallen behind schedule. I had slept badly too. I was outside the building taking a break, mostly on my own."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_relapse_chain_experience",
+      "stage": "prior_relapse_chain_experience",
+      "doctor": "What do you remember noticing in yourself during that break?",
+      "patient": "My body felt restless and tight. I remember thinking that I needed five minutes away from everything. It was not really about judging myself. I just felt stuck with the work."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_relapse_chain_access",
+      "stage": "prior_relapse_chain_access",
+      "doctor": "Take me through how you got access to the cigarette and what you did next.",
+      "patient": "A coworker offered me theirs. I had not gone outside planning to use it, but I said yes almost automatically and took one hit."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "prior_relapse_chain_effect_and_escalation",
+      "stage": "prior_relapse_chain_effect_and_escalation",
+      "doctor": "Describe what happened from that first hit through the return to daily use.",
+      "patient": "For a few minutes, the tension eased, and mentally I felt like I had stepped away. The project was still late, though. The hit did not change anything about the work. I did not buy anything that day. The craving came back the next morning, and I borrowed another one. Two days later, I bought a device. By the end of that week, I was using it every day again."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "prior_relapse_chain_warnings_and_coping",
+      "stage": "prior_relapse_chain_warnings_and_coping",
+      "doctor": "Looking back, what stands out about the buildup and anything that helped before you returned to regular use?",
+      "patient": "There were signs. I had slept badly, skipped lunch, kept staring at the clock, and stayed near people who had cigarettes. Walking around the block helped briefly, and so did chewing ordinary gum. I texted my sister once as well. When the craving got stronger, I stopped doing those things."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "recent_episode_setting",
+      "stage": "recent_episode_setting",
+      "doctor": "Now bring me to the most recent strong urge. What was happening just before you smoked yesterday?",
+      "patient": "It was around three in the afternoon, and I was sitting at my desk. An email came in asking for more changes to the same project. I was alone, and my coffee had already gone cold."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "recent_episode_experience",
+      "stage": "recent_episode_experience",
+      "doctor": "What did you notice inside yourself at that point?",
+      "patient": "My jaw had tightened, and the work made me feel trapped. The thought was basically that I could not sit there with it anymore. I could feel the physical craving too. I do not know which part started first."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "recent_episode_access_and_effect",
+      "stage": "recent_episode_access_and_effect",
+      "doctor": "Take me through what you did next and what you noticed afterward.",
+      "patient": "The nicotine cigarette was already in my pocket. Nobody offered me anything. I went out to my car and used it. For maybe five minutes, I could breathe and quit thinking about the email. Then I wanted it again. The revisions had not gone anywhere, and I still had to handle them."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "recent_episode_warnings_and_coping",
+      "stage": "recent_episode_warnings_and_coping",
+      "doctor": "What do you remember about the buildup before you smoked?",
+      "patient": "I kept checking the time and getting irritated. My hand was going toward my pocket before I even thought about it. I drank some water and walked to the car, which gave me a tiny pause. Still, it was right there in my pocket, so using it was easy."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "underlying_context",
+      "stage": "underlying_context",
+      "doctor": "When the craving and work pressure come together, what are you hoping the cigarette will give you in that moment?",
+      "patient": "Mostly I want out of the pressure for a minute. Being alone with a job that seems endless gets to me, and the cigarette gives me a break fast. It does not fix the situation. I am not sure there is some bigger reason underneath it."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "comparison_and_ambivalence",
+      "stage": "comparison_and_ambivalence",
+      "doctor": "As you compare the earlier attempt with yesterday, where do you find yourself now about making a change?",
+      "patient": "Both times had the work pressure and the craving. The older one also had bad sleep and a coworker offering it. I want to stop because I am sick of arranging my day around smoking and paying for it. At the same time, I do not know if I am ready for how uncomfortable it could get."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "Clinically, I would call the first hit after two days without smoking a lapse, or a slip. Relapse describes the return toward the previous regular pattern. That first hit was important, but it did not cancel the two days you had completed. In your sequence, borrowing again the next morning and buying a device two days later restored easy access and helped daily use take hold again. We cannot say that one hit by itself caused the whole return.",
+      "patient": "At the time, I figured one hit meant I had ruined the whole attempt. I still do not think that single hit explains everything. Once I bought a device and could reach it whenever I wanted, continuing was a lot easier."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "working_formulation",
+      "stage": "working_formulation",
+      "doctor": "My working understanding is that delaying nicotine brings strong craving together with irritability, restlessness, physical tension, poorer sleep, and trouble concentrating. You remain able to function, although work and daily life become less smooth. Pressure from unfinished work, being alone with the task, inadequate sleep, missed meals, coffee-related routines, social offers, and immediate access can all strengthen the pull. Smoking gives you a rapid break and briefly reduces tension, but it does not alter the work problem, so the urge returns. The older episode involved both a social offer and later steps that restored access, rather than one hit acting alone. Important pieces are still unknown: the nicotine strength and exact device details, the contents and effects of the dab pen, whether the same symptoms persist during longer delays, which cues occur most often across settings, and any medical history that could help us interpret the nausea and unusual dreams from the patch. What needs correcting in that understanding?",
+      "patient": "That is mostly right. Having it on me and reaching for it without thinking may matter just as much as the pressure at work. I think the dab pen is a separate issue. Also, that coworker offering it mattered more than I first made it sound."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "working_formulation_clarification_1",
+      "stage": "working_formulation_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "But yes, I keep going back because I crave it, it gives me a quick break, and it is easy to reach. I do not think there is one hidden explanation beyond all of that."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "planning_options",
+      "stage": "planning_options",
+      "doctor": "Your two episodes point most directly to a combination of work overload, an automatic reach, and immediate access. I considered a formal five-minute relaxation practice twice a day for seven days, using slow movement, shoulder release, and comfortable longer exhalations, with a seated version if walking was not possible. It would only be an extra coping tool, not a treatment for the entire nicotine pattern, and it would never be done while driving. Dizziness, panic, physical discomfort, greater distress, or a sense that it had become another perfectionistic duty would be reasons to stop it. I do not recommend assigning that routine now. Instead, I recommend pairing one brief work step with a temporary access change. After a substantial revision request, write one sentence about what changed, choose one piece you can start within fifteen minutes, ask one specific clarification question only if necessary, and work on that piece before deciding what comes next. During the selected period, keep the nicotine cigarette in a closed pouch instead of your pocket. At the first automatic reach or repeated clock check, take a seven-to-ten-minute walk in a non-smoking place and then decide deliberately whether to smoke. This would not require discarding the device, involving coworkers, announcing the plan publicly, or promising abstinence. The dab pen would remain outside this experiment until we know what it contains and what role it plays. How does this recommendation strike you?",
+      "patient": "The work part and keeping it less handy both make sense to me. I am glad the daily relaxation routine is not the assignment. When the craving is strong, being given one more exercise can feel like one more thing I have to do."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "patient_objection",
+      "stage": "patient_objection",
+      "doctor": "I hear that you want this kept small and practical. What boundary do you need the plan to respect?",
+      "patient": "I do not want relaxation homework every day, and I do not want a worksheet that turns this into a second job. I am not telling my coworkers, and I am not throwing the nicotine cigarette away."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "patient_objection_clarification_1",
+      "stage": "patient_objection_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "If the craving is an eight, even putting it across the room could just make me mad enough to go get it. I might manage one work situation and one evening. I cannot promise to use the plan every time, and I am not promising that I will stop smoking."
+    }
+  ],
+  "doctor_close": "That boundary is clear and useful, and I am not going to push past it. We will set aside the twice-daily relaxation routine, any worksheet or full diary, coworker involvement, public disclosure, throwing away the nicotine cigarette, and a commitment to immediate abstinence. We are not adding medication or a nicotine product today. This will be a limited seven-day experiment covering one work revision episode and one evening stress period, not every urge or every time you smoke. For the selected work episode, the cue will be either receiving a substantial revision email or opening the project while alone and beginning to feel trapped. Write one sentence stating what changed, then choose one deliverable that you can begin within fifteen minutes. If the request is unclear, send one specific clarification question. If no one is available, save that question for later and complete one familiar ten-minute subtask. Work on the chosen piece for fifteen minutes before making another decision. Finishing the whole project is not required. We will judge the work step a poor fit if planning takes longer than working, adds to the overwhelm, pulls you into perfectionistic overworking, or leaves you with nothing you can control. Missing an opportunity will give us information rather than count as failure, and this plan is not expected to remove nicotine withdrawal. Before the chosen work transition and evening period, put the nicotine cigarette in a closed pouch or bag that is in a known but non-automatic location rather than in your pocket. At the first pocket reach, repeated clock check, or move to leave for the car, keep it in the pouch and take a seven-to-ten-minute change-of-scene walk in a non-smoking area. Walking is intended to provide the short break that smoking has been supplying, and it helped you briefly during the earlier attempt. When you come back, you can make a deliberate decision. Smoking afterward will not be labeled a failure. If a walk is unavailable, leave the pouch closed and spend five minutes on the selected work or household activity before deciding. If someone offers you a cigarette during a selected social situation, the test is not to borrow it. Move away from the offer or take the walk when doing so is safe. Before driving, place the device in the closed pouch. Do not handle it while the vehicle is moving. Keep your attention and hands on driving, and pull over safely before doing anything with it. You do not have to use the pouch all day or discard the device. We will reconsider the access step if it leads to escalating anger, repeated compulsive checking or retrieval, interference with work, or rigid behavior. We will also reconsider the walk if it is unsafe, unavailable, or only helps you avoid the task. If three genuine opportunities create no additional pause and teach us nothing useful, we will treat the plan as a poor fit. After a selected episode, the only record will be whether you noticed the planned cue, whether you deliberately waited for five to ten minutes, and whether the walk or fallback provided the short break you needed. There will be no daily worksheet, and you do not need to prove that you can go an entire day without smoking. In seven days, we will review what occurred: whether you remembered the plan at the cue, how long any deliberate delay lasted, whether the walk or fallback helped, whether you smoked or borrowed, and how work functioning went. We will separately review craving, sleep, concentration, irritability, and relationships. Then we can decide what was useful, what did not fit, and whether the withdrawal-like symptoms need a different response. If you can learn what is inside the dab pen, we will clarify its contents and role rather than assume it works through the same pathway. If you smoke after delaying, bring back the order of events rather than a judgment about yourself. I am documenting agreement to test a small plan, not agreement that stopping will be easy or that abstinence has already started.",
+  "patient_close": "I can try it for one work revision and one evening. If I put the pouch in place ahead of time, keeping the nicotine cigarette out of my pocket sounds possible. I am not promising that I will avoid smoking, and I still do not know whether a walk will help when the craving gets intense. I can at least find out whether it gives me a little space before I decide."
+}

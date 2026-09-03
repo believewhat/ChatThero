@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_f9ea87fd64b6374c",
+  "profile_id": "pt_f9ea87fd64b6374c",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening_and_reason_for_visit",
+      "doctor": "Welcome. What would you like us to spend our time on today?",
+      "exchange_id": "v1_e01",
+      "patient": "Smoking, mostly. It has crept into more of my day than I wanted. I say I will smoke less, but stress hits and I have one anyway. The urges are stronger than I thought they would be.",
+      "stage": "opening_and_reason_for_visit"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Give me a picture of your smoking now, including today, a typical day, and when the first cigarette usually happens.",
+      "exchange_id": "v1_e02",
+      "patient": "Yes, I am still smoking. The last one was around forty-five minutes ago. Most days it is seven or eight cigarettes. A rough workday can push it to ten, sometimes a little over. I usually have the first one thirty minutes to an hour after getting up. On weekends, it may be closer to an hour and a half.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "other_nicotine_and_course",
+      "doctor": "Tell me how cigarettes became a daily routine and whether any other tobacco or nicotine has been part of the picture.",
+      "exchange_id": "v1_e03",
+      "patient": "No. Cigarettes are the only tobacco product I use. At first, I mostly smoked while drinking or being out with people. Sometime over the past year, I started doing it on workdays too. Now it is just a regular thing.",
+      "stage": "other_nicotine_and_course"
+    },
+    {
+      "controller_key": "craving_and_delay_experience",
+      "doctor": "What is it like when you put off a cigarette longer than you normally would?",
+      "exchange_id": "v1_e04",
+      "patient": "It starts taking up my attention. I keep wondering when I can smoke, and I get impatient. Sometimes I find myself walking around the room without deciding to.",
+      "stage": "craving_and_delay_experience"
+    },
+    {
+      "controller_key": "withdrawal_mood_and_physical_signals",
+      "doctor": "The urge sounds difficult to set aside. What else changes in you while you are waiting?",
+      "exchange_id": "v1_e05",
+      "patient": "I get edgy and more easily annoyed. It is not panic, and I would not call it depression. I just feel like I cannot settle down until I have smoked.",
+      "stage": "withdrawal_mood_and_physical_signals"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite_and_functioning",
+      "doctor": "How does delaying or missing a cigarette affect your daily functioning?",
+      "exchange_id": "v1_e06",
+      "patient": "My sleep is generally fine. Focusing gets a bit harder, though. I reread things, and once I checked the same email three times because smoking was on my mind. I sometimes grab a snack instead, but my appetite is not very different overall. I still finish work and take care of things at home. It slows me down rather than stopping me.",
+      "stage": "sleep_concentration_appetite_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "With the frustration and irritability you have described, have you felt unsafe, had thoughts of harming yourself or someone else, or reached a point where you could not function?",
+      "exchange_id": "v1_e07",
+      "patient": "No. Nothing like that. I am frustrated, but I am safe and still functioning.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "concerns_and_readiness",
+      "doctor": "What troubles you most about where the smoking pattern is heading?",
+      "exchange_id": "v1_e08",
+      "patient": "I want it out of my life at some point. I worry that the cravings will be awful and that I will be unpleasant to everyone if I stop. Smoking also gives me an excuse to leave my work for a few minutes. I know the work is still waiting afterward, but the break matters.",
+      "stage": "concerns_and_readiness"
+    },
+    {
+      "controller_key": "prior_quit_and_treatment_history",
+      "doctor": "Please tell me about any deliberate quit attempts and any past use of nicotine patches, nicotine gum, nicotine lozenges, varenicline, or bupropion.",
+      "exchange_id": "v1_e09",
+      "patient": "I have never made a serious quit attempt or chosen a quit day. I have waited longer for a cigarette now and then, but that is about it. I have never used a nicotine patch, nicotine gum, or nicotine lozenges. I have not taken varenicline or bupropion either.",
+      "stage": "prior_quit_and_treatment_history"
+    },
+    {
+      "controller_key": "recent_episode_start",
+      "doctor": "Let us examine one specific occasion. Walk me through the most recent time you intended to wait but smoked instead.",
+      "exchange_id": "v1_e10",
+      "patient": "It was yesterday after work. I opened my laptop to deal with email and saw that I was more behind than I had realized. I thought I would make tea first. Then the thought of having a cigarette showed up.",
+      "stage": "recent_episode_start"
+    },
+    {
+      "controller_key": "episode_body_emotion_and_thoughts",
+      "doctor": "What were you noticing in yourself as the urge developed?",
+      "exchange_id": "v1_e11",
+      "patient": "My shoulders felt tight. I was restless, tired, and irritated by all those emails. It was not some disaster. It was more that worn-out end-of-day feeling, like I could not face one more thing. I remember thinking that a cigarette would take the edge off. And, honestly, I wanted a break. I was not making it mean anything about who I am. I just did not want to sit with the work still hanging there.",
+      "stage": "episode_body_emotion_and_thoughts"
+    },
+    {
+      "controller_key": "episode_access_and_context",
+      "doctor": "What was happening around you, and how was the cigarette within reach?",
+      "exchange_id": "v1_e12",
+      "patient": "I was home by myself. The pack was in my coat pocket, so it was easy to get. No one offered me a cigarette, and I had not had any alcohol.",
+      "stage": "episode_access_and_context"
+    },
+    {
+      "controller_key": "episode_action_and_immediate_effect",
+      "doctor": "What happened next, and what did you notice immediately afterward?",
+      "exchange_id": "v1_e13",
+      "patient": "I took one out, went onto the balcony, and smoked all of it. The craving backed off for maybe ten minutes. It also felt like a real pause from the emails, at least briefly.",
+      "stage": "episode_action_and_immediate_effect"
+    },
+    {
+      "controller_key": "episode_limits_and_continuation",
+      "doctor": "Once that brief relief passed, how did the rest of the evening unfold?",
+      "exchange_id": "v1_e14",
+      "patient": "The emails had not gone anywhere, and I was still tired. I did not come back inside suddenly eager to work. I just came back in because I had to. A couple of hours later, I smoked again. I cannot remember one particular thing setting it off. The pack was still nearby, and after the first cigarette, saying no to the next one did not seem as important.",
+      "stage": "episode_limits_and_continuation"
+    },
+    {
+      "controller_key": "early_warning_signs",
+      "doctor": "Before you lit the first cigarette, what signs told you the moment was building?",
+      "exchange_id": "v1_e15",
+      "patient": "I think there were a few. I kept glancing at the pocket where the pack was. I paced while the computer started up. I also told myself it would be just one, even though part of me knew I was talking myself into it.",
+      "stage": "early_warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What has ever made an urge like that easier to get through, even informally?",
+      "exchange_id": "v1_e16",
+      "patient": "A quick walk can help sometimes. If I am spending time with a friend who does not smoke, I can go for hours without a cigarette. Regular chewing gum helps a little too, but I have not used it when the urge was really strong.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "When you think about yesterday, what seemed to push you toward the cigarette most strongly?",
+      "exchange_id": "v1_e17",
+      "patient": "The nicotine craving was definitely part of it. Then there was the work I did not want to face and the fact that I wanted to step away. Being alone made smoking easy, though I do not know if it was the reason. I do not think there was some hidden meaning. I felt wound up and did not want to deal with the emails.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "social_and_alcohol_context",
+      "doctor": "How do drinking and being around other smokers affect your smoking now?",
+      "exchange_id": "v1_e18",
+      "patient": "I probably smoke more when I am drinking, and I do not think about it as much in the moment. Still, it is not only a social thing anymore. Workdays and those hours at home after work have become a bigger part of it.",
+      "stage": "social_and_alcohol_context"
+    },
+    {
+      "controller_key": "patient_appraisal",
+      "doctor": "After going through yesterday in detail, what stands out to you?",
+      "exchange_id": "v1_e19",
+      "patient": "The cigarette did not fix the problem. It quieted the urge for a little while and gave me a pause. Then the pack was right there, so having another one later was easy. I am irritated with myself about it, but I did not feel completely out of control.",
+      "stage": "patient_appraisal"
+    },
+    {
+      "controller_key": "tentative_summary_and_correction",
+      "doctor": "Let me organize what I have heard, and you can correct me. Smoking began mainly around socializing and alcohol, then spread over about the past year into workdays and evenings at home. It has slowed you down, but you continue to manage work and home responsibilities, and there has been no major mood or safety problem. Yesterday, tiredness, unfinished work, craving, and the need for a break came together. What needs correcting or adding?",
+      "exchange_id": "v1_e20",
+      "patient": "That is mostly it. I would add that smoking has become my usual way of taking a break. Stress is not always behind it. I can want a cigarette on a perfectly decent day. Also, I cannot really tell whether the irritability comes from not smoking or from simply being tired.",
+      "stage": "tentative_summary_and_correction"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "I see two connected processes. Delaying a cigarette brings craving, restlessness, and irritability, but the source of the irritability remains uncertain because ordinary fatigue may contribute. Separately, an after-work routine has developed: the coat and pack are nearby, you pace while the laptop loads, and the thought that it will be only one makes smoking easier to justify. Keeping the pack close then lowers the barrier to smoking again. What would you change in that summary?",
+      "exchange_id": "v1_e21",
+      "patient": "Yes, that fits. I appreciate not blaming every bad mood on withdrawal. I am not ready to pick a quit date, but I do want the routine to feel less automatic.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "Several points should remain open rather than being filled in with guesses. We do not know the exact pace at which social smoking became daily smoking, how reliably the symptoms appear at different times or after different lengths of delay, or how much particular drinking and social settings change the amount you smoke. We also have not fully mapped access, support, and higher-risk situations, and we do not know whether walking or ordinary gum would help with a stronger urge. If a later clinical discussion called for it, we would also need relevant medical and medication history.",
+      "exchange_id": "v1_e22",
+      "patient": "That is fair. I do not have clear answers to all of that yet.",
+      "stage": "remaining_uncertainties"
+    },
+    {
+      "controller_key": "initial_planning_options_and_objection",
+      "doctor": "Since you are not choosing a quit date, I recommend a limited preparation experiment rather than presenting this as a promise of abstinence. We would review whether you noticed tension sooner, whether the movement changed tension, craving, irritability, or nothing, whether you could remain with an activity a little longer, whether the first after-work cigarette was delayed, and whether the non-smoking break felt genuine. What is your reaction to this initial version?",
+      "exchange_id": "v1_e23",
+      "patient": "The part at home after work makes some sense. The rest feels like too much. I do not want to reorganize my whole day or rely on getting a break at work. Tea plus ten minutes could easily become one more routine I mess up. Practicing the muscle thing every day also sounds like an assignment. I do not want breathing exercises or a record of every urge.",
+      "stage": "initial_planning_options_and_objection"
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "initial_planning_options_and_objection_followup_1",
+      "stage": "initial_planning_options_and_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I can try something after work, but I am not saying I will stop smoking completely."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Those limits are clear and reasonable. I recommend narrowing the plan to three selected evenings at home after work. The purpose is to find out whether easing the body tension and changing the usual break sequence creates even a small amount of choice. If you smoke during one of the evenings, we will examine when and how it happened; it will not make the entire effort a failure. How does this narrower version feel to you?",
+      "exchange_id": "v1_e25",
+      "patient": "That is manageable. Three evenings at home is okay. I understand that. I can try the agreed step, but I may still smoke. I may try it without knowing whether the urge will shift.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Exactly. We have agreed on three after-work evenings only. If you smoke, we will look at what led up to it without treating the whole effort as a failure. We will review the home evenings separately from work, alcohol, and social situations because those settings have not been examined closely enough. Please seek timely help from a person or clinical service if your mood changes severely, you feel unsafe, or you become unable to function. Otherwise, we will review what happened in about a week and decide which parts to keep, revise, replace, or pause.",
+  "patient_close": "Okay. I can give those three evenings a try and see how they actually go."
+}

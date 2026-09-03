@@ -1,0 +1,276 @@
+{
+  "patient_id": "pt_deef4a0a5a631f0b",
+  "profile_id": "pt_deef4a0a5a631f0b",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval",
+      "doctor": "Tell me how smoking has gone since our last appointment.",
+      "exchange_id": "v2_e01",
+      "patient": "I am still smoking, and I never got started on what we discussed. I do still want to quit, but the week was uneven, and the steps felt like another chore.",
+      "stage": "opening_and_interval"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Describe your usual smoking amount and when smoking starts in the morning.",
+      "exchange_id": "v2_e02",
+      "patient": "It is still around a pack a day, with a little more on some hard workdays, but I have not kept an exact count. I usually smoke the first cigarette within twenty or thirty minutes of waking, and sometimes earlier if I wake up already thinking about it.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "quit_attempt_lapse_and_relapse_review",
+      "doctor": "Did you begin trying to quit at any point this week?",
+      "exchange_id": "v2_e03",
+      "patient": "No, I kept smoking the way I normally do.",
+      "stage": "quit_attempt_lapse_and_relapse_review"
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "quit_attempt_lapse_and_relapse_review_followup_1",
+      "stage": "quit_attempt_lapse_and_relapse_review",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I never stopped, so there was no first cigarette afterward and no return to buying a pack."
+    },
+    {
+      "controller_key": "withdrawal_and_craving_review",
+      "doctor": "What happened when you had to wait longer than usual before smoking?",
+      "exchange_id": "v2_e05",
+      "patient": "After two or three hours, I felt restless and wound up, and my body wanted a cigarette badly. The urge came in waves. I watched the clock and kept thinking I would finish one more thing before going outside, but soon the waves were so close together that I could hardly focus on anything else.",
+      "stage": "withdrawal_and_craving_review"
+    },
+    {
+      "controller_key": "mood_sleep_appetite_and_function",
+      "doctor": "How did those stretches affect the rest of your day and night?",
+      "exchange_id": "v2_e06",
+      "patient": "I became frustrated and snapped at people more easily. When the urge was strong, I lost my place and had to reread things. I mostly slept as usual, although I tossed around more when I put off smoking. My appetite did not change. I still got my work and responsibilities done, but everything took more effort.",
+      "stage": "mood_sleep_appetite_and_function"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Did anything during the week make you feel unsafe or unable to keep yourself or anyone else safe?",
+      "exchange_id": "v2_e07",
+      "patient": "No, I never felt unsafe or unable to manage. I had no thoughts of hurting myself or anyone else, and nothing unsafe happened while I was driving.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "new_medication_or_nicotine_history",
+      "doctor": "Have you started any medicine or nicotine replacement for quitting since we last met?",
+      "exchange_id": "v2_e08",
+      "patient": "No, I have not started anything. Years ago, I used a pharmacy product for a few days, but I still do not know whether it was nicotine patches or nicotine gum, and I cannot remember whether it helped.",
+      "stage": "new_medication_or_nicotine_history"
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "new_medication_or_nicotine_history_followup_1",
+      "stage": "new_medication_or_nicotine_history",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not believe I have ever taken varenicline or bupropion."
+    },
+    {
+      "controller_key": "review_home_practice",
+      "doctor": "Tell me what you did with the eight-minute practice we had planned for after meals or strong urges.",
+      "exchange_id": "v2_e10",
+      "patient": "I had chances after meals at home and times when the urge was strong at work, but I did not try the eight-minute practice. I did not intentionally use the whole routine or any part of it when I wanted to smoke.",
+      "stage": "review_home_practice"
+    },
+    {
+      "controller_key": "review_home_practice_burden_and_effect",
+      "doctor": "What kept you from beginning the practice?",
+      "exchange_id": "v2_e11",
+      "patient": "It seemed like one more thing I had to remember, so I kept putting it off. Because I never did it, I cannot say whether it helped, did not help, or caused any problem.",
+      "stage": "review_home_practice_burden_and_effect"
+    },
+    {
+      "controller_key": "empathy_and_nonjudgment",
+      "doctor": "It sounds as though remembering an added task was the obstacle. Since you did not begin it, the practice has not been tested, and this does not mean that quitting no longer matters to you.",
+      "exchange_id": "v2_e12",
+      "patient": "Yes, that is a fair way to put it.",
+      "stage": "empathy_and_nonjudgment"
+    },
+    {
+      "controller_key": "review_work_plan",
+      "doctor": "Tell me what you did when your usual afternoon signs appeared at work.",
+      "exchange_id": "v2_e13",
+      "patient": "It happened several times. I looked at the clock, told myself I would finish something first, and then reached for my jacket. I had not moved the pack ahead of time. I took some normal breaks, but I did not take one without smoking and then go back to work the way we had planned.",
+      "stage": "review_work_plan"
+    },
+    {
+      "controller_key": "review_work_plan_outcome",
+      "doctor": "Walk me through what happened on one of those afternoons.",
+      "exchange_id": "v2_e14",
+      "patient": "I went outside and smoked like I usually do. I did not try the breathing and urge routine. Smoking settled me a little and got me away from the screen for about ten minutes, but the work was still waiting when I returned, and I wanted another cigarette later. Since I did not follow the work plan, I do not know whether it would have made a difference.",
+      "stage": "review_work_plan_outcome"
+    },
+    {
+      "controller_key": "review_work_plan_burden_and_appraisal",
+      "doctor": "What got in the way of carrying out the work plan?",
+      "exchange_id": "v2_e15",
+      "patient": "With work piling up, I had to remember to move the pack and also change what I did during the break. That was too much to keep track of at once. I knew what the steps were, but I did not do them.",
+      "stage": "review_work_plan_burden_and_appraisal"
+    },
+    {
+      "controller_key": "work_plan_empathy",
+      "doctor": "The difficulty was remembering several changes during a busy day, not a lack of understanding or interest in quitting.",
+      "exchange_id": "v2_e16",
+      "patient": "Yes, trying to remember everything while I was busy was the problem.",
+      "stage": "work_plan_empathy"
+    },
+    {
+      "controller_key": "review_conditional_lapse_plan",
+      "doctor": "Did the same-day recovery plan ever become relevant this week?",
+      "exchange_id": "v2_e17",
+      "patient": "No, because I never began trying to quit.",
+      "stage": "review_conditional_lapse_plan"
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "review_conditional_lapse_plan_followup_1",
+      "stage": "review_conditional_lapse_plan",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "There was no first cigarette after stopping, so I had no reason to stop after one, put the pack farther away, look back at what happened, or return to a quit plan that day."
+    },
+    {
+      "controller_key": "preserve_rejected_versions",
+      "doctor": "We had already set aside the worksheet, the full diary, and an extra seven-minute break for every urge. Did you use any of those earlier ideas?",
+      "exchange_id": "v2_e19",
+      "patient": "No, I did not complete a worksheet, keep a full diary, or take an extra seven-minute break every time I wanted to smoke. None of those fit my workday, so I did not try them.",
+      "stage": "preserve_rejected_versions"
+    },
+    {
+      "controller_key": "recent_smoking_chain_setting",
+      "doctor": "Describe the setting around one recent cigarette and what had occurred beforehand.",
+      "exchange_id": "v2_e20",
+      "patient": "One was during the afternoon at work. A meeting had pushed my usual cigarette later, and I was trying to finish a task afterward. By then, I had gone longer than normal without smoking.",
+      "stage": "recent_smoking_chain_setting"
+    },
+    {
+      "controller_key": "recent_smoking_chain_body_emotion_and_meaning",
+      "doctor": "What was going on for you as the urge grew stronger?",
+      "exchange_id": "v2_e21",
+      "patient": "I was restless, tense, irritated, and losing my concentration. I kept thinking that I needed a cigarette to make it through the afternoon. I wanted fast relief and a few minutes away from the screen. I was not panicking, and it did not feel like some deeper feeling.",
+      "stage": "recent_smoking_chain_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "recent_smoking_chain_access_action_and_effects",
+      "doctor": "What happened once you chose to smoke?",
+      "exchange_id": "v2_e22",
+      "patient": "The pack was in my jacket, and no one gave me a cigarette. I put the jacket on, went outside, lit one, and smoked all of it. For about ten minutes, I felt less wound up and had some room to breathe. The task was not finished, and I wanted another cigarette later.",
+      "stage": "recent_smoking_chain_access_action_and_effects"
+    },
+    {
+      "controller_key": "warning_signs_and_previous_coping",
+      "doctor": "Compare those first warning signs with what had helped during the quit that lasted several months.",
+      "exchange_id": "v2_e23",
+      "patient": "First I looked at the clock, then I told myself I would finish one more thing, and then I reached for my jacket. Walking can help sometimes. During the months when I had quit, keeping busy and reminding myself that the urge would pass also helped. That afternoon I was tired and wanted relief quickly, so I did not do any of those things.",
+      "stage": "warning_signs_and_previous_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "What do you think was driving the need to smoke then?",
+      "exchange_id": "v2_e24",
+      "patient": "The strongest part was my body's need for nicotine. I felt wound up and wanted relief. I was also trying to get through the afternoon and step away from the computer briefly. It happened at work, but I do not think work stress started it, and I do not have another explanation.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "additional_high_risk_settings",
+      "doctor": "Was there another situation this week when avoiding smoking felt especially difficult?",
+      "exchange_id": "v2_e25",
+      "patient": "Nothing else stood out that clearly. Being with people who smoke could still be hard because of the earlier barbecue, but that kind of event did not happen this week.",
+      "stage": "additional_high_risk_settings"
+    },
+    {
+      "controller_key": "current_goal_and_boundary",
+      "doctor": "Where do you stand now on stopping smoking?",
+      "exchange_id": "v2_e26",
+      "patient": "I still want to stop, and I have not given up. I am just not ready to promise that I can get through every powerful urge or stop completely right away.",
+      "stage": "current_goal_and_boundary"
+    },
+    {
+      "controller_key": "assessment_summary_and_correction",
+      "doctor": "My current understanding is that you are smoking about a pack a day and sometimes more on difficult workdays, although we do not have an exact count. You did not start trying to quit this week, so there was no lapse and no occasion for the same-day recovery plan. The cigarette briefly eased the wound-up feeling and gave you time away from the screen, but your task remained and another urge came later. What should I correct in that summary?",
+      "exchange_id": "v2_e27",
+      "patient": "That is right. I would stress that wanting a cigarette was stronger than the work pressure. Work was only where it happened; it did not create the urge. I still do not believe there was a hidden emotional reason.",
+      "stage": "assessment_summary_and_correction"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "My current explanation is that delaying smoking brings on a strong physical nicotine craving. As you become restless, tense, irritated, and less able to concentrate, watching the clock, bargaining, and keeping the pack close make smoking feel almost automatic. Smoking briefly reduces that wound-up feeling and supplies a short break from the screen, but the effects fade. How well does it match what you have noticed?",
+      "exchange_id": "v2_e28",
+      "patient": "It matches my experience. My body starts demanding a cigarette first, and I do not want that turned into a story about feelings I did not have. My habits at work and keeping the pack nearby make it easier to smoke, but they do not start the urge.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "treatment_targets",
+      "doctor": "I recommend addressing two connected parts of the problem. One is helping you tolerate the strong physical craving that appears when smoking is delayed. The other is interrupting the familiar movement from reaching into the jacket to smoking for nicotine relief and a short screen break. This does not assume that work stress or an unspoken emotion causes the urge. If you later begin trying to quit and smoke one cigarette, I will consider it a lapse rather than proof that the entire quit has failed.",
+      "exchange_id": "v2_e29",
+      "patient": "That sounds right. The strong physical need for a cigarette is what concerns me most. I also do not want a complicated plan that feels like paperwork or gives me one more reason to feel that I failed.",
+      "stage": "treatment_targets"
+    },
+    {
+      "controller_key": "initial_behavioral_proposals_and_objection",
+      "doctor": "My initial recommendation is a seven-day trial with one home step and one work step. You would not need to do this during every urge, while at work, or on an extra work break. For the work step, before a difficult afternoon or a meeting that might delay smoking, you would move the pack from your jacket to a closed location permitted by workplace rules. Continued smoking would help me judge the plan's fit and would not prove failure. What part seems least workable?",
+      "exchange_id": "v2_e30",
+      "patient": "It sounds better than the earlier plans, but I would still have two different things to remember. I do not want to practice at home every day. At work, I cannot promise I will remember to move the pack or that a break will happen at the right time.",
+      "stage": "initial_behavioral_proposals_and_objection"
+    },
+    {
+      "exchange_id": "v2_e31",
+      "controller_key": "initial_behavioral_proposals_and_objection_followup_1",
+      "stage": "initial_behavioral_proposals_and_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "If I keep smoking, I do not want that treated as a failure."
+    },
+    {
+      "controller_key": "response_to_objection_and_material_revision",
+      "doctor": "I understand your limits. A daily home practice is too much, workplace rules or timing may prevent moving the pack or taking a break when it would be ideal, and continued smoking must not be judged as personal failure. I will reduce the home plan to four evenings. At work, the only advance action will be moving the pack when possible, followed by using the next regular permitted break. You will not create an extra break or try to remember a lengthy routine when the urge is at its strongest.",
+      "exchange_id": "v2_e32",
+      "patient": "That feels more doable. I may still forget, and I cannot promise to do both parts whenever I get the chance.",
+      "stage": "response_to_objection_and_material_revision"
+    },
+    {
+      "controller_key": "revised_home_plan",
+      "doctor": "For the revised home plan, choose any four evenings over the next seven days. Then return to your next normal activity, even if the feelings have not gone away. You will not use a timer, worksheet, diary, or catch-up session. If you miss an evening, you can use a later meal opportunity instead. If walking or noticing the sensations feels worse, continue only with ordinary gentle movement or stop and resume your evening. Is this smaller home plan acceptable?",
+      "exchange_id": "v2_e33",
+      "patient": "I can try it after dinner on four evenings. That seems much more possible than doing it every day, and I am relieved that I will not have to remember it during a strong urge at work.",
+      "stage": "revised_home_plan"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "For the revised work plan, move the pack out of your jacket and into a permitted closed location before a hard part of the afternoon or a meeting that may delay your usual cigarette. Smoking remains possible during this trial and is not automatically a lapse because you may not have begun trying to quit. We will revise or stop the plan if moving the pack is not reliable, the storage conflicts with workplace rules, the steps interfere with your job, or the break does not provide a useful pause from the screen. Does this version stay within the limits you set?",
+      "exchange_id": "v2_e34",
+      "patient": "I can try moving the pack before the hard part of the afternoon when the work rules let me. I can also use a regular break when one is available. I cannot promise that I will remember every time, avoid smoking, or make it through every strong urge.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "conditional_same_day_lapse_recovery",
+      "doctor": "The same-day recovery plan will stay separate and apply only if you start trying to quit and then smoke a cigarette. I would call that a lapse rather than proof that quitting is over. You would stop after that cigarette instead of automatically buying another pack, place any remaining cigarettes out of immediate reach when safe, briefly remember where you were and what happened before and after smoking, and return to your chosen quit plan that same day rather than waiting for a new date.",
+      "exchange_id": "v2_e35",
+      "patient": "I am fine with keeping those steps for that situation only. They were not needed this week because I never stopped smoking.",
+      "stage": "conditional_same_day_lapse_recovery"
+    },
+    {
+      "controller_key": "limited_acceptance_and_outcome_boundary",
+      "doctor": "Our agreement is a limited seven-day trial: four short home practices, moving the pack before likely difficult afternoons when workplace rules permit, and using the next regular break for time away from the screen followed by ten minutes of clearly chosen work. The same-day recovery plan applies only after you begin trying to quit. You are not promising to stop completely, handle every urge, or follow the plans at every opportunity. We have no outcome yet, and the earlier home and work plans remain untested rather than unsuccessful. I will evaluate this version by whether it fits your life.",
+      "exchange_id": "v2_e36",
+      "patient": "Yes, that is the full extent of what I am agreeing to. I will try those pieces. I can try the agreed step, but I may still smoke. I may not use it every time.",
+      "stage": "limited_acceptance_and_outcome_boundary"
+    },
+    {
+      "controller_key": "follow_up_and_medication_boundary",
+      "doctor": "We will meet again in about seven days and review what happened. For work, we will review whether you moved the pack, used a regular break away from the screen, completed the ten-minute return to work, or noticed any change in afternoon smoking. If you begin trying to quit and then smoke, we will review what happened over the next hours and days. You will not need an exact cigarette count or a full diary. I am not recommending medication or nicotine replacement today.",
+      "exchange_id": "v2_e37",
+      "patient": "That is fine with me. Next time, I can tell you what I remember from the week. I will not keep a full diary, and I may not know exactly how many cigarettes I smoked.",
+      "stage": "follow_up_and_medication_boundary"
+    },
+    {
+      "controller_key": "safety_boundary",
+      "doctor": "Do not use the urge practice while driving or during work that requires your full attention for safety. If your mood changes severely, you cannot function, you feel unsafe, you think about suicide or harming someone else, or another urgent safety problem occurs, seek direct help from someone who can assess you.",
+      "exchange_id": "v2_e38",
+      "patient": "I understand. I will not do the practice while driving or at any time when it could make my work unsafe.",
+      "stage": "safety_boundary"
+    }
+  ],
+  "doctor_close": "This is a realistic stopping point for today. At our next visit, we will review which opportunities actually occurred, what you could use, and what needs adjustment. If you continue smoking, I will not consider that proof that you failed.",
+  "patient_close": "All right. I still expect the urges to be hard, but this smaller plan feels possible to try. I can try it without predicting the outcome."
+}

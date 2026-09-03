@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_2469bfacdff2b8bd",
+  "profile_id": "pt_2469bfacdff2b8bd",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. What feels worth talking through today?",
+      "exchange_id": "v2_e01",
+      "patient": "That doorway thing. I tried it. Some of it helped, and some of it was just annoying.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "Which departure stands out most clearly in your memory?",
+      "exchange_id": "v2_e02",
+      "patient": "Actually, two. One with the shelf, and one where I only grabbed my shoes first.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "Walk me into the first one, before you used the shelf.",
+      "exchange_id": "v2_e03",
+      "patient": "I was by the door, getting ready to go. My hands were pressing together. The cigarettes were close, and I hadn't gotten my shoes yet.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "What came next?",
+      "exchange_id": "v2_e04",
+      "patient": "I moved the cigarettes onto that shelf where I could see them. Then I picked up my shoes.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "After the shoes were in your hands, what happened with the cigarette decision?",
+      "exchange_id": "v2_e05",
+      "patient": "I made the choice then. I did smoke, just later.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What was it like adding the shelf step while you were trying to leave?",
+      "exchange_id": "v2_e06",
+      "patient": "Kind of irritating. It was one more thing I had to keep in my head.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "Tell me more about what made that shelf step irritating.",
+      "exchange_id": "v2_e07",
+      "patient": "Moving them was a nuisance, but mostly I had to remember it before I got going. That was the awkward part.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "You carried out the shelf step and still got your shoes before deciding, but the shelf created extra effort at an already busy transition.",
+      "exchange_id": "v2_e08",
+      "patient": "Right. Getting my shoes first was fine. The shelf was what made it feel like a chore.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "Once you were holding your shoes, what did you notice?",
+      "exchange_id": "v2_e09",
+      "patient": "There was a little space to make up my mind. And, honestly, the shelf didn't seem needed for that.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "What did you do after you made that choice?",
+      "exchange_id": "v2_e10",
+      "patient": "I finished up, left the house, and did the errand.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "Tell me about the other departure.",
+      "exchange_id": "v2_e11",
+      "patient": "That time I skipped moving the cigarettes. I grabbed my shoes, decided afterward, and then smoked later.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "What difference did you experience between those two departures?",
+      "exchange_id": "v2_e12",
+      "patient": "Really, it was the shelf. The shoes gave me enough of a break on their own.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "How did doing the shoe step first help in that moment?",
+      "exchange_id": "v2_e13",
+      "patient": "I got one more thing done before choosing. It didn't turn into some big smoking rule.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "On the first departure, you completed the full shelf routine and reached the goal of getting your shoes before deciding. On the second, you did not start the planned shelf routine, yet your ordinary shoes-first action still reached that same goal. You smoked later in both cases, so the shelf was not necessary for reaching the doorway endpoint and was the part that added burden.",
+      "exchange_id": "v2_e14",
+      "patient": "Yeah. The shelf mostly had me thinking about the experiment when I was just trying to get out the door.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "The comparison supports dropping the burdensome shelf component and keeping the ordinary shoes-first pause. It does not tell us whether the pause itself or the cigarette contributes more to making the transition easier.",
+      "exchange_id": "v2_e15",
+      "patient": "That sounds right. I noticed the little pause, but I can't say what part matters most.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "Given what happened, how are you feeling now about pausing before you leave?",
+      "exchange_id": "v2_e16",
+      "patient": "I still want that minute. I just don't want a shelf routine, and I definitely don't want rules hanging over the whole day.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "What direction seems more workable to you now?",
+      "exchange_id": "v2_e17",
+      "patient": "Keep it simple, I guess. Forget the shelf and get my shoes before I make up my mind.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What is the simplest way you would say that to yourself?",
+      "exchange_id": "v2_e18",
+      "patient": "Shoes first. Decide after. That's it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "How would that fit into your usual way of getting ready?",
+      "exchange_id": "v2_e19",
+      "patient": "Pretty easily. Shoes are already next. I'd pick them up, and then figure out whether I'm smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "My recommendation is to test that simpler version on one ordinary errand departure: no shelf setup, pick up your shoes as the next normal step, and only then decide whether to smoke. That fits because you reached the doorway goal in both departures, while only the shelf created extra work. It also keeps this to one moment rather than making it a whole-day commitment. How does that recommendation sit with you?",
+      "exchange_id": "v2_e20",
+      "patient": "That feels manageable. I get a bit more room to choose without signing up for anything bigger.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "Would it be all right if we looked at what could interfere with starting it?",
+      "exchange_id": "v2_e21",
+      "patient": "Sure.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "At the doorway, the shoes are already your next step, and doing that step first created the pause without the shelf's extra setup. What would you want to remember in that moment?",
+      "exchange_id": "v2_e22",
+      "patient": "I don't need to answer the whole smoking question right away. I can just deal with my shoes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "When you notice your hands pressing and feel hurried, what will you aim to do?",
+      "exchange_id": "v2_e23",
+      "patient": "Still reach for my shoes first, if I can. The cigarette decision can wait a second.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What might happen if the rushing feeling takes over?",
+      "exchange_id": "v2_e24",
+      "patient": "I might grab the cigarettes before I ever get to the shoes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If that happens on one departure, how would you like to respond?",
+      "exchange_id": "v2_e25",
+      "patient": "I wouldn't wrestle with it. I'd just notice the shoes didn't come first and use a different departure.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine you are at the door, your hands are pressing, and you are in a rush. Say your brief reminder.",
+      "exchange_id": "v2_e26",
+      "patient": "Shoes first. Then decide. Nothing more.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "What will show you that you completed the doorway step before making the decision?",
+      "exchange_id": "v2_e27",
+      "patient": "I'll already be holding my shoes when I decide about smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "What boundary do you want around this experiment?",
+      "exchange_id": "v2_e28",
+      "patient": "Just one normal errand departure. No shelf, shoes before the decision, and no rule for the rest of my day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "Does that capture what you are willing to try next?",
+      "exchange_id": "v2_e29",
+      "patient": "Yes. On the next departure, shoes first and the decision afterward.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "In both departures you described, your shoes were in your hands before you decided whether to smoke, so you met the behavioral goal even though you smoked later. We will drop the shelf and retain the simpler pause: on one upcoming ordinary errand departure, pick up your shoes before deciding whether to smoke, without making it a whole-day rule. Next time, we can review what you did, whether you smoked, and what you noticed about the pause and your choice.",
+  "patient_close": "Yes, I'll try that on the next departure. I still don't know whether it's the pause or the cigarette that makes the bigger difference."
+}

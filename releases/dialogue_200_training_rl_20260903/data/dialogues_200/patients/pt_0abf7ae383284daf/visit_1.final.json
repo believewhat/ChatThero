@@ -1,0 +1,283 @@
+{
+  "patient_id": "pt_0abf7ae383284daf",
+  "profile_id": "pt_0abf7ae383284daf",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. What would be useful for us to work on today?",
+      "patient": "I need to stop smoking again. I managed it once, but stress pulled me back into cigarettes."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_status_and_recent_use",
+      "stage": "current_status_and_recent_use",
+      "doctor": "Tell me about your current smoking and the last cigarette you had.",
+      "patient": "I am smoking now. The last one was about an hour and a half ago, after I arrived at work."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_amount",
+      "stage": "current_amount",
+      "doctor": "Walk me through how much you typically smoke in a day.",
+      "patient": "It is usually close to a pack, around eighteen to twenty cigarettes. I sometimes go over that when work is especially rough."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "time_to_first_cigarette",
+      "stage": "time_to_first_cigarette",
+      "doctor": "When does your first cigarette usually happen after you wake up?",
+      "patient": "Most days it is within twenty minutes. I might wait a little before lighting it, but the thought starts almost right away."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "other_tobacco",
+      "stage": "other_tobacco",
+      "doctor": "Besides cigarettes, what nicotine or tobacco products do you use?",
+      "patient": "I do not chew tobacco or smoke cigars. On some evenings I smoke three or four bowls with tobacco mixed in, but I do not do that every day."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "craving_and_withdrawal",
+      "stage": "craving_and_withdrawal",
+      "doctor": "What happens when more time than usual passes between cigarettes?",
+      "patient": "The urge gets strong. I become fidgety and snap at people more easily. I can stand it, but it keeps demanding my attention."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "withdrawal_detail",
+      "stage": "withdrawal_detail",
+      "doctor": "How does delaying a cigarette affect you over the course of the day?",
+      "patient": "The urges seem to roll in every couple of hours. At work, I read the same thing over and over when I put off smoking. My sleep is fairly normal at this amount, though it was worse for a while when I had quit. I mostly eat normally, but I tend to snack a bit more when I am resisting a cigarette."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "mood_functioning_and_safety",
+      "stage": "mood_functioning_and_safety",
+      "doctor": "How have the stress and irritability affected your mood, daily functioning, and sense of safety?",
+      "patient": "I have not had a major drop in mood or any panic. I am still doing my job and taking care of things at home, even though I get distracted and step out to smoke too often. I have not felt unsafe, and I have not thought about harming myself."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "prior_quit_attempt",
+      "stage": "prior_quit_attempt",
+      "doctor": "Tell me about your previous quit attempt.",
+      "patient": "That was around four months ago, and I went almost ten weeks without cigarettes. Since starting again, I have not made another serious attempt."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "cessation_aid_history",
+      "stage": "cessation_aid_history",
+      "doctor": "What quit-smoking medicines or nicotine-replacement products did you use during that attempt?",
+      "patient": "I did not use nicotine patches, gum, or lozenges. My doctor prescribed varenicline. I have never taken bupropion."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "varenicline_experience",
+      "stage": "varenicline_experience",
+      "doctor": "What was your experience with varenicline?",
+      "patient": "I began taking it about a week before I stopped smoking and stayed on it for roughly eight weeks. It quieted the steady pull in the background. I could still feel like having a cigarette, but it was not there all the time. I had no nausea or other side effects that made me quit taking it. I stopped because I thought I was doing well by then."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "lapse_and_relapse_education",
+      "stage": "lapse_and_relapse_education",
+      "doctor": "Nearly ten weeks without cigarettes reflects a lot of effort, and returning to your old pattern can feel deeply discouraging. Clinically, the first cigarette after quitting is usually considered a lapse or slip. Relapse describes the later return toward regular smoking. That cigarette was important, but it did not cancel the ten weeks you had completed; the regular pattern rebuilt over the following days.",
+      "patient": "I understand the difference. At the time, one cigarette felt like I had ruined the whole quit, so I stopped trying to hold the line."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_relapse_context",
+      "stage": "prior_relapse_context",
+      "doctor": "Seeing one cigarette as the end of the quit may have made the return harder to interrupt. What was going on around you before that cigarette?",
+      "patient": "The shift was awful. We did not have enough staff, and my supervisor changed the schedule again with almost no notice. I had also slept badly for a few nights, so I was already exhausted."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "prior_relapse_body_and_emotion",
+      "stage": "prior_relapse_body_and_emotion",
+      "doctor": "As the strain increased, what did you feel in your body and emotionally?",
+      "patient": "My jaw was clenched, and my shoulders were tight. There was too much work, I was worn out from making decisions, and I felt boxed in. I mainly wanted everything to pause for a few minutes."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "prior_relapse_meaning",
+      "stage": "prior_relapse_meaning",
+      "doctor": "What were you telling yourself in that moment?",
+      "patient": "I was thinking, \"I need five minutes when no one is asking me for something.\" It was not about feeling worthless or anything like that. I just wanted the pressure to let up."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "prior_relapse_access",
+      "stage": "prior_relapse_access",
+      "doctor": "You needed a definite pause from other people's demands. How did you get the cigarette?",
+      "patient": "A coworker offered it while we were outside on a break. Even after quitting, I had kept going outside with the smokers. I was much more tempted that day. I had not been drinking alcohol."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "prior_relapse_immediate_effect",
+      "stage": "prior_relapse_immediate_effect",
+      "doctor": "What did you experience after accepting and smoking it?",
+      "patient": "I finished the cigarette pretty fast. For maybe five minutes, I was not as wound up, and simply being on a break helped too. The work was waiting when I went back, and I was irritated with myself for taking the cigarette."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "prior_relapse_escalation",
+      "stage": "prior_relapse_escalation",
+      "doctor": "How did the pattern develop after that first cigarette?",
+      "patient": "I smoked another one after work the same day. I bought a pack the following day, and about three days later I was smoking ten to fifteen cigarettes a day again. It climbed to where it is now after that, though I cannot give you the exact timing."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "prior_relapse_warning_signs",
+      "stage": "prior_relapse_warning_signs",
+      "doctor": "What early warning signs can you recognize now, looking back?",
+      "patient": "I kept checking to see whether the smokers had gone outside, while telling myself I only wanted the company. I also left tobacco in a drawer instead of clearing it out of the house. And, honestly, I was spending more time thinking about the next break than I wanted to acknowledge."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "recent_episode_setting",
+      "stage": "recent_episode_setting",
+      "doctor": "Please take me through a specific recent time when you smoked.",
+      "patient": "Last night, I came home to several unanswered work emails and bills sitting on the counter. The day had already been difficult. My pack was in my jacket, and I smoked before I ate dinner."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "recent_episode_body_and_meaning",
+      "stage": "recent_episode_body_and_meaning",
+      "doctor": "Just before you lit the cigarette, what were you noticing and hoping it would give you?",
+      "patient": "I felt restless and drained, and my chest and shoulders were tight. My thought was, \"I cannot deal with all of this right now.\" Going out for the cigarette gave me permission to stop and sit for a few minutes."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "recent_episode_effect_and_limits",
+      "stage": "recent_episode_effect_and_limits",
+      "doctor": "After you smoked, what was different?",
+      "patient": "The craving disappeared, and the pressure eased briefly. None of the emails or bills had gone anywhere. I went back inside and later smoked another cigarette while staring at the same stuff."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "What do you think is underneath that sense of pressure?",
+      "patient": "It is mostly having too much in front of me and wanting a firm stopping point. Unfinished things feel worse when I am alone with them. The nicotine urge is definitely there, but smoking also gives me an easy reason to step away."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "previously_helpful_coping",
+      "stage": "previously_helpful_coping",
+      "doctor": "During the ten weeks when you were not smoking, what helped when an urge became difficult?",
+      "patient": "Varenicline reduced that constant pull. Sometimes I walked around the block or texted my partner so I did not have to decide immediately. Keeping cigarettes out of the house made a difference too. In the moment, walking probably helped most, although I did not do it every time."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "patient_appraisal",
+      "stage": "patient_appraisal",
+      "doctor": "What troubles you most about the way smoking is going now?",
+      "patient": "Stress can take one cigarette and turn it back into my entire routine. I hate arranging my day around smoke breaks. I am also frustrated because I understand what happened before, yet I still keep tobacco within reach."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "Here is how I am organizing what you have told me. You are smoking about eighteen to twenty cigarettes most days and sometimes more during especially difficult workdays. Your first cigarette is usually within twenty minutes of waking. On some evenings, though not daily, you also smoke three or four bowls containing tobacco. When you delay smoking, sharp urges come about every couple of hours, along with restlessness, irritability, and difficulty concentrating, although you remain able to work and manage your responsibilities at home. Your earlier return to smoking began during a stressful shift after several nights of poor sleep, when a coworker offered you a cigarette. Smoking and the break briefly lowered your tension, but they did not change the workload. A second cigarette, buying a pack the next day, and leaving tobacco available helped regular smoking rebuild within a few days. The recent episode at home had a similar structure: unfinished emails and bills, being alone with them, and a pack close at hand all contributed to your need for a definite pause. My tentative formulation is that nicotine craving and withdrawal symptoms are one part of the pattern, while using smoking to create a short, firm stopping point during overload is another. I do not hear evidence that this is fundamentally about your worth, trauma, or character. What needs correcting in that summary?",
+      "patient": "Most of it fits. I would not describe it as trying to escape. It feels more like forcing a stop when my mind is too full. The nicotine matters, the stress matters, and having tobacco close makes it much easier to slide back into the routine."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "remaining_uncertainties",
+      "stage": "remaining_uncertainties",
+      "doctor": "Your distinction between escape and creating a hard stop is important. Several questions remain unanswered. We have not established whether the bowls containing tobacco follow the same craving pattern, whether your partner can usually respond during work urges, or whether travel, alcohol, and other social settings bring different risks. We only know that alcohol was not part of the earlier lapse. We also have not explored physical or morning symptoms closely enough to determine whether any of them warrant separate medical attention.",
+      "patient": "Yes, we have not really sorted out those parts yet."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "planning_transition",
+      "stage": "planning_transition",
+      "doctor": "I do not think every cigarette in this pattern serves the same purpose. I recommend testing two linked responses because the overload mechanism differs from the immediate craving, break routine, and easy access to tobacco. One response would contain a small piece of unfinished work before the pressure peaks. The other would change what happens at predictable smoking transitions. These are practical tests rather than promises, and neither assumes that cravings or unfinished tasks will vanish.",
+      "patient": "I want to address both of those pieces."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "initial_root_option",
+      "stage": "initial_root_option",
+      "doctor": "For the overload, the first version I would recommend is a workload-containment routine. When a schedule changes, unfinished tasks start piling up, or you think, \"I cannot start on all of this,\" spend no more than ten minutes at your desk, usually near the end of the shift, recording the open items instead of carrying them mentally. Label each item \"must move today,\" \"can wait,\" or \"needs clarification.\" Then choose one visible action, such as opening a document, sending one factual question, or scheduling one step related to a bill. If you truly need your supervisor to clarify priorities, prepare one specific question for the next routine contact. Close the list at the planned stopping time. At home, apply this only to one email or bill rather than the whole stack. Try it once on relevant workdays for seven days. If you are interrupted, write only the next action in a few words on your usual task list. This does not require you to finish everything, work beyond safe hours, or substitute it for professional advice when that is needed. We would assess whether one practical step moved forward, whether the pile felt less jumbled, whether you reached a clearer stopping point, and whether smoking still followed. If the routine became a new assignment, turned into organizing without action, increased your pressure, or kept you working later, I would regard the mechanism as a poor fit and revise it. How does this first version strike you?",
+      "patient": "Honestly, it sounds like one more job. On a terrible day, I might not even have ten minutes. I also do not want to bring my supervisor into it unless that is really necessary."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "initial_proximal_option",
+      "stage": "initial_proximal_option",
+      "doctor": "For the immediate smoking cue, I would initially recommend changing the break route and access to tobacco. Use it when the first work-break craving appears, coworkers go outside, someone offers you a cigarette, or you arrive home with tobacco in your jacket and unfinished work in sight. When it is safe, keep the pack out of your jacket and beyond immediate reach. Go to a chosen non-smoking place and walk for about seven minutes. If a coworker offers you a cigarette, decline briefly in language that feels natural and continue toward the non-smoking area. You may text your partner after starting the break if doing so is useful and feasible. At home, move the jacket and tobacco away from the area where you face the emails and bills, then take the same walk before deciding about smoking. If you cannot walk, take a seated break in a non-smoking place. For seven days, use the plan at the first work break, on arriving home, and at another recognized urge only when practical. If one cigarette occurs, I would classify it as a lapse rather than the end of the quit attempt. When possible, stop after that cigarette, avoid buying another pack that day, notice what led into it, and move the remaining tobacco farther away or safely dispose of it if you choose. Resume the plan at the next cue. Your partner would be optional and would not police the plan. While driving, do not text, handle a phone, use a visual or hands-on routine, or attempt to walk. Pull over only when your attention is affected and stopping is safe. We would review whether the route was usable, whether smoking changed, and whether a lapse grew into regular smoking. Work interruptions, added fatigue, noticing only after lighting, unavailable partner support, or conflict about moving tobacco would mean that the plan needs revision. How workable does that seem?",
+      "patient": "I understand the walking idea, but I cannot do it for every urge. My partner is not always able to text while I am working. And I am not agreeing to get rid of all the tobacco today."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "response_to_objections",
+      "stage": "response_to_objections",
+      "doctor": "Those are reasonable constraints, and they do not suggest a lack of motivation. The workload routine is too large for the very moment when you are already overloaded. The smoking-cue version also expects too many walks and assumes more access to your partner than your workday allows. I would not keep either version as written. I recommend shrinking the overload response, moving it earlier, and removing routine supervisor involvement. I also recommend limiting the smoking response to two predictable transitions and changing access without requiring you to discard the tobacco.",
+      "patient": "That sounds more realistic. It has to be small enough that I could still do it when the day is going badly."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "revised_root_plan",
+      "stage": "revised_root_plan",
+      "doctor": "The revised overload response is a two-minute next-action routine. Use it at the first sign that you are opening several tasks, rereading material, or thinking, \"I cannot start on all of this,\" before the pressure reaches its highest point. Stop for no more than two minutes. Write one item that needs movement and name its next visible action, such as \"open the invoice\" or \"ask which deadline has priority.\" Mark one additional item as \"later\" without reviewing everything else. Put the next action into your existing task system or leave the note where you will perform it, then return to that action or to the task you were already doing. Do not turn the two minutes into a complete plan. Try it at the first cue and no more than twice in one workday if the cue truly returns, for seven days. At home, use it only after you actually open the emails or bills; it does not require you to complete the pile. If two minutes are unavailable, write a three-word next action on your task list before switching tasks. When supervisor input is genuinely necessary, record one question for the next normal check-in instead of creating an additional conversation during the overload. Neither your supervisor nor your partner needs to be contacted routinely. This is not a test of productivity or personal worth, and you may change or stop it if it increases the pressure. What is your reaction to this smaller version?",
+      "patient": "Two minutes sounds possible. It helps that I do not have to make a complete list or speak to my supervisor every time."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "revised_root_review_criteria",
+      "stage": "revised_root_review_criteria",
+      "doctor": "After about seven days, we will examine whether you noticed the first overload signal, named one usable next action when circumstances allowed, spent less time rereading or jumping between tasks, and created a clearer stopping point without completing everything. We will separately assess whether smoking continued to follow the overload cue. If the exercise delays the real action, becomes a rigid rule or full inventory, extends your work hours, raises the pressure, or leaves the same cue leading directly to smoking without a clearer next step, I will revise or retire it rather than interpret that as poor effort.",
+      "patient": "That seems reasonable. I can notice whether it makes the pile feel contained or just gives me something else to manage."
+    },
+    {
+      "exchange_id": "v1_e34",
+      "controller_key": "revised_proximal_plan",
+      "stage": "revised_proximal_plan",
+      "doctor": "For the smoking cue, I recommend anchoring the plan to two transitions for seven days. The first is your earliest scheduled or available work break, before you move toward the smokers. The second is arriving home with your jacket or tobacco while unfinished work is visible. Before work, leave the pack out of your jacket when a safe alternative location is available. At the first break, go directly to a chosen non-smoking place for about five minutes. Walking is preferred because it helped during your earlier quit, but the goal is a deliberate break rather than strenuous exercise. If a coworker offers a cigarette, give a brief refusal in your own words and continue to the non-smoking place. When you get home, leave the jacket and tobacco in one designated location away from the chair or surface where you open emails and bills. Then take the short transition break before deciding whether to smoke. How does that narrower plan fit?",
+      "patient": "I could leave the pack out of my jacket, and I can put it in the entryway when I come home. I am willing to try a different route on the first break when work permits it."
+    },
+    {
+      "exchange_id": "v1_e35",
+      "controller_key": "revised_proximal_fallbacks_and_boundaries",
+      "stage": "revised_proximal_fallbacks_and_boundaries",
+      "doctor": "If a meeting or urgent task prevents the first work break, use the next safe break instead of dropping the plan for the day. If the planned route is blocked, take a three-minute seated break in a non-smoking area or follow an indoor route without using your phone. Contacting your partner is optional after the transition and is never a requirement. You do not need to use this at every craving, although you may use it for an extra urge when the circumstances make that practical. If relocating the tobacco is unsafe, creates conflict, or cannot be done, we will revise that step rather than force it. While driving, do not text, use a phone, perform a visual or hands-on routine, or attempt to walk. Pull over only if the urge interferes with your attention and stopping is safe. This recommendation does not claim to eliminate nicotine withdrawal or resolve the unfinished work, and testing it does not require a promise of immediate abstinence.",
+      "patient": "I doubt I will walk every time I get home, and I cannot promise that I will smoke no cigarettes. I am more comfortable knowing that my partner is not part of the requirement and that I can sit down or stay indoors instead."
+    },
+    {
+      "exchange_id": "v1_e36",
+      "controller_key": "revised_lapse_response",
+      "stage": "revised_lapse_response",
+      "doctor": "If you smoke one cigarette, the clinical aim is to prevent that lapse from automatically repeating the rapid progression you experienced before. If possible, stop the episode after that cigarette, do not purchase the next pack that day, move the remaining tobacco away from immediate reach when feasible, and return to the plan at the next transition. You do not need to wait for a new week or a perfect restart. If this response begins to feel punishing or secretive, I will consider it a poor fit and change it.",
+      "patient": "I can try seeing one cigarette as one event instead of deciding I have ruined everything. I am not saying I will throw all the tobacco out, but I can move it away from wherever I am sitting."
+    },
+    {
+      "exchange_id": "v1_e37",
+      "controller_key": "proximal_review_criteria",
+      "stage": "proximal_review_criteria",
+      "doctor": "At the seven-day review, I will evaluate the work and home transitions separately. We will look at whether you noticed each cue before lighting, whether the first work break or arrival home occurred without an automatic cigarette more often than before, and whether any lapse was followed by buying a pack or quickly rebuilding the old pattern. We will also determine whether these are truly your highest-risk times. If you repeatedly notice only after lighting, the route creates fatigue or pressure, the break causes social conflict, or the tobacco location is unworkable at home, we will revise the relevant part instead of declaring the entire trial unsuccessful.",
+      "patient": "That feels fair. The first break at work is not the same as walking into my house, so I would rather judge them separately."
+    },
+    {
+      "exchange_id": "v1_e38",
+      "controller_key": "limited_acceptance_and_tracking",
+      "stage": "limited_acceptance_and_tracking",
+      "doctor": "For this initial test, success includes using the plan and learning where it fits, not only avoiding every cigarette. Quitting remains the overall direction, but the current endpoint is limited to testing the two-minute overload response and the two transition changes. If possible, record whether you noticed the first overload cue, wrote one next action, used the first-break route, attempted the arrival-home transition, and smoked afterward. Also note the number and timing of cigarettes, especially after work or unfinished tasks, whether a lapse escalated, and whether the plan felt containing, burdensome, ineffective, or unsafe. We have not made any recommendation today about medication or nicotine-replacement products.",
+      "patient": "I can give the two-minute step a try at work. I can keep the pack out of my jacket and put it in the entryway at home. I will try the first-break route when my job allows it. I am not promising to avoid every cigarette, walk each time I get home, contact my partner routinely, involve my supervisor, or dispose of all the tobacco. I can jot down what I tried and whether I smoked afterward."
+    },
+    {
+      "exchange_id": "v1_e39",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "This is enough for an initial trial. What you learn, including any point where the plan becomes unworkable, will guide our next decision. We will not assume the plan helped if smoking stays unchanged, and we will not call the whole effort a failure when a particular step does not fit. We can finish here today.",
+      "patient": "Yes. I understand that we are testing it. The smaller work step feels manageable, and I will see what happens when I change my first break and stop carrying the pack in my jacket."
+    }
+  ],
+  "doctor_close": "This is enough for an initial trial. What you learn, including any point where the plan becomes unworkable, will guide our next decision. We will not assume the plan helped if smoking stays unchanged, and we will not call the whole effort a failure when a particular step does not fit. We can finish here today.",
+  "patient_close": "Yes. I understand that we are testing it. The smaller work step feels manageable, and I will see what happens when I change my first break and stop carrying the pack in my jacket."
+}

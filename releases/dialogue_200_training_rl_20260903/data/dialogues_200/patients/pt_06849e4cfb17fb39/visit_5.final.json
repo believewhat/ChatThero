@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_06849e4cfb17fb39",
+  "profile_id": "pt_06849e4cfb17fb39",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_review",
+      "doctor": "Please tell me how things have gone with smoking, cravings, sleep, and the small steps from our last visit.",
+      "exchange_id": "v5_e01",
+      "patient": "The week was mixed. I have not smoked, but I still get real urges. I used the work steps during both transitions we chose, and I noticed what happened after poor sleep without writing anything down. The steps were possible, but they took effort, and the thing that sets me off is still there.",
+      "stage": "opening_and_interval_review"
+    },
+    {
+      "controller_key": "current_smoking_status_and_lapse_language",
+      "doctor": "I still regard the earlier single cigarette as a lapse rather than a return to regular smoking. What have you smoked, used, or bought since our last visit?",
+      "exchange_id": "v5_e02",
+      "patient": "I have not smoked a cigarette or cannabis, and I have not bought a pack. I have not used nicotine gum, a patch, a lozenge, or any other nicotine product. Nothing has happened since that one cigarette. I still want it called a lapse because I did not go back to regular smoking or give up on quitting.",
+      "stage": "current_smoking_status_and_lapse_language"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "How have the cravings and other changes affected your mood, sleep, concentration, appetite, daily responsibilities, and safety?",
+      "exchange_id": "v5_e03",
+      "patient": "The urges still come in waves, but I do not know how often they happen or how long they last. My hands get restless, my shoulders tighten, and I feel pressure in my body before anything else. I am more irritable when I am tired. My sleep is uneven, although it is better than it was soon after I stopped. I can usually concentrate, but I sometimes have to read things again during a strong urge. I also eat more in the evening. Because I stopped cigarettes and cannabis at the same time, I cannot tell which change is affecting my sleep or appetite.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "withdrawal_functioning_and_safety_followup_1",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I am still working and taking care of things at home. I move more slowly after a bad night and can be short with my partner, but I get through the day. I do not feel depressed or unsafe, and I have not thought about hurting myself or anyone else. I have not had a major mood change, a fall, or daytime sleepiness that made driving or anything else unsafe."
+    },
+    {
+      "controller_key": "recent_craving_sequence",
+      "doctor": "Please describe the most recent strong urge from its beginning.",
+      "exchange_id": "v5_e05",
+      "patient": "It started during an afternoon change between tasks at work after I had slept badly. I was finishing an email when I felt the pressure in my body. My hands became restless, and my shoulders tightened. I was tired, but I was not especially upset yet. I wanted a few minutes alone and something to do with my hands. Then a coworker walked toward the smoking area and offered me a cigarette.",
+      "stage": "recent_craving_sequence"
+    },
+    {
+      "controller_key": "recent_episode_response_and_effect",
+      "doctor": "What happened after your coworker offered the cigarette?",
+      "exchange_id": "v5_e06",
+      "patient": "For a moment, the cigarette seemed like an easy way to get a private break and calm the feeling in my body. I said, \"No thanks,\" and did not explain. I started toward the permitted nonsmoking break place, but someone was already there, and using it would have drawn attention. I skipped it and returned to my next task. Later, I walked toward home. The urge stayed strong for a while and then slowly eased. Saying no kept me from taking the cigarette, and leaving the area gave me some distance. The walk kept my hands occupied.",
+      "stage": "recent_episode_response_and_effect"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "recent_episode_response_and_effect_followup_1",
+      "stage": "recent_episode_response_and_effect",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "I never got the private break I wanted, and I was still tired with unfinished work after poor sleep. The urge did not disappear, but it eventually became easier to handle."
+    },
+    {
+      "controller_key": "workplace_plan_review_one",
+      "doctor": "You did not force an awkward pause when the space was unavailable. Please tell me what happened during the first selected work transition.",
+      "exchange_id": "v5_e08",
+      "patient": "The first one went about as expected. I noticed my hands getting restless while I was still at my desk and before I went near the smoking area. I used the permitted nonsmoking place for about five minutes and then returned to my next usual task. Nobody offered me a cigarette. I did not smoke or buy anything. The place felt safe and private enough that time. I still wanted a cigarette, but I got a real break and found it easier to settle back into work.",
+      "stage": "workplace_plan_review_one"
+    },
+    {
+      "controller_key": "workplace_plan_review_two",
+      "doctor": "Please describe the second selected transition.",
+      "exchange_id": "v5_e09",
+      "patient": "That one happened quickly. I was near the smoking area when my coworker offered me a cigarette. I said, \"No thanks,\" without explaining or making an announcement. I started toward the nonsmoking place, but it was occupied and would have made me stand out. Since I was allowed to skip it, I returned to work without adding more steps. I did not smoke or buy a pack. Saying no was manageable, but I still felt strongly pulled toward smoking. Trying to remember several steps also made the change between tasks feel unnatural.",
+      "stage": "workplace_plan_review_two"
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "workplace_plan_review_two_followup_1",
+      "stage": "workplace_plan_review_two",
+      "doctor": "What did not work as well?",
+      "patient": "I could handle it, but it was not easy."
+    },
+    {
+      "controller_key": "workplace_plan_fit",
+      "doctor": "My reading is that both selected transitions ended without smoking or buying a pack. The pause helped when it was available, but it could not be relied upon, and remembering several instructions added strain. The brief refusal and moving away protected you from immediate cigarette access, although neither can be said to have reduced the physical craving. Does that match your experience?",
+      "exchange_id": "v5_e11",
+      "patient": "Yes. I cannot depend on that place being open, and I will not search around for privacy while coworkers notice me. The simple refusal was all right, but it did not take away the feeling in my body or stop the situation from setting me off. Having several things to remember made the whole moment awkward.",
+      "stage": "workplace_plan_fit"
+    },
+    {
+      "controller_key": "sleep_observation_review",
+      "doctor": "How did the limited sleep observation work for you?",
+      "exchange_id": "v5_e12",
+      "patient": "I had a few uneven nights, but I did not keep a sleep diary. I remember one example. I slept badly, moved more slowly the next day, and had a stronger urge that afternoon. I did not call or message my usual clinician. I still cannot tell what comes from stopping cigarettes and what comes from stopping cannabis, and I did not want another appointment or task. I did not restrict my sleep, set a sleep window, or try to work out light timing.",
+      "stage": "sleep_observation_review"
+    },
+    {
+      "controller_key": "conditional_snack_review",
+      "doctor": "How did the snack work when hunger or a late dinner came up?",
+      "exchange_id": "v5_e13",
+      "patient": "I brought one on a day when dinner was going to be late. It helped with hunger, but I still had the physical urge to smoke. Preparing it once was fine. I did not carry food on the other days because I did not need it, and I do not want to pack a snack every day. I did not smoke or buy cigarettes.",
+      "stage": "conditional_snack_review"
+    },
+    {
+      "controller_key": "optional_support_and_walking_review",
+      "doctor": "How did walking or contact with your sister come up during the week?",
+      "exchange_id": "v5_e14",
+      "patient": "After the hard urge at work, I texted my sister once to say that I had turned down the cigarette and was going home. I was not waiting for an answer, and she was not checking on me. Sending the text helped me stick with leaving, but the urge was still there. I also happened to walk afterward. That put distance between me and the smoking area and gave my hands something to do. I want the text and the walking to happen naturally, not become assignments or things I have to record.",
+      "stage": "optional_support_and_walking_review"
+    },
+    {
+      "controller_key": "paused_historical_and_medication_plans",
+      "doctor": "Please update me on the paused coffee, craving-recording, and body exercises, as well as your current and past use of smoking-cessation medication or nicotine products.",
+      "exchange_id": "v5_e15",
+      "patient": "I did not change anything about coffee, start writing down every urge, or go back to the body exercise. Coffee can still bring on the same physical feeling during an ordinary morning. Rearranging coffee made me think about smoking more, so I do not want to plan my coffee around it. The body exercise was not dependable when an urge came suddenly. When I was tired, it could feel like a chore or make me notice my restless hands even more. Writing down every urge would give me extra work and keep smoking on my mind.",
+      "stage": "paused_historical_and_medication_plans"
+    },
+    {
+      "exchange_id": "v5_e16",
+      "controller_key": "paused_historical_and_medication_plans_followup_1",
+      "stage": "paused_historical_and_medication_plans",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I am not taking any smoking-cessation medication or using any nicotine product now. In the past, I wore a nicotine patch for about five days. It made my skin itch and gave me vivid dreams. It might have softened the morning urge, but I was never sure. I used nicotine gum from time to time for about two weeks. I disliked the taste and could not tell whether it helped. I have never used nicotine lozenges, bupropion, or varenicline. I do not want medication or nicotine products added now."
+    },
+    {
+      "controller_key": "patient_owned_formulation_and_uncertainty",
+      "doctor": "Please describe in your own words how these moments unfold and what remains unclear to you.",
+      "exchange_id": "v5_e17",
+      "patient": "The feeling in my body comes first. My hands will not settle, my shoulders tighten, and then I want to get away for a few minutes. At that point, privacy or having something in my hands sounds good. A bad night, tiredness, hunger, changing tasks at work, or sometimes coffee can make it worse, but I do not have to feel stressed for it to happen. A cigarette looks like quick relief and a quiet break, but it would not finish my work, feed me, let me sleep, or remove the tiredness. I still do not know how often the urges happen or how long they last.",
+      "stage": "patient_owned_formulation_and_uncertainty"
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "patient_owned_formulation_and_uncertainty_followup_1",
+      "stage": "patient_owned_formulation_and_uncertainty",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I also cannot tell whether the nonsmoking break changes the urge or just gives me privacy. We have not talked through drinking alcohol, traveling, big social gatherings, work where safety is critical, or having cigarettes freely available at home. I do not want coworkers told or watching me. I do not want my sister checking on me or feeling that she has to answer. I also do not want to record every urge, follow a routine all day, or use the work steps in places we have not discussed."
+    },
+    {
+      "controller_key": "formulation_and_patient_correction",
+      "doctor": "My current understanding is that the sequence begins with a genuine physical craving, including restless hands, tight shoulders, and bodily pressure. Poor sleep, fatigue, hunger, coffee, and work transitions may make it stronger, although stress is not required. A cigarette then appears to offer fast relief, hand activity, privacy, and a short exit. The snack relieved hunger rather than the urge. What should I change in that account?",
+      "exchange_id": "v5_e19",
+      "patient": "That is mostly right. The physical part needs to come first because it is not only stress or a work problem. The steps helped me stay away from the cigarette, but the pull was still there, and remembering everything took effort. One bad night followed by a harder day does not prove that sleep caused the stronger urge. I want to keep the useful parts apart from the annoying parts, and I do not want these steps carried into situations we have not tried.",
+      "stage": "formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "clinical_direction_explanation",
+      "doctor": "I agree with those corrections. You used the work plan in both selected situations and avoided both a cigarette and a pack purchase, so this was not a failure to try. The main limitation was that the steps did not address the physical craving, and the private pause was not dependable. We will keep two separate directions: a very small sleep observation and a shorter workplace step for the few seconds before cigarette access. How does that plan sound to you?",
+      "exchange_id": "v5_e20",
+      "patient": "That fits. I do not want sleep described as the reason for the urge when we do not know that. I also do not expect a work step to make the physical feeling disappear.",
+      "stage": "clinical_direction_explanation"
+    },
+    {
+      "controller_key": "sleep_option_and_objection",
+      "doctor": "For one more week, I recommend only remembering at most one ordinary example if a clearly poor night is followed by slower daytime functioning or an unusually strong craving. Before recommending sleep treatment, a clinician would need to assess when the sleep problem happens, whether you have enough opportunity to sleep, your schedule, daytime safety, and warning signs. How does this recommendation sit with you?",
+      "exchange_id": "v5_e21",
+      "patient": "I can accept it only if it stays that small. I do not want it turning into an appointment, a written record, or a sleep program when we do not know the cause. If another clear example happens, I can remember it. I want to keep the plan private and under my control. Medication and nicotine products are outside today's plan.",
+      "stage": "sleep_option_and_objection"
+    },
+    {
+      "controller_key": "sleep_safety_boundary",
+      "doctor": "This observation is only for clarity and safety; it is not a proven smoking treatment or a promise that better sleep would prevent smoking. Unsafe daytime sleepiness, a fall, a marked mood change, concern about a seizure, or another worrying symptom would require review instead of continued self-observation. Is that boundary acceptable?",
+      "exchange_id": "v5_e22",
+      "patient": "Yes. I can keep sleep separate from whether I smoke and get medical help if something worrying happens. I have not had any of those safety problems so far.",
+      "stage": "sleep_safety_boundary"
+    },
+    {
+      "controller_key": "workplace_option_and_objection",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. For work, I recommend a one-week trial during only two selected afternoon transitions. If a coworker offers a cigarette first, say \"No thanks\" once and go directly to the next usual task or leave by the safest ordinary route. The permitted nonsmoking place may be used for about five minutes only when it is already convenient, safe, allowed, and private enough. Do not search for a place or force a break that would attract attention. What concerns remain for you?",
+      "exchange_id": "v5_e23",
+      "patient": "The shorter version sounds better, but I do not want the break place treated as something I must use because it is too unreliable. I do not want coworkers noticing, being told, or keeping an eye on me. I also do not want an announcement, a special item, an app, a diary, required help from anyone, a record of every urge, or a routine for the whole day.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "exchange_id": "v5_e24",
+      "controller_key": "workplace_option_and_objection_followup_1",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I can try a small version, but I will not promise that it will remove the urge or work everywhere."
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Your concern changes the recommendation. The nonsmoking pause is no longer a core step because it was unavailable during the quick offer, and searching for privacy would add work and draw attention. We will not extend these steps to alcohol, travel, larger social gatherings, safety-sensitive work, or freely available cigarettes at home without assessing those settings separately. Does this revision keep the useful parts and remove the poor-fitting ones?",
+      "exchange_id": "v5_e25",
+      "patient": "Yes, I can use this version. Saying no and moving on are simple enough. I will not have to look for a private place or remember a long string of extra steps. I am willing to try it during two afternoon transitions.",
+      "stage": "material_revision"
+    },
+    {
+      "exchange_id": "v5_e26",
+      "controller_key": "material_revision_followup_1",
+      "stage": "material_revision",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I am not saying the urge will become weaker, the break place will be open, or the same steps will work somewhere else."
+    },
+    {
+      "controller_key": "conditional_and_optional_supports",
+      "doctor": "I recommend keeping the snack only for delayed dinner or actual hunger because it helped hunger but not the physical craving. Walking will remain spontaneous and unrecorded. A text or call to your sister will remain optional, with no checking, accountability, or expectation that she answer. Do those limits still fit?",
+      "exchange_id": "v5_e27",
+      "patient": "Yes. I can bring food when I am actually hungry, and I might walk or contact my sister when it happens naturally. I do not want any of those things turned into something I must do every day or report afterward.",
+      "stage": "conditional_and_optional_supports"
+    },
+    {
+      "controller_key": "same_day_lapse_recovery",
+      "doctor": "The same-day recovery plan remains available as a precaution rather than a prediction. If you smoke one cigarette, stop there when possible, refuse another cigarette, do not buy a pack, leave the setting safely, briefly notice what led to it, and return to not smoking that same day without waiting for a new quit date. Is that plan still clear and usable?",
+      "exchange_id": "v5_e28",
+      "patient": "Yes. If I smoked one cigarette, I would not have to let it become another cigarette, a pack, or regular smoking. I could stop there and return to not smoking on the same day without choosing a new quit date.",
+      "stage": "same_day_lapse_recovery"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "At our visit next week, I will review the two work transitions separately. We will also check the conditional snack, spontaneous walking, optional contact with your sister, and the availability of the same-day recovery plan. Anything unused, poorly timed, burdensome, unavailable, unhelpful, or unsafe will guide revision rather than be labeled resistance or failure. Does that review process work for you?",
+      "exchange_id": "v5_e29",
+      "patient": "Yes. I want each piece discussed on its own, including what I used, what I skipped, whether it felt private or burdensome, and whether it changed anything. I do not want the week judged by whether I checked every box.",
+      "stage": "review_plan"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "You have continued not smoking since the single lapse, with no pack purchase and no return to regular smoking, despite ongoing physical cravings. This week will stay deliberately narrow: two selected afternoon work transitions, an early move away from cigarette access, a brief ordinary refusal if needed, and no required pause. For sleep, you may remember one example only if another poor night affects the following day.",
+      "exchange_id": "v5_e30",
+      "patient": "That feels manageable. I will try the shorter work steps and notice what happens with sleep without writing it down. I am not assuming the craving will improve.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "You have not smoked since the single lapse, bought a pack, or returned to regular smoking, even though the physical cravings continue. We will keep the next step limited to two selected afternoon work transitions, with an early move away from cigarette access and a brief refusal if needed; the nonsmoking pause is optional. You may remember one sleep example if another poor night affects the next day, but no written record is required.",
+  "patient_close": "That feels manageable. I will try the shorter work steps and notice what happens with sleep without writing it down. I may try it without knowing whether the urge will shift."
+}

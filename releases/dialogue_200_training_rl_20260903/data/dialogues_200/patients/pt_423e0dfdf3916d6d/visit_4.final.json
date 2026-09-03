@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_423e0dfdf3916d6d",
+  "profile_id": "pt_423e0dfdf3916d6d",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_followup_and_current_smoking_state",
+      "doctor": "Bring me up to date on what has happened with smoking since we last met, including how the cigarette became available and where things stand now.",
+      "exchange_id": "v4_e01",
+      "patient": "It has been a rough stretch. I had one day that really worried me. After a hard call at work, I smoked what I think was one cigarette. I did not keep track carefully, so I cannot be completely certain. A coworker was smoking nearby, and the cigarette came from him. I did not buy a pack or bring cigarettes home. I did not use any other nicotine product. The next morning, I nearly stopped to buy a pack, but I kept driving past the store. I have not smoked since then.",
+      "stage": "opening_followup_and_current_smoking_state"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "The cigarette and the near purchase are important. Clinically, I would describe this as a lapse or short setback because smoking occurred after you had stopped, but there is no evidence that you have returned to your former all-day, daily pattern. How does that distinction sit with you?",
+      "exchange_id": "v4_e02",
+      "patient": "It mostly fits. I do not want anyone brushing off the cigarette, especially when I came that close to buying a pack. Still, I am not smoking every day like I used to.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "withdrawal_like_symptoms_and_functioning",
+      "doctor": "How have you been feeling physically and emotionally, and how has ordinary daily life been going?",
+      "exchange_id": "v4_e03",
+      "patient": "The strong urges mostly show up after difficult work calls. They are not running all day. I feel jumpy and restless, my jaw gets tight, and settling down is hard. I am more irritable around those times too. Otherwise, I am sleeping mostly okay, focusing fairly well, and eating about normally. I am still going to work and handling my usual activities.",
+      "stage": "withdrawal_like_symptoms_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "I need to check directly for thoughts of self-harm, a severe change in mood or functioning, and any unsafe driving connected with the store thought. Did any of those concerns occur?",
+      "exchange_id": "v4_e04",
+      "patient": "No. I feel ashamed and discouraged, but I am not depressed all day, and I can still function. I have not thought about hurting myself. The store crossed my mind while I was driving, but I did not grab my phone, stop abruptly, make an unsafe change, or drive recklessly.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "historical_quit_aid_review",
+      "doctor": "Did you use any cessation medication or nicotine product during this interval? I also want to confirm the history we already have.",
+      "exchange_id": "v4_e05",
+      "patient": "No, I used nothing during this interval. In the past, I tried nicotine gum off and on for about three days. I could not tell if it helped, and it caused hiccups and made my jaw sore. I have never used a nicotine patch or lozenge. I have also never taken varenicline or bupropion.",
+      "stage": "historical_quit_aid_review"
+    },
+    {
+      "controller_key": "plan_review_frame_and_prior_fit",
+      "doctor": "I want to examine each earlier plan on its own. An opportunity is not the same as actual use, and forgetting a step or finding it burdensome gives us information about fit rather than about your effort or character. We also need to remember why the larger versions were rejected: ten minutes on four non-workdays felt like excessive homework, and using the work plan on as many as four days did not fit the speed of the transition, your privacy concerns, the coworker's presence, or your boundary against routine involvement from your sister.",
+      "exchange_id": "v4_e06",
+      "patient": "Yes, that matters. The longer home version already felt like an assignment before I even began. I did not know whether I would remember it, put up with it, or get anything from it.",
+      "stage": "plan_review_frame_and_prior_fit"
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "plan_review_frame_and_prior_fit_clarification_1",
+      "stage": "plan_review_frame_and_prior_fit_clarification_1",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "Four workdays felt like too much too. Things move quickly after a call, and I do not want my coworker watching me follow some smoking-related routine. I also do not want my sister pulled into ordinary cravings. I barely used the smaller plans, and I do not want that turned into one more thing I did wrong."
+    },
+    {
+      "controller_key": "body_practice_review",
+      "doctor": "Walk me through what happened with the shorter home practice when there was time available for it.",
+      "exchange_id": "v4_e08",
+      "patient": "There were at least two mornings when I had enough time, but I did not do it. I never made the reminder, so there was nothing to use. Maybe I forgot. Or maybe it already felt like one more job before work. I am not sure. When an urge came, I did not try the jaw, shoulder, breathing, or room-noticing parts either. I have no idea whether any of it would have helped, bothered me, or made the physical signs easier to catch.",
+      "stage": "body_practice_review"
+    },
+    {
+      "controller_key": "work_transition_review",
+      "doctor": "Tell me how the work plan unfolded on the days when difficult calls occurred.",
+      "exchange_id": "v4_e09",
+      "patient": "The calls happened, but I never picked a place at the start of the day. After one call, I went out to my car and stayed there instead of heading somewhere nonsmoking. I did not use a destination note, say a quick no, or look for the nearest allowed place. Everything moved fast, and I was not even sure which places at work were permitted for a break.",
+      "stage": "work_transition_review"
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "work_transition_review_clarification_1",
+      "stage": "work_transition_review_clarification_1",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "Trying to hold all those steps in my head without anyone noticing felt like too much. I never really got the plan going, so I cannot say what it would have done. Sitting in the car did feel like a pause, but the cigarettes were nearby, and I still ended up smoking."
+    },
+    {
+      "controller_key": "same_day_lapse_recovery_review",
+      "doctor": "What did you do after you finished the cigarette?",
+      "exchange_id": "v4_e11",
+      "patient": "I smoked the whole thing, and I did not sit down that day to go over how it happened. I did not buy a pack. After a while, I left and went home, but I was not consciously following the recovery steps. Mostly, I felt embarrassed and told myself I would deal with it later.",
+      "stage": "same_day_lapse_recovery_review"
+    },
+    {
+      "controller_key": "store_route_review",
+      "doctor": "You did not start the alternate-route step, but you still reached the important smoking-related endpoint: you passed the store and did not buy a pack. What helped you continue past it safely?",
+      "exchange_id": "v4_e12",
+      "patient": "I was already on my normal route when I remembered the idea. I did not want to make a distracting change while I was driving, so I just kept going and passed the store. I did not go inside. Beyond that, I honestly do not know what kept me moving. Since the route idea came back too late, I cannot tell whether it would have helped.",
+      "stage": "store_route_review"
+    },
+    {
+      "controller_key": "social_backup_review",
+      "doctor": "How did the option of contacting your sister fit that situation?",
+      "exchange_id": "v4_e13",
+      "patient": "The urge was strong, but I could not tell if I was actually about to buy a pack or keep smoking that day. I did not contact her. I still do not want check-ins or reports about normal cravings. Maybe calling her would have changed something, but I do not know.",
+      "stage": "social_backup_review"
+    },
+    {
+      "controller_key": "separate_plan_appraisal",
+      "doctor": "Here is how I would classify the review. The home practice was not initiated. The work routine was also not initiated in the relevant moment. The recovery plan was not used intentionally, although you later left and did not buy a pack. The alternate route came to mind too late to start, while the successful outcome was that you drove safely past the store. The sister option was not used because you were unsure whether the situation met your threshold for contacting her. A rapid, private transition with no clearly permitted destination is a genuine retrieval and fit problem. We therefore do not have enough use to conclude that any of these methods was ineffective. Does that account match what happened?",
+      "exchange_id": "v4_e14",
+      "patient": "Yes. I never really got any of them going when I needed them. I still cannot sort out whether I forgot, felt overloaded, or simply ran out of time in the moment.",
+      "stage": "separate_plan_appraisal"
+    },
+    {
+      "controller_key": "concrete_episode_and_expected_function",
+      "doctor": "Take me through the cigarette episode from the end of the work call to the point when you decided to smoke.",
+      "exchange_id": "v4_e15",
+      "patient": "The call had gone badly, and afterward I sat in my car near work because I was not ready to head home. My body felt jumpy, my jaw was clenched, and I was annoyed. The urge was strong. I wanted to quit replaying the call for a few minutes and feel less wound up.",
+      "stage": "concrete_episode_and_expected_function"
+    },
+    {
+      "exchange_id": "v4_e16",
+      "controller_key": "concrete_episode_and_expected_function_clarification_1",
+      "stage": "concrete_episode_and_expected_function_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "I also wanted something to do and a break that actually felt like one. I cannot say whether I specifically wanted nicotine or mostly wanted the pause. The work issue was still hanging there, and I did not know how to come down from that state."
+    },
+    {
+      "controller_key": "episode_access_action_and_immediate_effects",
+      "doctor": "What happened once the coworker and the cigarette entered the situation?",
+      "exchange_id": "v4_e17",
+      "patient": "My coworker was close by and already smoking. I got a cigarette from him, although I cannot remember whether he offered first or I asked. I did not have any cigarettes of my own. I smoked the entire cigarette. For a few minutes, I was calmer. It occupied me, and the break felt real. Then the same work problem was waiting for me, I still had to handle it, and I was still irritated.",
+      "stage": "episode_access_action_and_immediate_effects"
+    },
+    {
+      "controller_key": "warning_signs_and_interruption",
+      "doctor": "How did you realize that the smoking could continue, and how did it finally stop?",
+      "exchange_id": "v4_e18",
+      "patient": "I stayed in the car near the smoking area instead of getting away, and a cigarette had been easy to get. The next morning, buying a pack was on my mind. I got close enough to the store that I worried I might turn in, but I drove past. In the end, I left the area and went home.",
+      "stage": "warning_signs_and_interruption"
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "warning_signs_and_interruption_clarification_1",
+      "stage": "warning_signs_and_interruption_clarification_1",
+      "doctor": "What still feels uncertain to you about why that happened?",
+      "patient": "I was not following the plan, and I did not text my sister. Getting away probably mattered, but I cannot tell if it was the different place, the distance from my coworker and the cigarettes, enough time passing, or something I have not figured out."
+    },
+    {
+      "controller_key": "causal_uncertainty",
+      "doctor": "What do you make of why smoking happened in that particular moment?",
+      "exchange_id": "v4_e20",
+      "patient": "It seems tangled together. The jumpiness and tight jaw were real, so craving or something like withdrawal could have been part of it. I was also angry about the call, desperate for a pause, and standing close to an available cigarette. Part of me wondered if smoking would still feel like a proper break. For a few minutes, it did. I just do not want the whole thing blamed on nicotine alone or anger alone.",
+      "stage": "causal_uncertainty"
+    },
+    {
+      "controller_key": "changed_factors",
+      "doctor": "What stands out as different or more important since our last meeting and the longer period when you were not smoking?",
+      "exchange_id": "v4_e21",
+      "patient": "Work calls have become rough again, and I still have not found my way into a nonsmoking break that feels genuine. I catch the body signs sooner now, but when everything speeds up, I do not know what to do next. Cigarettes are still easy to get through my coworker, even though I keep none at home. I cannot tell if this was one bad episode or the old work pattern starting to come back.",
+      "stage": "changed_factors"
+    },
+    {
+      "controller_key": "assessment_and_shared_formulation",
+      "doctor": "My current formulation is that this was a meaningful, work-linked lapse rather than evidence of a return to your former daily smoking pattern. Your best estimate for this interval is about one cigarette, and the exact count remains uncertain because you were not tracking closely. I will keep that separate from the earlier estimate of four or five cigarettes during a prior week instead of combining different periods into a false exact total. The episode began with an unresolved work call, physical activation, irritation, and difficulty finding a convincing pause. The immediate pathway involved sitting in the car near work, a coworker smoking nearby, ready access to a cigarette, and no clearly established permitted nonsmoking destination. Smoking briefly produced calm, occupied your hands, and made the break feel real, but it did not resolve the work issue or the irritation. Leaving eventually interrupted further smoking, although its active ingredient remains unknown. The evidence does not justify choosing craving, work stress, or any other single factor as the sole cause. The earlier plans also cannot be called ineffective because they were not adequately used. What would you change in that formulation?",
+      "exchange_id": "v4_e22",
+      "patient": "That is close. I would put the cigarette being right there and my need for a real break at least alongside the physical feeling. My body was definitely keyed up, but I cannot tell whether that came from stress, nicotine, or both. Going home helped somehow, although I still do not understand how. I also want to leave open whether this was only a rough patch or the start of something that will keep happening around work.",
+      "stage": "assessment_and_shared_formulation"
+    },
+    {
+      "controller_key": "initial_body_option_and_objection",
+      "doctor": "The scheduled morning and stationary home-practice cues have now gone unused across consecutive reviews, so I am retiring those cues as a poor fit rather than prescribing them again. For the physical activation, I recommend changing both the trigger and the form of the practice. On two days you select during the next two weeks, arriving home safely after work would cue four minutes of gentle standing or movement. You would notice your jaw, shoulders, breathing, and jitteriness, release the jaw and shoulders without trying to force the sensations away, and attend to ordinary sights and sounds around you. A slightly longer out-breath would be used only if it felt comfortable. Nothing would be done while driving. You could stop before four minutes if it became burdensome, distressing, dizzying, painful, or otherwise uncomfortable, and there would be no catching up later. We would assess whether this different movement-based version was remembered and tolerable and whether it helped you notice activation earlier, not whether it erased urges or guaranteed that you would not smoke. What concerns come up when you hear that recommendation?",
+      "exchange_id": "v4_e23",
+      "patient": "It still sounds a lot like the thing I never started. As soon as I hear two days and four minutes, it starts feeling like homework. I do not want another reminder hanging over me or another task I can feel bad about missing.",
+      "stage": "initial_body_option_and_objection"
+    },
+    {
+      "controller_key": "initial_workplace_option_and_objection",
+      "doctor": "The start-of-day destination cue has also failed to start across consecutive reviews, so I am retiring it as a poor fit. For the work transition, I recommend using the end of the difficult call as the trigger and an already-known permitted nonsmoking location as the destination. On no more than two difficult-call days during the next two weeks, you would move there at the first safe opportunity rather than remain in the car or parking-area setting, then take an ordinary five-minute break away from cigarette access. There would be no visible cue and no need to disclose a smoking plan. If the coworker offered a cigarette, a brief refusal while continuing to move would protect your privacy without requiring complete avoidance. If the intended place was unavailable, the nearest safe permitted location would be used. Late recall would mean waiting for the next safe opportunity, and no phone use, sudden stopping, route change, or location problem-solving would occur while driving. How workable does that seem from your side?",
+      "exchange_id": "v4_e24",
+      "patient": "Putting two plans together still feels like homework. I might manage going somewhere else after a call, but I do not actually know which workplace spot is allowed. I also cannot promise that five minutes there will feel like a real break. And I do not want my coworker noticing what I am doing or asking me to explain it.",
+      "stage": "initial_workplace_option_and_objection"
+    },
+    {
+      "controller_key": "revised_body_plan",
+      "doctor": "Your objection tells me the body component needs to be smaller and less scheduled. The former six-minute stationary home practice is retired and will not remain an expected task. The revised recommendation is one four-minute movement-based attempt on each of two days that you choose yourself, with no required reminder and no formal practice at work. After you are home and safely stationary following work, you would stand or move gently, notice the tension and restlessness, soften your jaw and shoulders, breathe comfortably, and stay aware of the room. A longer out-breath is optional rather than required. You may stop early if it feels physically or emotionally unsuitable. Missing a day will not create a make-up session, and any private note afterward is optional. If even this version feels like an obligation, cannot be recalled, increases distress, or causes dizziness, pain, or discomfort, I will treat that as evidence of poor fit and change the mechanism again. This recommendation adds no medication or nicotine product. How does this narrower version land with you?",
+      "exchange_id": "v4_e25",
+      "patient": "I could try four minutes on two days if I get to choose the days. That feels smaller. I am still not saying I will remember every time, and I cannot promise it will do anything.",
+      "stage": "revised_body_plan"
+    },
+    {
+      "controller_key": "revised_work_plan_and_retained_safeguards",
+      "doctor": "For work, I recommend beginning with only one difficult-call day. A second day would be optional and would happen only if the first felt workable. You would use a nonsmoking break location that you already know is permitted, so there is no guessing, visible reminder, or disclosure to your coworker. The difficult call ending, rather than the beginning of the workday, would cue you to move at the first safe opportunity away from the usual car or parking-area pattern and take a normal five-minute pause at that location, with distance from cigarette access. If the location was unavailable, you would use the nearest safe permitted place. A cigarette offer could be met with a brief refusal while you kept moving, with no explanation or debate. You do not need to avoid the coworker completely, and your coworker is not responsible for your smoking. If no permitted location is known, the attempt does not begin and will not be counted against you; we will instead review how that information can be verified privately. Late recall means using the next safe opportunity. While driving, you will not use a phone, stop abruptly, change routes, or do anything else that interferes with attention. No routine contact with your sister and no ordinary craving reports are being added. If another cigarette occurs, the safeguard is to avoid deciding that the whole quit is gone. Once you are safely stationary, do not buy a pack, leave the smoking or parking setting safely, and review what happened later that same day if embarrassment prevents an immediate review. Your sister remains optional company only if you feel close to buying cigarettes or continuing to smoke, never a monitor. The alternate route remains optional when the store thought occurs before driving and the change can be made safely. If you are already driving, do not make a distracting change or sudden stop; continue past safely or pull over safely before taking any action. What is your reaction to this reduced work recommendation?",
+      "exchange_id": "v4_e26",
+      "patient": "I can try it on one difficult-call day if there is a place I already know I am allowed to use. I might forget, and it might not help or feel like much of a break. If I do not know of a permitted place, I do not want that written down as me failing.",
+      "stage": "revised_work_plan_and_retained_safeguards"
+    },
+    {
+      "controller_key": "acceptance_clarification_and_close",
+      "doctor": "You are agreeing to a limited trial, not promising perfect use, abstinence, or the disappearance of urges. At the next review, I will assess each component separately. We will look at whether the opportunity arose, whether the step came to mind, what you actually did, how burdensome or tolerable it felt, whether you noticed the physical activation sooner, and whether an already-permitted workplace location could be reached before cigarette access. We will also review whether the nonsmoking pause felt genuine, whether any cigarettes occurred, and whether a pack was purchased. Our interpretation will continue to allow for craving, physical activation, irritation, work pressure, curiosity, immediate social access, leaving the area, and embarrassment that may delay recovery without declaring any one factor the sole cause. Non-initiation, late recall, confusion, burden, or lack of a permitted location will guide a change in treatment rather than be labeled resistance or failure. This is a small and private trial, not a program you must prove yourself through. The recent cigarette matters, but it neither erases the longer quit nor establishes a return to regular smoking. We will meet again in two weeks and continue watching whether this remains a brief work-linked setback or develops into a repeating pattern. If these recommendations do not fit, I will change the trigger, setting, access, or replacement rather than ask for more effort. Please seek an earlier review if urges become frequent, prolonged, or disabling, if you buy a pack or smoking becomes regular again, if your mood or functioning changes markedly, or if any safety concern develops.",
+      "exchange_id": "v4_e27",
+      "patient": "Okay. I can give it a try on those terms. I am still unsure how it will go, but this feels less like someone handing me a whole new program.",
+      "stage": "acceptance_clarification_and_close"
+    }
+  ],
+  "doctor_close": "You are agreeing to a limited trial, not promising perfect use, abstinence, or the disappearance of urges. At the next review, I will assess each component separately. We will look at whether the opportunity arose, whether the step came to mind, what you actually did, how burdensome or tolerable it felt, whether you noticed the physical activation sooner, and whether an already-permitted workplace location could be reached before cigarette access. We will also review whether the nonsmoking pause felt genuine, whether any cigarettes occurred, and whether a pack was purchased. Our interpretation will continue to allow for craving, physical activation, irritation, work pressure, curiosity, immediate social access, leaving the area, and embarrassment that may delay recovery without declaring any one factor the sole cause. Non-initiation, late recall, confusion, burden, or lack of a permitted location will guide a change in treatment rather than be labeled resistance or failure. This is a small and private trial, not a program you must prove yourself through. The recent cigarette matters, but it neither erases the longer quit nor establishes a return to regular smoking. We will meet again in two weeks and continue watching whether this remains a brief work-linked setback or develops into a repeating pattern. If these recommendations do not fit, I will change the trigger, setting, access, or replacement rather than ask for more effort. Please seek an earlier review if urges become frequent, prolonged, or disabling, if you buy a pack or smoking becomes regular again, if your mood or functioning changes markedly, or if any safety concern develops.",
+  "patient_close": "Okay. I can give it a try on those terms. I am still unsure how it will go, but this feels less like someone handing me a whole new program."
+}

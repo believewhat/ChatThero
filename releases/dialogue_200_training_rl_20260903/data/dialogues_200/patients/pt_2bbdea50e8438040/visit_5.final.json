@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_2bbdea50e8438040",
+  "profile_id": "pt_2bbdea50e8438040",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "assessment_interval_and_current_smoking",
+      "doctor": "Tell me what has happened with smoking, vaping, work pressure, and the plans since we last met.",
+      "exchange_id": "v5_e01",
+      "patient": "The beginning was pretty rough. I smoked three cigarettes over about four days, and every one was tied to work. I have gone several days without one now. It does not feel like I am smoking every day again. I did not buy a pack or keep any cigarettes at home. I managed pieces of the plans, but not every time. I am still vaping daily.",
+      "stage": "assessment_interval_and_current_smoking"
+    },
+    {
+      "controller_key": "assessment_settings_and_scope",
+      "doctor": "You had a brief increase and then stopped again without buying a pack or bringing cigarettes home. Tell me where smoking occurred and how you want the scope handled now.",
+      "exchange_id": "v5_e02",
+      "patient": "All three cigarettes involved work and coworkers who smoke. I did not smoke while driving, at home, when drinking alcohol, or while socializing away from work. My vaping is the same as before. I use it with my morning coffee, on some breaks, and in the evening. I still have not counted the total amount, and I do not know the nicotine concentration. I want to leave vaping out of this for now.",
+      "stage": "assessment_settings_and_scope"
+    },
+    {
+      "controller_key": "assessment_functioning_and_safety",
+      "doctor": "How have you been doing physically, emotionally, and in your usual daily responsibilities?",
+      "exchange_id": "v5_e03",
+      "patient": "The cravings come and go. They are mostly around stressful work or someone smoking nearby. I have been snappy sometimes, but I honestly cannot tell whether that is nicotine or the job. I have not felt restless or depressed. I am sleeping and eating normally. My concentration is good enough to handle what I need to do. I feel safe and in control, and I have had no thoughts about hurting myself or anyone else.",
+      "stage": "assessment_functioning_and_safety"
+    },
+    {
+      "controller_key": "assessment_changed_factors_and_recent_episode",
+      "doctor": "Please walk me through what had changed and what happened around the most recent cigarette.",
+      "exchange_id": "v5_e04",
+      "patient": "Work got worse for a while. Deadlines were moving, urgent requests kept arriving, and several unfinished things were open at once. I still miss the beginning sometimes. By the time I realize where I am heading, I may already be walking toward the smoking area. My health has not changed, and I have not been calling my sister about this. The latest time started with a deadline changing during a live call. Another urgent request was waiting as soon as the call ended, and I was bouncing between unfinished tasks. It felt like I had to react right then.",
+      "stage": "assessment_changed_factors_and_recent_episode"
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "assessment_changed_factors_and_recent_episode_followup_1",
+      "stage": "assessment_changed_factors_and_recent_episode",
+      "doctor": "What happened with smoking after that?",
+      "patient": "I walked toward the coworkers who smoke. One of them offered me a cigarette, and I took it before I really stopped to think. Then I smoked it."
+    },
+    {
+      "controller_key": "assessment_body_emotion_and_meaning",
+      "doctor": "Describe what was happening inside you as the cigarette started to feel useful.",
+      "exchange_id": "v5_e06",
+      "patient": "My jaw was tight, and I kept checking the clock. I felt boxed in and irritated. It also felt like the next problem would somehow be mine to handle. Mostly, I wanted a few minutes when nobody needed anything from me. Going out for a cigarette seemed like a normal excuse to step away. I cannot tell whether the deadline change, the interruption, or that trapped feeling was the biggest part.",
+      "stage": "assessment_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "assessment_smoking_effect_recovery_and_lapse_meaning",
+      "doctor": "Three cigarettes over four days followed by stopping is a lapse, not a reported relapse to regular smoking. Walk me through what smoking changed, what remained, and what you did afterward.",
+      "exchange_id": "v5_e07",
+      "patient": "I settled down for a few minutes because I was outside and work had stopped. I do not know how much came from the cigarette itself and how much came from leaving the desk for a bit. The deadline, the amount of work, and the responsibility were all waiting when I came back. I went inside and returned to the task. I did not hunt for another cigarette, buy a pack, or take cigarettes home. It was a setback and a warning to me, but it did not feel like I had gone back to daily smoking. I was disappointed.",
+      "stage": "assessment_smoking_effect_recovery_and_lapse_meaning"
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "assessment_smoking_effect_recovery_and_lapse_meaning_followup_1",
+      "stage": "assessment_smoking_effect_recovery_and_lapse_meaning",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "Still, stopping again and getting back to work mattered to me. I do not want any of this turned into a statement about what kind of person I am."
+    },
+    {
+      "controller_key": "assessment_work_plan_review",
+      "doctor": "You were disappointed, and you also took several actions that kept the lapse from continuing. Now take me through what you actually did with the work plan each time it came up.",
+      "exchange_id": "v5_e09",
+      "patient": "There were two different situations. Once, my usual task screen was already open. I picked one next task in my head and started it. I did not mark anything because then I would have something else to keep updated. An interruption pulled me away, and I never made a point of going back to that task. The more chaotic time was different. The task screen was not usable, and the gap did not feel real because I expected another interruption. I did not choose anything then.",
+      "stage": "assessment_work_plan_review"
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "assessment_work_plan_review_followup_1",
+      "stage": "assessment_work_plan_review",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "Even the smaller plan could feel like three things to remember: bring it to mind, choose, and start. The one time I did it, I had some direction for a little while. I did not notice less switching, less of that trapped feeling, or less pressure to smoke. I cannot say that it made a clear difference."
+    },
+    {
+      "controller_key": "assessment_route_plan_review",
+      "doctor": "The first work opportunity involved partial use: you made the mental choice and started, but you did not mark the task or deliberately return after the interruption. The plan was not started during the chaotic opportunity because there was no usable opening. Neither outcome tells us whether the work approach is effective. What happened each time the route plan became relevant?",
+      "exchange_id": "v5_e11",
+      "patient": "One time, I caught myself beginning to head toward the smoking area. I went the normal way to my next work location instead. Nobody offered me a cigarette, and I did not smoke that time. I cannot tell whether changing direction was why. The other times, I noticed too late or was already near the smokers. I stayed on the same route and accepted the offers. When I am under pressure, remembering the route and then figuring out what to say feels like too much. At least changing direction did not look strange. Nobody questioned me.",
+      "stage": "assessment_route_plan_review"
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "assessment_route_plan_review_followup_1",
+      "stage": "assessment_route_plan_review",
+      "doctor": "Where did the limit of that approach show up?",
+      "patient": "So far, I cannot honestly say it helped, but I did not notice it causing a problem either."
+    },
+    {
+      "controller_key": "assessment_prior_plan_context",
+      "doctor": "The route change was completed once, no offer occurred, and smoking did not happen on that occasion. That comparison is encouraging but does not establish that the route change caused the outcome. During the smoking episodes, recognition came too late for the preventive steps to begin. The older work handoff was also unavailable when pressure was highest, and the older thought-based response appeared too late to be meaningfully tried. I would treat the current plans as partly used with no clear effect, while leaving the earlier plans untested rather than calling them effective or ineffective. Is that accurate from your point of view?",
+      "exchange_id": "v5_e13",
+      "patient": "Yes. Sometimes I managed a piece of it. Sometimes I noticed what was happening after I was already there, and sometimes there was no room to do anything. I do not want all of those situations flattened into the idea that I did not try.",
+      "stage": "assessment_prior_plan_context"
+    },
+    {
+      "controller_key": "assessment_history_and_boundaries",
+      "doctor": "Before I recommend any change, what practical and privacy limits still need to be respected?",
+      "exchange_id": "v5_e14",
+      "patient": "I do not want coworkers or managers told about my smoking. My sister should not be responsible whenever I want a cigarette. I do not want a visible special break, a rehearsed line, or anything recorded so it can be checked later. I also do not want meetings, worksheets, special objects, or another routine to manage. Vaping stays separate.",
+      "stage": "assessment_history_and_boundaries"
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "assessment_history_and_boundaries_followup_1",
+      "stage": "assessment_history_and_boundaries",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "If I notice late or work gives me no opening, I do not want anyone treating that as proof that I did not care."
+    },
+    {
+      "controller_key": "assessment_formulation_and_correction",
+      "doctor": "My current understanding is that cigarette use remains intermittent, with a brief work-related increase rather than a return to daily smoking. The more immediate pathway is social and environmental: movement toward coworkers who smoke, quick access, and a direct offer before much choice is available. Smoking creates an accepted interruption and a few minutes outside, while leaving the work problem unchanged. What should I correct or keep more uncertain?",
+      "exchange_id": "v5_e16",
+      "patient": "That is mostly right. I still cannot say whether those four rough days were mainly about work, the easy offer, the cigarette itself, or all of it together. Please do not treat the times when I only managed part of something, or had no chance to start, as me failing. I do care. I still want cigarettes gone from my life, but I cannot promise complete abstinence or say I will be free of nicotine.",
+      "stage": "assessment_formulation_and_correction"
+    },
+    {
+      "controller_key": "planning_two_initial_approaches_and_patient_objection",
+      "doctor": "I recommend continuing to treat the work bottleneck and the coworker-access sequence as separate approaches. Make one mental choice based on the nearest deadline or greatest outside consequence, begin the first ordinary action, and return to that task if an interruption ends and returning is practical. If a coworker offers a cigarette, decline in your own ordinary words and keep moving, with no explanation or special break. How does it land with you?",
+      "exchange_id": "v5_e17",
+      "patient": "The work part still gives me something else to remember and another decision to make. We have already tried choosing one task, and I did not see much difference. I do not want to mark anything or end up with a scorecard. The smoking part sounds a little like expecting me to smoke. I also do not want a line that sounds fake or makes people pay attention. I already go back to work after a cigarette.",
+      "stage": "planning_two_initial_approaches_and_patient_objection"
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "planning_two_initial_approaches_and_patient_objection_followup_1",
+      "stage": "planning_two_initial_approaches_and_patient_objection",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not want two extra jobs, and I do not want every missed moment counted against me."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your concern is that both recommendations still require too much remembering under pressure. There is no marking, no requirement to remember the plan when the call ends, and no assigned return after an interruption. If an offer occurs and the choice is available, continue toward the ordinary work destination already in your day without taking the cigarette. If you have already accepted or smoked, stopping after the earliest possible point, buying no pack, and returning to the day preserve your existing recovery without being counted as successful prevention. What is your reaction to this smaller two-week trial?",
+      "exchange_id": "v5_e19",
+      "patient": "That is smaller. If the task list is already in front of me and the next thing is obvious, I can start it without writing anything down. I want to keep the plan private and under my control. If somebody offers me a cigarette, I can try to keep going instead of taking it, but I cannot promise I will do that every time. If I notice too late, I can still stop after one and avoid buying a pack. I can try this for two weeks. Vaping still stays out of it.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "The agreement is therefore limited to two narrow endpoints: beginning one readily visible task when your usual task view is naturally available, and making a coworker offer less automatic by continuing toward the work destination already required when that choice is accessible. Late recognition and unavailable openings will be reviewed as timing and fit, not as a judgment about effort. Is there anything in that agreement that still needs to change?",
+      "exchange_id": "v5_e20",
+      "patient": "No. That matches what I can live with. I am willing to try the smaller version. I can try it without predicting the outcome. I mainly want the situation looked at honestly if the timing does not work.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "For the next two weeks, use each narrow response only when its actual trigger is available. We will review the work and coworker-offer pathways separately, including what was started, what was only partly carried out, what was unavailable, and what happened with smoking. No cigarette outcome by itself will prove that either approach worked. We will meet sooner if work worsens sharply, smoking becomes daily, pack buying returns, or a safety concern appears. The aim is to learn what fits while keeping cigarettes from returning to a regular pattern, not to grade your character or require a nicotine-free promise.",
+  "patient_close": "I can agree to that. I will try the smaller steps for two weeks. I can try the agreed step, but I may still smoke. If I realize it too late or there is no real opening, I do not want that counted against me."
+}

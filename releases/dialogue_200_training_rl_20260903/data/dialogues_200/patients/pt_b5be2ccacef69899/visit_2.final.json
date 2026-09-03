@@ -1,0 +1,241 @@
+{
+  "patient_id": "pt_b5be2ccacef69899",
+  "profile_id": "pt_b5be2ccacef69899",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_status",
+      "doctor": "Bring me up to date on smoking and cravings since our last visit.",
+      "exchange_id": "v2_e01",
+      "patient": "I still have not smoked. It has been around six weeks, although I do not remember the exact day I quit. The cravings are not with me all the time anymore, but the one after work can still catch me by surprise.",
+      "stage": "opening_and_current_smoking_status"
+    },
+    {
+      "controller_key": "previous_smoking_pattern",
+      "doctor": "Describe your usual smoking pattern before you quit.",
+      "exchange_id": "v2_e02",
+      "patient": "I usually smoked about 10 to 12 cigarettes each day, and a stressful workday could bring it closer to 15. I generally had the first cigarette within 30 minutes of waking, or about 45 minutes afterward if I was rushing.",
+      "stage": "previous_smoking_pattern"
+    },
+    {
+      "controller_key": "current_nicotine_and_substance_use",
+      "doctor": "Walk me through any smoking, nicotine use, cannabis use, or drinking since the last appointment.",
+      "exchange_id": "v2_e03",
+      "patient": "I have not smoked or used nicotine in any form, and I have not used cannabis. I had one drink at a gathering where someone was smoking, but I did not smoke. I cannot tell whether the drink made the craving stronger.",
+      "stage": "current_nicotine_and_substance_use"
+    },
+    {
+      "controller_key": "current_craving_pattern",
+      "doctor": "Describe how the cravings have been showing up lately.",
+      "exchange_id": "v2_e04",
+      "patient": "I still get them on most days, but they do not last as long. The worst ones come after work, especially after a tense call or a bad day. Coffee, dinner, driving, and seeing someone smoke can also set one off. The after-work cravings can still reach seven or eight out of ten.",
+      "stage": "current_craving_pattern"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "Give me an overall update on your symptoms, daily functioning, and safety.",
+      "exchange_id": "v2_e05",
+      "patient": "The irritability has mostly passed, and I am no longer having the arguments I had early on. My sleep is almost normal. I can get through my work, although a strong craving can distract me for a few minutes. My hands still feel restless, and my mouth sometimes feels as though it expects a cigarette. I eat a little more in the evening, but it is not a big change. I am working and doing my normal activities. The four-minute exercise did not make me dizzy, panicked, detached, more upset, or unsafe behind the wheel.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "withdrawal_functioning_and_safety_followup_1",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "What else stood out to you?",
+      "patient": "I have not felt unsafe, and I have not thought about hurting myself or anyone else."
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "Tell me about any nicotine replacement or quit-smoking medicine you have used, including earlier quit attempts.",
+      "exchange_id": "v2_e07",
+      "patient": "I have not used anything since the last visit. During an earlier attempt, I used nicotine gum inconsistently for only a few days. I disliked the taste, and I did not use it often enough to know whether it helped. I did not have a serious reaction. I have never used a nicotine patch, a lozenge, varenicline, or bupropion.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "body_practice_opportunity_and_use",
+      "doctor": "Tell me what you actually did with the four-minute sequence on mornings when coffee provided the cue.",
+      "exchange_id": "v2_e08",
+      "patient": "I drank coffee almost every morning, but I did the sequence only three or four times. I loosened my jaw, shoulders, hands, and stomach, took a few slower breaths that felt comfortable, noticed how my body felt, and then went back to breakfast or whatever I was doing. I skipped it when I was rushing or when it felt like one more job. I did not use it during the very strong craving in the car, and I never tried it while driving.",
+      "stage": "body_practice_opportunity_and_use"
+    },
+    {
+      "controller_key": "body_practice_effect_burden_and_appraisal",
+      "doctor": "What happened on the mornings when you completed the sequence?",
+      "exchange_id": "v2_e09",
+      "patient": "One morning, my jaw and shoulders felt a little looser, and I went back to breakfast without focusing as much on the craving. The other times, I could not tell that it changed much. It never made me feel worse, but it became a chore when I thought I had to finish it. I was already not smoking, so I cannot give the exercise credit for that. It may help a little when I am calm and willing to do it, but I would not depend on it during a strong craving. I do not want it to become a test of whether I am dealing with this correctly.",
+      "stage": "body_practice_effect_burden_and_appraisal"
+    },
+    {
+      "controller_key": "access_plan_opportunities_and_use",
+      "doctor": "Describe what you did on the two days when the after-work craving was especially strong.",
+      "exchange_id": "v2_e10",
+      "patient": "The first time, I chose the bypass before I left, so I did not pass the gas station. After I got home, I walked around the block. The second time, I was exhausted and it was raining. I did not take the bypass or go for a walk. I drove straight home.",
+      "stage": "access_plan_opportunities_and_use"
+    },
+    {
+      "controller_key": "access_plan_effect_and_fit",
+      "doctor": "Tell me what the route and break changed on each of those days.",
+      "exchange_id": "v2_e11",
+      "patient": "On the first day, avoiding the store kept me from making the usual turn without thinking. The walk lasted about fifteen minutes, and the craving eased. It got me out of the car and gave me a break, but the tense call, unfinished work, and tiredness were all still there. On the rainy day, being forced to detour and walk would have felt like punishment. Going directly home was easier, and I did not buy cigarettes.",
+      "stage": "access_plan_effect_and_fit"
+    },
+    {
+      "controller_key": "social_and_other_contexts",
+      "doctor": "Explain how you handled the gathering where someone was smoking.",
+      "exchange_id": "v2_e12",
+      "patient": "I had one drink, and someone there was smoking. I was not leaving work, so the bypass idea did not apply. I did not walk or wait fifteen minutes after getting home. I stayed away from the smoking area, and the craving eventually passed. I do not know whether keeping my distance was the reason. Up to now, I have used the planned steps only in the after-work situation.",
+      "stage": "social_and_other_contexts"
+    },
+    {
+      "controller_key": "access_plan_appraisal",
+      "doctor": "How well did the route and break options suit your everyday circumstances?",
+      "exchange_id": "v2_e13",
+      "patient": "Choosing the route before leaving helped once because the store was no longer in front of me. The walk was useful that day, but I do not want to be required to do it every day. When I am tired or the weather is bad, going home without buying anything makes more sense. I still do not know how the plan would work around people who are smoking or when I am driving somewhere unfamiliar.",
+      "stage": "access_plan_appraisal"
+    },
+    {
+      "controller_key": "lapse_plan_review",
+      "doctor": "Because you did not smoke, tell me whether any part of the same-day recovery plan came into use.",
+      "exchange_id": "v2_e14",
+      "patient": "I did not write a note or contact my friend because I never smoked. I did remember that, if I smoked one cigarette, I did not want to wait two days and then buy a pack. Since nothing happened, I did not need to do the rest.",
+      "stage": "lapse_plan_review"
+    },
+    {
+      "controller_key": "lapse_plan_appraisal",
+      "doctor": "How does keeping the recovery plan available only for an actual lapse feel to you?",
+      "exchange_id": "v2_e15",
+      "patient": "It is clear enough, and I like that it is not something I have to do every day. I am also glad I do not owe my friend a report. I cannot promise that I would be calm after one cigarette, but I think I could look at what happened that same day instead of pretending it did not matter.",
+      "stage": "lapse_plan_appraisal"
+    },
+    {
+      "controller_key": "recent_craving_chain",
+      "doctor": "Take me through your strongest recent craving from the moment it began.",
+      "exchange_id": "v2_e16",
+      "patient": "It happened after work, right after a tense phone call. I was sitting in the car feeling tired and irritated. My hands were fidgety, my jaw was tight, and my mouth wanted a cigarette. I thought, \"I need a break,\" and then, \"One cigarette would help me switch off before I go home.\" I had no cigarettes in the car, but the gas station was only a couple of minutes away. I thought about turning toward it. Instead, I took the bypass, drove home, and walked around the block.",
+      "stage": "recent_craving_chain"
+    },
+    {
+      "controller_key": "craving_effect_and_underlying_pressure",
+      "doctor": "Tell me what the fifteen-minute walk changed and what remained afterward.",
+      "exchange_id": "v2_e17",
+      "patient": "The craving came down enough for me to go inside without buying anything. The walk gave me time and got me out of the car. It did not fix the work problem, undo the call, or make me less tired. I mostly wanted to stop carrying work into the evening and settle the restless feeling for a few minutes. It was not about how I felt about myself. Sometimes the physical craving may come first and stress makes it stronger. On other days, stress may start it. I still cannot tell which one usually comes first.",
+      "stage": "craving_effect_and_underlying_pressure"
+    },
+    {
+      "controller_key": "warning_signs_coping_and_support_boundary",
+      "doctor": "Looking back at that episode, identify the early warning signs and what helped you avoid smoking.",
+      "exchange_id": "v2_e18",
+      "patient": "The first signs were thinking about the gas station and telling myself that one cigarette would help. When I am tired, I can end up on the usual route before I have thought it through. If I stop taking walks or let cigarettes become easy to get, the decision can happen quickly. Walking helped that day. Waiting, keeping busy, and getting out of the car also helped. I did not message my friend because I do not want every craving to become a report or make my friend responsible for checking on me. I am not assuming those things will help every time.",
+      "stage": "warning_signs_coping_and_support_boundary"
+    },
+    {
+      "controller_key": "interval_appraisal_and_uncertainty",
+      "doctor": "Give me your own reading of the past two weeks, including what still feels uncertain.",
+      "exchange_id": "v2_e19",
+      "patient": "I still have not smoked, and the rough symptoms from the beginning are much better. I notice earlier when a quick decision could lead to buying a pack. The body exercise seemed to help a little once when I was calm. Changing the route and walking helped during one after-work craving. That same danger point is still there, though. I do not know what will happen when I am exhausted, have been drinking, take a different route, or spend time near people who are smoking. It would be too much to say these ideas work everywhere or that I am always in control.",
+      "stage": "interval_appraisal_and_uncertainty"
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "interval_appraisal_and_uncertainty_followup_1",
+      "stage": "interval_appraisal_and_uncertainty",
+      "doctor": "What was happening physically at that point?",
+      "patient": "I tried them only a few times, and the clearest help happened in one setting. I also do not know how much alcohol matters or whether stress or the physical craving usually starts first."
+    },
+    {
+      "controller_key": "tentative_shared_formulation",
+      "doctor": "My current understanding is that you remain free from smoking and that the early withdrawal-like symptoms have improved. It may have reduced tension once, had no obvious effect on the other occasions, and felt burdensome when it seemed compulsory. At the gathering, you also did not smoke even though you did not use the private after-work plan; staying away from the smoking area may have helped, but one event does not tell us why the craving passed. Does that account match your experience?",
+      "exchange_id": "v2_e21",
+      "patient": "Yes, as long as we do not act more certain than we are. After work is still the clearest problem. The steps helped once, not in every situation. Stress may come first sometimes, and the body feeling may come first at other times. I still do not know what drinking or being near people who are smoking will do.",
+      "stage": "tentative_shared_formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "I recommend keeping the pieces that created useful time, removing the parts that felt compulsory, and adding a separate response for unfinished work. Carrying work into the evening and making a quick turn toward the store are connected, but each needs its own plan. I will evaluate what each plan actually changes rather than crediting either one for the fact that you were already not smoking.",
+      "exchange_id": "v2_e22",
+      "patient": "Keeping them separate makes sense to me. I do not want one exercise treated as though it should fix the work stress, the craving, and every situation at once.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "initial_work_closure_proposal",
+      "doctor": "My first version for dealing with work carryover is a five-to-seven-minute closing routine after every tense call or late workday. You could record it in the work system you already use, without oversight from a friend or coworker. If you had no privacy at work, you would complete it after reaching home. I would not expect it to solve the entire work problem, and I would assess it separately from smoking. How does this first version strike you?",
+      "exchange_id": "v2_e23",
+      "patient": "I understand why you are suggesting it, but doing it after every tense call or late day sounds like one more checklist. If I brought the note home, it could keep the job going in my head when I am trying to leave it behind.",
+      "stage": "initial_work_closure_proposal"
+    },
+    {
+      "controller_key": "initial_access_redesign_proposal",
+      "doctor": "My first version for the access risk is to take the bypass during every strong after-work craving and complete a required fifteen-minute walk after arriving home. You would choose the route while safely parked rather than reconsidering it while the car was moving. If weather, exhaustion, or a practical obstacle prevented the walk, you would go home and wait fifteen minutes before doing anything to obtain cigarettes. You would not use a phone while driving, and you would pull over only in a safe location if the craving disrupted your attention. How workable is this version?",
+      "exchange_id": "v2_e24",
+      "patient": "I do not want the detour and walk to be required, especially when I am exhausted or it is raining. The walk helped once, but I will not agree to do it every time.",
+      "stage": "initial_access_redesign_proposal"
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "initial_access_redesign_proposal_followup_1",
+      "stage": "initial_access_redesign_proposal",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I do not want a routine to become proof that I am doing this the right way. I also have no idea whether it would help after drinking or around people who are smoking. My friend cannot be put in charge of checking on me."
+    },
+    {
+      "controller_key": "response_to_objection",
+      "doctor": "Your concern shows that both first versions have practical problems. A compulsory detour and walk on a tired, rainy day could turn a needed break into a punishment. Taking a work note home could also prolong the workday instead of helping you end it. I will revise both plans rather than interpret poor fit as unwillingness or ask you to force yourself through them.",
+      "exchange_id": "v2_e26",
+      "patient": "That is important to me. I can try something limited, but if I skip it because it does not work in the situation, I do not want that treated as me refusing to try or failing.",
+      "stage": "response_to_objection"
+    },
+    {
+      "controller_key": "revised_work_closure_plan",
+      "doctor": "I am limiting the work-closing plan to tense calls, late shifts, or clearly high-risk workdays when the job seems to follow you into the evening. If there is no private or practical chance to do this before leaving, you may complete it once after getting home and before reopening any work materials. If doing it at home keeps work running through your mind, skip it and tell me what did not work. How does this narrower version feel?",
+      "exchange_id": "v2_e27",
+      "patient": "I could try it after a tense call or a late shift. It has to end before it turns into more work at home. Some things will still be unfinished that night, and I need to be able to leave them that way. If I miss the routine, I do not want extra work or a round of blaming myself.",
+      "stage": "revised_work_closure_plan"
+    },
+    {
+      "controller_key": "revised_after_work_access_plan",
+      "doctor": "For the after-work risk, I recommend acting when you first think about the gas station, tell yourself that one cigarette would help you switch off, or notice that tiredness is carrying you onto the familiar route automatically. This plan is intended to slow the quick store decision and preserve a real break without asking that break to solve the work problem or prove that the craving disappeared. What concerns remain about this revision?",
+      "exchange_id": "v2_e28",
+      "patient": "This sounds more realistic. I can decide about the route before I start driving and use the indoor break when the after-work craving is strong. I may walk if I truly want to, but not because I have to. If changing routes would be unsafe or distracting, I will go directly somewhere safe. I cannot promise that the craving will ease.",
+      "stage": "revised_after_work_access_plan"
+    },
+    {
+      "controller_key": "scope_and_support_boundaries",
+      "doctor": "This recommendation applies only to the after-work pattern we understand well enough to address. It does not claim to cover drinking, being around smoking, dinner, coffee, or every driving route. Your friend remains outside the plan unless you freely decide to make contact, and that person will not be assigned monitoring, reminders, verification, criticism, or responsibility. If the route choice or indoor transition feels punishing, keeps work in your mind, or fails to give you a real break, I will redesign it rather than demand more effort. Tell me whether those limits work for you.",
+      "exchange_id": "v2_e29",
+      "patient": "Those limits work for me. I am not saying the plan handles drinking or being around people who are smoking. I also do not want my friend watching me, reminding me, checking whether I followed the plan, criticizing me, or feeling responsible for what I do.",
+      "stage": "scope_and_support_boundaries"
+    },
+    {
+      "controller_key": "optional_body_practice_plan",
+      "doctor": "I recommend keeping the coffee body sequence only as a small optional aid. Skip it when you are rushed, and do not make up a missed session. Never do it while driving, and do not expect yourself to use it during a desperate craving. I will assess only whether it reduces bodily tightness without becoming a performance demand, separately from whether you smoke. How does that optional role sound?",
+      "exchange_id": "v2_e30",
+      "patient": "I am comfortable with it if it really stays optional. I do not believe it reliably changes a strong craving, and doing it correctly does not prove anything about me. If it made me dizzy, panicked, more upset, or more stuck on the craving, I would stop instead of forcing myself to continue.",
+      "stage": "optional_body_practice_plan"
+    },
+    {
+      "controller_key": "same_day_lapse_recovery_plan",
+      "doctor": "I also recommend keeping the same-day recovery plan because your earlier return to regular smoking developed after the first cigarette rather than ending with it. If you smoke one cigarette, stop there rather than deciding that the entire quit is over. Once you are safe and stationary, avoid buying a pack or getting more cigarettes when that can be done safely. Contact with your friend stays completely optional and never becomes reporting. How do you feel about retaining this safety net?",
+      "exchange_id": "v2_e31",
+      "patient": "I can agree not to wait two days or buy a pack before dealing with what happened. I probably would not feel calm, and I do not want one cigarette dismissed as harmless. I also do not want it to mean that everything is over. I could look that same day for the first point where I might have made a different choice. I would contact my friend only if I wanted to.",
+      "stage": "same_day_lapse_recovery_plan"
+    },
+    {
+      "controller_key": "bounded_trial_acceptance",
+      "doctor": "I am recommending a two-week trial with work closure limited to high-risk workdays, the route decision made before driving, the indoor transition replacing a compulsory walk, the coffee sequence remaining optional, and the same-day recovery plan reserved as a safety net. Are you willing to try this without promising fewer cravings, complete control, or guaranteed freedom from smoking?",
+      "exchange_id": "v2_e32",
+      "patient": "Yes, I can try it for two weeks. I will use the work idea after a tense call or on a late-work day, decide about the route before driving, and try the indoor break when the after-work craving is strong. I may walk when it suits me. I cannot predict what it will do to the urge.",
+      "stage": "bounded_trial_acceptance"
+    },
+    {
+      "controller_key": "review_plan_and_follow_up",
+      "doctor": "At the next visit, I will review each real opportunity instead of judging the trial only by whether you continued not smoking. We will examine whether the work sequence reduced carryover without keeping the job in your mind, whether choosing the route early prevented an automatic turn toward the store, and whether the indoor transition, optional walk, or fifteen-minute no-purchase period provided a genuine break. Will you tell me what actually happened?",
+      "exchange_id": "v2_e33",
+      "patient": "Yes. I will give you an honest account of what happened, including the times I skipped a plan or found that it did not work for the situation.",
+      "stage": "review_plan_and_follow_up"
+    }
+  ],
+  "doctor_close": "You remain free from smoking today, but the after-work sequence still presents a meaningful risk. The four-minute coffee practice is optional, brief, and neither a test nor a promise of success. We will meet again in two weeks. Contact me earlier if smoking starts to return or becomes more frequent, any part of the plan causes substantial distress or raises a safety concern, or you smoke a cigarette and want help reviewing what happened before the next appointment.",
+  "patient_close": "I will try the plan for two weeks and tell you honestly what happened, including any time a step did not suit the situation. I still have not smoked, but I cannot promise that I will always feel in control or that the cravings will disappear."
+}

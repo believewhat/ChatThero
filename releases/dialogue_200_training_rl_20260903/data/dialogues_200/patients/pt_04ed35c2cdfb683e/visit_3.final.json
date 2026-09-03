@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_04ed35c2cdfb683e",
+  "profile_id": "pt_04ed35c2cdfb683e",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "interval_overview_and_current_smoking",
+      "doctor": "Tell me what smoking has looked like since our last visit and how it compares with your usual pattern.",
+      "exchange_id": "v3_e01",
+      "patient": "There was a little movement, but nothing dramatic. I used both things we discussed once. The email steps helped some, and I did the social pause, although I still smoked afterward. I think I had two cigarettes over the past few weeks. Both were offered while I was out with people. One was during the outing when I waited, and the other happened on a different social occasion. That might be less than usual, but I was not counting, so I really cannot tell. I still have not bought a pack or kept cigarettes at home.",
+      "stage": "interval_overview_and_current_smoking"
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "interval_overview_and_current_smoking_followup_1",
+      "stage": "interval_overview_and_current_smoking",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I have not smoked alone, in the morning, or from boredom. I also do not know whether the same thing was going on underneath both cigarettes."
+    },
+    {
+      "controller_key": "withdrawal_and_craving",
+      "doctor": "What did you notice on the days when you did not smoke?",
+      "exchange_id": "v3_e03",
+      "patient": "There was no all-day urge, and I did not notice anything that felt like withdrawal. I wanted one at times when smokers were nearby or somebody offered. Otherwise, it was not sitting there all day. I was not unusually irritable or restless from going without one. My sleep and appetite stayed the same. Concentrating is still harder when I am anxious, but that does not seem connected to not smoking.",
+      "stage": "withdrawal_and_craving"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How have you been managing day to day, including your emotional safety?",
+      "exchange_id": "v3_e04",
+      "patient": "I am still working and taking care of the basic things. I have put off some tasks, and a few evenings I felt drained and a bit low. I was tense and avoided things at times, but I kept functioning. I have been safe. I have not thought about hurting myself, and I have not wished that I were dead.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "cessation_treatment_history",
+      "doctor": "During this interval, were you trying to remain completely smoke-free?",
+      "exchange_id": "v3_e05",
+      "patient": "No. I had not decided to quit, and I was not trying to stay completely smoke-free. I was only trying the two limited situations we discussed.",
+      "stage": "cessation_treatment_history"
+    },
+    {
+      "controller_key": "work_email_trial_review",
+      "doctor": "Please walk me through what you did when the email-rereading cue appeared.",
+      "exchange_id": "v3_e06",
+      "patient": "It did come up. I noticed that I had read the same follow-up message twice, and I was still carrying it around in my head after work. I could have dealt with it that evening or the following morning. This time, I stopped reading it again and went into the actual reply box. I realized that one missing question was holding me up, so I typed that question into the draft, saved it, and left a clear next step for myself. I did not finish the email, but I did the part we had talked about.",
+      "stage": "work_email_trial_review"
+    },
+    {
+      "controller_key": "work_email_trial_effect_and_appraisal",
+      "doctor": "You carried out the intended email steps, so this was a completed use of the work plan. What was the experience from the moment you remembered it through what happened afterward?",
+      "exchange_id": "v3_e07",
+      "patient": "I had to make myself remember it. For a moment, it felt like one more job, but once I began, it was manageable. Writing the question stopped the rereading, and I got into the task earlier than I probably would have otherwise. I felt a little less tense, though the anxiety did not disappear. I did not smoke during that work episode, but I was home without cigarettes, so I might not have smoked there anyway. It helped with that exact email problem. It did not fix the larger avoidance or anxiety.",
+      "stage": "work_email_trial_effect_and_appraisal"
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "work_email_trial_effect_and_appraisal_followup_1",
+      "stage": "work_email_trial_effect_and_appraisal",
+      "doctor": "What happened on the work side of it?",
+      "patient": "Once I started, it was not confusing or too much, but pulling it up while my head was crowded took effort. I would not want to use it for every anxious feeling or every work task. It fits when I am stuck rereading one message, not much beyond that."
+    },
+    {
+      "controller_key": "social_pause_trial_review",
+      "doctor": "What happened when the social opportunity for the private pause came up?",
+      "exchange_id": "v3_e09",
+      "patient": "Someone offered me a cigarette at an outing, and I remembered before I answered. I stayed inside with the group for ten minutes instead of following everyone out right away. I did not tell anybody why. I was still part of the conversation, and then I made up my own mind. After the ten minutes, I took the cigarette and went outside with them. So I waited, but I still said yes.",
+      "stage": "social_pause_trial_review"
+    },
+    {
+      "controller_key": "social_pause_effect_and_appraisal",
+      "doctor": "You completed the pause and interrupted the immediate acceptance, which was the agreed goal. Smoking afterward does not erase that result because refusal was never required. What did you notice while doing it and afterward?",
+      "exchange_id": "v3_e10",
+      "patient": "It took some effort because I knew people were about to head outside. Nobody watched me, pushed me, or asked for an explanation. I did not lose touch with the group by staying in. The wait gave me a moment to decide instead of just moving with everyone, even though I chose the cigarette in the end. After smoking, I was less wound up for a little while, but the cigarette was mixed in with talking and getting a break. Waiting did not suddenly make me want to quit, and it did not make the cigarette impossible to take.",
+      "stage": "social_pause_effect_and_appraisal"
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "social_pause_effect_and_appraisal_followup_1",
+      "stage": "social_pause_effect_and_appraisal",
+      "doctor": "What did you notice from there?",
+      "patient": "It did make the yes feel less automatic. I could tolerate doing it once. I would not want every night out arranged around it, and I have no idea whether doing it again would change anything over time."
+    },
+    {
+      "controller_key": "clearest_smoking_chain",
+      "doctor": "Please take me through that outing from earlier in the day until the group began moving outside.",
+      "exchange_id": "v3_e12",
+      "patient": "Earlier, I kept thinking about a work message that I had not handled. My head felt packed, and I was tired, but I was not panicking. At the outing, people started heading toward the smoking area, and someone offered me a cigarette. Before that, I had noticed the unfinished task still running through my head, the wish for a break, and the tightness in my shoulders. Seeing everyone begin to move outside was another sign. I had one drink too, though I do not know how much that mattered.",
+      "stage": "clearest_smoking_chain"
+    },
+    {
+      "controller_key": "body_emotion_and_meaning",
+      "doctor": "In that moment, what did smoking seem to give you?",
+      "exchange_id": "v3_e13",
+      "patient": "My shoulders were tight, and I felt restless, worn out, and keyed up. I wanted a few minutes when I did not have to think about the message or decide what to do next. I also did not want to be the one person left inside. The cigarette was mostly a break and a way to stay with the group. Nicotine was not the main thing in my mind. I wanted my attention to move somewhere else quickly.",
+      "stage": "body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "access_and_action",
+      "doctor": "How did being offered the cigarette shape your next action?",
+      "exchange_id": "v3_e14",
+      "patient": "I had not brought any cigarettes, and I would not have gone out to buy a pack for that evening. The cigarette was handed to me while I was already with everyone, so saying yes took almost nothing. I waited the ten minutes, accepted it, and smoked outside while we talked.",
+      "stage": "access_and_action"
+    },
+    {
+      "controller_key": "immediate_effect_and_limits",
+      "doctor": "What was different after smoking, and what remained unchanged?",
+      "exchange_id": "v3_e15",
+      "patient": "For a few minutes, I was not wound up quite as tightly. Going outside, talking, and having an actual break may have helped as much as the cigarette, maybe more. My mind shifted away from the work message for a while. The message was still waiting, though. I was still tired, and I still had to decide what to do about it later. The cigarette did not sort any of that out.",
+      "stage": "immediate_effect_and_limits"
+    },
+    {
+      "controller_key": "existing_coping_and_barriers",
+      "doctor": "What have you learned about getting through similar pressure without smoking?",
+      "exchange_id": "v3_e16",
+      "patient": "A walk can help. Leaving the room or doing something physical sometimes lets the feeling settle. I have texted a friend instead of meeting at a pub before, and that has helped too, although I do need contact with people. When I am overloaded, I want the quickest exit from thinking, and an offer can get there before I remember anything else. The email step helped me do something about the actual message. It did not give me the break or the company I was looking for.",
+      "stage": "existing_coping_and_barriers"
+    },
+    {
+      "controller_key": "other_episode_uncertainty",
+      "doctor": "What can you recall about the other cigarette?",
+      "exchange_id": "v3_e17",
+      "patient": "Only that I was out socially and somebody offered it. The rest is fuzzy. I cannot say whether work was on my mind, whether I had been drinking, or whether my body felt the same. I do not want it folded into the email story just because I smoked both times.",
+      "stage": "other_episode_uncertainty"
+    },
+    {
+      "controller_key": "lapse_relapse_language",
+      "doctor": "Because you were not trying to remain smoke-free, these cigarettes were not lapses in a quit attempt, and there is no return to a former regular pattern that would make this a relapse. What wording feels accurate without brushing the episodes aside?",
+      "exchange_id": "v3_e18",
+      "patient": "I would still say I smoke occasionally. Relapse sounds wrong because I was not trying to quit and this has not become regular. Still, the word occasional can make it easy for me to shrug the whole thing off. I am relieved that it is not daily and that I am not doing it alone. I also care about where it could be going.",
+      "stage": "lapse_relapse_language"
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "lapse_relapse_language_followup_1",
+      "stage": "lapse_relapse_language",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I am not convinced it is a serious problem now, and I do not want it turned into a diagnosis."
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is intermittent smoking that is strongly linked to social offers, without a constant urge or a clear withdrawal pattern. Two cigarettes over several weeks could represent a small reduction, but imperfect recall means we cannot call it a trend. In the clearest episode, unfinished work, mental crowding, tension, and tiredness made a quick break appealing. What needs adjusting in that understanding?",
+      "exchange_id": "v3_e20",
+      "patient": "Most of that sounds right. I did manage both things this time, and each gave me a little bit of room, but neither changed everything. I would keep the offer and wanting to stay with people at least as important as the work stress. I also do not want us pretending that two cigarettes definitely means I am smoking less. We still do not know that, and I cannot tell what part the drink played. I care about the direction, but I am not ready to call this a major problem or say I am quitting.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "plain_language_explanation",
+      "doctor": "The pattern you have described is not dominated by a continuous physical demand for nicotine. You are not smoking daily, alone, or first thing in the morning, and you have not reported withdrawal. The more visible sequence is that overload makes a break appealing, while the social offer and the group movement put a cigarette directly in reach. A useful plan would change the timing or setting before acceptance becomes automatic. It would not require you to prove that you can refuse or to agree to abstinence. How closely does that fit your view?",
+      "exchange_id": "v3_e21",
+      "patient": "It fits if the social part stays near the center. I do not want the work pressure treated as the main cause and the group treated as secondary. I also need any change in the sequence to stay separate from a promise to quit.",
+      "stage": "plain_language_explanation"
+    },
+    {
+      "controller_key": "initial_bounded_options",
+      "doctor": "Given your goal, I would not recommend a broad abstinence program. You would enter the real reply box, type the one missing question or first sentence needed to move the task forward, save it, and stop without finishing the message. There would be no daily routine, tracking, general anxiety assignment, or smoking requirement. No announcement, friend involvement, alcohol restriction, repeated practice, or abstinence promise would be involved. What is your main concern about this recommendation?",
+      "exchange_id": "v3_e22",
+      "patient": "It still sounds big compared with two cigarettes. The email thing helped a little, and waiting did not keep me from smoking. Repeating both could make the whole issue feel larger than it is. I do not want every message or every outing managed. I do not want a timer, a record, or my friends involved. I definitely do not want to start avoiding nights out because of a plan.",
+      "stage": "initial_bounded_options"
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "initial_bounded_options_followup_1",
+      "stage": "initial_bounded_options",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "And no, I have not decided to quit."
+    },
+    {
+      "controller_key": "objection_reflection",
+      "doctor": "Your objection is about proportion, not about refusing to examine the smoking. You already put effort into both plans, and you do not want treatment expanding beyond what the current evidence supports. Repeating the older versions without accounting for the recall burden and the social setting would miss what we learned. Is keeping the next step smaller and less intrusive the revision you want?",
+      "exchange_id": "v3_e24",
+      "patient": "Yes. I can pay attention to what is happening without calling it a serious smoking problem. Anything we keep should be very limited. I do not want emails and outings turning into extra jobs.",
+      "stage": "objection_reflection"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "For the work situation, I recommend retaining the part that helped and dropping the broader multi-step sequence. Carrying the message after work will no longer be a separate trigger because it is too vague and adds another thing to remember. The only cue will be the second reread of the same message. There would be no need to name the loop, finish the email, connect a walk to the task, or monitor anxiety. What is your reaction?",
+      "exchange_id": "v3_e25",
+      "patient": "That is easier to picture. I can use the second reread as the one moment and put one useful line in the actual draft. I like that I do not have to turn my walk into part of it or finish the email. I could try it once or twice. I would stop if it started making the work feel more managed.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "revised_social_plan",
+      "doctor": "For the social situation, I recommend dropping the timed pause and moving the change earlier. If staying there makes you conspicuous, disconnected, pressured, or unsafe, stop the plan and choose freely. We will drop this version if there is no practical non-smoking area, social connection is lost, friends begin monitoring or criticizing you, it makes you avoid outings, or it provides no useful change in the sequence. How does this revised version sound?",
+      "exchange_id": "v3_e26",
+      "patient": "That feels more in proportion. If the right kind of outing comes up, I can stay in the non-smoking part for one conversation. I am not saying I will turn down a cigarette. That is outside the plan I am willing to try. I do not want to explain anything or bring my friends into it. If I start feeling obvious or cut off from everyone, I will leave the idea alone.",
+      "stage": "revised_social_plan"
+    },
+    {
+      "controller_key": "plan_confirmation_and_nonfailure_boundaries",
+      "doctor": "The final agreement is limited to two specific situations. In no more than one or two actual second-reread episodes, you will place one useful question or sentence in the real email draft and stop. The work stopping point is moving the real task forward by one line. If you smoke after the social setting change, that remains your choice and is not a failed quit attempt. Is this the full extent of your agreement?",
+      "exchange_id": "v3_e27",
+      "patient": "Yes. I can try those exact moments and nothing broader. I am not taking on tracking, a daily routine, or a promise to quit. I might still smoke at the outing. If either idea becomes awkward or feels like extra work, I do not want to keep forcing it.",
+      "stage": "plan_confirmation_and_nonfailure_boundaries"
+    },
+    {
+      "controller_key": "follow_up_and_reassessment",
+      "doctor": "At follow-up, we will review whether each exact cue occurred, whether the revised action came to mind, and how usable it felt. For the email, we will examine whether one line was entered, whether rereading changed, and whether the task began sooner. For the outing, we will examine whether social contact continued before entering the smoking setting, whether an offer occurred, what you chose, and whether alcohol was present if you remember. Does that timing work for you?",
+      "exchange_id": "v3_e28",
+      "patient": "Yes. Two weeks is fine, and looking only at those specific moments feels manageable. I understand when I should come back earlier.",
+      "stage": "follow_up_and_reassessment"
+    }
+  ],
+  "doctor_close": "Complete abstinence will remain your choice. We will keep the focus on accurate information, proportionate steps, and preventing the social smoking pattern from quietly becoming more established.",
+  "patient_close": "That works for me. I can try the two limited situations without treating either one as a decision to quit."
+}

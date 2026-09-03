@@ -1,0 +1,234 @@
+{
+  "patient_id": "pt_f9ea87fd64b6374c",
+  "profile_id": "pt_f9ea87fd64b6374c",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_review",
+      "doctor": "Tell me how the week went with your smoking and the two small changes we discussed.",
+      "exchange_id": "v3_e01",
+      "patient": "I am still smoking every day, just like before. I tried parts of what we planned, but not every time. I would rather tell you how it went than call the week a success or a failure.",
+      "stage": "opening_and_interval_review"
+    },
+    {
+      "controller_key": "current_smoking_state_and_history",
+      "doctor": "Please bring me up to date on your current smoking pattern and anything you have done toward quitting.",
+      "exchange_id": "v3_e02",
+      "patient": "Most days it is still seven or eight cigarettes. On one especially rough workday, it was around nine. I last smoked about twenty-five or thirty minutes ago. Usually I have the first one thirty to sixty minutes after waking, though I wait longer on weekends. Cigarettes are the only tobacco or nicotine product I use. I have never used nicotine gum, a nicotine patch, or lozenges, and I have never taken bupropion or varenicline. I have not tried to quit or picked a quit date. I have only held off on a few cigarettes here and there.",
+      "stage": "current_smoking_state_and_history"
+    },
+    {
+      "controller_key": "work_boundary_opportunities",
+      "doctor": "When did unfinished work actually contribute to wanting a cigarette, and what happened with the one-line stopping step?",
+      "exchange_id": "v3_e03",
+      "patient": "Emails were really getting to me on two workdays. I wrote the line on one of them. The other time I was exhausted, so I did not do it. There was also a different day when work was not behind the urge, and I left the step alone. That seemed like the right call.",
+      "stage": "work_boundary_opportunities"
+    },
+    {
+      "controller_key": "work_boundary_effects",
+      "doctor": "Walk me through the time you used that step and what you noticed afterward.",
+      "exchange_id": "v3_e04",
+      "patient": "I picked one unfinished email and wrote down the next thing I would need to do. Just one line. Then I shut the laptop. It took maybe two minutes. The email felt a little less like it was hanging over me, and I had a place to stop. The craving was still there, though. I smoked within about ten minutes, and I have no idea whether I smoked less that day.",
+      "stage": "work_boundary_effects"
+    },
+    {
+      "controller_key": "work_boundary_appraisal",
+      "doctor": "You used it when work was relevant and left it alone when it was not. How did that limited version sit with you?",
+      "exchange_id": "v3_e05",
+      "patient": "It helped a little when the unfinished email was part of the problem. When I was tired, even remembering one more thing felt annoying. Still, skipping it on a day when work had nothing to do with smoking did not bother me.",
+      "stage": "work_boundary_appraisal"
+    },
+    {
+      "controller_key": "home_plan_opportunities_and_steps",
+      "doctor": "What happened on the evenings when the separate home plan could have come up?",
+      "exchange_id": "v3_e06",
+      "patient": "There were two evenings when I could really do something with it. The first time, I put the coat and cigarettes in the closed spot by the entry before opening my laptop. I went into the kitchen and stayed there for around eight or ten minutes, then I smoked. Another night I got home late and had a cigarette before any of it crossed my mind. On a third evening, I was tired but did put the coat and pack away. I lasted in the kitchen about three minutes and then went to the balcony. I did not go back and start the whole thing over.",
+      "stage": "home_plan_opportunities_and_steps"
+    },
+    {
+      "controller_key": "home_plan_effects_and_fit",
+      "doctor": "What was that home version like for you, including what it changed and what made it difficult?",
+      "exchange_id": "v3_e07",
+      "patient": "The longer kitchen break held off the first cigarette for about ten minutes, and for a bit it did feel like an actual break. The three-minute one barely changed anything. At first, putting the pack away helped, but then I kept thinking about exactly where it was. I smoked after both times and smoked later about as usual. I was not counting carefully, so I cannot say the daily number changed. It did something small that first evening, but when I was worn out, the whole chain was too much.",
+      "stage": "home_plan_effects_and_fit"
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "home_plan_effects_and_fit_followup_1",
+      "stage": "home_plan_effects_and_fit",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I had to remember the closed spot, catch myself thinking about smoking, go to the kitchen, and stay there. That was a lot."
+    },
+    {
+      "controller_key": "inactive_plan_clarification",
+      "doctor": "Did any of the older pieces that we had already removed come back into what you did this week?",
+      "exchange_id": "v3_e09",
+      "patient": "No. I did not do the movement routine, scheduled practice, or tracking. We had taken those out, and I did not want them back.",
+      "stage": "inactive_plan_clarification"
+    },
+    {
+      "controller_key": "combined_interval_appraisal",
+      "doctor": "Stepping back from the individual evenings, what stands out to you about the week?",
+      "exchange_id": "v3_e10",
+      "patient": "The one-line thing took a little pressure off when work was truly part of it. At home, I could pause sometimes, but not for long, and all the pieces became a pain when I was tired. I still want cigarettes to stop running on autopilot. Eventually I want them gone. I just do not want a set of instructions attached to every cigarette.",
+      "stage": "combined_interval_appraisal"
+    },
+    {
+      "controller_key": "lapse_or_relapse_clarification",
+      "doctor": "How did you make sense of smoking after you had intended to wait through the kitchen break?",
+      "exchange_id": "v3_e11",
+      "patient": "I felt like I had gone against what I meant to do in that moment, and I was irritated with myself. But I was never trying to quit altogether, so it did not feel like I had gone back to smoking after stopping.",
+      "stage": "lapse_or_relapse_clarification"
+    },
+    {
+      "controller_key": "lapse_relapse_explanation",
+      "doctor": "Your frustration fits with having made a short-term intention. This was smoking during a delay experiment, not a relapse, because you were still smoking daily and had not begun an abstinence attempt. At most, it was a lapse in the brief intention to wait. It does not cancel the pause or mean that the entire effort failed.",
+      "exchange_id": "v3_e12",
+      "patient": "Yes, that is closer to how it was. I still paused, and I noticed a few things, even though I smoked afterward.",
+      "stage": "lapse_relapse_explanation"
+    },
+    {
+      "controller_key": "recent_episode_reconstruction",
+      "doctor": "Take me through the most recent cigarette that you hoped to postpone, beginning with what was happening just before the urge built.",
+      "exchange_id": "v3_e13",
+      "patient": "I was home after work. I had opened the laptop, and I was already drained and did not want to deal with the rest of the evening. I noticed the pack over in the entry area. I kept glancing that way and paced a bit while I tried to decide.",
+      "stage": "recent_episode_reconstruction"
+    },
+    {
+      "controller_key": "body_emotion_and_meaning",
+      "doctor": "What was happening inside you at that point, and what would smoking provide right then?",
+      "exchange_id": "v3_e14",
+      "patient": "My jaw and shoulders were tight. I was restless and impatient, kind of wound up but tired at the same time. I remember thinking, \"I need the break now. Waiting is only making me think about smoking more.\" A cigarette meant I could stop deciding for a while and get out of work mode. The craving was there, and I also wanted a clean break in the day.",
+      "stage": "body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "access_offer_and_context",
+      "doctor": "Describe the situation around access to the cigarette and what else was going on nearby.",
+      "exchange_id": "v3_e15",
+      "patient": "The pack was close enough, and I knew right where I had put it. I was by myself. Nobody offered me a cigarette, and I had not been drinking. Being alone certainly made it easy to go get one, but I cannot say that being alone started the urge.",
+      "stage": "access_offer_and_context"
+    },
+    {
+      "controller_key": "smoking_action_and_immediate_effect",
+      "doctor": "What happened when you acted on the urge?",
+      "exchange_id": "v3_e16",
+      "patient": "I took a cigarette to the balcony and smoked all of it. The craving settled down for maybe ten minutes. It felt like a proper break, and I was less keyed up for a little while. I also got a few minutes where I did not have to choose what came next.",
+      "stage": "smoking_action_and_immediate_effect"
+    },
+    {
+      "controller_key": "limits_and_maintaining_signals",
+      "doctor": "After that brief relief, what remained unchanged, and what had warned you that the urge was building?",
+      "exchange_id": "v3_e17",
+      "patient": "I was still tired, and the emails were still sitting there. I did not feel any more ready to handle them. Before I smoked, I kept thinking about a cigarette, looking toward the pack, pacing, and feeling my shoulders tighten. I also had this sense that the longer I waited, the harder it would get. I smoked again later, but I cannot remember anything particular setting that one off.",
+      "stage": "limits_and_maintaining_signals"
+    },
+    {
+      "controller_key": "coping_review",
+      "doctor": "What has given you even a little room from the pressure, without needing to remove the craving?",
+      "exchange_id": "v3_e18",
+      "patient": "One time, I stood in the kitchen and washed a cup. That bought me a few minutes. A short walk can help me sometimes in ordinary situations. If I am with a friend who does not smoke, I can go several hours without one. Regular chewing gum helps a bit now and then, but I did not use it with the strongest urge.",
+      "stage": "coping_review"
+    },
+    {
+      "controller_key": "withdrawal_like_symptoms",
+      "doctor": "When you put off a cigarette, how does the discomfort unfold?",
+      "exchange_id": "v3_e19",
+      "patient": "After only a few minutes, I start thinking over and over about when I can smoke. Then I get restless and impatient, and my shoulders or jaw tighten. I can get irritable too. I did not time it, so I cannot be more exact. I noticed it most clearly after work. I still have not purposely delayed my first cigarette in the morning.",
+      "stage": "withdrawal_like_symptoms"
+    },
+    {
+      "controller_key": "withdrawal_tiredness_uncertainty",
+      "doctor": "What sense do you make of the irritability and difficulty settling when you wait?",
+      "exchange_id": "v3_e20",
+      "patient": "I am still not sure. I was definitely more irritable, could not settle, and read the same email a couple of times. Some of that seemed tied to wanting nicotine, but I was also exhausted. Since I have not tried waiting in the morning, I do not know if it would be different then.",
+      "stage": "withdrawal_tiredness_uncertainty"
+    },
+    {
+      "controller_key": "sleep_appetite_functioning",
+      "doctor": "How are you managing day to day with sleep, eating, work, and things at home?",
+      "exchange_id": "v3_e21",
+      "patient": "Sleep has mostly been fine, and I am eating about the same. I snacked more one evening while I was waiting to smoke, but it was not a big shift. I am keeping up with my job and the usual things at home. The urges and smoking slow me down, but I still get things done.",
+      "stage": "sleep_appetite_functioning"
+    },
+    {
+      "controller_key": "safety_and_mood",
+      "doctor": "Have you had any concern about your safety or your ability to keep functioning?",
+      "exchange_id": "v3_e22",
+      "patient": "No. I have felt worn out, frustrated, and irritable, but nothing severe and no panic. I feel safe. I have not thought about hurting myself or anybody else, and I am still functioning.",
+      "stage": "safety_and_mood"
+    },
+    {
+      "controller_key": "other_contexts",
+      "doctor": "Outside these particular home evenings, what have you noticed about the situations in which you smoke more?",
+      "exchange_id": "v3_e23",
+      "patient": "Drinking and being around people who smoke still seem to push it up. I did not pay close attention to one specific occasion, though, so I cannot tell you how much. Workdays and being home after work are still the regular times. And sometimes I want a cigarette even if the day has been perfectly fine.",
+      "stage": "other_contexts"
+    },
+    {
+      "controller_key": "underlying_pressure_and_uncertainty",
+      "doctor": "Before I put this together, how do you understand the pressure to smoke?",
+      "exchange_id": "v3_e24",
+      "patient": "The craving is real and probably the main thing. I am tired too, and I want a definite break from the day. Unfinished work adds to it sometimes, but not every time. Smoking is just wrapped up with how I pause and switch gears now. I do not have some hidden reason to give you, and I do not want one assumed.",
+      "stage": "underlying_pressure_and_uncertainty"
+    },
+    {
+      "controller_key": "prior_plan_review",
+      "doctor": "I would treat the work step as partially used: on one relevant day, it gave you a modest stopping point, and on another relevant day you did not start it because you were too tired. Skipping it when work was not involved was appropriate, not a failure to follow the plan. The home plan was also partly used. One evening included the closed storage and a substantial kitchen break, one included only a brief kitchen pause, and one was not tried because you had arrived late and smoked first. How does that plan sound to you?",
+      "exchange_id": "v3_e25",
+      "patient": "That matches the week. I do not want the old pieces slipped back in, and I do not want the nights when it did not fit turned into something I did wrong.",
+      "stage": "prior_plan_review"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "Here is my current understanding. Smoking also serves a learned function by marking a break and the transition from work to home. Unfinished work adds pressure in some episodes, but it cannot explain the full pattern because cigarettes are also appealing on good days. Smoking briefly reduces craving and provides a real pause, while leaving fatigue and unfinished work untouched. How well does that summary fit your experience?",
+      "exchange_id": "v3_e26",
+      "patient": "It is mostly right. Craving feels like the biggest piece, with the break and changeover from work close behind it. I want you to keep what we learned from the times I waited, even though I smoked later. And work needs to stay as an occasional part of it, not the explanation for everything. I can try the agreed step, but I may still smoke.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "initial_planning_options",
+      "doctor": "I do not recommend turning this into an abstinence test or assuming that a new step will remove the craving. A preliminary context-matched plan would keep the one-line stopping point for moments when unfinished work is clearly contributing, while using a closed-drawer and ten-minute kitchen interruption for the separate after-work route. Neither part would require cigarette counting, and smoking afterward would remain allowed. I am concerned, however, that both pieces may still carry burdens you have already identified. What is your reaction before I refine the recommendation?",
+      "exchange_id": "v3_e27",
+      "patient": "The work piece still sounds scheduled in my head, even if you say it is only for certain times. Work is not behind every cigarette. The home piece is the part that already bothered me. Moving the pack made me think about it more, and the kitchen break started feeling like homework. Some nights I am too tired to stay there for ten minutes. I also do not want to keep checking whether I did every step.",
+      "stage": "initial_planning_options"
+    },
+    {
+      "controller_key": "revised_work_boundary_plan",
+      "doctor": "Then I recommend retaining only the useful core of the work step and removing every scheduled feature. During the coming week, use it solely when you are already at a laptop or work area and one unfinished item is clearly adding to the urge. If you are tired, it is late, you have reached the balcony, or work is not contributing, leave the step unused and do not make it up. How does that narrower recommendation land with you?",
+      "exchange_id": "v3_e28",
+      "patient": "I can use one line when an unfinished job is actually pressing on me. I do not want a schedule, and I will not use it for every urge. If I am exhausted, late, already at the balcony, or work has nothing to do with it, I am leaving it alone.",
+      "stage": "revised_work_boundary_plan"
+    },
+    {
+      "exchange_id": "v3_e29",
+      "controller_key": "revised_work_boundary_plan_followup_1",
+      "stage": "revised_work_boundary_plan",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am not going to make it up later."
+    },
+    {
+      "controller_key": "revised_after_work_route_plan",
+      "doctor": "For the home setting, I recommend dropping closed storage and the required kitchen break because they increased pack preoccupation and felt like an assignment. This does not include a kitchen assignment, pack relocation, tea, gum, muscle exercises, breathing, a timer, diary, supporter, medication, nicotine replacement, or a requirement to use the work step that evening. Smoking afterward is allowed and would not be a relapse. What is your response to trying it within those limits?",
+      "exchange_id": "v3_e30",
+      "patient": "Maybe. I could try the short walk once or twice if the urge shows up and I am not wiped out. If I do not have the energy, sitting in the living room sounds more realistic. I want to leave tracking and reminders out. For now I am only trying the small step, and I may still smoke.",
+      "stage": "revised_after_work_route_plan"
+    },
+    {
+      "exchange_id": "v3_e31",
+      "controller_key": "revised_after_work_route_plan_followup_1",
+      "stage": "revised_after_work_route_plan",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "And if I smoke after, I do not want that called a failure."
+    },
+    {
+      "controller_key": "revised_plan_explanation_and_review",
+      "doctor": "These recommendations address two limited parts of the pattern and should be reviewed separately. The brief walk, or the living-room substitute when walking does not fit, changes the familiar after-work route long enough to preserve a transition before you decide. In about one week, we will use remembered examples rather than a diary. Separately, we will examine whether the route change was tolerable, provided a real transition, and affected the timing of the first after-work cigarette. How does that plan sound to you?",
+      "exchange_id": "v3_e32",
+      "patient": "Keeping them separate helps. I can use the work line only when work is really getting to me. The walk or sitting inside is for that automatic trip toward the balcony. I can notice whether either one gives me some breathing room without writing it all down.",
+      "stage": "revised_plan_explanation_and_review"
+    }
+  ],
+  "doctor_close": "Let us treat the coming week as a small period of practice and observation, not a measure of willpower. The short route change is optional and should be used only when you have enough energy and it is safe; sitting in the living room is the fallback when a walk does not fit. We will look at whether each step was usable, whether it created a genuine stopping point or transition, what happened to the first cigarette after work, and whether later smoking seemed different or remained about usual.",
+  "patient_close": "That sounds manageable enough. I will use the work line only when it truly fits. I may try the walk when I have the energy, and otherwise I can sit in the living room for a few minutes. If I smoke afterward, I understand that we can still talk about what happened instead of throwing the whole thing out."
+}

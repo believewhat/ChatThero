@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_b4a503c312e330f9",
+  "profile_id": "pt_b4a503c312e330f9",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_overview",
+      "doctor": "How have smoking, urges, and the plans we discussed been going since your last visit?",
+      "exchange_id": "v3_e01",
+      "patient": "Things went better for a few days, but then I started smoking again. I barely used the plans. Work became very stressful, I smoked there, and it has been easier to keep smoking since then.",
+      "stage": "opening_and_interval_overview"
+    },
+    {
+      "controller_key": "current_smoking_status",
+      "doctor": "Describe your cigarette use since the visit, including the last time you smoked and how you obtained the cigarettes.",
+      "exchange_id": "v3_e02",
+      "patient": "My last cigarette was this morning. I went about three days without smoking after the visit, and then I asked a coworker for a cigarette at work. Nobody offered it to me first or made me take it. I bought a pack the next day. Since then, I have usually smoked four or five cigarettes a day, with six on one day. I am not back to the twelve or fifteen a day I used to smoke, but it has become more than a single cigarette.",
+      "stage": "current_smoking_status"
+    },
+    {
+      "controller_key": "cravings_withdrawal_and_functioning",
+      "doctor": "How have the urges and the return to smoking affected you during the day?",
+      "exchange_id": "v3_e03",
+      "patient": "The urges happen more often now that cigarettes are easy to get, especially in the morning and at work. I become irritable when I wait to smoke, although that eases after a cigarette or sometimes after enough time passes. My sleep has mostly been okay, except for one bad night during the work trouble. It takes more effort to concentrate, and I still get stuck deciding which task to begin. My appetite is about the same. I am keeping up with my usual activities and finishing my work, but everything feels harder.",
+      "stage": "cravings_withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety_and_other_nicotine",
+      "doctor": "What should I know about your safety, physical symptoms, and any use of nicotine or quit-smoking medicine?",
+      "exchange_id": "v3_e04",
+      "patient": "I have not had a severe change in my mood, felt unsafe or out of control, or thought about hurting myself or anyone else. I have not had chest pain or severe shortness of breath. Some cigarettes have made me cough a little. Cigarettes are the only tobacco product I have used, and I have not used any other nicotine product. I have never used nicotine patches, nicotine gum, lozenges, varenicline, bupropion, or any other quit-smoking medicine. Because I have never used them, I have never had any benefit or side effects from them.",
+      "stage": "safety_and_other_nicotine"
+    },
+    {
+      "controller_key": "work_episode_chain",
+      "doctor": "You had about three smoke-free days before this happened, so it is understandable that smoking again feels discouraging. What was going on before you asked your coworker for the first cigarette?",
+      "exchange_id": "v3_e05",
+      "patient": "It happened late in the workday, about four days ago. Two tasks suddenly became urgent, and my manager had sent a long email thread. I had skipped lunch and missed my usual walk. I kept reading the same message without being able to decide what to do first.",
+      "stage": "work_episode_chain"
+    },
+    {
+      "controller_key": "body_emotions_and_thoughts",
+      "doctor": "What did you notice in yourself while the work pressure was rising?",
+      "exchange_id": "v3_e06",
+      "patient": "My jaw felt tight, and I was jittery, angry, and stuck. I kept thinking, \"I need to get out for five minutes.\" I was not judging myself as a person. I just could not seem to stop and choose what to do.",
+      "stage": "body_emotions_and_thoughts"
+    },
+    {
+      "controller_key": "meaning_of_the_cigarette",
+      "doctor": "What did the cigarette seem likely to give you at that moment?",
+      "exchange_id": "v3_e07",
+      "patient": "It seemed like a quick and acceptable reason to leave my desk and stop working for a few minutes. I wanted a break from the pressure. Nicotine may have been part of it, but I cannot tell how much was craving and how much was wanting to get away. I did not expect the cigarette to solve the work problem.",
+      "stage": "meaning_of_the_cigarette"
+    },
+    {
+      "controller_key": "access_and_smoking_action",
+      "doctor": "What happened after you left your desk?",
+      "exchange_id": "v3_e08",
+      "patient": "I walked toward the outside area and saw two coworkers smoking. I looked at the pack for a moment and thought about asking. Then I asked one coworker for a cigarette, smoked it outside, and returned to work. Nobody pressured me, and I did not buy a pack that day.",
+      "stage": "access_and_smoking_action"
+    },
+    {
+      "controller_key": "immediate_effect",
+      "doctor": "What changed after the cigarette, and what remained unresolved?",
+      "exchange_id": "v3_e09",
+      "patient": "My body loosened for a few minutes, and I finally felt allowed to stop. The cigarette tasted worse than I remembered, and it made me cough. The deadline, the manager's emails, and both urgent tasks were still waiting when I went back. I did not feel rested, and the work problem had not been settled.",
+      "stage": "immediate_effect"
+    },
+    {
+      "controller_key": "progression_after_first_cigarette",
+      "doctor": "What led from that first cigarette to buying a pack the next morning?",
+      "exchange_id": "v3_e10",
+      "patient": "I told myself that I had already spoiled the quit, so buying a pack would not make much difference. I had a strong urge the next morning and bought a pack on my way to work. Once I had cigarettes at home, smoking took very little effort. I smoked several times over the next few days.",
+      "stage": "progression_after_first_cigarette"
+    },
+    {
+      "controller_key": "lapse_and_return_toward_smoking",
+      "doctor": "The first cigarette was an isolated lapse. Buying a pack and smoking on several days turned it into a return toward smoking, although you remain below your former level of twelve to fifteen cigarettes a day. Does that description fit what happened?",
+      "exchange_id": "v3_e11",
+      "patient": "Yes, it does. The one cigarette at work felt different from having a pack and smoking day after day. I am smoking again, but I do not feel completely back to where I was before.",
+      "stage": "lapse_and_return_toward_smoking"
+    },
+    {
+      "controller_key": "early_warning_signs",
+      "doctor": "Looking back, how did the sequence start, and was anything able to interrupt it?",
+      "exchange_id": "v3_e12",
+      "patient": "I had slept badly, skipped lunch, and missed my walk. Then I kept rereading the email, my jaw tightened, and I felt angry and trapped. I was already thinking that I needed five minutes before I went outside. I did not use the calendar plan or go to the cafeteria. After the cigarette, I returned inside and did not smoke another one right away at work. I did not take a walk or text my partner that day, and I did not use the other recovery steps.",
+      "stage": "early_warning_signs"
+    },
+    {
+      "controller_key": "root_pressure",
+      "doctor": "What did you need most in that work situation?",
+      "exchange_id": "v3_e13",
+      "patient": "I needed a real stopping point. There were too many decisions, and missing food and a break made it harder to think. Going outside with coworkers was an easy way to pause without explaining myself. I also had a craving, but I cannot tell whether the craving or the need for a break mattered more.",
+      "stage": "root_pressure"
+    },
+    {
+      "controller_key": "priority_plan_review",
+      "doctor": "What happened with the calendar or task-list plan before and during the work problem?",
+      "exchange_id": "v3_e14",
+      "patient": "I had more than one warning that things were building, but I never wrote down the two priorities or the nearest deadline ahead of time. I probably had a chance earlier in the week. When the pressure became severe, I had nothing prepared to open. I did not choose one clear deadline for fifteen minutes, save the next permitted break, or send a short factual question or update later. I kept trying to hold everything in my head until I went outside.",
+      "stage": "priority_plan_review"
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "priority_plan_review_followup_1",
+      "stage": "priority_plan_review",
+      "doctor": "What was happening physically at that point?",
+      "patient": "Since I never started the plan, I do not know whether it would have helped with the repeated reading or the urge."
+    },
+    {
+      "controller_key": "priority_plan_fit",
+      "doctor": "Because the work plan was not started when you needed it, its benefit remains unknown. What made it too difficult to use in the moment?",
+      "exchange_id": "v3_e16",
+      "patient": "Preparing it felt like one more job. When both tasks seemed urgent, I could not tell which deadline was really closest. By the time I was badly stuck, even opening something and arranging the work felt like too much. The plan did not cause any problems because I never used it. I cannot say that it failed, but it would need to be ready and easy to see before the day became chaotic.",
+      "stage": "priority_plan_fit"
+    },
+    {
+      "controller_key": "indoor_pause_plan_review",
+      "doctor": "What happened with the plan to turn away from the smoking area and take an indoor break?",
+      "exchange_id": "v3_e17",
+      "patient": "I was already walking outside when I saw my coworkers heading out. I was allowed to take a break, but the cafeteria was closed. The nearby indoor spaces were occupied or were places where I never normally sit. The smoking area was obvious, and I felt rushed. I did not turn around or choose an indoor place. I went outside, asked for the cigarette, smoked it, and then came back inside. I never took the planned five-to-ten-minute indoor break, and I did not contact my partner.",
+      "stage": "indoor_pause_plan_review"
+    },
+    {
+      "controller_key": "indoor_pause_fit",
+      "doctor": "The indoor pause was not started before cigarette access, so we cannot tell whether the pause itself would have helped. What made the plan a poor match for the workplace?",
+      "exchange_id": "v3_e18",
+      "patient": "There was no indoor place that felt natural, and taking five or ten minutes seemed hard with the deadline hanging over me. Looking for somewhere to sit would have meant making another decision. Since I never took the indoor break, I do not know whether it would have felt like a real break or given me enough relief.",
+      "stage": "indoor_pause_fit"
+    },
+    {
+      "controller_key": "same_day_recovery_review",
+      "doctor": "Returning indoors after one cigarette was a partial recovery step, but buying the pack the next morning shows that the rest did not hold. What did you do after the cigarette?",
+      "exchange_id": "v3_e19",
+      "patient": "I stopped after that one cigarette, did not ask for another at work, and went back inside. I did not sit down and think through what had led to it or what the cigarette had done for me. I did not return to the calendar or indoor-break plan, write anything down, or contact my partner. I bought the pack the next morning. Going back inside may have kept me from smoking several cigarettes right then, but I cannot know for sure. I was already upset, and I did not want to make a formal record of everything that had happened.",
+      "stage": "same_day_recovery_review"
+    },
+    {
+      "controller_key": "previously_helpful_coping_and_support",
+      "doctor": "Tell me how the things that had helped before showed up this time, including the recent occasion when you nearly smoked but did not.",
+      "exchange_id": "v3_e20",
+      "patient": "Before I bought the pack, I was still keeping cigarettes and lighters out of reach. That changed when I brought the pack home. I did not walk or contact my partner after the cigarette at work because I felt embarrassed and wanted to handle it alone. I still do not want my partner watching whether I smoke. During the other close call, I stepped away, waited, went back indoors, and got some water. The urge eased a little, but I cannot tell whether moving away, waiting, going inside, or drinking water made the difference.",
+      "stage": "previously_helpful_coping_and_support"
+    },
+    {
+      "controller_key": "other_contexts",
+      "doctor": "How have other settings or routines affected your cigarette use since the last visit?",
+      "exchange_id": "v3_e21",
+      "patient": "Cannabis had nothing to do with what happened at work, and I still never use it with cigarettes. The smell sometimes reminds me of smoking, but I have not noticed a clear direct connection. There has not been an alcohol situation where this came up. The biggest change is having a pack at home, because that makes it much easier to smoke in the morning and evening.",
+      "stage": "other_contexts"
+    },
+    {
+      "controller_key": "summary_and_patient_correction",
+      "doctor": "My understanding is that you first had about three smoke-free days. Then two urgent tasks, the long email thread, missed food and walking, physical tension, anger, and feeling stuck left you needing a clear stopping point. Cigarettes were immediately available through coworkers. Smoking briefly relaxed your body and gave you permission to pause, but it did not solve the work or leave you rested. What should I correct or emphasize?",
+      "exchange_id": "v3_e22",
+      "patient": "That is mostly right. I want to emphasize that I did make some progress during those first three days, even though it did not last when work became difficult again. I was not choosing to ignore the plans. They were not in my mind or easy to use when I needed them. I also still cannot tell whether nicotine or wanting to escape mattered more.",
+      "stage": "summary_and_patient_correction"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "My understanding is that work overload is the clearest starting point. Competing decisions, missed food or breaks, physical tension, and no clear permission to stop create pressure, while smoking offers a quick and socially available exit. Coworker access and then keeping a pack at home made repeated smoking easier. The earlier plans were not used enough to judge whether they work. How well does that picture match your experience?",
+      "exchange_id": "v3_e23",
+      "patient": "It matches pretty well. When work piles up, I feel as though I am not allowed to stop, and smoking gives me a quick way out. I am still unsure how much nicotine has to do with it. I also do not want this to sound as though I am certain to keep smoking.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "I agree that continued smoking is not inevitable, and the three smoke-free days still count. Since the earlier plans were not usable when the pressure peaked, I do not want to tell you simply to try harder. For one limited week, I recommend setting up the work priorities earlier and choosing the indoor route before cigarette access. The aim is to support another move toward cigarette-free periods without requiring complete abstinence or promising that no cigarette will occur. I am not adding or recommending medication or nicotine products. How does that direction sound to you?",
+      "exchange_id": "v3_e24",
+      "patient": "It makes sense to prepare things earlier instead of expecting me to remember everything when I am already stuck. I am willing to consider it, but I do not want the week judged as a pass or a failure.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "proposed_work_priority_plan",
+      "doctor": "For the work portion, use the calendar or task list you already have rather than creating a new worksheet. If you later notice repeated reading, jaw tension, jitteriness, or two tasks suddenly competing, open that single entry and spend fifteen minutes on the item with the nearest clear deadline. The plan can be changed or stopped if it interferes with safety, food, work duties, or permitted breaks. What concerns you about this portion?",
+      "exchange_id": "v3_e25",
+      "patient": "Having one next step ready might help, but using two plans still sounds like a lot. I may forget to open the entry when I am badly stuck. Fifteen minutes can feel impossible when a deadline is pressing. I also do not want an email or meeting with my manager to become part of the plan.",
+      "stage": "proposed_work_priority_plan"
+    },
+    {
+      "controller_key": "proposed_route_and_pause_plan",
+      "doctor": "For the route portion, choose one permitted indoor place and one nearby indoor backup before the workday becomes stressful. Next, take a real five-to-ten-minute break away from the screen within workplace rules, and then return to the next permitted work item. If a break is not yet permitted, stay away from cigarette access until the next permitted break. If you smoke a cigarette, stop after it if possible, do not treat it as proof that the quit is over, and return to the next chosen step that day. Contact with your partner remains optional and must never become monitoring. What is your reaction to this portion?",
+      "exchange_id": "v3_e26",
+      "patient": "Choosing the place early makes sense, but I may not think clearly enough to go there when I am really stuck. The break also may not be enough during the worst pressure. I do not want my partner checking whether I smoke, and I do not want anyone at work watching me.",
+      "stage": "proposed_route_and_pause_plan"
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "proposed_route_and_pause_plan_followup_1",
+      "stage": "proposed_route_and_pause_plan",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "Moving the pack somewhere less obvious might help, but I do not want it to become a rule. I can try the plan, but I cannot promise to use both parts every time or to stop smoking completely this week."
+    },
+    {
+      "controller_key": "material_revision_after_objection",
+      "doctor": "Those boundaries are reasonable, so I am narrowing the plan. There will be no manager email or meeting, stress disclosure, worksheet, daily diary, written account of a cigarette, required partner contact, partner checking, workplace monitoring, or promise of complete abstinence. If the entry is missing, the work fallback is only the nearest clear deadline and the next permitted break. The route change begins when you first notice yourself moving toward cigarette access, using the place selected that morning. How does this revised version feel?",
+      "exchange_id": "v3_e28",
+      "patient": "That sounds more manageable. For about a week, I can try making the entry at the start of the day and choosing an indoor place before work becomes busy. If I notice myself heading toward the smoking area, I can try to turn away. I may move the pack at home, but that stays optional. I can try the agreed step, but I may still smoke. I may not use it every time. I also do not agree to monitoring by my partner or anyone at work.",
+      "stage": "material_revision_after_objection"
+    },
+    {
+      "controller_key": "bounded_trial_and_review",
+      "doctor": "That is enough agreement for a limited one-week trial. At the review, I will separate steps that were never started, partly completed, completed without helping, or helpful but too burdensome. We will also review whether the indoor place was available, whether you reached it before cigarette access, whether the five-to-ten-minute pause felt like a real break, and whether having cigarettes at home affected morning or evening smoking. What stands out to you about what happened?",
+      "exchange_id": "v3_e29",
+      "patient": "That seems fair. I can try it for the week and see what happens. If I miss a step or smoke a cigarette, I do not have to decide that everything is over.",
+      "stage": "bounded_trial_and_review"
+    }
+  ],
+  "doctor_close": "We have agreed on a one-week trial using tools you already have. At the start of the workday, prepare one simple calendar or task-list entry with the two likely priorities and nearest clear deadline, and choose an indoor place before work pressure or movement toward coworkers who are smoking begins. Your partner and your coworkers will not monitor you. Do not look at the plan while driving or doing anything that requires your full attention.",
+  "patient_close": "This feels realistic enough to try. I still do not know whether it will help during a really bad day at work, but it is easier to manage than writing everything down or contacting my partner every time I smoke or feel an urge. I will try it for one week."
+}

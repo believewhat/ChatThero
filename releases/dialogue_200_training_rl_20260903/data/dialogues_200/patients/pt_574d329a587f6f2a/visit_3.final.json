@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_574d329a587f6f2a",
+  "profile_id": "pt_574d329a587f6f2a",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_and_interval",
+      "stage": "opening_and_interval",
+      "doctor": "Tell me how smoking and the short indoor walk have gone since our last visit.",
+      "patient": "Not much has changed. I still smoke every day, and I have not decided to stop or smoke less. I did the walk twice, I think, but I was not consistent with it."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "What does your smoking usually look like over a day, starting from when you wake up?",
+      "patient": "It is probably about ten cigarettes, or closer to twelve when I am tense. I was not counting properly. I usually have the first one with coffee, around twenty or thirty minutes after waking."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_and_craving",
+      "stage": "withdrawal_and_craving",
+      "doctor": "What do you notice when a cigarette is delayed beyond the usual time?",
+      "patient": "The craving gets pretty strong, then eases and comes back again. I feel restless and snap more easily. A cigarette calms it down for a bit, but it returns later. It has never felt like panic."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "ordinary_functioning",
+      "stage": "ordinary_functioning",
+      "doctor": "How is this affecting your everyday functioning at work and at home?",
+      "patient": "I still get the necessary things done and keep working. Sometimes I smoke before I can make myself begin, and some of my breaks are probably unnecessary. At home I manage most things, although I can be irritable."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "sleep_concentration_appetite",
+      "stage": "sleep_concentration_appetite",
+      "doctor": "What have you noticed about sleep, concentration, and appetite in relation to smoking or waiting?",
+      "patient": "Sleep is still not very good. I can usually concentrate, though sometimes I have to read the same thing again. My appetite has not really changed. I honestly cannot tell if cigarettes have anything to do with those things."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "mood_and_safety",
+      "stage": "mood_and_safety",
+      "doctor": "Please tell me how your mood and safety have been since we last spoke.",
+      "patient": "I have been stressed and a bit low sometimes, but it is nothing like that difficult period before. I feel safe. I have not thought about hurting myself or about not wanting to be alive."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "medication_and_nicotine_history",
+      "stage": "medication_and_nicotine_history",
+      "doctor": "What, if anything, have you used since our last visit from the nicotine or quit-smoking products we previously discussed?",
+      "patient": "I have not used patches, nicotine gum, lozenges, vaping products, varenicline, or bupropion. I never really tried any of them before either, so I have no benefits or side effects to describe. Medication still does not appeal to me."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "active_lunch_plan_opportunities",
+      "stage": "active_lunch_plan_opportunities",
+      "doctor": "What opportunities were there to use the short walk when your hand began moving toward the coat or pack after lunch at home?",
+      "patient": "I ate lunch at home about four times. I clearly noticed the reaching on three of them. The remaining time, I had already moved on before I thought about it, so I did not really catch the moment."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "active_lunch_plan_steps",
+      "stage": "active_lunch_plan_steps",
+      "doctor": "Walk me through what you did on each of those three occasions.",
+      "patient": "The first time, I left everything where it was and walked from the kitchen, along the hallway, and back without going near the door. Then I returned and smoked. The next time, I began walking but got impatient and turned back before three minutes, and then I smoked. On the third time, I saw my hand reaching but did not walk at all."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "active_lunch_plan_effects",
+      "stage": "active_lunch_plan_effects",
+      "doctor": "What difference, if any, did the walk make to the reach or to what happened afterward?",
+      "patient": "When I did the whole walk, there was a small gap. I noticed myself making more of a choice instead of grabbing the pack without thinking. Still, I wanted the cigarette and smoked it afterward. Nothing else about my smoking seemed noticeably different."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "active_lunch_plan_burden_and_unintended_effects",
+      "stage": "active_lunch_plan_burden_and_unintended_effects",
+      "doctor": "What burden or discomfort came with trying to use the walk?",
+      "patient": "The actual walking was okay. Catching the exact moment and then making myself break off from it was one more thing to remember. It also made me notice how much I wanted the cigarette. I was not seriously distressed, but it was starting to feel like a little project about smoking, and I disliked that."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "active_lunch_plan_appraisal",
+      "stage": "active_lunch_plan_appraisal",
+      "doctor": "You had three genuine opportunities: one completed use, one partial use, and one occasion when you noticed the cue but did not start the walk. Forgetting at the other lunch was different because you did not catch the cue in time. How worthwhile did the walk feel overall?",
+      "patient": "Forgetting once does not mean I did something wrong. I really did give it a go, and once I managed to wait before taking the pack. But I could not see that it changed my smoking, and remembering all of it felt like more effort than I got back. I would not say it helped much."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "lapse_relapse_language",
+      "stage": "lapse_relapse_language",
+      "doctor": "How did you make sense of smoking after you had completed the walk?",
+      "patient": "A part of me thought I must have missed the point because I smoked anyway. At the same time, I knew I had actually done the walk. I do not want that cigarette used to say I am incapable of changing anything."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "That cigarette was not a lapse or relapse. Those terms apply when someone has begun an abstinence attempt and then smokes. You had neither stopped nor agreed to reduce, so the relevant finding is narrower: the walk interrupted the routine briefly, but you still chose to smoke afterward.",
+      "patient": "Yes, that sounds right. I was only seeing whether I could catch myself before reaching. I was never saying that I had quit."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "work_plan_status",
+      "stage": "work_plan_status",
+      "doctor": "The earlier ten-minute work-start plan remained unresolved after you used it fully once, partly once, and not at all once. Starting the task once did not remove your wish to escape or clearly alter your smoking. What has happened around that work transition since our last meeting?",
+      "patient": "I did not intentionally use those steps again. There were still days when I opened the laptop, saw all the messages, and wanted to leave before starting. I went outside on at least one of those days. I did not set the steps up again because they still felt like extra administration when I already had enough to do."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "recent_automatic_episode_setting",
+      "stage": "recent_automatic_episode_setting",
+      "doctor": "Please take me through one recent cigarette that happened almost automatically, beginning with what came just before it.",
+      "patient": "Yesterday I had lunch at home, cleared the plate, and was meant to go back to my laptop. Several messages were waiting. There had not been any big event. I just did not want lunch to end and work to begin immediately."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "recent_episode_body_and_emotion",
+      "stage": "recent_episode_body_and_emotion",
+      "doctor": "What did you notice in yourself as smoking began to appeal to you?",
+      "patient": "I was restless and felt slightly trapped. There was some boredom and irritation too. It was not a crisis, and I cannot name any deep emotion behind it."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "recent_episode_meaning_and_access",
+      "stage": "recent_episode_meaning_and_access",
+      "doctor": "What did smoking seem to provide in that moment?",
+      "patient": "It gave me a space between eating and dealing with the messages. The pack was in my coat, and the lighter was close by. No one handed me a cigarette. Everything was easy to get, and doing it was already familiar."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "recent_episode_action",
+      "stage": "recent_episode_action",
+      "doctor": "What happened next?",
+      "patient": "My hand went toward the coat. I told myself it was only one, took out the pack, went outdoors, and smoked."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "recent_episode_immediate_effect_and_nonchange",
+      "stage": "recent_episode_immediate_effect_and_nonchange",
+      "doctor": "What was different immediately after smoking, and what remained unchanged?",
+      "patient": "For a few minutes I was less restless, and I had the break I wanted. The work and all those messages had not gone anywhere. I still had no enthusiasm for starting, so smoking did not help with that."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "recent_episode_warning_and_coping",
+      "stage": "recent_episode_warning_and_coping",
+      "doctor": "What did you notice before smoking, including anything that has ever interrupted that sequence?",
+      "patient": "The first sign was my hand heading for the coat before I had properly decided anything. The short walk held me up once. People who do not smoke can distract me, and sometimes a walk helps. The problem is that walking can also finish with me at the shop buying cigarettes. I have never tried any of those things regularly."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "Keeping to that one episode, what seemed to be driving the pull to smoke?",
+      "patient": "Mostly, I did not want to go straight from lunch into work. A cigarette gave me a familiar break and something predictable. Honestly, habit was probably deciding before I was. I was bored and annoyed, but I am not sure there was much more to it. It was not about feeling worthless. If I search too hard for a deeper explanation, I may start mixing yesterday with other days."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "contextual_variation",
+      "stage": "contextual_variation",
+      "doctor": "How does smoking differ in the situations that do not fit this after-lunch pattern?",
+      "patient": "Plenty of cigarettes are different. The one with coffee has stayed about the same. One night with friends and alcohol, I smoked more than I normally do. I still use cannabis on most evenings, usually apart from cigarettes, but I have not watched closely enough to know if it changes my cigarette smoking. Being with nonsmokers distracted me on one occasion, though I carried on smoking every day."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "reasons_and_boundaries",
+      "stage": "reasons_and_boundaries",
+      "doctor": "What makes this worth examining while also setting the limits you want me to respect?",
+      "patient": "I am fed up with reaching for cigarettes without thinking. The cost worries me, and so does my health. Still, I am not agreeing to quit or cut down. Please do not turn the walk into a quit attempt that went wrong, and do not make every cigarette into an emergency or make smoking the focus of my whole week."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "Here is my current reading. You continue to smoke daily, usually about ten cigarettes and sometimes around twelve when tense, although the count is approximate. Your first cigarette generally comes with coffee within twenty to thirty minutes of waking. Waiting brings strong recurring urges, restlessness, and irritability, while smoking provides short-lived relief. You continue to meet your basic responsibilities, although smoking sometimes delays the start of work and adds avoidable breaks. There were three clear opportunities for the indoor walk: one completed use, one partial use, and one non-initiation. At another home lunch, you did not notice the cue in time, so that was not a usable opportunity. The completed walk briefly interrupted the automatic reach and allowed a more deliberate decision, but the cigarette stayed appealing, you smoked afterward, and no broader smoking change was apparent. The burden of remembering and interrupting the sequence also began to outweigh the limited benefit. This does not prove that a pause can never help. It does show that the walk itself is not acceptable or useful enough to retain unchanged. The most consistent process in the recent episode is a learned transition after lunch, supported by easy access to the coat, pack, and lighter. Smoking creates a predictable gap before work but does not make the work easier. Work pressure, boredom, and irritation may contribute to some cigarettes, while coffee remains unchanged and the effects of alcohol and cannabis remain uncertain. The earlier difficult period belongs in your history but does not explain all current smoking. What needs correcting in that account?",
+      "patient": "That is mostly how I see it. Habit is the strongest part, and work stress only comes into some cigarettes. I could physically do the walk, but there was too much to remember for something that did not seem to change much. The cigarette buys me a little time, but whatever I was avoiding is still waiting. I want to catch the automatic reach more often, just not as part of some bigger promise."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "planning_options",
+      "stage": "planning_options",
+      "doctor": "We have now reviewed the structured work cue twice. Earlier it was used inconsistently and felt administrative, and this week you did not restart it because it still felt like another demand. I am therefore retiring that cue as a poor fit rather than asking you to repeat it, extend it to fifteen minutes, choose a work problem, or send a request for missing information. The work-start difficulty can remain unresolved for now. For the after-lunch cue, I recommend changing the immediate transition rather than trying to solve work. At home, when your hand starts toward the coat or pack, turn back and finish only the ordinary kitchen clearing that is already needed. Keep the coat, pack, and lighter in their usual places. When the surface is clear or five to ten minutes have passed, return and decide whether to smoke. Use this no more than once daily for about a week. Skip it if the pack is already in your hand, the kitchen is already clear, or the task feels burdensome. There would be no tracking, cigarette counting, coffee change, or change involving alcohol or cannabis. Smoking afterward would remain allowed. I am recommending this because your recent cigarette supplied a transition, while the walk added a separate ritual; an existing household task might provide the gap without adding a special route. How does this recommendation land with you?",
+      "patient": "Leaving the work plan alone is right. A fifteen-minute block would have felt like the same old administration. The kitchen part still sounds as if I have to earn the cigarette by doing a chore. If I smoke afterward, I am not sure what all the clearing has achieved. I also do not want the plan measured by whether my craving disappears, and I will not do setup or tracking."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Your objection makes sense. Prescribing a kitchen task would repeat the burden that undermined both earlier versions, so I am withdrawing that element. My revised recommendation keeps only a brief interruption at the earliest warning sign. After lunch at home, when your hand first begins moving toward the coat or pack, stop the movement before you pick anything up. Remain in the room only long enough to finish any immediate clearing that is already underway; do not begin a new task. Then consciously decide whether to take the pack and smoke. The coat, pack, and lighter stay in their normal places. There is no walk, timer, fixed route, preparation, kitchen reset, or replacement activity. If the pack is already in your hand, stopping feels irritating, or you miss the cue, skip it without recreating the moment, compensating later, or restarting the day. Use it at most once daily at this exact after-lunch home cue for about seven days. The aim is not to remove the urge or make cigarettes less appealing. It is to find out whether the hand movement can become noticeable without creating another project, while leaving room for the short transition you value. Smoking afterward would not be a lapse, relapse, or failed quit attempt. Stop if the interruption becomes rigid, creates marked pressure or distress, or merely intensifies awareness of the cigarette without providing a useful pause. There is no quit date, reduction commitment, cigarette count, diary, worksheet, timer, application, supporter, medication or nicotine-product plan, or change to coffee, social drinking, cannabis, or other cigarettes. What is your reaction to this narrower version?",
+      "patient": "I could do that at the one after-lunch moment, no more than once a day. I am not saying I will smoke less. I also do not want this turning into a ritual. If it begins to feel like a project, I will leave it rather than push myself through it."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "formulation",
+      "stage": "formulation",
+      "doctor": "My working formulation remains intentionally limited. The clearest maintaining process is a learned after-lunch transition: lunch ends, your hand begins moving toward an easily available coat and pack, and smoking provides a familiar gap before work. It briefly eases restlessness and irritation, but the messages remain and starting work is no easier. Work pressure is relevant to some cigarettes, not all of them. The roles of coffee, alcohol, cannabis, sleep, concentration, and appetite are still partly uncertain. The earlier difficult period is historical context rather than a diagnosis or a complete explanation. The indoor walk demonstrated that a pause was possible, but it did not clearly change smoking and became too burdensome. That makes the walk a poor treatment fit, not evidence that you failed or need to try harder.",
+      "patient": "Yes, that matches it. The routine stands out most. I do not want the work problem or that old difficult period used to explain more than they really do."
+    },
+    {
+      "exchange_id": "v3_e29",
+      "controller_key": "review_and_close",
+      "stage": "review_and_close",
+      "doctor": "We will carry forward only this bounded interruption and review it in about a week, or sooner if it feels clearly unhelpful or unsafe. It will stay separate from the unresolved work-start problem. We will review how often the exact cue occurred, whether the interruption was completed, shortened, not started, or missed before you noticed it, how much burden it created, whether any pause or deliberate decision occurred, whether you smoked afterward, and whether smoking moved to another cue or increased later. You are not required to quit, reduce, perform it perfectly, or bring back a favorable result. The next decision will depend on what happens: we may retain it if it is useful and tolerable, revise one specific part, replace it, or leave the issue unresolved.",
+      "patient": "That seems reasonable. I can try it in that one situation, but I am not signing up for anything beyond that."
+    }
+  ],
+  "doctor_close": "We are taking forward one small test only, with no larger smoking commitment and no expectation that you force it.",
+  "patient_close": "That seems reasonable. I can try it in that one situation, but I am not signing up for anything beyond that."
+}

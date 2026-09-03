@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_39ec0401b11729a5",
+  "profile_id": "pt_39ec0401b11729a5",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "neutral_opening",
+      "stage": "neutral_opening",
+      "doctor": "Welcome. What would be useful for us to talk about today?",
+      "patient": "I have gone three weeks without alcohol. Now I am starting to work on smoking, and I am scared that it may be more than I can handle."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_smoking_pattern",
+      "stage": "current_smoking_pattern",
+      "doctor": "You are protecting three weeks of sobriety while considering another demanding change. Tell me what your smoking has been like recently, including your usual amount, your first cigarette of the day, and what has happened today.",
+      "patient": "I still smoke every day. It is usually around 18 cigarettes. On a bad workday, it can be about 20, while a calmer day is closer to 12. I normally smoke within 15 or 20 minutes of waking, and sometimes it is sooner if cigarettes are already on my mind."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_smoking_pattern_clarification_1",
+      "stage": "current_smoking_pattern_clarification_1",
+      "doctor": "And what followed from there?",
+      "patient": "I have had six today. The last one was roughly 40 minutes ago. I tried leaving more time between them yesterday and today, but I have not stopped."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "other_nicotine_and_withdrawal",
+      "stage": "other_nicotine_and_withdrawal",
+      "doctor": "Tell me about the nicotine products you use and what you experience when you put off your next cigarette.",
+      "patient": "Cigarettes are the only nicotine product I use. If I wait, the craving gets really loud. I get fidgety and snappy. It comes in waves that feel like a seven or eight out of ten. The strongest part may last five or ten minutes, but cigarettes stay on my mind between waves, and the bad temper hangs around longer."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "sleep_mood_appetite_and_functioning",
+      "stage": "sleep_mood_appetite_and_functioning",
+      "doctor": "Sitting through those repeated waves takes a lot of effort. How has cutting down affected your daily functioning?",
+      "patient": "My sleep is not awful. I got about six hours last night, which is less than normal because I was worrying about today. I can still do my job, but when a craving hits, I lose my place and have to read things again."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "sleep_mood_appetite_and_functioning_clarification_1",
+      "stage": "sleep_mood_appetite_and_functioning_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "I am eating a few more snacks, though it is not a big change. I feel keyed up, not depressed. It is more like tension and wanting to smoke. I am still working, eating, and handling what I need to handle. I am just slower, and probably harder to be around."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "safety_and_alcohol_context",
+      "stage": "safety_and_alcohol_context",
+      "doctor": "Because you recently stopped drinking and are under additional strain, I need to ask directly whether you have used alcohol, developed shaking or confusion, felt unable to care for yourself, or had thoughts of harming yourself or anyone else during these three weeks.",
+      "patient": "None of that has happened. I have not had any alcohol, shaking, or confusion. I have been able to look after myself, and I have not thought about hurting myself or anyone else. I do sometimes feel like having a drink, but I have not acted on it."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "quit_and_cessation_aid_history",
+      "stage": "quit_and_cessation_aid_history",
+      "doctor": "Before this week, what experience did you have with planned quit attempts or with a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion? I am asking about your history rather than recommending one of those treatments.",
+      "patient": "I never made a serious quit attempt. I would say I was quitting tomorrow or that I would wait longer for the next cigarette, but it never went far."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "quit_and_cessation_aid_history_clarification_1",
+      "stage": "quit_and_cessation_aid_history_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I have never tried a patch, nicotine gum, a lozenge, varenicline, or bupropion, so I cannot say how any of them would affect me. I do not want prescription tablets or nicotine products. To me, it would feel like swapping one substance for another."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "episode_reconstruction",
+      "stage": "episode_reconstruction",
+      "doctor": "Please take me through a recent moment when you meant to keep waiting but smoked instead.",
+      "patient": "It happened yesterday morning at work. I was sitting at my desk and was already behind. Then an email from my supervisor arrived, and I saw how much work was backed up. By then, I had gone about two and a half hours without smoking."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "episode_body_meaning_and_access",
+      "stage": "episode_body_meaning_and_access",
+      "doctor": "As you remember the moment before you left your desk, what stands out?",
+      "patient": "My shoulders were tense, and I felt restless and irritated. Mostly, I wanted to get away from the desk. Smoking seemed like a quick break that might take the edge off."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "episode_body_meaning_and_access_clarification_1",
+      "stage": "episode_body_meaning_and_access_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I knew it would not do anything about the workload. I just did not want to face the work at that moment. The pack was in my pocket, and no one offered me a cigarette."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "episode_action_and_aftermath",
+      "stage": "episode_action_and_aftermath",
+      "doctor": "What happened once you decided to smoke?",
+      "patient": "I went outside and had a cigarette. For a few minutes, I was calmer, and then I could sit down again. The email and all the work were still waiting, though."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "episode_action_and_aftermath_clarification_1",
+      "stage": "episode_action_and_aftermath_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "Before long, I was thinking about smoking again. About 45 minutes later, after coffee, I went back outside. I knew the first cigarette had not done much, but I wanted the second one anyway."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "episode_warnings_coping_and_context",
+      "stage": "episode_warnings_coping_and_context",
+      "doctor": "Looking back, what stands out about the lead-up to those cigarettes?",
+      "patient": "I kept looking at the clock. I was telling myself that a cigarette would be my break, and my hand kept going to the pocket with the pack. One time, walking around the building bought me maybe ten or fifteen minutes."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "episode_warnings_coping_and_context_clarification_1",
+      "stage": "episode_warnings_coping_and_context_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "Water and regular gum take the edge off a little, but the craving does not go away. Alcohol was not part of that morning, and neither was anyone else. I was at work, sober, and smoking alone."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "underlying_pressure_and_ambivalence",
+      "stage": "underlying_pressure_and_ambivalence",
+      "doctor": "How do you understand what keeps smoking going for you right now?",
+      "patient": "The craving is a lot of it, along with not wanting to stay so wound up. When work piles up, smoking gives me an excuse to leave for a while. It is not because I feel worthless or anything like that."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "underlying_pressure_and_ambivalence_clarification_1",
+      "stage": "underlying_pressure_and_ambivalence_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "I want to be healthier. I also want to protect my sobriety from alcohol and stop arranging my whole day around cigarettes. Still, smoking is the fastest break I know. I worry that without it I will be irritable all day and unable to focus."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "It makes sense that the second cigarette felt discouraging. Clinically, a lapse is a cigarette or brief return to smoking during an attempt to stop, while relapse means a broader return toward the previous regular pattern after a quit period. You are beginning a reduction effort and have not completed a quit period, so I would not impose either label on yesterday. Smoking one cigarette and then another does not determine how the entire effort will go.",
+      "patient": "That helps. I was taking the second cigarette to mean that I was never going to manage this."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "formulation_and_patient_correction",
+      "stage": "formulation_and_patient_correction",
+      "doctor": "You were dealing with that disappointment while also protecting three weeks without alcohol. My tentative understanding is that you still smoke daily, usually about 18 cigarettes, with the first one shortly after waking. Waiting brings strong cravings, restlessness, irritability, and some concentration difficulty. During the work episode, the supervisor's email and the visible backlog increased pressure, while smoking offered an immediate way to leave the desk. It briefly reduced tension and changed your surroundings, but it neither resolved the work nor fully settled the urge. Work cannot explain every cigarette because waking and coffee also appear to start the sequence automatically. I do not hear support for a self-worth, identity, or trauma explanation, so I would not base treatment on one. How well does that fit your experience?",
+      "patient": "That is mostly right. I would not say every urge comes from work or from waiting too long. Sometimes I reach for a cigarette automatically after waking or when I have coffee."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "formulation_and_patient_correction_clarification_1",
+      "stage": "formulation_and_patient_correction_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "The craving can show up by itself, and work piles more pressure on top of it. The cravings are the hardest part. The idea about self-worth does not sound like me, and I do not want every cigarette turned into a work issue."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "context_and_remaining_uncertainty",
+      "stage": "context_and_remaining_uncertainty",
+      "doctor": "Where do you usually keep your cigarettes and drink your coffee during mornings at home and at work? We have not yet mapped weekends, travel, available support, your medical history, or your current medications, so I will leave those areas open rather than making assumptions.",
+      "patient": "At home, I usually leave the pack on the kitchen counter and drink my coffee in the kitchen. On workdays, I often have coffee at my desk. I honestly have not watched the pattern closely on weekends or while traveling."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "initial_planning_options",
+      "stage": "initial_planning_options",
+      "doctor": "Based on what happened yesterday, my initial recommendation is one five-workday experiment that inserts a deliberate pause where work pressure and automatic cues usually lead straight to smoking. At the first supervisor message or the first point when the backlog feels overwhelming, use your existing inbox or calendar for no more than three minutes. Mark what must be handled today, what needs clarification, and what can wait. Then choose one 20-minute work block. If clarification is truly necessary, prepare one factual question instead of trying to solve the entire backlog. Do this once near the beginning of the workday and once more only after a major new message. If an urgent matter arrives, address the urgent part and skip the sorting step. The purpose is not perfect productivity; it is to test whether making the work more bounded reduces the need to escape through smoking. Your supervisor would not be involved unless you later chose that. For the same experiment, keep the pack in a closed bag or somewhere else that takes an intentional extra step rather than carrying it in your pocket. At the first clock check or reach toward your pocket, leave the cigarettes there and take ten minutes in a non-smoking break area before deciding whether to smoke. If no such space is available, remain at your desk for five minutes without smoking or using your phone. With the first coffee, move the pack away from the kitchen counter or desk and finish the coffee before making a decision. This is not a promise that cravings will disappear or that you must turn down every cigarette. We would review whether selected cigarettes were delayed and whether the experiment affected smoking, work, or alcohol sobriety. It would not add alcohol, medication, or any nicotine product. How does this recommendation sound to you?",
+      "patient": "Honestly, it still sounds like a lot of extra jobs. I do not want something that feels like a worksheet every day, and I do not want my supervisor brought into it."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "initial_planning_options_clarification_1",
+      "stage": "initial_planning_options_clarification_1",
+      "doctor": "How did the smoking pattern itself unfold after that?",
+      "patient": "Going for a walk or sitting in a break room whenever a craving comes up would also become one more duty. I could try something small, but I am not agreeing to quit or record every cigarette."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "objection_acknowledgement_and_revised_plan",
+      "stage": "objection_acknowledgement_and_revised_plan",
+      "doctor": "Your concern is important. If the plan feels like an extra work assignment, it could intensify the pressure we are trying to reduce, and no smoking routine is worth destabilizing your alcohol sobriety. I recommend narrowing the experiment to five workdays, with no worksheet, no required contact with your supervisor, and no visible break-room routine for every craving. Once each workday, at the first supervisor message or the first clear moment when the backlog is pulling you in several directions, use your existing inbox or calendar for no more than three minutes. Identify only the single most important next action, move the remaining items out of immediate view without constructing a full project plan, and work on that action for 20 minutes. If the message is urgent, respond to the urgent part and skip the sort. Repeat it only if a new supervisor message clearly brings back the same pressure. You do not have to finish the backlog or contact your supervisor, although you may handle a genuine priority question in the ordinary way. If you miss the step, that tells us about its fit; there is nothing to make up. We should reconsider it if it delays urgent work, increases panic or confusion, becomes a perfectionistic planning ritual, or leaves the smoking-for-escape pattern unchanged while the pressure remains. For smoking, limit the experiment to one selected work cue and the first coffee cue each day. Before work, take the pack out of your pocket and place it in a closed bag or somewhere else that requires a deliberate extra step. At the first clock check or reach toward your pocket, leave it there and spend five minutes in the nearest available private, non-smoking place. If no suitable place is available, stay at your desk for five minutes without smoking or using your phone, and allow the tension and craving to be present without arguing with them. Before making the first coffee, move the pack out of immediate reach; at home, that means taking it off the kitchen counter. Finish the coffee, wait ten minutes, and then decide whether to smoke. Smoking after either delay is not a failure. The goals are to delay some selected cigarettes by five to ten minutes, interrupt automatic reaching, make the choice more deliberate, and see whether a pause without smoking can provide part of the break you are seeking. End the relevant part of the experiment without blame if irritability or distress becomes markedly worse, your work functioning declines, alcohol urges increase, the interruption feels coercive or becomes a ritual, or the automatic smoking simply moves elsewhere. Do not substitute alcohol or another substance, and use any sober support already available to you if needed. While driving, do not use a phone or try to record anything visually. Keep your attention on the road and pull over safely if an urge interferes with driving. Does this narrower version seem manageable?",
+      "patient": "Yes, that feels more manageable. I can do one quick work sort, keep the pack out of my pocket, and pause at the first work cue and around my first coffee for five workdays."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "objection_acknowledgement_and_revised_plan_clarification_1",
+      "stage": "objection_acknowledgement_and_revised_plan_clarification_1",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "I am not promising that my total number of cigarettes will go down. If this starts interfering with staying sober from alcohol or just becomes too much, I will stop."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "limited_acceptance_safety_and_close",
+      "stage": "limited_acceptance_safety_and_close",
+      "doctor": "Then you are agreeing only to a brief experiment, not promising success, a lower daily cigarette total, or a quit date. You are not agreeing to track every cigarette, avoid smoking all day, or treat a cigarette after a delay as failure. In about one week, we will review what actually happened with smoking and the selected delays, craving intensity, irritability, work pressure and functioning, whether the non-smoking pause offered a usable break, alcohol urges and sobriety stability, and whether either part should continue, change substantially, be replaced, or pause. Seek prompt in-person assessment if you develop severe confusion, an inability to function, a major mood change, a new safety concern, or thoughts of harming yourself or anyone else. For now, the plan is one brief work-priority sort, one interruption at the first work cue, and one interruption around the first coffee on each of five workdays. We are not adding medication or a nicotine product, and we are not forcing a quit date. You do not need to settle the whole future today.",
+      "patient": "I can try it for five workdays, although I still do not know whether it will help. I will stop if it puts my alcohol sobriety at risk or becomes more than I can manage."
+    }
+  ],
+  "doctor_close": "For now, we have a limited five-workday experiment: one brief work-priority sort, one pause at the first work cue, and one pause around the first coffee. We are not adding medication or a nicotine product, and there is no forced quit date. In about a week, we will review what happened with cravings, irritability, work pressure, smoking, and alcohol urges. You do not have to make a decision about the entire future today.",
+  "patient_close": "I can try it for five workdays, although I still do not know whether it will help. I will stop if it puts my alcohol sobriety at risk or becomes more than I can manage."
+}

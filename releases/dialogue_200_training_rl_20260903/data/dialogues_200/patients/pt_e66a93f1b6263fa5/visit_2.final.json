@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_e66a93f1b6263fa5",
+  "profile_id": "pt_e66a93f1b6263fa5",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_and_current_smoking_status",
+      "stage": "opening_and_current_smoking_status",
+      "doctor": "Bring me up to date on smoking, urges, and what happened with the plan since our last visit.",
+      "patient": "I smoked one cigarette this week. It was during a work break on Thursday afternoon, about three days ago. I have not smoked again or gone back to my usual pattern, but I did not really follow the plan we discussed."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "lapse_and_escalation_review",
+      "stage": "lapse_and_escalation_review",
+      "doctor": "I can understand why one cigarette might have made you worry about the old pattern returning. What unfolded after you smoked it?",
+      "patient": "I had bought a pack, but I smoked only one and threw the rest away that evening. I have not bought another pack or had another cigarette. I was afraid it might take off the way it did last time."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "lapse_relapse_language",
+      "stage": "lapse_relapse_language",
+      "doctor": "This was a lapse: one cigarette followed by a return to not smoking. It was not a relapse into your former regular smoking pattern. The cigarette still matters because it raised the risk of continuing, but it did not erase your smoke-free time or establish that regular smoking had returned. How does that distinction sit with you?",
+      "patient": "That makes sense. I do not want to brush it off, but this time it did not grow into everything starting again."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "other_nicotine_review",
+      "stage": "other_nicotine_review",
+      "doctor": "Since our last visit, what have you used in the way of the flavored disposable, nicotine products, or smoking-cessation medication?",
+      "patient": "I have not used the flavored disposable again. I have not used nicotine gum or any other nicotine product, and I have not taken any quit-smoking medication. I also have not smoked another cigarette."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "withdrawal_and_functioning",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "How have the withdrawal symptoms changed since the cigarette and your return to not smoking?",
+      "patient": "The cravings still show up in waves, mostly on work breaks and after I eat. I am a little impatient, and I get fidgety when I have been sitting at the computer. Sleep is mostly better now. My concentration has improved, although I still reread things sometimes. I am eating more snacks than usual too."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "safety_and_daily_functioning",
+      "stage": "safety_and_daily_functioning",
+      "doctor": "How have you been managing work and driving, including the drive to the shop that day?",
+      "patient": "I am still working and finishing what I need to do, although the breaks are hard. My driving has been normal. I did not touch my phone, handle anything, or make a dangerous turn. I turned into the shop safely. Nothing has felt severe or unsafe, and I have not thought about hurting myself or anyone else."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "home_routine_review",
+      "stage": "home_routine_review",
+      "doctor": "Let us review the home routine separately. What happened on the evenings when tea after dinner was possible?",
+      "patient": "I had tea after dinner on about three evenings. Twice I stayed indoors with it and did not go to the back step. The other evening was rushed, and the tea routine did not really happen. I did not write anything down each day."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "home_routine_and_access_details",
+      "stage": "home_routine_and_access_details",
+      "doctor": "Tell me how the indoor location, the next tea opportunity, and access to cigarettes played out over the week.",
+      "patient": "My usual indoor spot was free, so I did not need to find somewhere else. After the rushed evening, I stayed inside with my tea the next time. There were no cigarettes sitting around at home before the work incident. Once I reached the shop after that break, though, I bought a pack while telling myself I would smoke only one. I have not bought another pack since."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "home_routine_effect_and_burden",
+      "stage": "home_routine_effect_and_burden",
+      "doctor": "What difference did keeping the tea indoors make, and how manageable was it in your evenings?",
+      "patient": "It kept me from heading straight to the back step without thinking. I still wanted a cigarette after dinner, so I cannot say it changed the craving. Maybe it helped with the automatic part, but it only came up a few times. It was not much trouble, did not get in the way of dinner, and did not make me think about smoking more. The bigger moment happened at work, so there was not much chance to find out what the home change would do."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "home_routine_summary",
+      "stage": "home_routine_summary",
+      "doctor": "The home part was tried in part rather than completed in every detail. You kept tea indoors and avoided the back step twice, missed one rushed evening, and resumed the change at the next opportunity without keeping a diary. The change was acceptable and interrupted the automatic route, but there were too few opportunities to know whether it affected craving, and it was not designed for the work setting. Have I summarized that accurately?",
+      "patient": "Yes. I did some of it, but the week did not unfold in a way that let me do all of it."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "early_warning_sequence",
+      "stage": "early_warning_sequence",
+      "doctor": "Now I want to examine the work-break episode. What did you first notice on Thursday, and when did the plan come back to mind?",
+      "patient": "I felt fidgety and wanted to get away from the computer. Then I thought, \"This is when I usually have one,\" and started watching the shop. The plan came to me only after I was already set on going there."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "early_warning_steps_used",
+      "stage": "early_warning_steps_used",
+      "doctor": "By then, your attention was already fixed on the shop, so the plan had not entered early enough to interrupt the sequence. Walk me through what you did from that point until you returned to not smoking.",
+      "patient": "I did not go somewhere else for ten minutes. I kept going to the shop and bought the pack. I did not have a drink, use gum, or use anything in its place. I smoked one cigarette, threw the pack away that evening, and stopped again. None of that happened because I was following the steps at the time."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "driving_safety_review",
+      "stage": "driving_safety_review",
+      "doctor": "How did the separate driving-safety boundary work in the actual situation?",
+      "patient": "I kept both hands available for driving and stayed off my phone. At first I passed the shop safely, but I turned in after deciding to stop. I did not do anything dangerous. The driving rule was easy enough to follow; I just remembered the rest too late."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "partner_boundary_review",
+      "stage": "partner_boundary_review",
+      "doctor": "How did the optional-contact boundary with your partner work for you after the cigarette?",
+      "patient": "I did not call my partner. I did not want it to become a situation where someone was checking on me. My partner knew I was trying to stop, but there was no policing or pressure. I was fine with keeping it that way."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "same_day_recovery_review",
+      "stage": "same_day_recovery_review",
+      "doctor": "Tell me what you did during the rest of that day after smoking the cigarette.",
+      "patient": "I stopped after the one and did not buy another pack. Throwing away the rest was how I kept myself from carrying on. I did not think through the early signs until later, and I did not call my partner. By that evening I was not smoking again, but I had not deliberately worked through every part of the recovery instructions."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "early_warning_fit_and_burden",
+      "stage": "early_warning_fit_and_burden",
+      "doctor": "What did the experience show you about how the plan fit a real work break?",
+      "patient": "I liked not having to carry gum or some special object, and I still did not want partner check-ins. Work was the awkward part. By the time the break started, I was already heading toward the shop because I wanted away from the screen. Going somewhere else for ten minutes did not seem realistic then. Looking back, I can see the signs more clearly, but the plan did not come to me soon enough to stop what I was doing."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "lapse_containment_appraisal",
+      "stage": "lapse_containment_appraisal",
+      "doctor": "The cigarette did not develop into regular smoking, but we should be careful about assuming why. What seemed to help you stop after one?",
+      "patient": "I am not completely sure. Throwing the pack out probably mattered, although I was not thinking about the written instructions when I did it. I also really did not want a repeat of what happened after my earlier quit attempt."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "concrete_underlying_pressure",
+      "stage": "concrete_underlying_pressure",
+      "doctor": "Take me back to the minutes before you became fidgety. What did smoking seem to give you in that particular break?",
+      "patient": "I had been staring at the computer for a long stretch and wanted to step away for a few minutes. My hands were restless, and I wanted something to do while I took a break. Smoking felt like the familiar way to mark that pause. There had not been an argument, a crisis, or some terrible mood. As far as I can tell, it was the routine, the physical urge, and wanting an activity."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "meaning_and_self_appraisal",
+      "stage": "meaning_and_self_appraisal",
+      "doctor": "What did you make of the thought about one cigarette before smoking and of yourself afterward?",
+      "patient": "At the time, I thought one cigarette could give me a proper break without all the regular smoking coming back. Looking back, that was not very sensible. Afterward, I was irritated with myself for buying the pack and nervous that the old pattern might return. I was not judging myself as a person or a bad person."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "The sequence began after a long period at the computer: you became fidgety, wanted to leave the screen, wanted something to do, expected the familiar smoking break, focused on the nearby shop, and told yourself that one cigarette would not matter. Smoking briefly made the break feel familiar and more settled, but it did not resolve the underlying restlessness or the need to step away from the screen. What needs adjusting in that understanding?",
+      "patient": "Most of that fits. At work, getting away from the screen and having something to do were a big part of it, not only the craving. Staying indoors with tea stopped the automatic walk outside, but I do not know that it changed what I wanted. Also, I do not want to come away thinking that buying a whole pack for one cigarette is somehow okay just because I threw it out this time."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "initial_treatment_options_and_objection",
+      "stage": "initial_treatment_options_and_objection",
+      "doctor": "On one break during as many as three workdays over the next seven days, you would leave the screen at a safe and permitted point, spend about five minutes in that place using ordinary movement, and then return to work even if the craving remained. If you could not leave the area, you would use the first allowed screen-free pause in another non-smoking part of the workplace. What feels unworkable about this recommendation?",
+      "patient": "The work part still feels like an assignment. I might not even be allowed to leave the area, and I do not want every break to turn into something I have to get right. Keeping my tea inside is fine, but I do not want anyone assuming that means the craving has gone away. I still do not want notes, a diary, or my partner checking on me."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. There will be no note, diary, partner involvement, or expectation that you use it on every break. Before one upcoming workday, you will identify a feasible non-smoking break place and a route away from the shop, but only if workplace rules allow it. The separate home plan remains low burden: for seven days, keep after-dinner tea indoors and avoid the back step, without recording anything or assuming the urge should disappear. Is this narrower version acceptable to you?",
+      "patient": "Yes. If work allows it, I can try one break on a couple of days, and I can keep my tea indoors. I cannot promise that I will think of it on every break or that every urge will stop. I do not want my partner checking on me, although I might contact them if I smoke again."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "final_shared_formulation_and_plan_status",
+      "stage": "final_shared_formulation_and_plan_status",
+      "doctor": "Next time, we can discuss whether it became available early enough, provided an actual break from the screen, kept the route away from the shop, preserved work functioning, and affected smoking or purchasing. We will review the home part separately by whether it interrupted the automatic route to the back step, changed access or the pull toward smoking, and remained manageable. Does this match the plan and the limits you have set?",
+      "patient": "Yes, it does. At work, I mostly wanted away from the screen and wanted something to do during the break. Staying inside at home may stop me from wandering to the back step, but I still do not know whether it changes the urge. I also do not want to take this week's outcome as permission to buy a pack for one cigarette."
+    }
+  ],
+  "doctor_close": "We are not treating the lapse as harmless, and we are also not calling it a return to regular smoking. At our next visit, we will review your current smoking, any further escalation, withdrawal symptoms, work functioning, the opportunities that actually occurred, burden, fit, and whether each part did its intended job. Keep following the driving-safety boundary.",
+  "patient_close": "Okay. That seems fair. I will see how it goes without expecting myself or the plan to work perfectly."
+}

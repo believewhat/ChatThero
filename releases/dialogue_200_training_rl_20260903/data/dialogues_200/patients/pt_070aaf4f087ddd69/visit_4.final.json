@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_070aaf4f087ddd69",
+  "profile_id": "pt_070aaf4f087ddd69",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "exchange_id": "v4_e01",
+      "controller_key": "opening_and_current_smoking",
+      "stage": "opening_and_current_smoking",
+      "doctor": "Tell me how the past week went with smoking and with the plan. Please include when you last smoked.",
+      "patient": "It was mixed. Early in the week, I smoked one cigarette and then stopped. I had some days without smoking after that, but I smoked again on several workdays. Altogether, I smoked on four of the last seven days and did not smoke on three days. It was usually two to four cigarettes on a smoking day, except for one really hard day when I had five. The last one was yesterday in the late afternoon."
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "current_state_and_medication_history",
+      "stage": "current_state_and_medication_history",
+      "doctor": "Can you update me on the timing of your first cigarette, any other tobacco or nicotine products, and any past use of cessation medicines or nicotine replacement?",
+      "patient": "On smoking days, the first cigarette was still about twenty or thirty minutes after I woke up, usually with coffee. I have not used any other tobacco or nicotine products. I have never tried nicotine patches, nicotine gum, lozenges, varenicline, or bupropion, so I cannot report any benefit or side effects from them. I still do not want medication or nicotine products."
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "review_combined_work_break_and_craving_chain",
+      "stage": "review_combined_work_break_and_craving_chain",
+      "doctor": "Let us review only the late-afternoon break plan. Tell me when the pressure appeared and what you actually managed to do.",
+      "patient": "That late-afternoon pressure showed up on every one of the five workdays. Four days had a normal break I could take, although work cut one of those short. On the other three days, I left before the task was finished, went to the closest allowed non-smoking spot, and moved around during the break."
+    },
+    {
+      "exchange_id": "v4_e04",
+      "controller_key": "review_combined_work_break_and_craving_chain_clarification_1",
+      "stage": "review_combined_work_break_and_craving_chain_clarification_1",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "I did the movement once more when I caught the restless feeling early. Most of the time, the cigarettes stayed closed and out of my hand while I was leaving. On the worst day, though, I was already close to the smoking group and holding a cigarette before it really registered."
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "review_combined_work_break_and_craving_chain_clarification_2",
+      "stage": "review_combined_work_break_and_craving_chain_clarification_2",
+      "doctor": "When that opportunity arose, which steps were usable and which were not?",
+      "patient": "I did not practice separately or write anything down. I skipped the optional morning step because no natural opening came up, and I knew it was not required."
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "combined_chain_fit_burden_and_appraisal",
+      "stage": "combined_chain_fit_burden_and_appraisal",
+      "doctor": "On the interrupted day, you began the plan, but the urgent request prevented a complete break, so I would classify that as partial use under a workplace constraint rather than a failure to start. What did you notice on the days when you had enough room to continue?",
+      "patient": "On the interrupted day, I had started to leave, and then an urgent request pulled me right back. The other days were more workable. Taking the break before I finished sometimes made me feel less stuck. Walking, dropping my shoulders, and breathing normally helped if I noticed the feeling early or things were quiet."
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "combined_chain_fit_burden_and_appraisal_clarification_1",
+      "stage": "combined_chain_fit_burden_and_appraisal_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "One time, it held off the cigarette long enough that I went back to work without smoking on that break. When the urge was strong and someone was already offering me one, it did not reliably help. The work was still waiting afterward, and I was still tired."
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "combined_chain_fit_burden_and_appraisal_clarification_2",
+      "stage": "combined_chain_fit_burden_and_appraisal_clarification_2",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "It was manageable, but it was not easy. At least it felt better than carrying two separate jobs around, and nobody was watching me. Catching the warning soon enough was the hardest part."
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "combined_chain_fit_burden_and_appraisal_clarification_3",
+      "stage": "combined_chain_fit_burden_and_appraisal_clarification_3",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "Leaving the smoking group also took away some of the social, off-duty part of the break, although coming back to people later helped. The walking did not make me dizzy or panicky, and it did not cause pain or anything else worrying. So, yes, it helped a little in some situations. It did not fix the week."
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "same_day_lapse_recovery_review",
+      "stage": "same_day_lapse_recovery_review",
+      "doctor": "Now I want to review the optional same-day protection separately. Tell me what you did after smoking and what happened through the rest of those days.",
+      "patient": "There were at least two times when I had been trying not to smoke and did anyway. After the first cigarette early in the week, I stopped there, walked away from the smoking area, and did not buy or get a pack. At the next break, I used the break response by myself."
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "same_day_lapse_recovery_review_clarification_1",
+      "stage": "same_day_lapse_recovery_review_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "That did not feel burdensome or exposed because nobody else was involved. It kept one cigarette from turning into smoking all day or buying a pack. Later in the week, the urge and an offer hit almost at once. I did not do anything right away, and I smoked again later that day."
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "same_day_lapse_recovery_review_clarification_2",
+      "stage": "same_day_lapse_recovery_review_clarification_2",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "I still did not buy a pack or get more cigarettes. It did not take away the craving, and the same late-afternoon situation showed up again. I did not contact my sister. I still do not want her keeping track of my smoking."
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "context_withdrawal_and_functioning",
+      "stage": "context_withdrawal_and_functioning",
+      "doctor": "Outside the planned steps, what stood out about the work setting, the urges, and how you were functioning?",
+      "patient": "Work was about as heavy as before, and there were a couple of urgent interruptions. The same coworkers were there, and people still offered cigarettes. There was an allowed non-smoking place, but it was usually apart from everyone socializing. Coffee still went with my first cigarette."
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "context_withdrawal_and_functioning_clarification_1",
+      "stage": "context_withdrawal_and_functioning_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I did not notice a separate urge after meals, and the work setting did not really change. The cravings still came in waves. I would get restless and wound up. I was mainly irritable when I could not smoke, not throughout the whole day."
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "context_withdrawal_and_functioning_clarification_2",
+      "stage": "context_withdrawal_and_functioning_clarification_2",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "With a strong urge, I kept checking the clock and reading the same things again. My sleep and appetite stayed the same. I got my work done and did my usual things at home, although concentration at work was harder during the stronger urges. Driving was fine, and I did not smoke while driving."
+    },
+    {
+      "exchange_id": "v4_e16",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "Since the setback and the stronger urges, have you felt unsafe or had any new physical or emotional concern?",
+      "patient": "No. There was no panic, major mood change, or sense that I was losing control. I did not have any new physical symptom that worried me. I also did not have thoughts about hurting myself or anyone else."
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "most_recent_smoking_chain",
+      "stage": "most_recent_smoking_chain",
+      "doctor": "Please tell me the story of your most recent cigarette, from the first hint that something was building through what happened afterward.",
+      "patient": "It happened during my usual late-afternoon break at work. I had been staring at the same material for a long time. I felt behind and tired. First, I started watching the clock. Then I got restless and wound up. I kept thinking that I needed five minutes when no one wanted anything from me."
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "most_recent_smoking_chain_clarification_1",
+      "stage": "most_recent_smoking_chain_clarification_1",
+      "doctor": "How did the smoking pattern itself unfold after that?",
+      "patient": "I saw the group that smokes, and a coworker handed me a cigarette. I thought one would not make a difference, and I took it before I had really made up my mind. The craving backed off for a few minutes."
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "most_recent_smoking_chain_clarification_2",
+      "stage": "most_recent_smoking_chain_clarification_2",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "Smoking also made the break feel like I was finally allowed to be off-duty. Going inside seemed easier afterward. Still, the task had not gone anywhere, I was tired, and the amount of work was exactly the same."
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "early_warning_and_underlying_pressure",
+      "stage": "early_warning_and_underlying_pressure",
+      "doctor": "Looking back at that episode, what do you notice now about what built up before the offer and why the smoking was so hard to interrupt?",
+      "patient": "The restlessness and clock-checking came first, while I was still away from the group. That was probably the warning. Once I got over there and someone offered me one, it felt almost instant. Walking had helped when things were quieter, but I waited too long to start it this time."
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "early_warning_and_underlying_pressure_clarification_1",
+      "stage": "early_warning_and_underlying_pressure_clarification_1",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "Walking away from the group also felt like losing the only social part of my break. Mostly, I think it is the physical craving and that wound-up feeling. Work gives it somewhere to land, especially after I have stared at the same thing and kept checking the time."
+    },
+    {
+      "exchange_id": "v4_e22",
+      "controller_key": "early_warning_and_underlying_pressure_clarification_2",
+      "stage": "early_warning_and_underlying_pressure_clarification_2",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "I really do want a few minutes when I am not responsible to anyone. The cigarette is not fixing my workload. I also do not think there is some hidden problem underneath it or that I feel worthless."
+    },
+    {
+      "exchange_id": "v4_e23",
+      "controller_key": "lapse_and_relapse_understanding",
+      "stage": "lapse_and_relapse_understanding",
+      "doctor": "Clinically, I would describe the first cigarette after the smoke-free time as a lapse. Stopping after that cigarette prevented immediate same-day escalation. Smoking again on later workdays represents some movement toward the earlier pattern, but not a complete relapse, because you also had three smoke-free days and did not return fully to the old pattern. These terms describe the course and are not judgments. How does that description sit with you?",
+      "patient": "That sounds fair. The first cigarette did not turn into smoking for the entire day. I did smoke again on later workdays, so I was slipping toward how things used to be, but I also went three days without one. I am not saying I have stopped completely, and those three days still happened."
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "tentative_shared_formulation",
+      "stage": "tentative_shared_formulation",
+      "doctor": "My working understanding is that this week included a lapse and some return toward smoking, without either full abstinence or a complete return to your former pattern. The strongest pathway begins with genuine craving or withdrawal-related pressure. It shows up as restlessness, feeling wound up, irritability when smoking is delayed, clock-watching, and reduced concentration during strong urges. The work setting then gives that pressure a rapid route to a cigarette. Long screen time, fatigue, feeling behind, easy access, coworker offers, and your real need for an off-duty break all contribute. Just before accepting, the thought that one cigarette will not matter can move the decision along before you have fully considered it. Smoking gives brief relief and makes returning to work seem more possible, but it leaves the task, fatigue, and workload unchanged. The break-and-movement plan had a modest, context-dependent effect. It was more useful when you recognized the cue early and the setting was quiet. It was less usable when the warning came late, the urge was strong, an offer was immediate, work interrupted the break, or leaving the group reduced the break's social value. The optional same-day response contained one lapse without adding burden, but it did not alter the recurring late-afternoon trigger. I am not treating the interrupted break, late recognition, or incomplete use as resistance. I also do not see evidence for a hidden cause or a self-worth explanation. Important uncertainties remain. We do not know how long the craving waves last, how much the earlier plans contributed to the three smoke-free days, whether a non-smoking break can provide the same social and off-duty value, how much coffee or particular coworkers matter, whether changing cigarette access will help with the strongest urges, or whether repeated interruptions require a workplace-level solution. What, if anything, would you change in that understanding?",
+      "patient": "No, that is close. I would put the craving first. Work seems to give it an opening, but the cigarette is not doing anything to solve the job. Wanting to be off-duty for a few minutes is real. The movement was helpful when I noticed early and had some quiet. It was a different story when the urge was already strong and somebody was holding out a cigarette. Also, I was smoking on some days, not every day. I do not want the days without cigarettes brushed aside."
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "planning_options_and_patient_objection",
+      "stage": "planning_options_and_patient_objection",
+      "doctor": "Based on what happened, I recommend testing one self-directed transition into your ordinary late-afternoon break. This fits the episode because the warning began before you reached the group, but the cigarette was already immediately available by the time the offer occurred. It also avoids depending on movement after the urge has become intense. At the first workable sign of rereading, watching the clock, feeling behind, restlessness, or wanting a cigarette as a way out, you would take the ordinary permitted break before finishing the task. The first part would remain genuinely off-duty, with no workload sorting, extra work block, worksheet, or movement exercise. Cigarettes would stay closed and out of immediate reach rather than being carried into the break. When feasible, you would take a permitted route that does not lead directly into the smoking group and begin at the nearest allowed non-smoking place. Social contact could continue in a naturally available non-smoking setting, or you could rejoin people later. My initial recommendation would also include one private request that a coworker not hand you a cigarette during the first part of the break. That person would not monitor, report, criticize, or police you. If an offer still occurred, no exact response would be required, although you could decline naturally or say that you did not want one yet. You would remain outside the usual smoking sequence for about five minutes when feasible and then decide for yourself. If work prevented a real break or the offer came too quickly, that would be information about fit rather than unwillingness. The trial would use naturally occurring opportunities over seven workdays, without separate practice or written tracking, and I would revise it if it became another task, reduced too much social value, created social pressure, or repeatedly could not be used. What is your reaction to this recommendation?",
+      "patient": "I do not want to tell a coworker not to offer me one. Even privately, that would make things awkward and could feel like someone was watching me. This also sounds a bit like two jobs again. Keeping a real break makes sense, but I do not want a rule that says I have to stay away for five minutes when the craving is strong. And I am not agreeing to turn down every cigarette."
+    },
+    {
+      "exchange_id": "v4_e26",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Your boundary is clear. Privacy, social connection, and a break that does not become treatment work all need protection. I am removing the coworker request, any coworker monitoring, a required refusal phrase, the fixed five-minute interval, and the sense of two separate assignments. I am also retiring movement as a required part of this plan. It helped in quieter settings, but it did not reliably address the strongest urges or immediate offers, and at times it reduced the social value of the break. The revised recommendation is one simplified chain. At the first workable late-afternoon warning, take the ordinary permitted break without waiting to finish everything. When it is safe and allowed, leave the cigarettes closed in their usual permitted storage place instead of carrying or holding one during the transition. Go first to the nearest permitted place outside the immediate smoking sequence when feasible. The opening part of the break is simply off-duty time, with no work sorting, added work block, or movement requirement. Keep social contact if a non-smoking social setting is naturally available, or rejoin coworkers later if that works better. If someone offers a cigarette, you do not have to use a set phrase or promise to refuse. When safe and feasible, give yourself some space or delay taking it long enough to make an actual decision. Then return to the next practical work step, while treating the workload itself as a separate workplace concern. If urgent work blocks a genuine break, do not force the sequence. If the available place feels socially empty, you may go back to the group later. If you notice only after a cigarette is in your hand, use the next safe opening rather than treating the episode as proof that nothing can help. No confrontation or unsafe departure from the group is required. Test this on up to three naturally occurring late-afternoon workdays during the next seven workdays, with extra use only if you happen to notice an early cue. There is no separate rehearsal, diary, worksheet, app, or formal counting task. We will review whether you obtained a real break, saw the warning before reaching the group or receiving an offer, kept cigarettes closed and out of hand during the transition, had more room to decide, preserved social contact, delayed or avoided any cigarette, and found the plan tolerable. Are you willing to try this version for seven workdays without promising any change in craving or cigarette use?",
+      "patient": "Yes, this version is easier to accept. I can try it for seven workdays. Taking the break before I finish and leaving the cigarette behind are the parts I can picture doing. I still have doubts about what will happen if the urge is strong and someone offers me one. I am not promising no cigarettes, and I cannot promise that I will always walk away."
+    },
+    {
+      "exchange_id": "v4_e27",
+      "controller_key": "retained_optional_lapse_protection",
+      "stage": "retained_optional_lapse_protection",
+      "doctor": "The same-day recovery plan can stay available separately as optional protection, not as the main treatment. If you smoke, you may stop after that cigarette instead of waiting until the next day. When safe and practical, you may avoid buying or obtaining more cigarettes and use the next available non-smoking response independently. Clinically, that can reduce same-day escalation without implying that the recurring late-afternoon craving has been treated. Your sister remains optional, and no family member, coworker, or workplace contact will monitor you. Does this retain the boundary you want?",
+      "patient": "Yes. It helped me stop after one cigarette and avoid getting a pack, but the same situation still came back later. I want to keep doing it on my own. I do not want my sister or anybody else keeping tabs on my smoking."
+    }
+  ],
+  "doctor_close": "We have agreed on a limited seven-workday test, not an abstinence promise and not evidence that treatment has already succeeded. The goal is to preserve a genuinely off-duty break while changing cigarette access before an immediate offer, rather than depending on movement once the urge is already strong. The plan does not include medication, nicotine products, a quit date, a zero-cigarette commitment, a request to coworkers, monitoring, a required refusal phrase, a fixed delay, written tracking, an app, supervisor contact, sister contact, mandatory movement, or avoidance of other people. Smoking a cigarette would not erase the earlier smoke-free days. If urgent work prevents a real break, I will interpret that as a workplace constraint rather than an implementation failure. After seven workdays, we will review smoking days and cigarette amounts separately from sleep, appetite, and normal functioning. We will also examine whether a genuine break occurred before the task was finished, whether cigarettes remained closed and out of hand during the transition, whether you noticed restlessness or clock-watching before reaching the group or receiving an offer, and whether you had time to decide rather than accepting automatically. We will consider whether social contact was preserved without monitoring, whether any cigarette was delayed or prevented, whether smoking stopped the same day without obtaining more cigarettes, and whether workplace interruptions or layout made the plan impractical. Any social, emotional, physical, or work-related cost will matter, as will the possibility that workload needs a separate workplace response. You do not need to track anything formally; tell me only what you happen to notice. We will meet sooner if smoking quickly moves back toward the previous pattern, the plan worsens distress or work functioning, or a new safety concern appears. If you develop a concerning physical symptom, severe mood change, loss of control, or any other safety problem, pause the trial and seek appropriate clinical assessment. Continue not smoking while driving. Do not force movement or leave a work area when it would be unsafe, and no confrontation with coworkers is expected.",
+  "patient_close": "That feels like a fair starting point. I can test the simpler plan for the week, but I am not committing to anything beyond that."
+}

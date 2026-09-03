@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_391a2f8f430be4bc",
+  "profile_id": "pt_391a2f8f430be4bc",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_followup",
+      "stage": "opening_followup",
+      "doctor": "Welcome back. Tell me how smoking has gone and what happened when the work step came up.",
+      "patient": "Things were fairly steady for the first few days, but then a coworker offered me a cigarette and I took it. About a day later, I bought a pack. Now I am back to about four or five cigarettes most days, or six if work is particularly rough. I did not manage to use the work step enough to know whether it helped."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_and_nicotine_use",
+      "stage": "current_smoking_and_nicotine_use",
+      "doctor": "Please describe your current cigarette and nicotine use, including when you usually first smoke.",
+      "patient": "I normally have the first cigarette an hour or two after waking. Cigarettes are the only tobacco product I use, and I do not vape or use any other nicotine product. I have not recently used medication or nicotine replacement. In the past, I chewed two pieces of nicotine gum during one day. The taste was awful, and I felt queasy, so I stopped before I could tell whether it helped. I have never tried a nicotine patch or lozenge, and I have never taken varenicline or bupropion. I have cigarettes around now because I bought the pack."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_and_craving",
+      "stage": "withdrawal_and_craving",
+      "doctor": "What changes have you noticed in your body and in the urge to smoke?",
+      "patient": "The urges still come and go instead of staying all day. They show up more when I am tired, stuck with unfinished work, trapped somewhere, or putting off a cigarette I would usually smoke. I get snappier when I delay one, but that eases later. Sleep has not really changed. My concentration is mostly fine, and I am eating a few more snacks."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "functioning_mood_and_energy",
+      "stage": "functioning_mood_and_energy",
+      "doctor": "How have you been managing in everyday life when smoking is not the immediate issue?",
+      "patient": "I still get my work and chores done, but beginning anything takes more effort. A lot of the time, I feel worn down, and things are not very enjoyable. I also keep circling around unfinished work in my head without being able to choose a place to start."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Across the mornings when the work step could have occurred, what did you actually do?",
+      "patient": "There were three mornings when it could have happened. Twice, I opened my messages first and forgot about the task-list step. The third morning, I was running late and just started working. I never wrote the next-action note, left the rest of the list alone on purpose, or went through the sequence."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "That means the work plan was not tried, so we have no basis for deciding whether its approach would have helped. What was it like to have that plan waiting for you when your energy was already low?",
+      "patient": "Honestly, it felt like one more thing I had to remember before I could begin. When I was already exhausted, even the timing was hard. Then missing it started to feel like one more thing I had done wrong. I am not against the basic idea, but I cannot tell you whether it would have helped because I did not do it. The reminder itself felt like pressure."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "access_boundary_plan_review",
+      "stage": "access_boundary_plan_review",
+      "doctor": "What happened when the earlier smoking-access plan had a chance to come into play?",
+      "patient": "A coworker offered me a cigarette outside work, and I said yes. I did not use the sentence we had planned, shake my head, turn back inside, or keep the no-pack limit. Another time, I headed toward the door because I needed to get away, and I did not turn around then either. When I was that tired, the route change and the prepared wording did not seem realistic. It also felt awkward socially. I did not want people noticing that I might be quitting or asking me about it."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "access_plan_effect_and_burden",
+      "stage": "access_plan_effect_and_burden",
+      "doctor": "The access plan was also not tried. It required a noticeable social response at the moment when you were desperate for relief, which suggests a plan that did not fit, but it tells us nothing about whether the route change itself would have affected smoking. What followed the offered cigarette and the later pack purchase?",
+      "patient": "For a few minutes after the cigarette, everything seemed to stop. Maybe I was a little calmer, but the tiredness and unfinished work did not go anywhere. Once I bought the pack, cigarettes were easy to reach, and I started smoking regularly again. There was no argument and nothing physically unsafe. I just do not know what turning around would have done because I never tried it."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "relapse_chain",
+      "stage": "relapse_chain",
+      "doctor": "Walk me through the return to smoking from the beginning of that difficult work episode.",
+      "patient": "It came after a long, hard day. I was already exhausted when I saw a message about unfinished work. My shoulders tightened, my chest felt tight from stress, and I became restless. I felt pinned to the screen and kept running the work problem through my mind. A cigarette looked like a reason to stop for a moment and quiet my head. A coworker offered one outside, so I took it. Later, I bought a pack because having cigarettes close by seemed easier. None of it changed the message, the work, or how tired I was."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "I would describe the offered cigarette as a lapse after stopping. Buying the pack and returning to four or five cigarettes most days marked movement back toward your former regular pattern. Those terms organize the sequence; they do not judge you.",
+      "patient": "That description makes sense to me. The offered cigarette happened first, and the pack made it much easier to keep smoking every day. I never sat down and decided that quitting was finished. I was exhausted and wanted whatever seemed easiest."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "concrete_mental_health_sequence",
+      "stage": "concrete_mental_health_sequence",
+      "doctor": "Without assigning a diagnosis, can you give me one concrete example of the exhaustion, low mood, and repetitive thinking away from the immediate smoking episode?",
+      "patient": "One morning, I woke after what seemed like a normal night's sleep and still felt drained. Several unfinished work messages were there, and I could not choose which one to handle first. I sat staring while the same thoughts went around again. My body felt heavy, then I became frustrated, and after that I just felt flat. I put things off and made tea. Eventually, I answered one message and did some work, but I remained tired and got almost no satisfaction from it."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "mood_pattern_and_functioning",
+      "stage": "mood_pattern_and_functioning",
+      "doctor": "What pattern have you noticed over time in those experiences and in your ability to function?",
+      "patient": "It has been happening on and off for weeks, maybe longer. I cannot say exactly when it began or whether there is a clear pattern. My sleep is mostly unchanged, my concentration is generally okay, and I am eating somewhat more. I keep working and taking care of chores, but starting is harder, I enjoy less, and my thoughts sometimes go around in circles. I do not know if it is stress, exhaustion, or something else."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "mood_pattern_and_functioning_followup_1",
+      "stage": "mood_pattern_and_functioning",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not want a label put on it."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "safety_and_other_contexts",
+      "stage": "safety_and_other_contexts",
+      "doctor": "What should I understand about substance use and your safety during these episodes?",
+      "patient": "There was no alcohol or other substance involved. I feel safe now. I have not thought about harming myself, and I have not felt unable to keep myself safe. We have not really gone through alcohol-related situations or other social settings beyond this, so I cannot say much about those."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "ambivalence_and_meaning",
+      "stage": "ambivalence_and_meaning",
+      "doctor": "What matters to you now about smoking, even if permanent abstinence is not something you are ready to promise?",
+      "patient": "When I am exhausted and feel trapped, smoking gives me a quick reason to stop. It does not sort out the work, and it does not remove the tiredness. I am still not sure about staying completely away from cigarettes. I just do not want one cigarette or one pack to make the whole decision for me. I have gone without smoking before. Walking, tea, and sometimes texting my friend have helped, but I do not want anyone monitoring me or expecting a message."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "There are still things we do not know, so we can keep the next review focused. We’ll focus on whether the step fit the situation, what followed, and whether it added pressure. What would you correct in that understanding?",
+      "patient": "Most of it fits. The exhaustion and being stuck happen before I start wanting a cigarette. I bought the pack because I wanted cigarettes to be easy to get, not because I made some clear decision to go back to daily smoking. A cigarette interrupts things more than it calms me. I did not do either set of planned steps."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "planning_transition",
+      "stage": "planning_transition",
+      "doctor": "Let’s leave with one clear plan. Use a little distance from the pack or device as the one small interruption. If it does not fit the situation, leave it for that occasion. At our next visit, we’ll look at whether it fit the real situation. Does that feel workable?",
+      "patient": "That version works for me. I can try moving the pack or device and leaving everything else alone."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "initial_work_option",
+      "stage": "initial_work_option",
+      "doctor": "The pattern you described points to one small next step. If a work message leaves you stuck, identify one concrete next move and start it without reorganizing everything. When the step would create a problem, do not force it; simply notice that it did not fit. At our next conversation, we’ll review how well it fit and what happened afterward. How does that sound for the next week?",
+      "patient": "I understand why you suggested it, but adding another work step is not workable for me. If the task already feels unmanageable, I want a plan that can be dropped without penalty."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "We have ruled out adding another work task and changing the route. Rather than keep offering new steps, what does a workable plan need to protect?",
+      "patient": "When the physical pull is intense, the next option needs fewer moving parts."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "plan_redesign_rationale",
+      "stage": "plan_redesign_rationale",
+      "doctor": "You’re right that the earlier version asked too much, so let’s simplify it. At the agreed cue, move the pack or device out of easy reach and leave the rest unchanged. If the setting gets in the way, skip the plan that time instead of adding pressure. At the next visit, we’ll look at whether the step fit the situation and what followed. Does that feel simple enough to test once or twice?",
+      "patient": "I would be comfortable putting a little distance between me and the pack. I will need to see whether it adds pressure."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "revised_lapse_containment_plan",
+      "stage": "revised_lapse_containment_plan",
+      "doctor": "You can leave the plan open, or consider moving the pack or changing access because it fits the limit you just set. Your concern makes sense. I’m going to reduce this to the part most likely to help. Add a little distance from the pack or device at the cue you identified, without making it a major task. When the plan does not fit the moment, let it go and tell me what got in the way. Next time, we’ll review whether it was usable and what happened with smoking. How does that sound for the next week?",
+      "patient": "The smaller version feels more workable. I can work with one small change in where the pack or device is kept. I want to talk about it from memory rather than keep a log."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "limited_acceptance_and_goal",
+      "stage": "limited_acceptance_and_goal",
+      "doctor": "Our goal for now is therefore limited: prevent one cigarette or one available pack from automatically carrying you back into the former regular pattern. The work step and the no-new-pack boundary are short tests of fit, not measures of your motivation, character, or worth.",
+      "patient": "I can agree to that much. Whether I stay completely away from cigarettes is still up to me, and I am not making a lifelong decision today. I am only agreeing to the next three work periods and three days without buying a new pack."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "review_plan",
+      "stage": "review_plan",
+      "doctor": "The pattern you described points to one small next step. Use your normal work list to choose one doable action when the task starts to feel blocked. If it cannot be done safely in that moment, use no substitute and move on. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Does that feel simple enough to test once or twice?",
+      "patient": "That seems fair. I want us to look at what really happened, even if I forget, only do part of it, or find that it does nothing. I do not want one change used to explain everything else."
+    }
+  ],
+  "doctor_close": "Let’s leave the rest until next time. Keep to the one step we discussed. At the next visit, we’ll decide whether to keep or change it.",
+  "patient_close": "This version feels workable. I’ll keep it to the small change in where the pack is kept. I’ll let you know what got in the way if it did not fit."
+}

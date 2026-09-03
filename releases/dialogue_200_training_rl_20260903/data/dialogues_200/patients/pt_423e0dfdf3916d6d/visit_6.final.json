@@ -1,0 +1,234 @@
+{
+  "patient_id": "pt_423e0dfdf3916d6d",
+  "profile_id": "pt_423e0dfdf3916d6d",
+  "difficulty": "hard",
+  "visit_id": 6,
+  "pairs": [
+    {
+      "exchange_id": "v6_e01",
+      "controller_key": "opening_followup_and_current_smoking_state",
+      "stage": "opening_followup_and_current_smoking_state",
+      "doctor": "What has happened with smoking since our last appointment?",
+      "patient": "It has been up and down. I smoked on a few days, maybe four or five cigarettes in all, but I was not keeping track closely enough to be sure. Then I stopped again. My last cigarette was about three days ago, and I have not smoked today. I did not buy a pack or keep cigarettes at home. I also have not vaped or used any other nicotine product."
+    },
+    {
+      "exchange_id": "v6_e02",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "The cigarettes are clinically important, but they do not by themselves establish a return to your previous daily smoking. I would describe one or several cigarettes after quitting as a lapse, while relapse would mean regular smoking has resumed. Does that distinction match your experience?",
+      "patient": "Yes, it does. I am not brushing off the cigarettes, but I am not smoking from morning to night or doing it every day. What scares me is that work keeps putting me back in the same spot."
+    },
+    {
+      "exchange_id": "v6_e03",
+      "controller_key": "withdrawal_craving_and_functioning",
+      "stage": "withdrawal_craving_and_functioning",
+      "doctor": "How have the urges and physical reactions been affecting you in everyday life?",
+      "patient": "They hit hardest after a rough work call. I get jumpy and restless, my jaw clamps up, and I just want the feeling to quit. I am more irritable then too. Otherwise, I am sleeping mostly okay, my focus is mostly fine, and I am eating normally. I am still working and keeping up with my usual life."
+    },
+    {
+      "exchange_id": "v6_e04",
+      "controller_key": "safety_review",
+      "stage": "safety_review",
+      "doctor": "Have any new safety concerns come up since we last met?",
+      "patient": "No. I feel embarrassed and pretty discouraged, but I am not down all day, and I am functioning. I have not thought about hurting myself. The store crossed my mind once while I was driving, but I left my phone alone and did not stop suddenly, make an unsafe route change, or do anything dangerous."
+    },
+    {
+      "exchange_id": "v6_e05",
+      "controller_key": "historical_quit_aid_review",
+      "stage": "historical_quit_aid_review",
+      "doctor": "Since our last visit, have you used any cessation medication or nicotine product? I am updating the history only and am not adding a treatment today.",
+      "patient": "No, I have not used any. Nicotine gum is the only nicotine product I have ever tried. I used it off and on for about three days, so probably not very consistently. I could not tell if it helped, and it caused hiccups and made my jaw sore. I have never tried a patch or lozenge, and I have never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v6_e06",
+      "controller_key": "plan_review_frame",
+      "stage": "plan_review_frame",
+      "doctor": "I want to examine each active plan separately. I will distinguish having an opportunity from starting a plan, using only part of it, or completing it. Forgetting, burden, and an unavailable setting give us information about fit rather than evidence that you refused or failed. I will also keep the versions you rejected separate from the smaller versions you accepted.",
+      "patient": "Good. Once everything sped up, most of the steps were not in my head at all. I do not want that turned into me not caring or refusing."
+    },
+    {
+      "exchange_id": "v6_e07",
+      "controller_key": "prior_body_plan_review",
+      "stage": "prior_body_plan_review",
+      "doctor": "Tell me what happened with the brief body-based pause you had agreed to try at home.",
+      "patient": "There was one evening when I could have done it, and there may have been another. I did not walk or stand, loosen my jaw or shoulders, change my breathing, or pay attention to the room. The idea came back to me later, but by then it felt like one more chore, and I was doubtful it would do anything. I did not set a reminder or make it up afterward. So I have no idea whether it would have felt okay, uncomfortable, or helpful."
+    },
+    {
+      "exchange_id": "v6_e08",
+      "controller_key": "prior_store_route_plan_review",
+      "stage": "prior_store_route_plan_review",
+      "doctor": "What happened the next time the store came to mind?",
+      "patient": "One morning I thought about it, but I had not chosen a route before starting the car. I was already driving when I remembered, so I kept going instead of changing anything. I passed the store, did not go inside, and did not buy cigarettes. I stayed safe. I still cannot say whether choosing the route ahead of time would help because I never did that part."
+    },
+    {
+      "exchange_id": "v6_e09",
+      "controller_key": "prior_lapse_recovery_plan_review",
+      "stage": "prior_lapse_recovery_plan_review",
+      "doctor": "After the latest cigarette, what did you actually do with the same-day recovery plan?",
+      "patient": "I smoked the entire cigarette and did not sit down right then to go over what had happened. I never bought a pack, and later I left or went home, but I was not following the steps on purpose. Mostly, I put the whole thing out of my mind because I was ashamed. I stopped smoking again afterward, though I cannot say the plan had anything to do with that."
+    },
+    {
+      "exchange_id": "v6_e10",
+      "controller_key": "prior_social_backup_review",
+      "stage": "prior_social_backup_review",
+      "doctor": "What happened with the option of contacting your sister when the urge became strong?",
+      "patient": "The urge was strong, but I could not tell if I was really about to buy a pack or keep smoking that day. I did not call or text her. I still do not want her checking on me or hearing about every ordinary craving. Maybe contact would have mattered, or maybe not. I do not know."
+    },
+    {
+      "exchange_id": "v6_e11",
+      "controller_key": "work_location_status",
+      "stage": "work_location_status",
+      "doctor": "What have you learned about whether there is a genuinely permitted nonsmoking break place at work?",
+      "patient": "Nothing definite. I still cannot name a place that I know is allowed. I did not want to guess or ask around in a way that made people wonder about a smoking plan, so I did not use the work-location idea."
+    },
+    {
+      "exchange_id": "v6_e12",
+      "controller_key": "separate_plan_appraisal",
+      "stage": "separate_plan_appraisal",
+      "doctor": "Clinically, I would classify the home body plan as not started, the route decision as remembered only after driving began, and the recovery plan as not deliberately initiated. Not buying a pack, passing the store, and eventually leaving were protective outcomes, but they do not show that those plans produced the outcomes. The sister option remained unused, and the workplace plan never became active because no permitted location was confirmed. Is that an accurate summary?",
+      "patient": "Yes. When the urge was already strong, I could not pull up the steps. At work, I also had nowhere definite to go. I did get past the store and eventually leave, but I was not working through the plans."
+    },
+    {
+      "exchange_id": "v6_e13",
+      "controller_key": "empathy_and_interval_change",
+      "stage": "empathy_and_interval_change",
+      "doctor": "It sounds frustrating to protect yourself from buying a pack while still finding that the planned steps were out of reach in the moment. What stands out as different or more important now?",
+      "patient": "I notice the physical craving more now. After a bad call, it rises fast, and I want relief right away. The plans feel too slow or too hard to remember for that kind of moment. I had several days without smoking again, and then another similar work situation set it off."
+    },
+    {
+      "exchange_id": "v6_e14",
+      "controller_key": "recent_episode_context",
+      "stage": "recent_episode_context",
+      "doctor": "Please take me through one recent cigarette, beginning with what was happening just before it.",
+      "patient": "A difficult call had just ended, and I was sitting in my car near work because I was not ready to head home. A coworker was close by smoking. I felt restless and shaky inside, my jaw was tight, and I was irritated about the call. There was this heavy physical pull, almost like pressure. I could not settle down. I was tired of replaying the call too, but it was not just me being angry. My body felt wound up, and I wanted that to ease."
+    },
+    {
+      "exchange_id": "v6_e15",
+      "controller_key": "underlying_pressure_and_meaning",
+      "stage": "underlying_pressure_and_meaning",
+      "doctor": "What were you hoping the cigarette would give you at that moment?",
+      "patient": "I wanted the craving and that restless feeling to quiet down, even if they did not disappear. I needed a real break and something for my hands, so I could stop dealing with the call for a few minutes. It did not feel like some major choice. I just reached for the fastest pause available."
+    },
+    {
+      "exchange_id": "v6_e16",
+      "controller_key": "access_and_action",
+      "stage": "access_and_action",
+      "doctor": "How did you get the cigarette, and what happened next?",
+      "patient": "I did not have cigarettes with me. My coworker was smoking right beside me, and I took one. I honestly cannot remember whether he offered first or whether I asked. Then I smoked all of it."
+    },
+    {
+      "exchange_id": "v6_e17",
+      "controller_key": "immediate_effect",
+      "stage": "immediate_effect",
+      "doctor": "What did you notice immediately after smoking?",
+      "patient": "I calmed down some for a few minutes. The pressure and craving backed off a little, and the cigarette gave me something to do. For that short time, it really did feel like a break."
+    },
+    {
+      "exchange_id": "v6_e18",
+      "controller_key": "what_smoking_did_not_change",
+      "stage": "what_smoking_did_not_change",
+      "doctor": "What remained unchanged after the cigarette?",
+      "patient": "The problem at work had not gone anywhere. I still had to handle it, and I was still annoyed. The cigarette fixed nothing. It only gave me a few minutes when the call was not right in the front of my mind."
+    },
+    {
+      "exchange_id": "v6_e19",
+      "controller_key": "warnings_and_interruption",
+      "stage": "warnings_and_interruption",
+      "doctor": "How did the situation begin moving toward more smoking, and what finally brought it to an end?",
+      "patient": "Sitting there instead of getting away felt risky. The cigarette was right within reach, and then I started thinking that I could just buy a pack. After a while, I left the area or went home. I cannot tell whether getting away from my coworker and the cigarettes did it, whether being somewhere else helped, or whether enough time simply went by."
+    },
+    {
+      "exchange_id": "v6_e20",
+      "controller_key": "previously_helpful_coping",
+      "stage": "previously_helpful_coping",
+      "doctor": "What had helped in similar moments before, and was any of it available to you then?",
+      "patient": "Getting out of the smoking area has helped before, and I did make it home eventually this time. I did not contact my sister. Honestly, talking through the urge has seemed less helpful than putting distance between me and the cigarettes. I still do not want my sister keeping watch over me."
+    },
+    {
+      "exchange_id": "v6_e21",
+      "controller_key": "causal_uncertainty",
+      "stage": "causal_uncertainty",
+      "doctor": "When you look back on the episode, how do you understand what was pulling you toward smoking?",
+      "patient": "I cannot untangle it neatly. The craving and jittery feeling were strong, so nicotine or something like withdrawal could have been part of it. The awful call, my irritation, wanting a break, and the cigarette being right there all mattered too. I also wondered whether smoking would still feel like a break. For a few minutes, it did. I do not want the whole thing blamed only on nicotine or only on anger."
+    },
+    {
+      "exchange_id": "v6_e22",
+      "controller_key": "current_pattern_and_uncertainty",
+      "stage": "current_pattern_and_uncertainty",
+      "doctor": "What remains unclear to you about the recent pattern?",
+      "patient": "I cannot tell if this was another brief rough patch or if the old work pattern is building again. I had days with no smoking and then stopped again, but I also smoked several cigarettes within a few days. Since I did not count carefully, I do not know the exact number. I am not back to smoking all day, but it bothers me how fast the urge takes over around work."
+    },
+    {
+      "exchange_id": "v6_e23",
+      "controller_key": "patient_appraisal_and_boundaries",
+      "stage": "patient_appraisal_and_boundaries",
+      "doctor": "What is most important for me to understand before I make a recommendation?",
+      "patient": "This matters to me. It is not nothing, but it also does not mean everything I did before is gone. I need you to take the physical craving seriously, along with wanting a proper break and having a cigarette handed to me so easily. I do not want a standing program, my sister checking on me, or my coworker brought into it. I will not do plan steps while driving. And if nobody can tell me where I am allowed to take a break at work, I do not want that put on me."
+    },
+    {
+      "exchange_id": "v6_e24",
+      "controller_key": "tentative_shared_formulation",
+      "stage": "tentative_shared_formulation",
+      "doctor": "My current formulation is that smoking has returned intermittently after difficult work calls, but there is still no confirmed return to regular daily smoking. A rapidly rising craving or withdrawal-like physical state appears to combine with irritation, work pressure, and the need for a genuine pause. Remaining near work, the car, and a smoking coworker creates immediate access before you have much time to think. The cigarette briefly reduces the physical pressure, occupies your hands, and makes the break feel real, while leaving the work problem and irritation untouched. Leaving or going home has interrupted further smoking, although we cannot yet isolate whether distance, a new setting, time, or some combination is responsible. The earlier body plan was not started because it remained burdensome, the route decision was recalled too late, the recovery plan was not deliberately initiated, the sister option was unused, and the workplace plan could not begin without a confirmed location. It also remains uncertain whether this is another difficult stretch or the start of a repeating work-linked pattern. What would you change in that formulation?",
+      "patient": "Most of it fits. In the actual moment, the craving feels like the biggest thing in my way, even though the bad call and needing a break add to it. Having the cigarette right there means I can act before I really think. Leaving seems to help somehow, but I cannot explain why. I also want us to keep open the question of whether this is temporary or the old pattern coming back."
+    },
+    {
+      "exchange_id": "v6_e25",
+      "controller_key": "initial_planning_options",
+      "stage": "initial_planning_options",
+      "doctor": "Because the episode involved both a fast physical surge and immediate access to smoking, my initial recommendation is one two-part trial rather than medication or a nicotine product. The body component would happen at home after a difficult workday on three evenings over the next two weeks. It would last about six minutes: two minutes of gentle walking or safe standing, followed by noticing your jaw, shoulders, breathing, and jitteriness, loosening the jaw and shoulders without forcing the feelings away, and using a slightly longer out-breath only if comfortable. You would spend another two minutes noticing the room, then briefly note whether the exercise was tolerable, burdensome, distressing, or useful. You could stop early without making it up later. This component would examine recognition and tolerability, not promise to remove craving. The access component would begin by privately identifying a permitted nonsmoking place before work. After a difficult call, you would leave the smoking or parking area safely and take a ten-minute nonsmoking break there. If a cigarette were offered, you could decline briefly and continue moving without an explanation. No sister monitoring, routine coworker involvement, craving reports, medication, nicotine product, or action while driving would be included. If no permitted location could be confirmed, you would not guess or attempt to solve it while driving; the location would remain unresolved rather than count against you. We would review the fit of both components in two weeks. How does this recommendation strike you?",
+      "patient": "I understand why you separated the body part from the access part, but it still sounds like two assignments. The home piece feels like the same homework I never began, and I do not want reminders or notes to keep. The work piece depends on finding an allowed place, and I still do not have one. I do not want my coworker noticing anything or waiting for an explanation. Some days I am not ready to go home either, so I cannot say I will leave after every call. I really do not want two plans turning into a whole program that hangs over me."
+    },
+    {
+      "exchange_id": "v6_e26",
+      "controller_key": "response_to_objection",
+      "stage": "response_to_objection",
+      "doctor": "Your objection changes my recommendation. The scheduled home-practice plan has not started across consecutive reviews, so I am retiring its calendar cue as a poor fit rather than asking for more effort. The start-of-day workplace-location cue is also retired from active use because no permitted place can be privately confirmed. I will not reintroduce reminders, record keeping, or a workplace search. Instead, I will change the body trigger to one rehearsal with me followed by a single naturally timed opportunity, and I will change the access trigger from finding a work location to leaving directly for home only when that is genuinely feasible.",
+      "patient": "That is closer to what I can handle. I might consider something small, but I do not want a schedule, reminder, diary, search around work, or ongoing program."
+    },
+    {
+      "exchange_id": "v6_e27",
+      "controller_key": "revised_body_plan",
+      "stage": "revised_body_plan",
+      "doctor": "For the body target, I recommend that we rehearse the short sequence together today and leave only one optional home opportunity during the next two weeks. You would choose a non-work evening naturally rather than schedule it. Once safely at home and stationary, you could walk gently or stand and shift your position for about three minutes. Notice your jaw, shoulders, breathing, and jitteriness without deciding whether nicotine, stress, or something else caused them, and loosen your jaw and shoulders without trying to force the sensations away. Continue breathing normally, with a longer out-breath only if it feels comfortable, and stop at about four minutes or sooner if it becomes unsuitable. Afterward, you would simply notice whether it felt tolerable, burdensome, distressing, or useful. There is no reminder, phone action, required note, or report. A second attempt would be optional only if the first felt tolerable and did not resemble homework. This is not for driving or the middle of a work crisis, and it is not expected to eliminate craving or guarantee abstinence. If you forget it, feel burdened or more distressed, or experience dizziness, pain, or other discomfort, there is no catch-up or doubling. I would treat that as evidence about fit. What is your reaction?",
+      "patient": "I can live with one short try if it does not grow into a string of homework sessions. I do not want a reminder or anything written down. I am still not sure I will remember, feel okay doing it, or notice the body feeling any sooner because of it."
+    },
+    {
+      "exchange_id": "v6_e28",
+      "controller_key": "clinician_rehearsal",
+      "stage": "clinician_rehearsal",
+      "doctor": "We can rehearse only the brief sequence now. You will move safely or shift position, notice your jaw, shoulders, breathing, and jitteriness without assigning a cause, loosen rather than force, and breathe in your ordinary comfortable way. We will stop immediately if it becomes uncomfortable.",
+      "patient": "Okay. I can do the short sequence with you now. That does not mean I will remember it later or find it useful at home, but I understand what the one small try would involve."
+    },
+    {
+      "exchange_id": "v6_e29",
+      "controller_key": "revised_work_access_plan",
+      "stage": "revised_work_access_plan",
+      "doctor": "For the access target, I recommend one direct work-to-home trial during the next two weeks, only after a difficult-call day when going home is genuinely practical and a coworker or cigarette is nearby. A second opportunity would be optional only if the first is workable. If a cigarette is immediately available and you can leave safely, do not accept or request one. Move away from the coworker's immediate smoking area and the usual car or parking sequence at the first safe opportunity, then drive home normally. Nothing requires a phone call, sudden stop, route change, or divided attention while driving. Once home, spend about ten minutes in a nonsmoking room away from cigarette access and protect that time as a real pause. You do not have to stop thinking about the call or solve the work problem during those minutes. This does not require complete avoidance of your coworker, an explanation, a prepared refusal speech, or making the coworker responsible for your smoking. If you are not ready or able to go home, leaving would be unsafe, or the transition cannot be completed safely, there is no missed test to count against you. Nothing is required while driving, and you can leave at the next safe opportunity. We would examine whether distance, place, or time interrupted access and whether the pause at home felt genuine. I would revise or retire this plan if going home proved unrealistic or unsafe, coworker pressure or privacy concerns increased, the pause felt trapped or burdensome, cigarette access remained close, or the plan was safely completed but did not help.",
+      "patient": "I can try going straight home once if going home actually makes sense that day. I am not agreeing to leave after every difficult call, and I do not want the unknown work location slipped back in. My coworker should not be part of it or expect me to explain myself. I also cannot promise the timing will work, that I will remember, that home will feel like a real break, or that anything will change."
+    },
+    {
+      "exchange_id": "v6_e30",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "I understand your agreement as two tightly bounded tests, not an ongoing program: one brief body test at home after today's rehearsal and one work-to-home access-and-pause test only when going home is realistically feasible. Neither includes medication, a nicotine product, reminders, tracking, reports, coworker participation, sister monitoring, action while driving, or any promise that urges will disappear.",
+      "patient": "Yes, those are the limits I can agree to. I am not promising to remember every time, make the urges stop, stay completely smoke-free, or get either idea to work."
+    },
+    {
+      "exchange_id": "v6_e31",
+      "controller_key": "retained_lapse_store_and_social_safeguards",
+      "stage": "retained_lapse_store_and_social_safeguards",
+      "doctor": "The existing safeguards will remain available within the same boundaries. If another cigarette occurs, I recommend stopping at that cigarette rather than deciding the whole quit is gone. An immediate thought of buying a pack is a signal to use the safeguard: do not buy a pack, leave the smoking or parking setting when safe, and later that same day review the work event, physical activation, need for a pause, cigarette access, and what followed. If embarrassment gets in the way, the review can wait until later that day, and you can return to not smoking without waiting for Monday or a new quit date. Passing the store without entering or buying cigarettes was a successful endpoint, even though the route technique was not initiated, and eventually leaving was also protective. Neither outcome proves that the recovery plan caused it. The pre-driving route decision remains a single limited option rather than a daily requirement. On one morning when a store thought seems plausible, you may decide while safely parked and before starting the engine whether a different safe route is needed. Once driving, do not use a phone, stop suddenly, change routes, or divide your attention. If the thought comes late, continue safely past the store or pull over safely before doing anything further, and do not enter or buy cigarettes. Your sister also remains optional only if leaving does not settle the situation or you feel genuinely close to buying a pack or continuing to smoke. Her role is company, not monitoring, enforcement, routine checking, or receiving reports about ordinary cravings.",
+      "patient": "I can keep those boundaries. I know I remembered the route only after I was driving, so I just passed the store and did not buy anything. I also know I eventually got away without really following the recovery steps. I still do not want to tell my sister about ordinary urges or have her monitor me, and I cannot say I will use any of this every time."
+    },
+    {
+      "exchange_id": "v6_e32",
+      "controller_key": "review_and_safety_plan",
+      "stage": "review_and_safety_plan",
+      "doctor": "We will review the two revised tests separately in two weeks. For each one, I will distinguish whether an opportunity arose, whether the plan came to mind, whether any part was used, and what happened with burden, tolerability, distress, dizziness, pain, or other physical effects. We will examine whether the body test helped you notice activation sooner, whether leaving work for home was realistic and safe, whether the home pause felt genuine, and whether distance from the coworker and cigarettes appeared relevant. We will also review any cigarettes or pack purchase, any return to regular or daily smoking, whether embarrassment delayed a same-day review, and whether the cigarette count remains uncertain because you were not formally tracking. Please contact me sooner if smoking becomes regular or daily, you buy a pack, urges become frequent, prolonged, or disabling, your mood or functioning changes markedly, thoughts of self-harm or another safety concern appear, or driving or physical safety becomes difficult.",
+      "patient": "Okay. I know what we are checking and when I should contact you sooner. I am not agreeing to keep a formal record of everything, but I can tell you what I remember and whether either situation came up."
+    }
+  ],
+  "doctor_close": "You are leaving with two bounded tests rather than a program you must prove yourself through. One examines whether a single brief body response at home is tolerable and helps you recognize the keyed-up state earlier. The other changes the work access sequence by using a direct trip home and a protected nonsmoking pause only when going home is genuinely feasible. It does not depend on an unknown workplace location or coworker participation. We will review opportunity, recall, actual use, burden, safety, whether the pause felt real, and what happened with smoking or access to a pack. If either plan does not fit, I will change the timing, trigger, setting, access, or replacement rather than conclude that you needed to try harder. The recent cigarettes remain important, but they neither erase your longer quit nor establish a return to daily smoking.",
+  "patient_close": "Okay. I can try them within those limits. I am still unsure how either one will go, but I do not feel blamed or sent home with a whole new program."
+}

@@ -1,0 +1,269 @@
+{
+  "patient_id": "pt_8fe06fa8a924e80c",
+  "profile_id": "pt_8fe06fa8a924e80c",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. What would be most useful to discuss today?",
+      "patient": "I am trying to get a handle on how dependent I am on cigarettes. Everyone says I should quit, but I am not ready to make it into some huge project. I get pretty edgy when I wait too long to smoke."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_smoking_status",
+      "stage": "current_smoking_status",
+      "doctor": "Tell me about your smoking lately.",
+      "patient": "I smoke every day. I have not made any real effort to stop recently."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "amount",
+      "stage": "amount",
+      "doctor": "Roughly how many cigarettes do you smoke in a typical day?",
+      "patient": "About a pack most days. A busy workday can be closer to a pack and a quarter, maybe twenty-five to thirty cigarettes. I am not keeping an exact count."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "first_cigarette_timing",
+      "stage": "first_cigarette_timing",
+      "doctor": "When does the first cigarette usually happen after you wake up?",
+      "patient": "Usually within fifteen minutes, sometimes sooner. I either have coffee first or smoke while the coffee is brewing."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "other_nicotine",
+      "stage": "other_nicotine",
+      "doctor": "Do you use any tobacco or nicotine besides cigarettes?",
+      "patient": "I do not use nicotine pouches or chewing tobacco. I might smoke a cigar at a social gathering once in a while, but cigarettes are what I use regularly."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "withdrawal_craving",
+      "stage": "withdrawal_craving",
+      "doctor": "What happens when you cannot smoke at the time you normally would?",
+      "patient": "The urge gets hard to tune out. I keep wondering when I can have the next one, and my patience gets shorter. I can stand it, but it takes up a lot of attention."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "withdrawal_course",
+      "stage": "withdrawal_course",
+      "doctor": "Walk me through how that feeling changes over time and after a cigarette.",
+      "patient": "Smoking settles it for maybe fifteen or twenty minutes. Then the feeling turns up again later. It does not solve anything major. It just softens the edge for a bit."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "irritability_and_mood",
+      "stage": "irritability_and_mood",
+      "doctor": "What else do you notice in yourself while you are waiting?",
+      "patient": "I become irritable and kind of fidgety. It is tension more than anxiety. I would not say my mood gets depressed."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "sleep_concentration_appetite",
+      "stage": "sleep_concentration_appetite",
+      "doctor": "How have smoking and delayed cigarettes been affecting your sleep, focus, and eating?",
+      "patient": "My sleep is generally fine, though smoking sometimes keeps me up later than I planned. I can concentrate well enough at work, but if I am holding off on a cigarette, I may read the same thing twice. I tend to snack more too, mainly in the afternoon."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "ordinary_functioning",
+      "stage": "ordinary_functioning",
+      "doctor": "How does this show up in your work, your relationship, and your usual daily responsibilities?",
+      "patient": "I still do my job and handle what needs doing. I probably take too many breaks. My partner also notices that I get snappy when I have not smoked, but I have never missed work over it."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_quit_attempt",
+      "stage": "prior_quit_attempt",
+      "doctor": "Tell me about any time you made a serious effort to stop smoking.",
+      "patient": "There was one attempt last year. I stayed smoke-free for about six weeks, and since then I have kept putting off another try."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_attempt_appraisal",
+      "stage": "prior_attempt_appraisal",
+      "doctor": "What stands out to you about those six weeks?",
+      "patient": "The first two weeks were pretty miserable, then it got easier. I liked not having to organize everything around cigarettes. By then, I figured the hardest part was probably behind me."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_nrt_history",
+      "stage": "prior_nrt_history",
+      "doctor": "What quit-smoking aids did you use during that attempt?",
+      "patient": "I wore a nicotine patch and carried nicotine gum for the stronger urges. The patch quieted the steady pull, and the gum was useful in meetings or while I was driving."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "prior_nrt_effects_and_adverse_effects",
+      "stage": "prior_nrt_effects_and_adverse_effects",
+      "doctor": "Tell me how long you used the patch and gum, what effects you noticed, and what led you to stop them.",
+      "patient": "The patch lasted about a month. I used the gum here and there after that. I quit using them because I thought I was managing fine, not because they made me ill. The gum could taste unpleasant, but I had no serious problems. I do not know whether they would have kept me smoke-free, though they definitely made the cravings less distracting."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "prior_prescription_aid_history",
+      "stage": "prior_prescription_aid_history",
+      "doctor": "Have you ever used varenicline or bupropion to help you stop smoking?",
+      "patient": "No. I have never taken either medication."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "substance_context",
+      "stage": "substance_context",
+      "doctor": "How does smoking relate to alcohol or other substance use in your life?",
+      "patient": "I do not drink anymore. I use cannabis on some evenings, but I do not see it as the thing behind my smoking. Cigarettes are tied more to mornings, breaks at work, and getting tense."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "recent_episode_opening",
+      "stage": "recent_episode_opening",
+      "doctor": "I would like to slow down one recent episode. What was happening just before a cigarette you smoked yesterday or another recent day?",
+      "patient": "Yesterday, around three in the afternoon, I got off a difficult work call. Nothing catastrophic happened, but I was wound up afterward. I sat back down at my desk and noticed the pack."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "recent_episode_body_emotion",
+      "stage": "recent_episode_body_emotion",
+      "doctor": "What did you feel in your body and emotionally at that point?",
+      "patient": "My shoulders felt tight, and I could not settle. More than anything, I wanted a few minutes away from that desk."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "recent_episode_meaning",
+      "stage": "recent_episode_meaning",
+      "doctor": "What was going through your mind as you reached for the cigarette?",
+      "patient": "It was basically, \"I need to reset.\" I was not making some judgment about myself. I just wanted the feeling to ease up for a little while."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "recent_episode_access_and_action",
+      "stage": "recent_episode_access_and_action",
+      "doctor": "Tell me how you got the cigarette and what happened next.",
+      "patient": "The pack was right there in my desk drawer. I pulled one out, went outside, and smoked all of it. There was not much of a decision in between."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "recent_episode_effect",
+      "stage": "recent_episode_effect",
+      "doctor": "What was different after you smoked, and what remained unchanged?",
+      "patient": "For a few minutes, I was not as wound up, and my attention had shifted. But the call still bothered me, and the work on my desk had not gone anywhere. I had to come back and face it."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "previous_quit_ending_chain",
+      "stage": "previous_quit_ending_chain",
+      "doctor": "Think back to the cigarette that ended the six-week smoke-free period. What do you remember about the lead-up to it?",
+      "patient": "I cannot remember the date. Work had been bad for a while, and I had not slept well. That day my manager emailed me about corrections to a project, and I was already on edge."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "previous_quit_body_and_meaning",
+      "stage": "previous_quit_body_and_meaning",
+      "doctor": "What were you experiencing inside at that moment?",
+      "patient": "My stomach was knotted, and my shoulders were practically at my ears. I remember thinking that I could not take one more demand that day. I wanted five minutes where nobody needed anything from me."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "previous_quit_access_and_offer",
+      "stage": "previous_quit_access_and_offer",
+      "doctor": "How did the cigarette come into the situation?",
+      "patient": "A coworker offered it to me outside. I had gone out there with the group even though I had not been smoking. I heard myself say yes before I had really thought it through."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "previous_quit_immediate_effect",
+      "stage": "previous_quit_immediate_effect",
+      "doctor": "What did you notice while smoking it and immediately afterward?",
+      "patient": "I finished the whole cigarette. I felt a little less tense, and standing there let me avoid the email for a few minutes. I was still exhausted, though, and the project was waiting when I went back."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "previous_quit_escalation",
+      "stage": "previous_quit_escalation",
+      "doctor": "How did smoking develop after that first cigarette?",
+      "patient": "It came back in steps. I did not buy cigarettes that day. The next morning went badly too, so I bought a pack, and after that I kept saying one more cigarette would not make any difference."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "warnings_and_helpful_coping",
+      "stage": "warnings_and_helpful_coping",
+      "doctor": "Looking back, what signs told you that you were vulnerable, and what had been helping before then?",
+      "patient": "Going outside with people who were smoking was a warning. So was telling myself the first cigarette somehow did not count. Before that day, I had taken walks on breaks, used the nicotine gum, or texted a friend instead of joining the smokers. Those helped me, but I did none of them that day."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "Clinically, I would separate two parts of that sequence. Accepting the coworker's cigarette was a lapse, meaning a brief return to smoking. Buying a pack the next morning and moving back toward daily use was the relapse. That first cigarette was important, but it did not cancel the six weeks you had remained smoke-free. How well does that distinction match what happened for you?",
+      "patient": "It matches. Back then, I figured I had already ruined everything, so buying a pack almost seemed like the next thing to do. I was embarrassed too."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "specific_empathy",
+      "stage": "specific_empathy",
+      "doctor": "You had put together six smoke-free weeks. Then poor sleep, heavy work pressure, and a cigarette offered at an easy moment combined, and regular smoking returned quickly. I can understand why that still feels discouraging, especially since the cigarette provided only a short break from a problem that remained.",
+      "patient": "Right. I am not crushed by it, exactly. I just hate how fast cigarettes became part of everything again."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "underlying_current_pressure",
+      "stage": "underlying_current_pressure",
+      "doctor": "When smoking feels urgent during a stressful moment now, what do you most want from it?",
+      "patient": "A break is a big part of it. I want out of the situation for a few minutes. Then if I delay smoking, the nicotine urge makes me even more worked up, so a cigarette feels like the fastest route back to normal. It is not about feeling worthless or anything like that."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "Have the tension or mood changes ever made you feel unsafe or brought up thoughts of harming yourself or someone else?",
+      "patient": "No. I can get annoyed, but I do not feel unsafe. I have not thought about hurting myself or anybody else."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "Let me organize what I have heard so far. You currently smoke every day, generally about twenty cigarettes and sometimes an estimated twenty-five to thirty. The first cigarette is usually within fifteen minutes of waking. Delaying one can bring a strong craving along with irritability, restlessness, and tension. Smoking sometimes keeps you awake later, waiting can interfere with concentration and increase afternoon snacking, and your partner notices that you become short-tempered. You still meet your responsibilities and have not missed work because of smoking. Last year you were smoke-free for about six weeks. The nicotine patch reduced the steady pull, while nicotine gum helped with stronger urges and caused no serious side effects. That period ended amid poor sleep and work overload when a coworker offered you a cigarette. Smoking briefly reduced the tension and provided an exit, but it did not change the work problem. You bought a pack after another difficult morning, and daily smoking gradually returned. At present, nicotine discomfort appears to mix with stress, ready access, routine, and a genuine desire for a short break, but we cannot yet say how much each factor contributes. We have not covered weekend or travel patterns, a full medical history, or every other area of safety today. What have I missed or gotten wrong?",
+      "patient": "Most of that sounds right. I do not think every cigarette comes from withdrawal. Sometimes it is just habit, or I want to step outside. I also do not believe cannabis is pushing me to smoke. The quick relief, the need for a break, and then smoking more than I planned all sound familiar. I am still not sure quitting is something I need to do now."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "formulation",
+      "stage": "formulation",
+      "doctor": "That distinction is important. I will not assume that every cigarette has the same cause, and none of this is a judgment about your character. My working formulation has an earlier part and an immediate part. Work strain and poor sleep can leave you tense and in real need of time away. Closer to the cigarette, nicotine discomfort, a pack within reach, and being around people who smoke can shorten the space for a deliberate choice. The cigarette produces a brief sense of reset, while the demand itself remains. In the prior quit attempt, another hard morning and easy access then helped a lapse develop into a return to regular smoking. This explanation is provisional. We can test pieces of it without choosing a quit date. A behavioral experiment would not be expected to remove nicotine withdrawal; it would be intended to create a little more choice and reduce the automatic link between a difficult moment, a break, and continued smoking.",
+      "patient": "I follow that better. The pressure at work is one thing, and reaching without much thought is another. I am okay talking about both, as long as you are not quietly making this a quit plan."
+    },
+    {
+      "exchange_id": "v1_e34",
+      "controller_key": "readiness_and_initial_options",
+      "stage": "readiness_and_initial_options",
+      "doctor": "I hear that boundary, and I am not asking you to promise abstinence. My recommendation is a small preparation plan with two separate, bounded observations. For one selected difficult work call on no more than two workdays, use the notes already in front of you to name the next concrete task or decision. Work on that first piece for up to ten minutes, then take an allowed five-minute break away from the desk and, when feasible, away from the group that smokes. After the break, you may return to the task or choose to smoke; cigarettes are not prohibited. If calls run together, you can identify the next step mentally or through your usual work system and wait for the next permitted gap. If you are too activated to work safely, take the break first rather than forcing the task. The other observation would happen during one morning coffee routine. Keep the pack away from the coffee-making area while leaving it safely accessible, drink the coffee in a different place, and spend five ordinary minutes walking or standing somewhere other than your usual smoking spot before deciding whether to smoke. This would not involve a manager, coworker, partner, medication, nicotine product, special device, or new application. How does this recommendation sit with you?",
+      "patient": "The work part sounds like one more job after an already bad call, especially if I have to write down a next step. Moving the pack and changing where I drink coffee makes it feel like I am starting a quit attempt without saying so. I do not want a daily log, coworkers pulled into it, or five mornings where I have to prove something. I could maybe pay attention to one situation, but I am not promising not to smoke."
+    },
+    {
+      "exchange_id": "v1_e35",
+      "controller_key": "objection_and_material_revision",
+      "stage": "objection_and_material_revision",
+      "doctor": "That concern is reasonable. Extra writing after a difficult call could become another burden, and I do not want preparation to function as a hidden quit contract. I recommend narrowing the plan. On one workday only, choose one difficult call and use notes that already exist to identify the next concrete action, with no worksheet or separate record. Take an allowed five-minute break away from the desk when possible and preferably away from the smoking group. Then spend no more than ten minutes on the first action before deciding whether to smoke. Either decision is allowed and will not be graded as success or failure. If no break is available, identify the action and wait for the next permitted opening. Stop the experiment if it adds pressure rather than making the task clearer. We would consider a second work trial only if this first one feels tolerable. The coffee observation would also occur on only one morning, with no expectation that you repeat it. The pack would remain safe and available, but it would not sit beside the coffee-making area. You would have coffee somewhere different, take a normal five-minute walk or stand in another place, and then decide about smoking. Nothing needs to be recorded. If the change feels coercive, makes you late, or increases your irritation, do not begin it or stop once you notice that reaction. Does this narrower version feel acceptable?",
+      "patient": "I can try the after-call version one time. I might also try the coffee change once, just to see how it feels. I am not agreeing to quit, stash the cigarettes somewhere hidden, or repeat any of this if it makes my day worse."
+    },
+    {
+      "exchange_id": "v1_e36",
+      "controller_key": "future_lapse_information",
+      "stage": "future_lapse_information",
+      "doctor": "I also want to preserve one lesson for a possible future reduction or quit attempt, without making it an assignment now. One cigarette would be considered a lapse, not the end of the entire effort. A same-day response would involve looking at what happened immediately beforehand and using the next smoke-free interval as the point to restart, rather than waiting until Monday. When it was safe and practical, not buying the next pack could reduce the chance that the lapse developed into regular smoking. Even if a pack had already been purchased or you had smoked more than intended, the response would still be to review the episode that day and return to the chosen goal without shame or monitoring. Contacting the friend who helped previously would be optional, and nobody would be asked to police you. This information is not permission to smoke, does not minimize regular smoking, and would not replace attention to work demands, sleep, social cues, or access.",
+      "patient": "I see why you are bringing that up after what happened last time. It can stay in the background for later. I am not saying yes to cutting down or quitting now."
+    },
+    {
+      "exchange_id": "v1_e37",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "That is sufficient for today. Your agreement is limited to two small observations, not a quit attempt. One involves a selected difficult call, a concrete next action, an allowed break, and a brief return to the task. The other is a possible one-time morning coffee change using a different setting and a short, ordinary walk or pause. There will be no daily tracking, cigarette counting, formal diary, monitoring by coworkers or your partner, hidden checks, recommendation for medication or nicotine products, quit date, required reduction, or abstinence pledge. The same-day lapse response remains information for the future. We will evaluate whether these observations create a usable pause and help clarify the role smoking is playing, rather than judging you by compliance or cigarette totals. They may still teach us something even if your smoking does not change.",
+      "patient": "That is as far as I want to go. I will try the after-call idea once, and I may try the coffee change once. I am not committing to anything beyond those limits."
+    }
+  ],
+  "doctor_close": "We will leave today with those two small, clearly limited experiments rather than a demand that you quit. Try the after-call version once if the situation comes up, and try the morning version once only if it does not make your morning feel controlled or unnatural. If either plan fits poorly, we can revise it, replace it, or leave the issue unsettled. It will not be a reason for blame or for ending your care. Next time, we will examine the work demand, the immediate steps leading to a cigarette, the purpose the cigarette served, any burden created by the experiments, and whether your smoking changed at all. You do not have to decide today that quitting is necessary.",
+  "patient_close": "All right. I can do the after-call version once, and I may try the coffee change one time. If either one feels forced or makes me more irritated, I will stop. I am not choosing to quit today."
+}

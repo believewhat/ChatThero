@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_317ee599d16589f0",
+  "profile_id": "pt_317ee599d16589f0",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "interval_overview_and_smoking_state",
+      "doctor": "Tell me what has happened since our last visit with smoking, any movement toward buying cigarettes, and the two brief plans.",
+      "exchange_id": "v5_e01",
+      "patient": "I have not smoked, bought a pack, or made it all the way to the shop. I came close once. I was getting ready to head toward the corner shop, but I stopped myself. The cravings seem about the same overall. I managed pieces of both plans, and one pause worked as a real break that time, but I never got all the way through either routine.",
+      "stage": "interval_overview_and_smoking_state"
+    },
+    {
+      "controller_key": "near_lapse_chain",
+      "doctor": "Please take me through that close call from the beginning.",
+      "exchange_id": "v5_e02",
+      "patient": "It happened after dinner while I was home alone, working late on the report that still was not finished. I had not really taken a break. First I got restless, and my jaw and shoulders tightened. I was tired and stuck on the work. I started thinking that a cigarette might get me away from the report for five minutes or settle me enough to keep going. Then I put on my shoes and reached for my keys. I had no cigarettes at home, so the nearby shop was the obvious place to go. I caught myself getting ready to leave and stopped before I left the area.",
+      "stage": "near_lapse_chain"
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "near_lapse_chain_followup_1",
+      "stage": "near_lapse_chain",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I kept away from the route for about five minutes and drank some sparkling water. I did not smoke, buy anything, or go to the shop."
+    },
+    {
+      "controller_key": "near_lapse_effects_context_and_meaning",
+      "doctor": "What did you notice during and after the pause, including what was happening around you and how you understood the episode?",
+      "exchange_id": "v5_e04",
+      "patient": "The urge settled enough for me not to keep going toward the shop. For once, the pause felt like an actual break instead of another instruction. Still, the report was unfinished, and I was just as tired. My cravings have not seemed less frequent or weaker overall. I honestly do not know whether stopping helped the urge ease or whether it was already fading. I had not been drinking, nobody else was there, and no one offered me a cigarette.",
+      "stage": "near_lapse_effects_context_and_meaning"
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "near_lapse_effects_context_and_meaning_followup_1",
+      "stage": "near_lapse_effects_context_and_meaning",
+      "doctor": "What happened on the work side of it?",
+      "patient": "Cannabis is part of most evenings for me, but I cannot say it brought on this craving or made me start toward the shop. Mostly, I felt uncomfortable in my body and trapped by the work. It was not about thinking badly of myself."
+    },
+    {
+      "controller_key": "warning_signs_supports_and_lapse_clarification",
+      "doctor": "Because you did not smoke, buy cigarettes, or complete the trip, I would treat this as a close call rather than a lapse or relapse. A lapse would involve smoking once or a few times, while relapse would mean returning to regular smoking. Looking back, what stands out about the lead-up and what helped you stop?",
+      "exchange_id": "v5_e06",
+      "patient": "The late work and being there alone were already wearing on me, especially because I had not had a proper break. Then the restlessness and the tight jaw and shoulders showed up. Putting on my shoes and reaching for the keys was when it became obvious that I was about to head for the shop. At other times, stepping away, drinking sparkling water, leaving work earlier, taking a short walk, or texting my brother has helped. I did not text him that night. Calling it a close call fits.",
+      "stage": "warning_signs_supports_and_lapse_clarification"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "warning_signs_supports_and_lapse_clarification_followup_1",
+      "stage": "warning_signs_supports_and_lapse_clarification",
+      "doctor": "What made the result mixed?",
+      "patient": "I am relieved that I stopped, but I do not want anyone acting as if that means everything is handled now."
+    },
+    {
+      "controller_key": "craving_functioning_and_safety",
+      "doctor": "How have the cravings and your day-to-day functioning been since we last met?",
+      "exchange_id": "v5_e08",
+      "patient": "Most days I get about five cravings, and sometimes it is six. They usually run from five to fifteen minutes. The worst ones reach around six or seven out of ten. I still notice restlessness first, along with my jaw and shoulders tightening, and there has not been an obvious overall change. I remain irritable, but it is manageable and not as sharp as it was earlier. My sleep still gets broken up, although it is better. Work takes me longer because I keep rereading things, and I have been snacking more.",
+      "stage": "craving_functioning_and_safety"
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "craving_functioning_and_safety_followup_1",
+      "stage": "craving_functioning_and_safety",
+      "doctor": "How did the fatigue change what was possible?",
+      "patient": "I am still working and taking care of what I need to do. My driving is normal. I have not had any severe change in mood, thoughts of hurting myself, or trouble functioning safely."
+    },
+    {
+      "controller_key": "late_work_plan_review",
+      "doctor": "When late work or feeling stuck brought up the cue for the work plan, what were you actually able to do?",
+      "exchange_id": "v5_e10",
+      "patient": "It came up on two evenings. The first time, I looked at the report and worked out the next thing to do. I never got to deciding what could wait, and I did not clearly choose between working for a set time and stopping. On the second evening, it was already so late that I had to begin right away, so the whole pause did not fit. Having several steps started to feel like a new project, and sometimes it left me even more stuck. I would not say I really carried out the whole plan.",
+      "stage": "late_work_plan_review"
+    },
+    {
+      "controller_key": "shop_route_plan_review_and_comparative_fit",
+      "doctor": "The work plan had one partial use and one occasion when there was no practical room to start it, so that does not give us a completed test of its effect. How did the shop plan fit in comparison?",
+      "exchange_id": "v5_e11",
+      "patient": "Only once did a craving actually turn toward the shop. I stopped getting ready, stayed off the route, and spent about five minutes away from both the laptop and the way to the shop. Sparkling water was already there, so I had some. I did not set a timer, call my brother, or go for a walk, and I knew I did not have to. I did not smoke, buy a pack, or finish the trip. Another craving never went in the direction of the shop, so there was nothing to stop that time. The shop pause was easier because I could use it once I noticed myself moving toward the door.",
+      "stage": "shop_route_plan_review_and_comparative_fit"
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "shop_route_plan_review_and_comparative_fit_followup_1",
+      "stage": "shop_route_plan_review_and_comparative_fit",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "The work plan asked for too many decisions when I was already late. Neither one seems to have changed how often or how strongly I crave. I can sometimes do something when there is room, but I cannot promise I will manage it every time."
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "Please update me on any cessation medicine or nicotine product use since our last visit and on your earlier experience with them.",
+      "exchange_id": "v5_e13",
+      "patient": "I have not used any medication, nicotine replacement, vaping product, pouch, or other nicotine product since then. During my earlier quit attempt, I wore a nicotine patch for about four days. It caused itching or skin irritation, so I stopped, and I never had enough time with it to know whether it helped. I have never taken varenicline or bupropion. I have not used nicotine gum or lozenges either.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "goal_and_assessment_confirmation",
+      "doctor": "Here is how I understand the interval. Late work, tiredness, being alone, an unfinished report, and missing a real break can make some waves harder to tolerate, but they do not explain every craving. Because the shop is nearby and there are no cigarettes at home, the craving can shift into getting ready to make a purchase. The urge eased on that occasion, but we cannot tell whether the pause caused the change. How does that understanding fit with what matters most to you now?",
+      "exchange_id": "v5_e14",
+      "patient": "That is mostly how it feels. I have stayed away from cigarettes and stopped myself once, but I am nowhere near thinking this is over. I want to keep from smoking and not end up dependent on cigarettes every day again. Work can make a craving much harder to sit with, but it is not behind every one. The shop pause was useful that night, but one decent pause does not tell me that the problem is fixed. I want cannabis left as an open question. I also do not want quitting turned into another job where I am judged for doing the steps wrong.",
+      "stage": "goal_and_assessment_confirmation"
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "goal_and_assessment_confirmation_followup_1",
+      "stage": "goal_and_assessment_confirmation",
+      "doctor": "What else stood out to you?",
+      "patient": "If I only manage part of something, or there is no room to do it, please do not call that failure."
+    },
+    {
+      "controller_key": "initial_revised_plan_options_and_objection",
+      "doctor": "Based on what happened, I recommend one coordinated plan with a work boundary and a separate shop boundary because they act at different points in your episode. On no more than two naturally occurring evenings when you notice yourself rereading or feeling stuck at the existing report, the work part would be to pause, identify the next report action and one item that can wait, and then choose either about fifteen to twenty minutes of limited work or stopping for the evening. What is your reaction to this recommendation?",
+      "exchange_id": "v5_e16",
+      "patient": "The work part still gives me another set of decisions right when I am already behind. I do not want to sort the report or monitor whether I followed the steps. The shop part is nearer to what I need, but even having a special place for the keys or an assigned place to sit for five minutes could turn into one more rule.",
+      "stage": "initial_revised_plan_options_and_objection"
+    },
+    {
+      "exchange_id": "v5_e17",
+      "controller_key": "initial_revised_plan_options_and_objection_followup_1",
+      "stage": "initial_revised_plan_options_and_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I am not willing to make either of these a test, and I cannot say I will use them every time."
+    },
+    {
+      "controller_key": "material_revision_of_upstream_plan",
+      "doctor": "Your concern shows that the work component still asks for a small project at exactly the moment you feel overloaded. On no more than two naturally occurring late-work evenings, while you are alone at the existing laptop in a safe setting, the cue will be the first time you notice repeated rereading or feeling stuck with the unfinished report. You may continue only the current report task for roughly fifteen minutes, stopping after that segment or at the next natural stopping point, or you may stop working for the evening and leave the report unfinished without creating a make-up task. How does that plan sound to you?",
+      "exchange_id": "v5_e18",
+      "patient": "That sounds simpler. My concern is that stopping could become an easy way to avoid the report every time.",
+      "stage": "material_revision_of_upstream_plan"
+    },
+    {
+      "controller_key": "material_revision_of_proximal_plan_and_limited_acceptance",
+      "doctor": "That is an important limit. On no more than three naturally occurring after-dinner occasions, the cue will be the craving turning toward the corner shop in thought or action, such as reaching for keys or shoes, preparing to leave, or beginning to move toward the route. After the break, return to an ordinary activity or stop for the evening, with no requirement to complete any work. There is no advance stopping decision, report saving, report completion, walk, phone use, contact with your brother or manager, timer, diary, other person, or special equipment. How do these revised versions sit with you as limited observations?",
+      "exchange_id": "v5_e19",
+      "patient": "I can live with the simpler work version on no more than two late evenings. I can also try the shop version if I actually catch myself turning toward the shop, up to three times when that happens. I am not saying the cravings will improve or stop. I may forget something, and I may not be able to use it every time. Another close call could still happen. Staying abstinent would not automatically mean these plans caused it.",
+      "stage": "material_revision_of_proximal_plan_and_limited_acceptance"
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "material_revision_of_proximal_plan_and_limited_acceptance_followup_1",
+      "stage": "material_revision_of_proximal_plan_and_limited_acceptance",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not want records, make-up attempts, or a rule that I have to respond to every craving. If either one starts feeling like another burden, I want it changed."
+    }
+  ],
+  "doctor_close": "We have an agreement. At the next visit, or after the naturally occurring opportunities, we will review whether the work decision reduced the trapped feeling without increasing avoidance, whether shop-directed movement was interrupted earlier, whether the break remained genuinely restorative, and whether craving frequency, duration, intensity, restlessness, or jaw and shoulder tension changed beyond ordinary fluctuation. If either current plan does not fit, we will change the treatment instead of asking you to try harder.",
+  "patient_close": "That works for me. I can try the limited versions and let you know if either one becomes a burden or if something changes."
+}

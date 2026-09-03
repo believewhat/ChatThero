@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_6ad19e1ac17d2b1e",
+  "profile_id": "pt_6ad19e1ac17d2b1e",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "It is good to meet you. What feels most important to talk about today?",
+      "patient": "I want to get my smoking under control. Work has been stressful, and stopping has gotten harder. I do not want this to keep growing."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_smoking_status",
+      "stage": "current_smoking_status",
+      "doctor": "Tell me where things stand with your tobacco use right now.",
+      "patient": "I still use tobacco on most days. I mix it with cannabis in a bowl that I call a mole bowl. I last used around nine last night."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "amount_and_other_tobacco",
+      "stage": "amount_and_other_tobacco",
+      "doctor": "Please describe how much tobacco you use on an ordinary day and whether you use any outside that bowl.",
+      "patient": "The bowl usually contains about as much tobacco as one cigarette for the whole day, though I use less on some days. I do not smoke cigarettes by themselves or use chewing tobacco."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "dependence_markers",
+      "stage": "dependence_markers",
+      "doctor": "When does the first tobacco use of the day usually happen after you wake up?",
+      "patient": "Most of the time, I wait two or three hours. If I wake up thinking about work, it can happen within the first hour."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "craving",
+      "stage": "craving",
+      "doctor": "What do you notice when you wait longer than usual?",
+      "patient": "It gets stuck in my head, and I become restless. I cannot settle into anything very well. The feeling comes and goes in waves, maybe ten to twenty minutes at a time."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "withdrawal_symptoms",
+      "stage": "withdrawal_symptoms",
+      "doctor": "What changes in your mood or body when you put off using tobacco?",
+      "patient": "I get short with people and feel wound up. It is more anxiety than sadness. I do not shake or have anything like that. Still, work is already stressing me out, so I cannot tell how much comes from waiting."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "sleep_concentration_appetite",
+      "stage": "sleep_concentration_appetite",
+      "doctor": "How have your sleep, focus, and appetite been during your usual routine and during the days when you stopped?",
+      "patient": "Falling asleep takes longer now, especially after a rough day at work. I keep rereading things and delay getting started. During the first few days without tobacco, both sleep and concentration got worse. My appetite stayed about the same, but I did snack more."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "ordinary_functioning",
+      "stage": "ordinary_functioning",
+      "doctor": "How is this affecting your ability to manage work, home life, and your relationships?",
+      "patient": "I still handle what I have to do, but everything takes longer. I stay late and avoid some emails. My partner says I have been more abrupt. I can function; I just feel tense a lot."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "Have the stress or irritability led to feeling out of control, feeling unsafe, or thinking about harming yourself or someone else?",
+      "patient": "No. I feel frustrated and embarrassed that I started again, but I have not thought about hurting myself or anybody else."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_quit_attempt",
+      "stage": "prior_quit_attempt",
+      "doctor": "Tell me about a time when you were able to stop or substantially reduce your tobacco use.",
+      "patient": "I made a serious effort not long ago and went about ten days without it. Then I used one time. After that, it slowly worked its way back to most days."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_helpful_coping",
+      "stage": "prior_helpful_coping",
+      "doctor": "What helped you get through any part of those ten days?",
+      "patient": "Taking a walk after work helped sometimes. I also texted my partner now and then. It was easier when the tobacco was put away instead of sitting close by, although none of those things helped every single time."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_cessation_aid_history",
+      "stage": "prior_cessation_aid_history",
+      "doctor": "What nicotine-replacement products or prescription quit-smoking medicines have you ever used?",
+      "patient": "I have never used a nicotine patch, nicotine gum, or a lozenge. I knew patches and gum were available, but I did not try them. I have also never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "aid_effects_and_adverse_effects",
+      "stage": "aid_effects_and_adverse_effects",
+      "doctor": "Because you did not use those aids, there is no past duration, benefit, or side effect to review. I am not recommending medication or nicotine replacement today, and we have not completed the medical and contraindication review that would be necessary before considering one later. Does that match your understanding?",
+      "patient": "Yes. I could not have had side effects because I never took any of them. I generally prefer to avoid medication, although I know that preference does not tell me whether it would help."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "relapse_chain_setting",
+      "stage": "relapse_chain_setting",
+      "doctor": "I would like to look closely at how the ten tobacco-free days ended. What was going on around the first time you used again?",
+      "patient": "Work had been bad for a while. A report was late, and I was not sleeping well. I cannot remember the exact day. I was home alone after work with the unfinished report open in front of me."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "relapse_chain_body_emotion",
+      "stage": "relapse_chain_body_emotion",
+      "doctor": "What were you feeling physically and emotionally just before you used?",
+      "patient": "My shoulders felt tight, and I could not sit still. I was overwhelmed and mostly irritated with myself because I could not get started on the report."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "relapse_chain_patient_meaning",
+      "stage": "relapse_chain_patient_meaning",
+      "doctor": "What were you saying to yourself in that moment?",
+      "patient": "I was thinking that I needed five minutes away and could not face it right then. I was not telling myself that I was a bad person. The work just felt like it was stacked on top of me."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "relapse_chain_access_and_offer",
+      "stage": "relapse_chain_access_and_offer",
+      "doctor": "How did you get from sitting with the report to having the tobacco available?",
+      "patient": "I was alone, and nobody offered it to me. The tobacco and cannabis were right there in the kitchen, so getting them was easy. I had not had any alcohol."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "relapse_chain_action_and_immediate_effect",
+      "stage": "relapse_chain_action_and_immediate_effect",
+      "doctor": "What happened next, and what did you notice immediately afterward?",
+      "patient": "I prepared the bowl and smoked it. For about ten minutes, I felt less agitated, and I had an excuse to look away from the report. Then I went back, and the report was still unfinished. The stress was still there too."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "relapse_chain_escalation",
+      "stage": "relapse_chain_escalation",
+      "doctor": "How did tobacco use develop after that evening?",
+      "patient": "A similar thing happened the next night. I told myself that I had already done it once, so doing it again would not change much. Within a few days, using took less thought. I do not know whether the first night set off all of it, but the next time felt easier."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "warning_signs",
+      "stage": "warning_signs",
+      "doctor": "When you look back, what signs showed up before the first use or before it became regular again?",
+      "patient": "Poor sleep was one sign. I kept opening the report, closing it, and staying late. I was also thinking about the bowl before I was close to using it. I remember putting things off by telling myself that I would get back on track later."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "previously_helpful_coping_review",
+      "stage": "previously_helpful_coping_review",
+      "doctor": "You had previously found walking and texting your partner useful. What happened with those options that evening?",
+      "patient": "I could have done either one, but I did not. I stayed at the computer and then went directly into the kitchen. After I smoked, texting my partner felt embarrassing because I thought I had broken my promise. I kept quiet about it for a while."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "specific_empathy_and_self_evaluation",
+      "stage": "specific_empathy_and_self_evaluation",
+      "doctor": "You had gone ten days without tobacco, then faced an exhausting evening with poor sleep and heavy work pressure. After using, shame made it harder to reach out, even though smoking had not solved the work problem. I can see why that would be discouraging.",
+      "patient": "I was disappointed, but I was not crushed. I do not usually start judging myself as a person. It bothered me because I had gone against what I meant to do."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "underlying_current_pressure",
+      "stage": "underlying_current_pressure",
+      "doctor": "When the pull to use shows up now, what seems to be happening beneath it?",
+      "patient": "Usually I have too much work and cannot see where to start. Being by myself after work adds to it. The bowl creates a little break around the evening, almost like I can leave the problem for a minute. Sometimes it may just be the cannabis routine. I do not always know which part starts first."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "context_and_safety_review",
+      "stage": "context_and_safety_review",
+      "doctor": "Where does smoking tend to happen, and where does it not happen?",
+      "patient": "It mostly happens at home after work when unfinished work is sitting in front of me. I do not use while driving, and I do not use at work. Other people and social situations are not usually what sets it off."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "It can be useful to distinguish one use from the return to a regular pattern. The first use after those ten days was a lapse. The shift back to using on most days over the following days was the relapse pattern. A lapse deserves attention because it can make another use easier, but it does not cancel the ten days you had already gone without tobacco.",
+      "patient": "I understand that. Once I smoked the first time, I took it to mean that I was finished trying. Then I did not bother stopping what happened over the next few days."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "My working understanding is that you use tobacco on most days, usually about one cigarette's worth mixed with cannabis in a bowl. The most clearly described sequence involves poor sleep, work overload, being alone with an unfinished task, and easy access in the kitchen. We cannot yet separate the effects of tobacco withdrawal, work stress, cannabis, and routine with confidence. What would you correct in that understanding?",
+      "patient": "Most of that fits. I would change the part that could sound like I cannot handle my work, because I do handle it. I just end up looking for a fast interruption. Also, sometimes I seem to be moving through the habit before I notice that I am stressed. It feels more complicated than withdrawal alone."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "treatment_options",
+      "stage": "treatment_options",
+      "doctor": "I hear two areas to address. One is the work overload that creates a need for an immediate boundary. The other is the short, automatic path from the first after-work cue to the kitchen and the bowl. Because those happen in different moments, I would address them separately rather than rely on one smoking exercise. We can do that without setting a quit date, requiring complete cessation, or adding medication or nicotine replacement.",
+      "patient": "That separation makes sense to me. I need some help with the work pile, but there is also that moment when I am already on my way to the kitchen."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "initial_plan_and_objection",
+      "stage": "initial_plan_and_objection",
+      "doctor": "On each of the next five work evenings, you would use your current calendar or work list and set a timer for no more than fifteen minutes. Before settling into the evening or entering the kitchen, you would identify what is due, the next visible action, and what is blocked or can wait. What part of this recommendation would be hardest to carry out in your real evenings?",
+      "patient": "Doing a planning block every day would feel like one more job when I am already behind. I do not want to text my partner each time either. That could turn them into a monitor. Walking has helped, but I know I will not do it every time. I also worry that one time smoking would still feel like I had ruined everything."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "empathy_and_material_revision",
+      "stage": "empathy_and_material_revision",
+      "doctor": "Those concerns point to genuine problems with the design, not a problem with your effort. A daily work assignment could reproduce the pressure we are trying to reduce. Required contact with your partner could also bring back the embarrassment that led you to hide the earlier use. I recommend reducing the frequency, moving the work step earlier, keeping support optional, and making the immediate interruption private.",
+      "patient": "That would suit me better. I do not want the plan adding pressure, and I do not want my partner to become responsible for what I do."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "revised_plan_explanation",
+      "stage": "revised_plan_explanation",
+      "doctor": "A missed block is not made up by working late. For smoking, the trigger will move earlier, to the first thought about the bowl, the first tightness in your shoulders, or the first movement toward the kitchen, before anything has been prepared. Before the usual high-risk period, move the tobacco, cannabis, and bowl materials into a safe, closed place that is less visible and less immediately reachable if you find that acceptable. How does this updated plan sit with you?",
+      "patient": "This sounds less like something else I have to maintain. I could do the two work blocks and move the materials. I am not convinced that ten minutes will be long enough, but it might keep me from heading straight into the kitchen."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "limited_acceptance_and_lapse_recovery",
+      "stage": "limited_acceptance_and_lapse_recovery",
+      "doctor": "If smoking happens, I would treat the episode as a lapse and focus on shortening it and resuming the plan that same day rather than allowing one use to become the end of the effort. Does that match what you are willing to try?",
+      "patient": "I can try this for one week. I do not want a quit date or regular check-ins with my partner right now. I might forget some of the steps, though."
+    }
+  ],
+  "doctor_close": "At next week's review, please bring what actually happened, including any time you forgot the plan or used the bowl. We will also review whether you noticed the cue before smoking, whether there was any delay, whether access changed, whether the ten-minute interruption gave you the brief boundary you were seeking, and what happened with starting or avoiding work. Next week, we will review the actual result rather than grade its perfection. Otherwise, we will meet as planned next week.",
+  "patient_close": "This feels manageable enough for one week. I will pay attention to what actually happens."
+}

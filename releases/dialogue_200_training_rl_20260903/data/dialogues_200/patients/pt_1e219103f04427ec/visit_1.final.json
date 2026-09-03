@@ -1,0 +1,157 @@
+{
+  "patient_id": "pt_1e219103f04427ec",
+  "profile_id": "pt_1e219103f04427ec",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_status",
+      "doctor": "It is good to meet you. What would be most useful to discuss today, and when did you last smoke?",
+      "exchange_id": "v1_e01",
+      "patient": "I came in because I want to stop smoking. My last cigarette was around eight in the morning two days ago, right after breakfast. I have not smoked since. I did not expect the empty spots in my routines to stand out this much.",
+      "stage": "opening_and_current_status"
+    },
+    {
+      "controller_key": "baseline_smoking_and_nicotine_history",
+      "doctor": "Before you stopped two mornings ago, please walk me through your usual pattern of smoking.",
+      "exchange_id": "v1_e02",
+      "patient": "Most days I had six or seven cigarettes. On a rough workday, it could be closer to ten. I regularly smoked with coffee, after lunch, and after dinner. The first one usually came thirty to forty-five minutes after I woke up because I made coffee first. I often waited longer on weekends. Cigarettes were the only tobacco product I used.",
+      "stage": "baseline_smoking_and_nicotine_history"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "How have these two days without smoking affected you and your usual activities?",
+      "exchange_id": "v1_e03",
+      "patient": "The urges show up with coffee and after I eat. They usually fade within five or ten minutes instead of staying all day. I have been a bit restless and quicker to snap, but I do not feel anxious or depressed. Mostly it feels as though a step is missing from the routine. My sleep has not changed. I can concentrate well enough, although I sometimes have to read a sentence again when an urge hits. I am eating a few more snacks, but it is not a big change. Work and things at home are still getting done.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have these changes raised any safety concerns, including thoughts of harming yourself?",
+      "exchange_id": "v1_e04",
+      "patient": "No. I have not had a severe change in my mood, I feel safe, and I have not thought about hurting myself.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "prior_quit_history",
+      "doctor": "Tell me about earlier periods when you went without smoking or smoked less.",
+      "exchange_id": "v1_e05",
+      "patient": "I have gone without cigarettes for several weeks before, and once in a while for a couple of months. Then I start again. I never joined a formal program. I would just stop and hope I could keep it going.",
+      "stage": "prior_quit_history"
+    },
+    {
+      "controller_key": "prior_return_setting",
+      "doctor": "Let us focus on the most recent time smoking returned. What do you recall about the first cigarette?",
+      "exchange_id": "v1_e06",
+      "patient": "I think I had gone about six weeks without smoking. Then, one night after dinner, I had a cigarette.",
+      "stage": "prior_return_setting"
+    },
+    {
+      "controller_key": "relapse_chain_context",
+      "doctor": "Take me back to the moments before it happened. What was going on for you?",
+      "exchange_id": "v1_e07",
+      "patient": "I was home alone, cleaning the kitchen. I had not been drinking alcohol. I was tired and a little wound up, maybe restless. Nothing especially bad had happened, and it was not some huge emotional moment. I mostly wanted the evening to move from cleanup into something different.",
+      "stage": "relapse_chain_context"
+    },
+    {
+      "controller_key": "relapse_chain_thought_and_access",
+      "doctor": "What were you telling yourself then, and how did you get the cigarette?",
+      "exchange_id": "v1_e08",
+      "patient": "I remember thinking, \"One would make this switch easier.\" I also told myself, \"One cigarette does not really count.\" I was not judging myself as a person. An old pack was sitting in a kitchen drawer, so I did not have to go anywhere. No one offered me one.",
+      "stage": "relapse_chain_thought_and_access"
+    },
+    {
+      "controller_key": "relapse_chain_effect_and_escalation",
+      "doctor": "Walk me through what that cigarette did in the moment and what happened afterward.",
+      "exchange_id": "v1_e09",
+      "patient": "For a few minutes, it gave me a familiar kind of break. I might have felt a little less restless, but I was still tired and the kitchen still needed finishing. It did not fix much. The next morning, I was having coffee and thought that since I had already smoked one, I might as well have another. I did. After work, I bought a pack. Within about a week, I was smoking every day again.",
+      "stage": "relapse_chain_effect_and_escalation"
+    },
+    {
+      "controller_key": "early_warnings_and_previous_coping",
+      "doctor": "You maintained six weeks without smoking, and the return developed through a familiar chain rather than a single crisis. Looking back, what stands out about the warning pattern and how you handled earlier urges?",
+      "exchange_id": "v1_e10",
+      "patient": "Keeping the old pack should have warned me. The evening restlessness and the coffee habit were signs too. The biggest one was telling myself that one cigarette did not count. Drinking coffee in a different place helped. I also took walks after dinner or waited ten minutes for an urge to pass. It helped most when I was not carrying cigarettes and did not have them close by, although I was not consistent about any of that.",
+      "stage": "early_warnings_and_previous_coping"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "You said that changing where you drank coffee was useful. How did you use that change?",
+      "exchange_id": "v1_e11",
+      "patient": "I would have my coffee somewhere different instead of following the usual coffee-and-cigarette setup. It broke up the pattern a little. I did not remember to do it every time.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "prior_aid_effects",
+      "doctor": "How dependable did that coffee change seem when you actually used it?",
+      "exchange_id": "v1_e12",
+      "patient": "It helped sometimes. I was too inconsistent with it to know how much I could rely on it.",
+      "stage": "prior_aid_effects"
+    },
+    {
+      "controller_key": "current_access",
+      "doctor": "How easy would it be for you to get a cigarette right now?",
+      "exchange_id": "v1_e13",
+      "patient": "There is still about half a pack in a kitchen drawer. The nearby shops make it easy to buy more, but I have not bought any since I stopped.",
+      "stage": "current_access"
+    },
+    {
+      "controller_key": "current_episode_meaning",
+      "doctor": "When an urge appears now, what are you hoping the cigarette would give you?",
+      "exchange_id": "v1_e14",
+      "patient": "Usually I want a proper break or some sign that one activity has ended and the next one is starting. With coffee, the morning feels unfinished without a cigarette. After eating, I want something for my hands and an excuse to step away.",
+      "stage": "current_episode_meaning"
+    },
+    {
+      "controller_key": "causal_clarification",
+      "doctor": "My tentative reading is that routines and transitions are central here. What does that explanation miss?",
+      "exchange_id": "v1_e15",
+      "patient": "It is mostly right. Being tired can make the urge stronger. I do not think this is mainly about feeling badly about myself. Still, I am not sure every urge comes from exactly the same thing.",
+      "stage": "causal_clarification"
+    },
+    {
+      "controller_key": "current_concern",
+      "doctor": "What concerns you most as you look beyond these first few days?",
+      "exchange_id": "v1_e16",
+      "patient": "Right now, I can handle the cravings. What worries me is getting less careful after a week or two, smoking one, and ending up in the same pattern again.",
+      "stage": "current_concern"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "There is a useful distinction between a lapse and a relapse. A lapse is a cigarette after a smoke-free period. A relapse is the return toward the former regular pattern. One cigarette is important because it can start that progression, but it does not cancel the time without smoking or make continued smoking inevitable.",
+      "exchange_id": "v1_e17",
+      "patient": "I did not see it that way before. Once I smoked the first one, I took it to mean that I was already back to smoking. After that, I quit paying attention to what happened next.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "Here is how I understand the situation. Your current urges last about five to ten minutes and are most noticeable with coffee, after meals, and during transitions. In the earlier return to smoking, you were tired, wanted a genuine break, were following a familiar evening routine, and had an old pack within reach. The next cigarette came with morning coffee, followed by buying a pack after work and returning to daily smoking over about a week. What needs correcting in that account?",
+      "exchange_id": "v1_e18",
+      "patient": "Most of it fits. I would put tiredness and wanting a break at least on the same level as having the pack nearby. The pack just made it very easy to act. Coffee is definitely a trigger, but I cannot say it explains everything else.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_planning_options_and_objection",
+      "doctor": "Based on that pattern, I recommend a seven-day plan aimed at making transitions feel like real breaks without smoking, with a firm boundary to contain any lapse. My initial version would change the coffee, meal, and work transitions and have you discard the remaining half-pack today. If walking were not workable, the same break would happen for ten minutes in a non-smoking place before you returned to the task. What is your reaction to that recommendation?",
+      "exchange_id": "v1_e19",
+      "patient": "I understand why you are covering both the routines and what happens if I smoke one. Still, I do not want every cup of coffee and every meal to feel like a test I have to pass. I am not ready to throw away the half-pack today either. I know it caused trouble by being close, but knowing it is completely gone makes me more anxious. I also do not want notes on my phone or required messages. I can see that turning into paperwork around the whole process.",
+      "stage": "initial_planning_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Those limits matter. I recommend narrowing the trial to the strongest known setting. Instead of discarding the half-pack, seal it in an opaque bag, move it out of the kitchen and away from your regular routines, and do not carry it. There will be no required phone log or clinic message. You may contact the clinic if you want support, or simply bring the event to the scheduled review so we can reconstruct it without blame. How usable does this narrower version feel?",
+      "exchange_id": "v1_e20",
+      "patient": "That feels more manageable. I can focus on after dinner for seven days, and I can seal the pack and move it out of the kitchen. I want to keep control of what happens to the cigarettes. I can agree not to buy a pack that day and to tell you about it at the review. I am willing to see whether the evening goes differently, but I do not expect this to fix every urge.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "final_plan_and_follow_up",
+      "doctor": "Then the agreed trial is limited to seven after-dinner transitions, with the remaining cigarettes sealed, out of the kitchen, and not carried. The walk or equivalent ten-minute non-smoking break will preserve a real pause before you finish cleaning. If one cigarette occurs, the immediate target is no second cigarette and no pack purchase that day, followed by returning to the next smoke-free routine. At the review, we will examine what you actually did, whether it helped, what felt burdensome, and anything that happened outside the expected pattern. Does that capture the agreement you are willing to make?",
+      "exchange_id": "v1_e21",
+      "patient": "Yes. I can work with those limits for a week. If I do smoke one, I will aim to stop there, avoid buying a pack that day, and talk through what happened when I come back.",
+      "stage": "final_plan_and_follow_up"
+    }
+  ],
+  "doctor_close": "We are treating this as a specific seven-day experiment, not a permanent pledge. The focus is the after-dinner transition, with the remaining cigarettes kept outside the kitchen routine. If smoking occurs, the same-day boundary is no second cigarette and no pack purchase. At the review, we will look honestly at what happened, including anything that was unhelpful, and revise the plan instead of asking you to push harder.",
+  "patient_close": "A one-week trial feels doable. I will follow it and see how the evenings actually go."
+}

@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_3a9efd6e5b760cd2",
+  "profile_id": "pt_3a9efd6e5b760cd2",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Since we last met, what has your smoking looked like, and how did the plan go in daily life?",
+      "exchange_id": "v2_e01",
+      "patient": "I did not quit. Most days, I still smoke five or six cigarettes, and I smoked my last one about forty minutes ago. I had seven on one day when work ran late. On another day, I had four after using the coffee pause at home. I tried the plan sometimes, but not every time. One evening, I smoked a cigarette and thought about getting a pack, but I did not buy one. My first cigarette is usually thirty to forty-five minutes after I wake up. On weekends, it is often an hour or more.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "controller_key": "nicotine_and_medication_history",
+      "doctor": "Are cigarettes still the only tobacco product you use?",
+      "exchange_id": "v2_e02",
+      "patient": "Yes. Cigarettes are the only tobacco product I use, and I do not vape.",
+      "stage": "nicotine_and_medication_history"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "How have you been doing overall when you go longer than usual without smoking, including your physical symptoms, daily functioning, mood, and safety?",
+      "exchange_id": "v2_e03",
+      "patient": "It is mostly unchanged. I get urges, become short-tempered, and feel restless. My jaw tightens sometimes. If I am thinking about a cigarette, I may read the same thing twice, but I can still concentrate enough to do my work. My sleep and appetite are normal. I have not missed work. When I feel irritated, I sometimes step away from people so I do not snap at them. My mood has not changed in a major way. I do not feel unsafe, and I have not thought about hurting myself or anyone else.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "interval_learning",
+      "doctor": "What stands out most from trying the plan over the last two weeks?",
+      "exchange_id": "v2_e04",
+      "patient": "It fit better with coffee than with money problems. Some mornings, the coffee cigarette did not happen quite so automatically. Once I was already staring at bills and feeling stuck, I usually forgot the plan or did not want to wait. I did the short money review once. It helped some, but it still felt like work.",
+      "stage": "interval_learning"
+    },
+    {
+      "controller_key": "recent_episode_context",
+      "doctor": "Please take me through a recent time when you smoked, starting with what was happening beforehand.",
+      "exchange_id": "v2_e05",
+      "patient": "I got home late and opened the banking app. An automatic car payment was higher than I expected. I had missed dinner, and I was already tense. Then I saw the rent and car costs together. The numbers felt like they were closing in on me, and I wanted to get away from them for five minutes.",
+      "stage": "recent_episode_context"
+    },
+    {
+      "controller_key": "recent_episode_body_emotion_and_meaning",
+      "doctor": "In that moment, what did you notice physically and emotionally, and what were you looking for from the cigarette?",
+      "exchange_id": "v2_e06",
+      "patient": "I kept pacing, and my jaw was tight. I felt wound up. I was also irritated with myself because I had put off looking at the numbers. I remember thinking, \"I need five minutes. I cannot deal with this right now.\" Smoking gave me a reason to stop thinking for a little while. It did not settle everything down.",
+      "stage": "recent_episode_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "recent_episode_access_and_effect",
+      "doctor": "How did you get the cigarette, and what was different after you smoked it?",
+      "exchange_id": "v2_e07",
+      "patient": "I had not put the pack anywhere else before opening the app. It was in the kitchen, so I grabbed a cigarette and smoked by the window. I felt less tense for a few minutes, and I left the app alone briefly. The car payment and the bills had not changed. Later, I went back to checking the numbers, and I wanted to smoke again.",
+      "stage": "recent_episode_access_and_effect"
+    },
+    {
+      "controller_key": "recent_episode_containment_and_coping",
+      "doctor": "What did you do when the next urge came?",
+      "exchange_id": "v2_e08",
+      "patient": "I considered stopping at the store, but I went around the block instead. By the time I got back, the urge had passed enough that I did not go buy a pack. Over the next few days, I smoked about my usual amount. It did not jump to ten or twelve cigarettes.",
+      "stage": "recent_episode_containment_and_coping"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "Because you entered this trial while smoking regularly, I would treat that as a smoking episode, not a relapse. If someone has stopped smoking and then has one cigarette, clinicians often call that a lapse. A relapse is a return to the earlier regular pattern. The cigarette still matters, but it does not dictate what must happen for the rest of the day. How does that distinction sit with you?",
+      "exchange_id": "v2_e09",
+      "patient": "I can live with that. I do not want the cigarette brushed aside, because I did smoke it. Still, I am glad I did not go to the store or let the night turn into a lot more smoking.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "historical_lapse_context",
+      "doctor": "Thinking back to the earlier period when you went about three weeks without smoking, what happened after the first cigarette?",
+      "exchange_id": "v2_e10",
+      "patient": "A coworker offered me one after a late shift, and I took it quickly. I smoked two cigarettes that day. I did not buy a pack that night, but I stopped at the store the next morning and bought one. Within about a week, I was back to five or six cigarettes a day.",
+      "stage": "historical_lapse_context"
+    },
+    {
+      "controller_key": "upstream_plan_first_week",
+      "doctor": "Let us review the practical money step on its own. What happened with it during the first week?",
+      "exchange_id": "v2_e11",
+      "patient": "I found a daytime window when I was not worn out. I opened the bank app and looked at one bill related to the car. I wrote one sentence about the problem, then separated what I could do from what I could not fix right then. I decided to call the repair shop on Friday. I kept it to the bank screen and that bill, and I stopped after ten minutes even though the bigger money problem was still there.",
+      "stage": "upstream_plan_first_week"
+    },
+    {
+      "controller_key": "upstream_plan_first_week_effect",
+      "doctor": "You completed the shortened review within the limits we agreed on. What effect did it have afterward?",
+      "exchange_id": "v2_e12",
+      "patient": "I did not use a worksheet, and I did not start tracking my spending every day. The earlier twice-a-week worksheet idea already felt like too much, so I left it alone. This shorter check gave me a place to stop. I did not keep opening the app again all afternoon, and calling the repair shop seemed doable. My smoking was the same that day. The numbers still made me tense for a few minutes, and I would start dreading it if I had to do it often.",
+      "stage": "upstream_plan_first_week_effect"
+    },
+    {
+      "controller_key": "upstream_plan_second_week",
+      "doctor": "How did the practical review fit during the second week?",
+      "exchange_id": "v2_e13",
+      "patient": "It really did not. I worked late and slept badly. The only time I could have done it was late at night when I was exhausted, which was exactly when we said not to do it. So I never started it that week. The first review was useful, but I do not want a money task sitting in the back of my mind every day.",
+      "stage": "upstream_plan_second_week"
+    },
+    {
+      "controller_key": "upstream_plan_appraisal",
+      "doctor": "I would treat the second week as an occasion when the plan was not started because the agreed conditions were not available, not as a failed attempt at the review. The first use was completed and had some practical benefit, but the standing weekly requirement risks becoming burdensome.",
+      "exchange_id": "v2_e14",
+      "patient": "That sounds right. One short check can be useful, but I do not want it turning into repeated homework about money.",
+      "stage": "upstream_plan_appraisal"
+    },
+    {
+      "controller_key": "home_plan_cues_and_steps",
+      "doctor": "Now I want to look separately at the home plan involving the pack and the five-minute pause. What did you actually do when those home cues came up?",
+      "exchange_id": "v2_e15",
+      "patient": "Coffee came up every morning, and I looked at financial information twice. Coffee was easier to predict, so I remembered on some mornings. Four times, I moved the pack, left the kitchen, and spent about five minutes either in the living room or on the back step. I did not use a card or a timer. Then I came back and made a choice instead of reaching right away. The banking-app moments came on faster. Most of the time, moving the pack did not cross my mind before I started looking, so I did not go through those steps.",
+      "stage": "home_plan_cues_and_steps"
+    },
+    {
+      "controller_key": "home_plan_effect",
+      "doctor": "The coffee version was completed on four mornings, while the advance steps were largely not started during the sudden financial episodes. What happened on the coffee mornings?",
+      "exchange_id": "v2_e16",
+      "patient": "That was where it worked best. On two mornings, the urge backed off enough that I waited another twenty or thirty minutes. One morning, I did not smoke until later. Even when I came back and smoked, it did not feel as automatic. The five minutes felt like an actual break. I can try it without predicting the outcome.",
+      "stage": "home_plan_effect"
+    },
+    {
+      "controller_key": "home_plan_burden_and_access",
+      "doctor": "How burdensome were the pack movement and the pause in the situations where you used them?",
+      "exchange_id": "v2_e17",
+      "patient": "Around coffee, it was not much trouble. I knew where the pack was, and I could get on with the morning. When the money worry hit, I had not moved it, so getting a cigarette was still very easy. I honestly do not know whether moving it then would help. I might just get more agitated and start looking for it.",
+      "stage": "home_plan_burden_and_access"
+    },
+    {
+      "controller_key": "optional_work_route",
+      "doctor": "What happened with the optional work route during the two weeks?",
+      "exchange_id": "v2_e18",
+      "patient": "There was one day when I worked late, but I was exhausted and drove straight home. Nobody at work offered me a cigarette. I did not choose a different route or do the work steps. I also did not explain anything to a coworker, and no one was watching what I did.",
+      "stage": "optional_work_route"
+    },
+    {
+      "controller_key": "optional_work_route_appraisal",
+      "doctor": "That work component was not tried because the relevant offer and a practical decision point did not occur. It created little burden, but we also gained no evidence about whether it would help.",
+      "exchange_id": "v2_e19",
+      "patient": "Yes. By the end of that shift, I was too tired to add another decision. I just do not want that day treated as if I refused to do something when the situation was not there.",
+      "stage": "optional_work_route_appraisal"
+    },
+    {
+      "controller_key": "other_coping_and_boundaries",
+      "doctor": "Outside the planned steps, what ordinary things helped you handle an urge?",
+      "exchange_id": "v2_e20",
+      "patient": "Walking around the block helped that evening, and it has helped before. Keeping busy can work for a while, although it is not much use when I am exhausted. I did not contact my sister, and I still do not want her involved in this.",
+      "stage": "other_coping_and_boundaries"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "After these two weeks, where do you find yourself in thinking about changing your smoking?",
+      "exchange_id": "v2_e21",
+      "patient": "The cost is harder to ignore with that car payment, and I still hate arranging parts of my day around cigarettes. I also worry about help becoming another expense. The coffee pause showed me that smoking does not always have to happen on autopilot, so I am more willing to pay attention to the pattern. I am still unsure about quitting, though. I am not setting a date or promising not to smoke.",
+      "stage": "readiness"
+    },
+    {
+      "controller_key": "tentative_shared_formulation",
+      "doctor": "My current understanding is that financial pressure and late work can leave you exhausted, physically tense, and trapped by an immediate problem. The coffee plan was completed four times and was acceptable enough to use, with some delay and less automatic smoking. Because moving the pack, leaving the kitchen, and pausing occurred together, we cannot say which part caused the change. What needs correcting in that summary?",
+      "exchange_id": "v2_e22",
+      "patient": "Most of it fits. I would put more weight on the cigarette letting me stop thinking, because it does not really calm everything. The coffee pause did not always stop me from smoking. It just gave me a real break and made the choice feel less immediate. The short money check helped once, and it did not always make my urge worse. It was simply much harder to face when I was already worried. For now I am only trying the small step, and I may still smoke.",
+      "stage": "tentative_shared_formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "I do not recommend pushing harder on the same standing assignments. The advance pack-moving cue is a poor fit for sudden financial episodes because those episodes repeatedly passed before you remembered it, so I am dropping that requirement in that setting. The weekly money review will also stop being a recurring task because one limited use helped, while repetition felt likely to become another burden. I recommend a much narrower plan tied to a specific practical issue and to the first physical sign of a naturally occurring money episode.",
+      "exchange_id": "v2_e23",
+      "patient": "I am willing to hear it. I do not want two projects, and I do not want rules that keep smoking on my mind all day.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "initial_plan_options",
+      "doctor": "My initial recommendation is one coordinated, limited plan for the next two weeks. Separately, during one naturally occurring financial episode at home, use the first pacing, jaw-tightening, or banking-app cue as the trigger to close the financial information, leave the kitchen or smoking window, and walk around the block if it is safe. A second use would be optional if the first was tolerable. How does this recommendation fit your actual limits?",
+      "exchange_id": "v2_e24",
+      "patient": "The practical part still sounds like a money assignment, even when it is short. I also do not want the pack put somewhere else and then have to hunt for it when I am already worked up. A walk can help, but I do not want to be required to walk whenever I check money. I would feel watched or deprived if the plan started controlling every cigarette.",
+      "stage": "initial_plan_options"
+    },
+    {
+      "controller_key": "response_to_objection",
+      "doctor": "Those limits are clear. You want to preserve a genuine break without turning finances, walking, or access to cigarettes into new sources of pressure. I will revise the recommendation instead of asking you to force the parts that do not fit.",
+      "exchange_id": "v2_e25",
+      "patient": "Yes. I could try something small, but I will not take on a money project or a rule for every time I smoke.",
+      "stage": "response_to_objection"
+    },
+    {
+      "controller_key": "revised_upstream_plan",
+      "doctor": "For the practical part, I recommend dropping the weekly review entirely. During the next two weeks, there will be at most one direct action, and only if the repair-shop call or the same specific issue remains relevant and a workable daytime moment occurs when you are not exhausted. If the issue has already passed, there will be no replacement task. This keeps the useful stopping boundary from the first review without turning it into recurring homework. How does this revision sound?",
+      "exchange_id": "v2_e26",
+      "patient": "That is better. If the repair call still needs doing and I have a decent daytime moment, I can deal with that one thing. I do not want to manufacture a chance to do it or swap in a different task if it is no longer relevant.",
+      "stage": "revised_upstream_plan"
+    },
+    {
+      "controller_key": "revised_proximal_plan",
+      "doctor": "For the smoking sequence, I recommend removing pack movement from sudden money episodes. During one naturally occurring financial episode at home, if pacing or jaw tension begins before you get a cigarette, close the banking information, move away from the kitchen or smoking window, and walk around the block only if it is safe and practical. You may repeat this once if the first use is tolerable, but repetition is optional. What is your reaction to this version?",
+      "exchange_id": "v2_e27",
+      "patient": "I could do that once during a money-checking moment if I catch the pacing or tight jaw and it is safe to walk. I am more comfortable knowing the pack stays where I expect it to be. I also need it to stay limited. If walking starts to feel controlling or winds me up more, I will stop rather than force it.",
+      "stage": "revised_proximal_plan"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Your agreement is limited to one relevant practical action if the right daytime opportunity occurs and one home money episode using the early body cue, with a brief non-smoking break before you decide what to do. A second use is optional, and absent opportunities will be recorded as an occasion when the plan was not started rather than failure. This is not an agreement to quit or to use the plan every day. Is that the boundary you are accepting?",
+      "exchange_id": "v2_e28",
+      "patient": "Yes. I can try those small pieces when the situation actually comes up. I can try the agreed step, but I may still smoke.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "plan_summary_and_check",
+      "doctor": "The coffee pause may remain available informally because it helped and was not very burdensome, but it will not become another assignment. Walking may also continue when it feels natural. These steps are not a test of whether you are good at quitting. If you smoke, I will examine the sequence and whether smoking stayed contained rather than treating one cigarette as proof that the entire plan failed.",
+      "exchange_id": "v2_e29",
+      "patient": "That feels manageable. I can try the small plan, as long as nothing is counted against me when the right moment never comes.",
+      "stage": "plan_summary_and_check"
+    },
+    {
+      "controller_key": "boundary_confirmation",
+      "doctor": "Have I kept your boundaries clear that there is no quit date, abstinence promise, daily requirement, pack hiding, purchase, monitoring, or involvement from your sister or coworkers?",
+      "exchange_id": "v2_e30",
+      "patient": "Yes. Those limits are clear. I do not want anyone checking on me, and I do not want the plan expanded while I am trying it.",
+      "stage": "boundary_confirmation"
+    },
+    {
+      "controller_key": "next_review",
+      "doctor": "At our review in two weeks, I will first treat whether the practical action was relevant and completed, scheduled, deferred, or not started because no workable opportunity occurred. We will examine whether it reduced repeated checking or became burdensome. For the home episode, we will review whether you noticed pacing or jaw tension, whether the walk or brief fallback provided a genuine break or felt controlling, whether you smoked afterward, and whether the decision felt less automatic. What stands out to you about what happened?",
+      "exchange_id": "v2_e31",
+      "patient": "That is okay. I will tell you what happened, even if there was no real chance to do one of the steps or something felt wrong once I tried it.",
+      "stage": "next_review"
+    }
+  ],
+  "doctor_close": "For now, the purpose is to learn from what happens and create a little space before the choice, not to act as though you have already decided to stop smoking. We will meet again in two weeks.",
+  "patient_close": "That feels fair. I will try the small plan when it fits and tell you what happened. For now I am only trying the small step, and I may still smoke."
+}

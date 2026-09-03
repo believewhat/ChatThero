@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_98dd8208e58563c4",
+  "profile_id": "pt_98dd8208e58563c4",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. What feels most important for us to talk about today?",
+      "patient": "I have been smoking again lately. Quitting is not something I have decided on, but I keep thinking about it."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_status",
+      "stage": "current_status",
+      "doctor": "When did you last smoke a cigarette?",
+      "patient": "I had one outside at about ten last night."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_pattern",
+      "stage": "current_pattern",
+      "doctor": "Walk me through your smoking during the days leading up to last night.",
+      "patient": "It has been scattered. On a day when I smoke, I usually have two to four cigarettes, but some days I have none."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "recent_abstinence",
+      "stage": "recent_abstinence",
+      "doctor": "How long had you been without cigarettes before they came back recently?",
+      "patient": "I think it had been months. I had not chosen a quit date or anything; I simply was not smoking."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "dependence_markers_and_other_tobacco",
+      "stage": "dependence_markers_and_other_tobacco",
+      "doctor": "Tell me when your first cigarette usually happens on a smoking day and whether you use any nicotine or tobacco besides cigarettes.",
+      "patient": "It is usually at least an hour or two after I wake up, and sometimes much later. A lot of the smoking happens in the evening. No, cigarettes are the only tobacco product I use."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "other_substance_context",
+      "stage": "other_substance_context",
+      "doctor": "What else was happening when cigarettes returned?",
+      "patient": "I bought an eighth of weed. I started using weed and smoking cigarettes again at roughly the same time, after barely using either one."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "craving_and_restlessness",
+      "stage": "craving_and_restlessness",
+      "doctor": "What is it like for you now when you are not smoking?",
+      "patient": "The thought of a cigarette comes up more when I am already smoking weed or when I feel wound up. It does not feel like my body needs one all the time. The problem is that once I think of it, I keep coming back to it. I have also felt more on edge, but my mind has been busy anyway, so I cannot blame that on cigarettes. Sitting around with nothing to do makes me impatient too."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "sleep_concentration_and_appetite",
+      "stage": "sleep_concentration_and_appetite",
+      "doctor": "What changes have you noticed recently in your sleep, focus, or appetite?",
+      "patient": "My sleep is mostly all right, although I stay up later after using weed, so the timing is less regular. I would not call it serious insomnia. I can still work and finish things, even though I procrastinate more than I should. I follow conversations normally. I eat a little more on evenings when I use weed, but cigarettes do not seem tied to a major appetite change."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "ordinary_functioning",
+      "stage": "ordinary_functioning",
+      "doctor": "How well are you keeping up with ordinary daily responsibilities and contact with people?",
+      "patient": "I am managing the necessary stuff. I still work and run errands. Some chores are stacking up, and I have ignored a few messages, but I am getting through daily life."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "mood_context",
+      "stage": "mood_context",
+      "doctor": "Help me understand what you mean by feeling wound up and having a busy mind.",
+      "patient": "I feel anxious and down at the same time. My thoughts go in circles around everything I should handle, and then I avoid all of it. There is not one clean emotion I can point to."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "acute_safety",
+      "stage": "acute_safety",
+      "doctor": "During those low periods, have you had any thoughts of harming yourself or felt unable to stay safe?",
+      "patient": "No. I have been down, but I have not thought about hurting myself, and I can keep myself safe."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "substance_safety",
+      "stage": "substance_safety",
+      "doctor": "What has your weed use been like since you bought it, including anything that affected your immediate safety?",
+      "patient": "I have used it on a few evenings. I do not drive afterward, and there have not been any accidents. Mostly it slows me down and turns my attention inward."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_quit_and_treatment_history",
+      "stage": "prior_quit_and_treatment_history",
+      "doctor": "Tell me about any previous formal quit attempts or use of quit-smoking treatments, including nicotine patches, gum, lozenges, varenicline, or bupropion.",
+      "patient": "I have stopped smoking before, but I never picked a date or followed a formal plan. This is the first time I have wondered whether it might turn into a problem. I have never tried any of the treatments you named."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "medication_history_clarification",
+      "stage": "medication_history_clarification",
+      "doctor": "To make sure the history is accurate, you have never tried a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion, so you have not experienced benefits or side effects from them. Is that correct?",
+      "patient": "Yes, that is correct. I tend to be careful about medications, but I have not actually used any of those."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "episode_setup",
+      "stage": "episode_setup",
+      "doctor": "Could we examine the occasion when cigarettes first returned and slow down what happened?",
+      "patient": "That week was hard. I spent more time alone and kept avoiding things I needed to handle. When I went to buy weed, I picked up cigarettes too. I do not remember giving the decision much thought."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "episode_setting_and_cue",
+      "stage": "episode_setting_and_cue",
+      "doctor": "You were having an isolated week and feeling stuck. What was going on immediately before you smoked the first cigarette from that pack?",
+      "patient": "I was home and ended up on the balcony. Before that, I had been indoors scrolling on my phone and worrying about work. There was no big incident right then. I just could not get moving."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "body_emotion_and_meaning",
+      "stage": "body_emotion_and_meaning",
+      "doctor": "What were you hoping the cigarette would give you in that moment?",
+      "patient": "My chest felt tight, and I was restless and low. I wanted my thoughts to stop for a few minutes. It was about making that moment easier, not about judging myself as a person. I needed something to do and wanted a break from my own head."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "access_and_action",
+      "stage": "access_and_action",
+      "doctor": "How did having the cigarette available lead into smoking it?",
+      "patient": "The pack was there because I had bought it myself. No one gave me a cigarette. I smoked some weed first, then sat alone and had a cigarette."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "immediate_effect",
+      "stage": "immediate_effect",
+      "doctor": "Walk me through the first few minutes after you smoked.",
+      "patient": "I was less restless for a little while, and it felt like a pause. Still, I cannot tell how much came from the cigarette because I had used weed too. The work had not gone anywhere, and I still wanted to avoid it. Then the low feeling returned. It did not fix anything."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "escalation_sequence",
+      "stage": "escalation_sequence",
+      "doctor": "What led to the next cigarette?",
+      "patient": "I smoked another one later that evening and one more the following day. With the pack sitting there, it took almost no effort. So far it is still occasional, although buying another pack has crossed my mind."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "early_warnings",
+      "stage": "early_warnings",
+      "doctor": "Looking back, when did you first sense that smoking might continue beyond that first cigarette?",
+      "patient": "Buying a whole pack was probably the earliest clue. I also left it next to me instead of putting it somewhere else. I was telling myself I could smoke now and deal with everything afterward."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "previously_helpful_factors",
+      "stage": "previously_helpful_factors",
+      "doctor": "What was different during those months when cigarettes barely came to mind?",
+      "patient": "There were no cigarettes around, which helped. I was busier too. I was not following any special method; smoking just did not come up much in my mind."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "A lapse can mean one cigarette or a short return, while relapse usually describes movement back toward regular smoking. Smoking again after several smoke-free months is important, but it does not cancel those months. Because you currently smoke a few cigarettes on some days and none on others, the pattern is still developing, and I would not force a definite label onto it. How does that description sit with you?",
+      "patient": "I would say I have started again. The word relapse sounds more final than this feels because I am not smoking throughout the day."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "current_appraisal_and_boundary",
+      "stage": "current_appraisal_and_boundary",
+      "doctor": "How do you want to approach the smoking at this point?",
+      "patient": "For now, I mostly want to watch what happens. I can see how it might grow, but I do not want a lecture or pressure to settle everything today."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "specific_empathy",
+      "stage": "specific_empathy",
+      "doctor": "You want room to understand an emerging pattern before making a larger decision. Smoking may briefly interrupt the restless, stuck feeling or fill a few minutes, but it leaves the work and low mood untouched.",
+      "patient": "Yes, that sounds more like it. It is not as simple as me wanting nicotine."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "During that period, you bought cannabis and cigarettes on the same outing and later used both at home. A cigarette sometimes created a short pause or gave you an activity, but it did not consistently settle you, and cannabis makes the immediate effect difficult to separate. That does not show a severe withdrawal pattern, although we should watch whether craving or irritability grows during longer periods without cigarettes. What needs correcting in that picture?",
+      "patient": "Most of it fits. I would change the part about calming down, because a cigarette does not reliably do that. Sometimes it only gives me an activity. I already felt bad before I bought either thing, so smoking was not what started the mood. I am also not ready to decide that this is mainly a nicotine problem. Still, the pack being nearby definitely made another cigarette easier, and I am willing to pay attention to that."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "initial_planning_options",
+      "stage": "initial_planning_options",
+      "doctor": "On two days, choose one real work task and spend a short period on its smallest controllable part. At home, keep cigarettes away from the balcony and take a short walk at a clear reach, or stay indoors if cannabis has slowed you down. There is no worksheet, pack disposal, or requirement to stop cannabis. What concerns come up?",
+      "patient": "The work part could help if it stays out of a worksheet. I do not want each evening turned into a smoking assignment, I will not throw the pack away. That is outside the plan I am willing to try."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "objection_and_revision",
+      "stage": "objection_and_revision",
+      "doctor": "The earlier version still adds too much work, so I will not ask you to keep using it. On only two occasions this week, preferably on nonconsecutive days and before a long stretch of scrolling if you notice it beginning, use your existing list to choose one real work item or avoided message. How does this simpler version feel to you?",
+      "patient": "That is easier to picture. I can do the two short work periods and keep the cigarettes somewhere other than the balcony. A walk is fine before smoking if I have not used weed. After weed, I would rather come inside and make food. I will not keep a log or promise not to smoke, but next time I can say whether any of this made a difference."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "limited_acceptance_and_review",
+      "stage": "limited_acceptance_and_review",
+      "doctor": "We have a limited, voluntary plan rather than a quit program. You are willing to try two small daytime work periods using your existing list, keep available cigarettes away from the balcony, consider a 10- to 15-minute walk when you are unimpaired and safe, and prepare food indoors after cannabis or when walking is not safe or practical. Does this accurately reflect your limits and what you are willing to try?",
+      "patient": "Yes, it does. I can try those specific pieces and bring back one situation. I am not saying I will quit, and I will not count every cigarette."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "We are leaving the larger decision about quitting open, so today is not a declaration of success or failure. The plan only addresses the two parts we identified: getting stuck around unfinished work during the day and having cigarettes readily available near the balcony at home. Use only the pieces you accepted, and tell me what occurred even if they were unhelpful, annoying, or followed by smoking. Does that match what you are willing to try?",
+      "patient": "That feels fair. I can try it without feeling as though I joined a quit-smoking program."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "safety_close",
+      "stage": "safety_close",
+      "doctor": "Next time, we will review what actually occurred instead of presuming the plan was suitable. Continue your current rule of not driving after cannabis. Seek immediate support from a person or emergency service if your low mood becomes severe, your ability to stay safe changes, your everyday functioning falls substantially, or thoughts of self-harm appear. Does that match what you are willing to try?",
+      "patient": "All right. I will tell you what I notice, and I will get help sooner if my mood worsens or I no longer feel safe."
+    }
+  ],
+  "doctor_close": "Next time, we will review what actually occurred instead of presuming the plan was suitable. Continue your current rule of not driving after cannabis. Seek immediate support from a person or emergency service if your low mood becomes severe, your ability to stay safe changes, your everyday functioning falls substantially, or thoughts of self-harm appear.",
+  "patient_close": "All right. I will tell you what I notice, and I will get help sooner if my mood worsens or I no longer feel safe."
+}

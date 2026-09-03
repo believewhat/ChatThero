@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_317ee599d16589f0",
+  "profile_id": "pt_317ee599d16589f0",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_state",
+      "doctor": "Please tell me how smoking and the plan have gone since our last meeting, including any close calls.",
+      "exchange_id": "v2_e01",
+      "patient": "I still have not smoked, and I have not bought a pack. The cravings are not much easier, though. I used some of the plan, and one piece helped on one occasion. One evening I set off toward the corner shop, but I turned around before buying anything.",
+      "stage": "opening_and_current_smoking_state"
+    },
+    {
+      "controller_key": "lapse_relapse_status",
+      "doctor": "It helps to distinguish the outcome from how close you came. Smoking even part of a cigarette would have been a lapse, and a return toward regular smoking would have been a relapse. You did neither. You did begin moving toward the shop, which was a close call, and then you interrupted that movement by turning around. Please take me through what happened.",
+      "exchange_id": "v2_e02",
+      "patient": "I had already started down the street when the ten-minute wait came back to me. I went home instead. The urge eased afterward, but I honestly cannot tell whether the delay helped or whether enough time simply passed.",
+      "stage": "lapse_relapse_status"
+    },
+    {
+      "controller_key": "withdrawal_current",
+      "doctor": "Walk me through the cravings as they are now, including their usual pattern and what you feel in your body.",
+      "exchange_id": "v2_e03",
+      "patient": "Most days I still get about five of them, and sometimes there are six. They tend to last anywhere from five to fifteen minutes. The worst ones reach about six or seven out of ten. I feel fidgety, and my jaw and shoulders clamp up.",
+      "stage": "withdrawal_current"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "Since we last met, how have the withdrawal symptoms affected your daily functioning and safety? I also need to know about any severe mood change or thoughts of harming yourself.",
+      "exchange_id": "v2_e04",
+      "patient": "I am still more irritable than normal, but it is not as intense as it was during the first few days. My sleep has improved, although I still wake up during the night. Work takes longer because I keep rereading things, and I have been eating more snacks. I am keeping up with work and the things I need to do. Driving feels normal, and I have not felt unsafe doing anything. My mood is generally okay, and I have not thought about hurting myself.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "current_medication_and_nicotine_history",
+      "doctor": "During your earlier quit attempt, you used a nicotine patch each day for about four days and stopped because it caused itching or skin irritation. That remains past history. Since our last visit, tell me about any nicotine product or quit-smoking medication you have used.",
+      "exchange_id": "v2_e05",
+      "patient": "I have not used a patch, nicotine gum, a lozenge, varenicline, bupropion, or any other nicotine or quit-smoking product since the last visit.",
+      "stage": "current_medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "morning_plan_use",
+      "doctor": "I want to review the morning and evening pieces separately so that one does not determine how we judge the other. The morning practice was planned for three mornings after coffee, with two minutes of noticing your jaw, shoulders, hands, and breathing, three minutes of gentle release and a comfortable slower exhale, and two minutes of observing the craving as a changing body sensation rather than a command to smoke. Tell me what occurred on those mornings.",
+      "exchange_id": "v2_e06",
+      "patient": "I did have all three mornings available. I went through the whole exercise on the first two. On the third morning, I was rushing, so I skipped it. I never did an extra session later in the day.",
+      "stage": "morning_plan_use"
+    },
+    {
+      "controller_key": "morning_plan_steps_and_safety",
+      "doctor": "Describe how you carried out the practice on those two mornings and how your body responded.",
+      "exchange_id": "v2_e07",
+      "patient": "Both times I did the noticing part, the loosening part, and the final part. The second time I stood up because sitting made me feel even more restless. I did not become dizzy or panicky, and the exercise did not increase my distress.",
+      "stage": "morning_plan_steps_and_safety"
+    },
+    {
+      "controller_key": "morning_plan_effect_burden_and_appraisal",
+      "doctor": "The third morning reflects a timing problem while you were rushing to start work, not a refusal to engage. How did the two completed practices affect you, including how well the timing fit your morning?",
+      "exchange_id": "v2_e08",
+      "patient": "For a short while, I was more aware of how tight my jaw was. I did not notice fewer cravings later, and they did not seem weaker. Right after coffee is awkward because that is when I need to get ready and move into work. The exercise itself was not awful, but it felt like one more item on my morning list. I would call it mostly neutral. I was able to do it, but the benefit was not noticeable enough to make that fixed time worth keeping.",
+      "stage": "morning_plan_effect_burden_and_appraisal"
+    },
+    {
+      "controller_key": "evening_plan_review",
+      "doctor": "Let us review the evening sequence on its own. You had agreed to choose a stopping point before opening the laptop, save the report if a craving began, delay a shop trip for ten minutes, and spend that time at home with sparkling water and a timer or away from the shop route. Afterward, you could do one limited work period or stop where you had planned. Please describe the three evening opportunities.",
+      "exchange_id": "v2_e09",
+      "patient": "On the first night, I picked a stopping point before I opened the laptop. No strong urge came up, so there was no reason to use the delay. The next night, I opened the laptop without thinking about a stopping point. When the craving came later, I remembered the ten minutes, saved the report, stayed home, poured sparkling water, and set the timer. I did not go for a walk or call my brother. On the third night, I had chosen a stopping point, but I was already worn out and behind when the craving hit.",
+      "stage": "evening_plan_review"
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "evening_plan_review_followup_1",
+      "stage": "evening_plan_review",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I kept working and did not save the report or set the timer."
+    },
+    {
+      "controller_key": "evening_plan_outcome_and_effect",
+      "doctor": "I want to separate what followed the delay from any conclusion about why the urge changed. How did that evening unfold afterward?",
+      "exchange_id": "v2_e11",
+      "patient": "After waiting, I worked for one short stretch and then called it a night. The report still was not done. Across those three evenings, I did not smoke, buy a pack, or make it all the way to the shop. On the night I used the delay, it gave me room to stop heading that way, and the craving was lower when the ten minutes ended. It did nothing for the unfinished report, and the work still felt hard. I cannot say whether staying home with the timer made the difference or whether the urge would have faded anyway.",
+      "stage": "evening_plan_outcome_and_effect"
+    },
+    {
+      "controller_key": "evening_plan_burden_and_optional_support",
+      "doctor": "Keeping track of several steps while already restless added burden. The first night had no qualifying craving, so it was not a failed opportunity, and the one completed delay does not establish how the entire routine performs. Walking and calling your brother were optional, not omitted requirements. How workable did the sequence feel overall, including whether you ever needed the separate response for smoking?",
+      "exchange_id": "v2_e12",
+      "patient": "The ten-minute wait was manageable when I remembered it. Picking a stopping point before the laptop did not always match how my evening started. When I was already restless, holding all the steps in mind felt like more work. I see the delay as something that helped once, not as a big change in everything. I never needed the response for smoking because I did not smoke. I also did not call my brother, and I was relieved that I did not have to.",
+      "stage": "evening_plan_burden_and_optional_support"
+    },
+    {
+      "controller_key": "concrete_recent_chain",
+      "doctor": "Take me through the second evening from just before the craving began until it eased.",
+      "exchange_id": "v2_e13",
+      "patient": "It was after dinner, and I was home by myself. The report was still hanging over me, so I opened the laptop again even though I had not really had a break. The craving showed up in my body first. I felt jumpy, my shoulders and jaw tightened, and I kept wanting to stand up. Smoking seemed as if it might give me a pause and settle me enough to work, but I was not completely convinced of that. I had no cigarettes in the house, so I began walking toward the corner shop. Then I remembered the ten-minute wait and turned around.",
+      "stage": "concrete_recent_chain"
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "concrete_recent_chain_followup_1",
+      "stage": "concrete_recent_chain",
+      "doctor": "What happened on the work side of it?",
+      "patient": "At home, I got sparkling water, set the timer, and sat out the ten minutes. The urge came down somewhat, but I was still tired and the report was still unfinished. I cannot untangle the effect of the plan from the simple effect of waiting."
+    },
+    {
+      "controller_key": "underlying_pressure_and_other_context",
+      "doctor": "Tell me what made that particular episode harder to sit through and what else, if anything, was going on around it.",
+      "exchange_id": "v2_e15",
+      "patient": "The craving in my body was the main thing. Being by myself with an unfinished report and realizing I had not taken a proper break made it worse. I felt trapped with the work; I was not sitting there thinking badly about myself. I had not been drinking alcohol. Cannabis is usually part of my evening, but I cannot connect it clearly to the craving or to starting toward the shop. So far, I do not see a pattern there.",
+      "stage": "underlying_pressure_and_other_context"
+    },
+    {
+      "controller_key": "interval_summary_and_empathy",
+      "doctor": "You remained abstinent during a strong physical craving, and you turned around after you had begun walking toward the shop. That required effort. The morning plan was completed twice and missed once because the timing did not fit, while the evening sequence was used fully on only one qualifying occasion and felt cumbersome. The outcome that night was favorable, but one use cannot tell us that the whole plan caused it.",
+      "exchange_id": "v2_e16",
+      "patient": "Yes, that is fair. I am really glad I came home without cigarettes. I just do not want the entire setup getting credit for one night when I do not know what made the urge ease.",
+      "stage": "interval_summary_and_empathy"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "My current understanding is that staying free of cigarettes and avoiding a return to daily smoking remain your goals. Restlessness and tension in your jaw or shoulders tend to appear first. With no cigarettes at home, the nearby shop creates an easy route from craving to movement toward a purchase, while smoking seems to offer a brief pause or enough settling to continue working. What would you change in that understanding?",
+      "exchange_id": "v2_e17",
+      "patient": "Most of it sounds right. The body craving is the first thing for me, and the biggest problem with the morning exercise was when it was scheduled. The ten-minute wait came in handy once, but I still do not know why the craving went down. I have stayed away from cigarettes, but that does not mean this has gone away.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "initial_treatment_options_and_objection",
+      "doctor": "I do not recommend repeating the same morning schedule or expanding this into a work-management project. Because your physical tension comes first and can lead toward the nearby shop, I recommend one linked chain-interruption trial that begins before evening work and continues only if the craving starts pulling you toward the shop. Then either complete one limited work period or stop. How does this recommendation fit with what you learned this week?",
+      "exchange_id": "v2_e18",
+      "patient": "I do not want quitting to become a whole project built around two routines. The morning exercise did not give me enough back to justify another fixed time, and this still asks me to remember something before I start work. I also cannot promise that I will pick a stopping point before opening the laptop. Some nights I need to begin immediately. What I need is something I can use after I catch myself heading toward the shop, even if I did not set everything up correctly beforehand.",
+      "stage": "initial_treatment_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision_upstream",
+      "doctor": "That objection changes the earlier part of my recommendation. On no more than three days in the coming week, when you first become aware of a tightening jaw or shoulders or marked restlessness, stand somewhere ordinary and safe. If you have only a brief safe opening, do the movement portion and resume what you were doing. If standing or focusing inward increases your restlessness, keep moving gently or discontinue the exercise. How does this cue-based version sound to you?",
+      "exchange_id": "v2_e19",
+      "patient": "That sounds less like a morning assignment. I can imagine trying it when my shoulders or jaw actually start tightening. I am still unsure whether it will make a difference.",
+      "stage": "material_revision_upstream"
+    },
+    {
+      "controller_key": "material_revision_proximal",
+      "doctor": "I am also removing the advance stopping-point decision, the requirement to save the report, and the extra preparatory tasks from the evening part. For the next three after-dinner occasions when a craving leads you to think about the corner shop, prepare to take that route, or start walking toward it, interrupt the shop-directed movement as soon as you notice it. Next, take a ten-minute break from both the laptop and the shop route. What is your reaction to this narrower evening plan?",
+      "exchange_id": "v2_e20",
+      "patient": "That fits real life better. I like being able to use it once I notice that I am heading toward the shop, and I am relieved that calling my brother and finishing the report are not conditions. I do not want the three body practices and three evenings turned into a grade that I can fail.",
+      "stage": "material_revision_proximal"
+    }
+  ],
+  "doctor_close": "Agreed. We will examine craving intensity and physical tension separately from smoking, as well as how easy each plan was to remember and tolerate, whether the pause felt genuine, whether you could continue into the next activity without immediately moving toward cigarettes, and whether any smoking, purchase attempt, or close call occurred. Are you willing to treat these as small opportunities to learn without promising that you will use every opportunity or that either plan will work?",
+  "patient_close": "Yes, I can give these smaller versions a try. I may not use it every time. I may try it without knowing whether the urge will shift. If either one starts feeling like another burden, I want us to change it."
+}

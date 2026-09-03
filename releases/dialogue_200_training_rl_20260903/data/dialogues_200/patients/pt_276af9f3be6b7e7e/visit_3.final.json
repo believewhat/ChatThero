@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_276af9f3be6b7e7e",
+  "profile_id": "pt_276af9f3be6b7e7e",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_course",
+      "doctor": "Tell me how the plans and your cigarette smoking have gone since we last met.",
+      "exchange_id": "v3_e01",
+      "patient": "Things were somewhat better for the first few days, but then I moved back toward my usual pattern. I tried parts of both plans, although I did not follow every step each time. I am still smoking, and I have not seen a lasting drop.",
+      "stage": "opening_and_current_course"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "You used parts of both plans, but the early improvement did not continue. What does your smoking usually look like now?",
+      "exchange_id": "v3_e02",
+      "patient": "I usually smoke five or six cigarettes a day, and I may smoke seven on an especially bad workday. My first cigarette still comes after coffee, around forty-five minutes to an hour after I wake up. I do not wake during the night to smoke. Cigarettes are the only tobacco product I use.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "urges_withdrawal_and_functioning",
+      "doctor": "Describe what the urges and the rest of your daily life have been like.",
+      "exchange_id": "v3_e03",
+      "patient": "The urges are about three out of ten, and they come in waves. When I delay a cigarette, I become restless and more irritable, and I start looking for a reason to take a break. I sleep about six hours, sometimes less when I have a deadline. I am still able to work and take care of things at home, but when the pressure is high, I reread material and lose my place. My appetite is about the same, and there has not been a sudden drop in what I can manage.",
+      "stage": "urges_withdrawal_and_functioning"
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "urges_withdrawal_and_functioning_followup_1",
+      "stage": "urges_withdrawal_and_functioning",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I cannot tell how much of the tiredness and trouble concentrating comes from smoking, the workload, or too little sleep."
+    },
+    {
+      "controller_key": "safety_and_relationship_boundary",
+      "doctor": "I will continue to keep your partner out of checking or reporting on your smoking. Have you noticed any serious change in your safety or ability to manage daily life?",
+      "exchange_id": "v3_e05",
+      "patient": "I am still taking care of what needs to be done. I have not felt hopeless or unsafe, and I have not thought about harming myself or anyone else. My partner is worried about my smoking, but I do not want them checking on me, keeping count, or reporting whether I smoked.",
+      "stage": "safety_and_relationship_boundary"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history_update",
+      "doctor": "Please tell me whether anything has changed with your cigarette use or with any nicotine product or medicine used to help you quit smoking.",
+      "exchange_id": "v3_e06",
+      "patient": "I have not started anything new, and cigarettes are still the only thing I smoke. I tried nicotine gum for a few days, but I disliked the taste and hardly used it, so I cannot really say that it failed. During the long period when I was smoke-free, I took varenicline for about six to eight weeks. My cravings were much lower, and I thought it helped overall. I had vivid dreams during the first week, but nothing serious happened. I have never used a nicotine patch or lozenge, and I have never taken bupropion.",
+      "stage": "medication_and_nicotine_history_update"
+    },
+    {
+      "controller_key": "work_track_opportunities_and_use",
+      "doctor": "What happened on the days when a revision arrived or the report clearly began to grow?",
+      "exchange_id": "v3_e07",
+      "patient": "There were three workdays when the plan really applied. On the first one, I read the current request and the report, chose the one item that had to be done right away, and completed it. On another day, I sent a simple question to clarify what was wanted. On the third day, I noticed the problem late because I was already buried in the report, but I eventually chose the smallest next step for the following work period. There was also a day without a new revision request, so there was no real chance to use the plan.",
+      "stage": "work_track_opportunities_and_use"
+    },
+    {
+      "controller_key": "work_track_effects_and_burden",
+      "doctor": "The plan gave you a response on all three applicable days, although you caught one of them late. How did it affect the work pressure?",
+      "exchange_id": "v3_e08",
+      "patient": "It stopped me from trying to fix the entire report at once, and I felt less scattered for a while. The request was still there, though, and later I still wanted to get away. Remembering the step took effort. On the day I noticed late, making the choice felt like another job because I was already overloaded. I did not use a worksheet, an app, or an extra work period, and I do not want another system to keep up. I smoked later on some of those days, so I cannot say that the work step reduced my smoking.",
+      "stage": "work_track_effects_and_burden"
+    },
+    {
+      "controller_key": "evening_track_opportunities_and_access",
+      "doctor": "The work step briefly made you feel less scattered, but it also took effort and did not clearly reduce your smoking. Tell me what occurred during the evening situations.",
+      "exchange_id": "v3_e09",
+      "patient": "There were three strong urges connected with unfinished work. I kept the cigarettes in a closed container outside the room where I worked, so they were not beside me, but I knew exactly where they were. The first time, I left without the pack, took a pause, and came back to do one small thing. The second time, I paused and then ended work for the night. The third time, I noticed myself looking toward the kitchen, hesitated, stepped away, and returned to the report. Later, I went to get the cigarettes and smoked.",
+      "stage": "evening_track_opportunities_and_access"
+    },
+    {
+      "controller_key": "evening_track_function_and_outcome",
+      "doctor": "Each pause interrupted the immediate trip to the cigarettes, although you eventually smoked after the third one. What difference did the pauses make?",
+      "exchange_id": "v3_e10",
+      "patient": "They gave me a real interruption, and sometimes I felt as though I had permission to stop for a minute. Moving the cigarettes broke the direct path from my desk to the balcony, but I could still reach them, and I still wanted an escape. The pressure was waiting when I returned to the report. When I was tired, the whole process felt like too many steps. I did not smoke immediately after the first pause. After the second pause, I smoked later rather than right away. The third time, I went back, finished one thing, and then smoked one cigarette.",
+      "stage": "evening_track_function_and_outcome"
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "evening_track_function_and_outcome_followup_1",
+      "stage": "evening_track_function_and_outcome",
+      "doctor": "And what happened at home?",
+      "patient": "I did not buy another pack that night or continue smoking all evening, but afterward I moved back toward five or six cigarettes a day."
+    },
+    {
+      "controller_key": "recent_functional_analysis",
+      "doctor": "Please describe the latest difficult evening from beginning to end.",
+      "exchange_id": "v3_e12",
+      "patient": "I was at home late and had gone back to an unfinished report when another revision request arrived. I was alone, exhausted, frustrated, and restless, and my shoulders felt tight. I noticed that I was looking toward the kitchen and thinking about getting away for a few minutes. I thought, \"I need five minutes where nobody needs anything.\" The cigarettes were in the closed container outside the work room, so I had to go and get them, but I knew where they were. I opened the pack, went onto the balcony, and smoked.",
+      "stage": "recent_functional_analysis"
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "recent_functional_analysis_followup_1",
+      "stage": "recent_functional_analysis",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "My shoulders loosened somewhat, and I had about ten minutes away from the report. Afterward, the report was still unfinished, the request was still there, and I was still tired. I did not feel any more able to do the work."
+    },
+    {
+      "controller_key": "underlying_pressure_and_patient_meaning",
+      "doctor": "The cigarette gave you a short break and eased some tension, but it did not restore your energy or make the report more manageable. What did the pressure mean to you at that moment?",
+      "exchange_id": "v3_e14",
+      "patient": "It meant that the work was unfinished, more was being added, I was tired, and I was dealing with it alone. I wanted a few minutes away and permission to stop. It feels simple and immediate to me, and I do not think there is some deeper issue that needs to be uncovered.",
+      "stage": "underlying_pressure_and_patient_meaning"
+    },
+    {
+      "controller_key": "lapse_and_relapse_review",
+      "doctor": "I would describe the cigarette after the pause as a lapse, meaning one slip or cigarette, within a relapse, meaning the wider return toward regular smoking. How did you view that cigarette afterward?",
+      "exchange_id": "v3_e15",
+      "patient": "I saw it as one slip, but I also know that I am smoking regularly again, so I am not pretending the larger pattern has gone away. I did not decide that everything was ruined, hide what happened, or wait until Monday to deal with it. That cigarette did not erase the four years when I was smoke-free, and it did not mean that I had to spend the rest of the night smoking.",
+      "stage": "lapse_and_relapse_review"
+    },
+    {
+      "controller_key": "readiness_and_ambivalence",
+      "doctor": "How are you feeling now about changing your smoking?",
+      "exchange_id": "v3_e16",
+      "patient": "I hate feeling that cigarettes are in charge again, and I remember how good I felt when I was smoke-free. At the same time, when I am completely overwhelmed, smoking a cigarette is still the quickest way I know to stop for a moment. I am thinking about quitting, but I am not ready to choose a date or promise that I will not smoke at all.",
+      "stage": "readiness_and_ambivalence"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is that the main sequence is direct and practical. The work expands or remains unfinished, and being tired and alone with it increases the pressure until you want a brief escape and permission to stop. Both the work decision and the evening pause helped at certain moments, but they became harder to use when you were exhausted, and neither led to a clear, lasting reduction in smoking. What should I change in that understanding?",
+      "exchange_id": "v3_e17",
+      "patient": "Most of that sounds right, but I would put being overwhelmed, being alone, and needing a way out ahead of the craving itself. Moving the cigarettes made me pause, but it did not remove the reason I wanted to leave. Parts of both plans helped, but they were too much when I was worn out. I do not want anyone saying this is fixed or acting as though I can control every cigarette. If I stop working, I also want the circumstances considered before anyone says I was avoiding the work. On a different hard night, tea and one small work task did help.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_treatment_options_and_real_world_fit_objection",
+      "doctor": "Your correction suggests addressing the growing work earlier while also changing what happens when you first feel the need to leave. You would use only the request and report at your regular desk, with no worksheet, app, special device, partner involvement, or monitoring. This would not require a quit date, a promise not to smoke, extra work, or an expectation that smoking would decrease. What concerns you about trying this in your daily life?",
+      "exchange_id": "v3_e18",
+      "patient": "The work part still sounds like one more rule I have to remember. When I am already overwhelmed, I do not want to sort anything or write anything down. If I close the report while work is unfinished, I may just be putting it off, and I do not want stopping to be treated as proof that the problem is settled. The evening part sounds like a relaxation routine with several steps, and I probably will not do all of that when I am exhausted.",
+      "stage": "initial_treatment_options_and_real_world_fit_objection"
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "initial_treatment_options_and_real_world_fit_objection_followup_1",
+      "stage": "initial_treatment_options_and_real_world_fit_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I will not time anything, keep a record of my smoking, or ask my partner to watch me."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "initial_treatment_options_and_real_world_fit_objection_followup_2",
+      "stage": "initial_treatment_options_and_real_world_fit_objection",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I might try something shorter if I do not have to promise that I will not smoke."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your concerns match what happened this week: remembering extra rules, sorting the work, recording details, and completing a formal exercise could add strain when you are already overloaded. For the revised work plan, use the first real revision message or first clear sign during ordinary work that the request is growing, on no more than three workdays next week. Read the request and the relevant section of the report once. Are you willing to try these limited revisions for one week?",
+      "exchange_id": "v3_e21",
+      "patient": "Yes, I can try the revised plans for one week within those limits. I can use the work limit on as many as three workdays and try the changed way of leaving work during the next three evening work situations. I can keep the cigarettes in the new place and try changing out of my work clothes. I can try the agreed step, but I may still smoke. It may fit without changing the urge itself. I will not keep records or have my partner check on me. I can come back and explain what happened without treating any smoking as proof that I failed.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "plan_review_and_continuity",
+      "doctor": "The two revised plans will replace the earlier versions for this limited one-week trial, and I do not interpret the earlier mixed outcome as resistance or failure. Separately, I will review whether the fixed cigarette location interrupted immediate access or simply shifted the route, whether the ordinary change at the end of work provided a real exit and permission to stop, whether it became too demanding when you were tired, whether the pressure changed when you returned or ended work, and what happened with smoking during and after each relevant situation. Does this maintain the distinctions and limits that matter to you?",
+      "exchange_id": "v3_e22",
+      "patient": "Yes. I want what happened with the work, whether I was avoiding it, whether I got a real break, how easy the cigarettes were to reach, and whether I smoked considered separately. I do not want anyone saying the problem is fixed or calling last week's mixed result a failure. One cigarette does not cancel the four years when I was smoke-free. If some part does not work for me, I want to be able to change it, pause it, or leave it undecided.",
+      "stage": "plan_review_and_continuity"
+    }
+  ],
+  "doctor_close": "We focused today on the sequence you have been experiencing: work grows or remains unfinished, you are tired and alone with it, you need a way to step away and feel permitted to stop, and smoking provides a short break without making the report easier. During the coming week, you will try one limited response to work on no more than three days when the work situation actually arises, and you will try the simpler end-of-work change during the next three relevant evening situations. If you smoke, we will use what happened to understand whether the plan fits rather than judge the week as a success or failure.",
+  "patient_close": "That is what I agreed to. I will try the two revised plans only in those limited situations, without promising not to smoke, timing or recording anything, or involving my partner."
+}

@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_6f77d47e6193a341",
+  "profile_id": "pt_6f77d47e6193a341",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_and_interval_review",
+      "stage": "opening_and_interval_review",
+      "doctor": "How have smoking and the plans from our last visit gone since we met?",
+      "patient": "I am still smoking. There has not been any period when I went without cigarettes. One evening felt easier, but only because work finished at the usual time. I did not intentionally do either plan. I still do not know whether I want to quit."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "What has your recent cigarette use been like?",
+      "patient": "I smoked about forty-five minutes ago. Most workdays, it is three or four cigarettes, though some days it is only one or two. On weekends, I might smoke one late in the day or not smoke at all. The first one is usually sixty to ninety minutes after I wake up, and it is later on weekends."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_functioning_and_safety",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "Please tell me what happens when you wait several hours to smoke, including how you are functioning and whether you have had any safety concerns.",
+      "patient": "The urges are pretty mild. They come and go, and I can usually wait for several hours. Sometimes I get impatient or snap at people, but honestly, that seems more connected to aggravating work than to not smoking. I have not felt restless, and there has been no change in my sleep, appetite, or concentration. I am still working and taking care of normal responsibilities. I am worn out after work, but I am functioning. I have not felt unsafe or suicidal, and I have been able to care for myself."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "substance_and_cessation_history",
+      "stage": "substance_and_cessation_history",
+      "doctor": "Please describe any substance use connected with the recent situations and your history with tobacco products and quit-smoking aids.",
+      "patient": "There was no alcohol or cannabis in those situations. I sometimes smoke cannabis on weekends, but it is not daily, and I see it as separate from my cigarette use. Cigarettes are the only tobacco product I use. I do not vape or use cigars, chewing tobacco, or hookah. I have never tried a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "email_plan_opportunity_and_use",
+      "stage": "email_plan_opportunity_and_use",
+      "doctor": "What happened with late-revision messages and the desk boundary we had discussed?",
+      "patient": "There was not really the right situation. Before I left, one message came in, but it was just a small correction. I fixed that and went home without thinking through the steps. The big revision arrived after I was already home. I opened it for a moment, then shut the laptop because I was tired."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "email_plan_burden_context_and_effects",
+      "stage": "email_plan_burden_context_and_effects",
+      "doctor": "How did the timing and effort involved affect your ability to use the plan or notice any result from it?",
+      "patient": "Even the quick decision at work felt like one more thing to handle when I was trying to get out the door. Once I was home, I had no energy left, and opening the message felt like work pushing back into my evening. I cannot say the plan changed anything. The evening that went better was easier because work ended normally. I did close the message at home, but I was already exhausted, and I did not smoke any differently that day."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "email_plan_appraisal",
+      "stage": "email_plan_appraisal",
+      "doctor": "How much additional pressure did dealing with the email create for you?",
+      "patient": "It did not keep me working much longer. Still, deciding how to handle it felt like a fresh assignment. I could see myself worrying about whether I had done the steps correctly, and I do not want that."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "doctor_acknowledges_nonuse",
+      "stage": "doctor_acknowledges_nonuse",
+      "doctor": "The intended desk cue never occurred: the only message before you left was minor, and the substantial revision came after you were home and depleted. That means the desk test was not initiated in its intended setting. Briefly opening and closing the later message does not count as completing that test, and the non-initiation points to a timing and burden problem rather than resistance or failure.",
+      "patient": "Right. I was trying to be finished with work, and the plan felt like extra work at the worst possible time."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "recent_smoking_episode",
+      "stage": "recent_smoking_episode",
+      "doctor": "Please walk me through the difficult work evening that was followed by a cigarette.",
+      "patient": "I was not thinking about the wording we had discussed. I just wanted a few minutes of quiet. I was home by myself when a new request came in after I thought I was done for the day. I felt annoyed, tired, and boxed in, and my shoulders were tight. I remember thinking, \"I need five minutes when nobody needs anything from me.\" My cigarettes were in my coat pocket, so I went to the window and smoked."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "smoking_episode_effects_and_warnings",
+      "stage": "smoking_episode_effects_and_warnings",
+      "doctor": "What did you notice about the lead-up, the immediate effect of smoking, and what remained afterward?",
+      "patient": "Thinking about the window was the first sign. With the cigarettes right there in my coat, going over and smoking felt nearly automatic. It gave me a quiet break, and I did not have to look at the request for a few minutes. Some tension let up. I cannot tell how much came from nicotine and how much came from stopping and being alone. The work request was still there afterward, and I was still tired."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "coping_access",
+      "stage": "coping_access",
+      "doctor": "What support from your earlier quit attempt felt available in that moment?",
+      "patient": "None of it, really. I was too tired to walk, make food, or call my sister. Those things had helped during the older quit attempt, but I could not see myself doing them that evening."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "lapse_framing_review",
+      "stage": "lapse_framing_review",
+      "doctor": "How did the lapse-recovery wording sit with you this time?",
+      "patient": "I did not consciously use it. I also did not tell myself I had ruined everything, but I kept smoking about the same. The word \"lapse\" seemed wrong because I had not stopped smoking beforehand. I do not want that word turned into some rule I have to follow."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "Your concern is reasonable. Clinically, a lapse usually refers to an isolated return to smoking after abstinence. Since you had not entered a period of abstinence, this event is better called a smoking episode. These terms should organize what happened, not judge you or create a requirement.",
+      "patient": "Yes, that makes more sense. I do not want either label used to criticize me or tell me what I have to do."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "underlying_pressure_and_uncertainty",
+      "stage": "underlying_pressure_and_uncertainty",
+      "doctor": "What did you most want from smoking in that moment, and what remains unclear to you about the relief?",
+      "patient": "Mostly, I wanted to get away from work and have an actual private break. Standing alone at the window and feeling like the day was finally over may matter as much as the cigarette. Nicotine probably plays some part, but I cannot pull it apart from the pause and the familiar routine. I do not think there has to be some deeper reason behind it."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "changed_factors",
+      "stage": "changed_factors",
+      "doctor": "What has been different around these episodes since our last conversation?",
+      "patient": "The late requests from work are harder to predict, and I have less energy by the time I get home. The cigarettes are still easy to grab. Nothing major has changed at home or with my health, alcohol, or cannabis use. That easier evening was simply a day when work ended on time."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "current_view_and_readiness",
+      "stage": "current_view_and_readiness",
+      "doctor": "Where do you find yourself now when you think about smoking and the possibility of stopping?",
+      "patient": "I hate the smell, and I do not like how mindless it can become. But smoking also gives me a private pause and makes the workday feel over. I am not agreeing to quit or cut down, and I need smoking to stay my decision. I am open to understanding what happens, but that should not be taken as me signing up for a quit plan."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "prior_plan_status",
+      "stage": "prior_plan_status",
+      "doctor": "I want to record the earlier plans accurately. The kitchen transition was used twice and remains paused because it became burdensome when you were tired and did not clearly change cigarette frequency, although it did interrupt the movement toward the window. Its original form was not accepted and had already been revised before those uses. The earlier desk plan is now under reconsideration because even the shortened version can add burden and feel like a quota. The former lapse-recovery framing may have prevented immediate escalation in the past, but smoking continued, and you did not intentionally use it during this episode. Does that summary match your experience?",
+      "patient": "It does. Please leave the kitchen and the home-transition ideas alone unless I bring them up. If I use only part of something, I also do not want that called a failure."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "My tentative formulation is that an unexpected work demand after the day appeared finished brought fatigue, annoyance, muscle tension, and a boxed-in feeling. The primary need was privacy and a genuine interruption. Being alone, having cigarettes in your coat, thinking about the window, and knowing the familiar routine then made smoking easy and automatic. The cigarette provided several quiet minutes and eased some tension, but it did not remove the work or fatigue. We cannot separate the effects of nicotine, solitude, the window, the interruption, the ritual, and the sense of closure from this episode. We also cannot infer whether a work boundary would affect feeling trapped, the urge, or smoking, because neither active plan was meaningfully carried out in its intended context. What needs correcting in that formulation?",
+      "patient": "That is mostly right. The first thing is wanting work to leave me alone and getting a real break. Smoking comes after that. I barely used either plan. The email step can feel like more work, and the lapse wording did not make sense when I was already smoking. Nothing much changed in my usual pattern, and I still do not know whether I want to quit."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "formulation_boundaries",
+      "stage": "formulation_boundaries",
+      "doctor": "I will keep the formulation provisional and limited to what you reported. This visit does not support adding explanations involving trauma, grief, identity, personal worth, or an unreported deeper cause. I also cannot attribute the occasional irritability to nicotine withdrawal when frustrating work remains a plausible explanation.",
+      "patient": "Good. I only want us to work with what I have actually told you."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "planning_framework",
+      "stage": "planning_framework",
+      "doctor": "You do not need to make a quitting decision today. Given that you are not committed to abstinence or reduction, my recommendation will stay narrowly focused on learning about the link between late work demands, the need for a private break, and smoking. It will not restrict smoking or purchasing, and it will not assume that urges or cigarette use will decrease.",
+      "patient": "That distinction matters to me. I can pay attention to the pattern without agreeing to change how much I smoke."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "initial_options",
+      "stage": "initial_options",
+      "doctor": "The initial upstream part used only a substantial revision email that arrived before you left work. You would read it once, decide whether it belonged to the current work period or the next one, close it at a stopping point, and leave the rest until the next work period. It required no next-step list, separate worksheet, daily record, or practice on unrelated days. The original limit was up to two qualifying occasions over about two weeks. If even the current-versus-next decision felt like a new assignment, you could simply close the message and leave. Review would focus on whether this created a boundary without lengthening your workday and whether the trapped feeling, urge, or smoking happened to change, with no improvement assumed.",
+      "patient": "I follow the idea. The problem is that even a small step like that can feel like one more job when I am already overloaded."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "initial_home_option",
+      "stage": "initial_home_option",
+      "doctor": "The initial home part targeted the sequence after a late work demand. Before going toward the window, you would leave your coat and cigarettes near the entrance, change out of work clothes in a private room, and take a short shower or another private transition for about ten minutes. You would then decide whether to smoke, with smoking still entirely permitted. There was no cigarette disposal, purchase restriction, or required delay, and if you were too tired to shower, you would skip it. The purpose was to see whether a private transition interrupted the window routine and provided a genuine break, without predicting a change in urges or smoking.",
+      "patient": "I understand how it is different from the desk idea. Still, either one could become another thing I am supposed to get done."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "genuine_objection",
+      "stage": "genuine_objection",
+      "doctor": "What makes these proposals least workable for you?",
+      "patient": "The desk step is still work when I am overloaded, and I do not want to owe you two tries. A shower sounds like a chore when I am exhausted. I also will not agree that moving my cigarettes or finishing some activity has to happen before I can smoke. Maybe I could think back on what happened after a cigarette, but I cannot promise that doing that would change anything."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "material_revision_upstream",
+      "stage": "material_revision_upstream",
+      "doctor": "Those limits call for a material revision. I am removing the shower and cigarette-access proposal, and two uses will not function as a quota. For the work boundary, consider only one real opportunity at a time, and only when a substantial late-revision email arrives before you leave work. Read it once, decide only whether it belongs to the current or next work period, and close it. Do not create a next-step list or organize the remaining workload. This earlier trigger fits your episode better because once you were home, exhaustion made any work-related task feel intrusive. If even the single decision adds labor or makes you feel more trapped, close the message immediately and leave. We may review no more than two qualifying opportunities, but you do not need to seek or complete a second one. How does this revision feel?",
+      "patient": "It sounds less demanding. I could consider doing it if the right email actually comes in. I still need to be able to stop right away if it starts feeling like more work."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "material_revision_proximal",
+      "stage": "material_revision_proximal",
+      "doctor": "You can stop immediately. I am retiring the untried shower, clothing-change, and cigarette-access proposal because it adds a burdensome task before smoking and does not fit what you could tolerate when exhausted. The revised later component changes neither cigarette access nor what you must do before smoking. After a cigarette connected with an unexpected late work demand, or later if the episode comes naturally to mind, you may briefly look back at it. The relevant opening could be the late request, the thought about needing five minutes alone, or noticing yourself move toward the window.",
+      "patient": "That sits better with me. It does not ask me to make food, shower, move the cigarettes, or show that I completed something."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "revised_smoking_episode_review",
+      "stage": "revised_smoking_episode_review",
+      "doctor": "If looking back feels neutral and worthwhile, briefly identify what occurred just before smoking, what the cigarette and routine provided at that moment, and what was left unchanged afterward. In your reported episode, that would include the late work request, the private interruption and partial easing of tension, and the work and tiredness that remained. We will call it a smoking episode rather than a lapse unless it follows abstinence. There is no restart decision, required delay, purchase rule, or conclusion that everything has been ruined. You can then continue with your ordinary activity or tell me about it at follow-up.",
+      "patient": "I might be able to think through it afterward, as long as it feels neutral. I do not expect that to make me smoke less."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "revised_review_boundaries",
+      "stage": "revised_review_boundaries",
+      "doctor": "A reduction in smoking is not an expected outcome. Use no more than one brief review of a relevant episode, and do not review every cigarette. You may reflect privately or wait and discuss it here. There will be no written log, worksheet, app, purchase check, or monitoring by your sister, family, supervisor, or anyone else. Skip the review if it feels shaming, confusing, burdensome, coercive, controlling, or like a performance test. Clinically, I will use your account to assess whether you noticed an early opening in the sequence, whether the episode led immediately into all-or-nothing escalation, whether pack purchasing became automatic without imposing a no-buy rule, and whether this framing was acceptable. Ongoing cigarette frequency and abstinence will be evaluated separately.",
+      "patient": "I can notice what set things in motion when doing that does not feel controlling. If it does, I will leave it alone and decide later whether I want to talk about what happened."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "bounded_agreement",
+      "stage": "bounded_agreement",
+      "doctor": "The agreement is intentionally narrow. If a substantial late-revision email arrives before you leave work, you may use the simplified boundary, one opportunity at a time, with no quota and permission to stop immediately. Separately, after a cigarette associated with late work, you may briefly review the episode only when doing so feels credible, neutral, and useful. Neither component represents agreement to quit or reduce smoking. Does that capture what you are willing to do?",
+      "patient": "Yes. If the right email comes in, I am willing to try the small boundary, provided I can drop it the moment it feels like extra work. After a cigarette, I may notice what led up to it if that does not feel coercive. I am not promising to quit, cut down, or change my smoking."
+    },
+    {
+      "exchange_id": "v3_e29",
+      "controller_key": "plan_boundaries_and_status",
+      "stage": "plan_boundaries_and_status",
+      "doctor": "To make the limits explicit, the plan contains no quit date, required abstinence, reduction target, medication, nicotine product, daily diary, worksheet, app, or formal tracking. No family member, sister, supervisor, peer, or anyone else will monitor you. There is no cigarette disposal, temporary purchase restriction, required delay, shower, clothing change, kitchen task, walk, or meal-preparation requirement. Smoking remains your choice. Stop either active component if it raises distress, feels trapping, or becomes a performance test. Only the simplified desk boundary and optional smoking-episode review remain active. The earlier desk version was revised, the lapse framing was relabeled and substantially changed, and the kitchen and earlier home plans remain paused. Does this preserve your boundaries?",
+      "patient": "Yes, that is what I mean. If I skip something, stop halfway, or decide it is not helping, I do not want anyone to take that as proof that I am not trying."
+    },
+    {
+      "exchange_id": "v3_e30",
+      "controller_key": "follow_up_plan",
+      "stage": "follow_up_plan",
+      "doctor": "We will meet again in about two weeks. I will first determine whether a qualifying substantial email arrived before you left work. If one did, we will distinguish non-initiation from partial or complete use and review the exact steps taken, omitted, or stopped. We will examine whether the boundary provided a stopping point, prolonged the workday, altered the trapped feeling, or added pressure. If a relevant smoking episode occurred, we will rely on your account rather than assume the optional review helped. We will separately evaluate the review's acceptability, any immediate escalation or pack purchasing, and your ongoing smoking pattern. No opportunity, non-use, partial use, or stopping because of poor fit will be treated as failure. The kitchen and other home-transition plans will remain paused unless you request them. We will also revisit how you feel about quitting without pressing you for a quit date or reduction commitment.",
+      "patient": "That is fine. I may be able to tell you what felt manageable and what did not. I am not expecting to be abstinent, smoke fewer cigarettes, or have made up my mind about quitting by then."
+    }
+  ],
+  "doctor_close": "You have done enough careful work today, and no decision about quitting is required before our next visit. If the specific email situation occurs, use only the small boundary we agreed on, and close the message and stop if it begins to feel like more work. After a cigarette, look back at the episode only when doing so feels neutral and useful. Bring back whatever happened, including what helped, added burden, made no difference, or was not used. I will treat each outcome as information about fit rather than a measure of your effort or commitment.",
+  "patient_close": "Okay, that works."
+}

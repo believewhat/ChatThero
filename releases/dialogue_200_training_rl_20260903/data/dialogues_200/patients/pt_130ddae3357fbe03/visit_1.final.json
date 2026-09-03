@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_130ddae3357fbe03",
+  "profile_id": "pt_130ddae3357fbe03",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would be useful for us to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "I want to talk about quitting nicotine as well. It feels harder this time.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "You are considering quitting while still feeling a strong pull toward smoking. Please walk me through your current cigarette use, from the first one of the day to the most recent one.",
+      "exchange_id": "v1_e02",
+      "patient": "I am still smoking. I have not been able to stop yet. The last cigarette was about an hour ago. Most days I have five or six, although work stress can push that higher. I usually wait about forty-five minutes to an hour after waking before the first one.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "other_nicotine_and_reason_for_visit",
+      "doctor": "Tell me about any other tobacco or nicotine use and what is making quitting matter to you now.",
+      "exchange_id": "v1_e03",
+      "patient": "No. Cigarettes are the only tobacco or nicotine product I use. I am tired of arranging parts of my day around smoking. The urges seem more obvious lately too. I can delay one, but then wanting it keeps pulling my attention away.",
+      "stage": "other_nicotine_and_reason_for_visit"
+    },
+    {
+      "controller_key": "prior_attempts",
+      "doctor": "What have your efforts to stop or cut down looked like so far?",
+      "exchange_id": "v1_e04",
+      "patient": "Mostly I have thought about quitting and skipped a cigarette now and then. I have never really tried to quit completely.",
+      "stage": "prior_attempts"
+    },
+    {
+      "controller_key": "craving_and_mood_during_delay",
+      "doctor": "What do you notice when you put off a cigarette?",
+      "exchange_id": "v1_e05",
+      "patient": "The urge hangs around. I get restless and on edge. I can tolerate it, but ignoring it is difficult. Sometimes I snap at people. I would not call myself depressed. Maybe there is some anxiety, but mostly I feel wound tight and want to smoke.",
+      "stage": "craving_and_mood_during_delay"
+    },
+    {
+      "controller_key": "symptom_timing_sleep_concentration_appetite",
+      "doctor": "It sounds uncomfortable but still manageable. What happens as you go longer without smoking?",
+      "exchange_id": "v1_e06",
+      "patient": "After a few hours, it starts building and then comes in waves. It may fade if I wait, but it usually returns. I sleep normally and do not wake up wanting a cigarette. My focus is mostly fine, though a strong urge can make me reread things. My appetite seems the same.",
+      "stage": "symptom_timing_sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "ordinary_functioning",
+      "doctor": "How does smoking or wanting a cigarette affect your usual day?",
+      "exchange_id": "v1_e07",
+      "patient": "I still do what I need to do. I just stop in the middle of things or find a reason to go outside. It is irritating, and it can drag out my work.",
+      "stage": "ordinary_functioning"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "What experience have you had with nicotine patches, nicotine gum, lozenges, varenicline, or bupropion?",
+      "exchange_id": "v1_e08",
+      "patient": "None. I have never used patches, nicotine gum, lozenges, varenicline, or bupropion. Prescription tablets make me a little cautious, but I have not tried any quit aid.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "recent_episode_trigger",
+      "doctor": "Think of one recent cigarette. What was happening when the urge became noticeable?",
+      "exchange_id": "v1_e09",
+      "patient": "Two days ago, I was working when a message came in about something I had not finished. The moment I read it, I wanted to step away for a while.",
+      "stage": "recent_episode_trigger"
+    },
+    {
+      "controller_key": "recent_episode_body_emotion_and_thought",
+      "doctor": "What did you experience in that moment?",
+      "exchange_id": "v1_e10",
+      "patient": "My chest tightened, and I felt tense and annoyed. I remember thinking, \"I cannot deal with this right now.\" It was not some big thought about what kind of person I am.",
+      "stage": "recent_episode_body_emotion_and_thought"
+    },
+    {
+      "controller_key": "recent_episode_access_and_action",
+      "doctor": "Take me through what you did next, including how you got the cigarette.",
+      "exchange_id": "v1_e11",
+      "patient": "The cigarettes were already in my bag. No one gave me one, and alcohol was not involved. I read the message again, got even more irritated, grabbed the bag, and went outside alone. Then I smoked the entire cigarette.",
+      "stage": "recent_episode_access_and_action"
+    },
+    {
+      "controller_key": "recent_episode_effect",
+      "doctor": "What was different after smoking?",
+      "exchange_id": "v1_e12",
+      "patient": "The urge eased, and I got a break. Maybe for five minutes. The unfinished work and the message were waiting when I came back. I was not really calm. I had just been away from it briefly.",
+      "stage": "recent_episode_effect"
+    },
+    {
+      "controller_key": "warning_signs_and_existing_coping",
+      "doctor": "Looking back, what signaled that you were moving toward smoking, and what has ever helped you pause that process?",
+      "exchange_id": "v1_e13",
+      "patient": "Reading the message over and over was one sign. Looking toward my bag was another. Sometimes I get water and wait ten minutes, and the urge drops. I do not always think of doing it, though. I have never used it as part of an actual quit attempt.",
+      "stage": "warning_signs_and_existing_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "How do you understand what was pushing you toward that cigarette?",
+      "exchange_id": "v1_e14",
+      "patient": "It was probably a mix. I could feel the physical urge, but I also wanted an excuse to stop looking at the problem. I honestly cannot tell which started first.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "readiness_and_concerns",
+      "doctor": "What feels most concerning when you imagine stopping?",
+      "exchange_id": "v1_e15",
+      "patient": "The cravings worry me, and so does getting irritable. I want to quit. I am just not ready to say I will do everything perfectly or pick a quit date today.",
+      "stage": "readiness_and_concerns"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "You have described frustration and feeling wound up without depression. Have you had thoughts of harming yourself, a severe change in mood, or any time when you did not feel safe?",
+      "exchange_id": "v1_e16",
+      "patient": "No. I have not thought about hurting myself, and I have not felt unsafe. I am frustrated, but I am still functioning.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "Here is how I am putting the information together. You also notice restlessness, irritability, feeling wound up, and occasional difficulty concentrating, while sleep, appetite, general mood, and overall functioning remain largely intact. In the recent episode, a work message was followed by tension, chest tightness, frustration, and a wish to leave the task, while a physical urge was also present. What would you correct in that summary?",
+      "exchange_id": "v1_e17",
+      "patient": "Most of it fits. I would change the part about calming down. The cigarette mostly gives me a reason to leave for a few minutes. I do get irritable, but I cannot say nicotine causes it every time. Otherwise, yes, that is close.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "That correction is important. The cigarette appears to offer escape more reliably than calm, and we should not attribute every irritable moment to nicotine. Several things remain unknown: whether the same craving and irritability pattern occurs away from work, how social situations or drinking affect your smoking, whether your other cigarettes also function as breaks, and what a longer period without smoking would be like for you. We may later need to address the work pressure with its own structured problem-solving. For now, we do not need to force a conclusion about whether craving or the wish to escape comes first.",
+      "exchange_id": "v1_e18",
+      "patient": "That sounds fair. I do not know how those situations would go yet. Even in the work example, the order is hard for me to sort out.",
+      "stage": "remaining_uncertainties"
+    },
+    {
+      "controller_key": "formulation_to_options",
+      "doctor": "A quit date is not required today. Based on what you described, I recommend examining the two parts of the pattern separately: first, whether movement changes the physical urge and tension, and second, whether you can keep a real work break while interrupting the automatic move from the bag to smoking. This would gather useful information without requiring perfect abstinence.",
+      "exchange_id": "v1_e19",
+      "patient": "That feels more doable than being told I have to stop immediately.",
+      "stage": "formulation_to_options"
+    },
+    {
+      "controller_key": "initial_option_one",
+      "doctor": "For the physical urge, my initial recommendation is a brief movement practice in a private place away from work. Once each day for seven days, you would walk slowly for two minutes while relaxing your jaw, shoulders, and hands. If paying attention to breathing feels uncomfortable, you could walk normally and focus on what you see around you. There would be no worksheet or app. How does that recommendation sound to you?",
+      "exchange_id": "v1_e20",
+      "patient": "I could probably do it at home where no one is watching. Is there a certain place you have in mind?",
+      "stage": "initial_option_one"
+    },
+    {
+      "controller_key": "initial_option_one_feasibility_and_safety",
+      "doctor": "Any private area where you can safely walk for five minutes is suitable, and no equipment is needed. Do not practice while driving or during any activity that requires your full attention for safety. New or severe chest tightness, especially with major trouble breathing, faintness, or other concerning symptoms, needs medical assessment rather than being treated as part of a craving exercise. Would the home space you mentioned be workable?",
+      "exchange_id": "v1_e21",
+      "patient": "Yes, I have enough room to walk around there. I just do not want to make myself do it every day.",
+      "stage": "initial_option_one_feasibility_and_safety"
+    },
+    {
+      "controller_key": "initial_option_two_and_objection",
+      "doctor": "For the work pattern, my initial recommendation is to intervene when you first catch yourself rereading a message or looking toward the bag. Keep the bag closed, place it beyond arm's reach, and leave it behind when you take a ten-minute break in the indoor hallway. Then return to the task and make a deliberate decision about whether to smoke. This work-specific step would not treat every withdrawal symptom or guarantee abstinence. What concerns do you have about using it?",
+      "exchange_id": "v1_e22",
+      "patient": "I could use the hallway. Still, doing this every day sounds like homework. The breathing part also feels like one more thing I might mess up. I do not want my manager pulled into anything about my smoking, and I am not going to keep track of every urge. Once or twice might be okay. I am still not choosing a quit date.",
+      "stage": "initial_option_two_and_objection"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Those limits are reasonable and tell us the initial plan was too burdensome, not that you lack effort. During the next week, use the movement practice only twice at home, when an urge is noticeable but still manageable. If the urge becomes too intense, stop without treating that as a personal failure. If no safe break is available, do not attempt this while driving, near hazards, or during a task requiring full attention. How does this smaller version fit for you?",
+      "exchange_id": "v1_e23",
+      "patient": "I can do two walks at home and try one hallway break at work without taking the bag. That is as far as I want to go. I am not setting a quit date or promising to stop completely.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "bounded_agreement",
+      "doctor": "Then we have a narrow, meaningful agreement rather than a commitment to immediate abstinence or flawless follow-through. You are currently smoking and are willing to try two nonmedication strategies: two private movement trials and one work break without the cigarette bag. We are not adding medication, nicotine replacement, daily practice, written urge tracking, or involvement from your manager or partner.",
+      "exchange_id": "v1_e24",
+      "patient": "Yes. I am only agreeing to those two walks and that one work break. For now I am only trying the small step, and I may still smoke.",
+      "stage": "bounded_agreement"
+    },
+    {
+      "controller_key": "review_plan_and_poor_fit_boundaries",
+      "doctor": "When we meet again in about one to two weeks, we will evaluate the two strategies separately instead of judging everything by cigarette count. For the movement trials, we will review whether you could tolerate them, whether the craving changed during the ten-minute period, and whether you experienced dizziness, panic, chest discomfort, consistently increased distress, or no useful effect. If either strategy begins to feel like a perfectionistic duty, I will consider that a sign of poor fit. How does that plan sound to you?",
+      "exchange_id": "v1_e25",
+      "patient": "That works. I want us to look at what really happened, not turn it into something I either passed or failed.",
+      "stage": "review_plan_and_poor_fit_boundaries"
+    }
+  ],
+  "doctor_close": "You are leaving with a small experiment, not a promise: two private movement trials and one work break without bringing the cigarette bag. If you smoke afterward, tell me how the sequence unfolded so we can adjust the plan rather than treat it as a moral failure. We will track the craving, the work pressure, and the smoking outcome separately. You do not need to choose a quit date today, and we will review what happened together at the next visit.",
+  "patient_close": "Okay. I can agree to that small, limited experiment."
+}

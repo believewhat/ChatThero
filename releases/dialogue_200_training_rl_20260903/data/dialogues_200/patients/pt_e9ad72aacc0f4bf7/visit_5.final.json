@@ -1,0 +1,129 @@
+{
+  "patient_id": "pt_e9ad72aacc0f4bf7",
+  "profile_id": "pt_e9ad72aacc0f4bf7",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Welcome back. What has this stretch been like for you?",
+      "exchange_id": "v5_e01",
+      "patient": "Mostly the same. I’m still smoking and using another kind of nicotine pretty often. I haven’t quit. I’ve been tired, so a lot of it just happens without much thought. Still, I’m trying to catch myself noticing it instead of writing the whole thing off.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful to examine today?",
+      "exchange_id": "v5_e02",
+      "patient": "There was this slow line I was standing in. It wasn’t part of my normal routine, and while I waited, smoking crossed my mind. I can’t say I actually had a cigarette then, though.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "Since we last met, do you remember a clear occasion when you put away the last dish and then moved to the counter?",
+      "exchange_id": "v5_e03",
+      "patient": "No, I don’t. The line is the only thing I remember clearly, and there weren’t dishes or that move to the counter. I was somewhere away from my usual routine.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "So far, the queue gives us a remembered smoking thought rather than a remembered cigarette, and the specific opening for the towel plan did not arise clearly. What else do you recall about your tobacco or nicotine use during this period?",
+      "exchange_id": "v5_e04",
+      "patient": "Not one particular incident. I know I kept using both, but I can’t pull out a new cigarette moment and walk you through it. In the line, I remember the thought, not actually smoking. And no, that kitchen moment doesn’t stand out either.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "While you were stuck in that line, what did the idea of smoking seem to offer?",
+      "exchange_id": "v5_e05",
+      "patient": "Maybe just something I know how to do while waiting. Something familiar. It also felt a little like a way to get myself toward whatever came next. But I’m guessing some—I only thought about it. I didn’t do it right there.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "My cautious summary is this: while waiting in a slow queue outside your usual routine, you noticed the idea of smoking but do not remember smoking there. It may have been connected with wanting a familiar activity or a way to shift toward the next thing, although we cannot establish that from a thought alone. You also do not recall the last-dish-to-counter transition, so there was no clear opportunity to use the towel plan. Cigarette use and another form of nicotine are continuing, but the amounts and product details are still unknown. What needs correcting in that summary?",
+      "exchange_id": "v5_e06",
+      "patient": "Nothing about the line. I’m still smoking cigarettes and using the other nicotine pretty regularly. I just don’t know the numbers or how to divide it up for you. And I never clearly got that last-dish moment.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would treat the towel plan as not initiated rather than tried and ineffective. Because the specific transition did not clearly occur, you had no defined chance to begin wiping before smoking. We still do not know what effect the plan would have.",
+      "exchange_id": "v5_e07",
+      "patient": "Yeah, that makes sense. I kept smoking and using the other nicotine, but that exact kitchen moment never showed up clearly for me. So I really don’t know what wiping first would be like.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What part of smoking would be hardest for you to give up?",
+      "exchange_id": "v5_e08",
+      "patient": "The pause, probably. When I’m waiting around or trying to get myself going, smoking gives me one definite thing to do. I don’t like reaching for it without thinking, but losing that routine makes me nervous. Then what do I do with that space?",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "You want to preserve a real pause, yet you are uneasy about the reach happening before you have chosen it. If the pattern stayed as it is, what would trouble you most?",
+      "exchange_id": "v5_e09",
+      "patient": "That the cigarette would keep getting there ahead of me, before I’ve even decided. I’d like to sit through a pause without feeling empty or stalled. I just don’t want the answer to be losing the break and ending up more wound up with no way to move on.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I recommend retaining the original towel plan without adding another strategy. When there is a clear final-dish-to-counter transition, start wiping one surface before smoking, and after that you remain free to decide what comes next. The plan has not yet been used, so we have no basis for calling its approach ineffective, and the thought in the queue does not tell us how it would work in the kitchen. Keeping it limited to one surface also preserves your break rather than turning the evening into a cleaning assignment. What is your reaction to continuing it that way?",
+      "exchange_id": "v5_e10",
+      "patient": "I prefer that to piling on something new. One surface sounds small enough; it doesn’t take over the whole break. I can choose after that. Remembering before my hand is already moving—that’s the part I’m doubtful about.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "Then the limit remains important: the plan applies only when you remember it at that exact transition. If reaching or smoking begins first, or if you forget, there is no make-up task, added wiping, or record to keep. Does that preserve the boundary you want?",
+      "exchange_id": "v5_e11",
+      "patient": "Yes. If I’ve already reached or started smoking, I want to leave it alone. I don’t want cleaning afterward to feel like a penalty for messing up.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Here are the concrete steps: after putting away the final dish, move to the counter with the towel still in your hand and begin wiping one surface before smoking. Once you have started that surface, you may stop or continue. If you forget, begin reaching first, or start smoking first, let that occasion pass without extra cleaning or tracking.",
+      "exchange_id": "v5_e12",
+      "patient": "Okay. Last dish away, towel stays with me, and I start on one surface before a cigarette. Then I get to choose whether I keep wiping. If I’m too late remembering, I leave it there.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. At that precise move from the last dish to the counter, what is most likely to prevent you from starting the wipe first?",
+      "exchange_id": "v5_e13",
+      "patient": "My hand may already be going for the cigarette by the time it occurs to me. Especially when I’m tired, I’m already in motion. The one surface itself seems doable; interrupting myself can feel like one more demand.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "Because remembering may come after the reach has begun, the fallback is to release that occasion immediately. You do not stop to compensate, wipe afterward, or create another task. The plan is used only when it comes to mind in time at the defined transition. How does that fit with your limit?",
+      "exchange_id": "v5_e14",
+      "patient": "That’s realistic. Once I’m reaching or already smoking, trying to make it up would turn it into another chore. And I want that to include no notes about the missed time. Just let it pass.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For our later review, holding the towel, arriving at the counter, or merely remembering will be preparation, not completion. The goal is actually beginning to wipe one surface after the final dish is put away and before smoking starts. If that transition does not occur, the plan has no opportunity to be evaluated. If the reach or smoking comes first, the sequence was not completed, and there is still no catch-up task or tracking. Is that the experiment you are willing to continue?",
+      "exchange_id": "v5_e15",
+      "patient": "Yes. It gives me one actual second to choose instead of making me clean all evening. Starting one surface feels possible. I’m just saying it’ll depend on whether I notice soon enough.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "Please walk me through what you will do at that transition and what happens if you remember too late.",
+      "exchange_id": "v5_e16",
+      "patient": "I put the last dish away, head to the counter with the towel, and begin one surface before I smoke. I can quit wiping or carry on after I’ve started. If I forget, my hand is already reaching, or I’ve started smoking, I drop it. No extra cleaning and no keeping track.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We have agreed to continue one narrowly defined experiment at the final-dish-to-counter transition, with one surface before smoking and no compensation or tracking when remembering comes too late. After beginning that surface, you control whether to stop, continue, or discontinue the plan. At the next visit, we will examine what actually occurred at that transition and then decide together whether this approach should be retained, adjusted, or dropped.",
+      "exchange_id": "v5_e17",
+      "patient": "That’s as far as I’m willing to take it: that one kitchen moment, start one surface, then it’s my choice. I may not remember before I reach. If I don’t, or I’ve already started smoking, I’m not going back to make up for it.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You are keeping this deliberately small and under your control: only the clear transition from putting away the final dish to reaching the counter, only one surface, and then you choose what follows. If you forget or reaching or smoking begins first, there will be no catch-up cleaning or tracking. Next time, we will look at what actually happened at that transition, and you will help decide whether to continue, revise, or stop the plan.",
+  "patient_close": "That’s as far as I’m willing to take it: that one kitchen moment, start one surface, then it’s my choice. I may not remember before I reach. If I don’t, or I’ve already started smoking, I’m not going back to make up for it."
+}

@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_e9ad72aacc0f4bf7",
+  "profile_id": "pt_e9ad72aacc0f4bf7",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to see you again. What has the time since our last visit been like?",
+      "exchange_id": "v4_e01",
+      "patient": "Mostly about the same. I’m still smoking and using nicotine another way too. I haven’t stopped. I do notice the automatic part more now, especially when I’m worn out or trying to make myself get started.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful to examine closely today?",
+      "exchange_id": "v4_e02",
+      "patient": "There was this morning when I woke up way earlier than I wanted. My heart was pounding, my hands were cool, and I felt wide awake in a bad way. I started thinking the whole morning would be a waste. I had a cigarette and used nicotine another way. That keyed-up feeling backed off briefly, but I never fell asleep again.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "Did you clearly reach the planned moment—putting away the last dish and moving to the counter—during this period?",
+      "exchange_id": "v4_e03",
+      "patient": "Not that I can remember. I don’t think that exact moment really came up, so I never had the towel in my hand ready to wipe something before smoking.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_setting",
+      "doctor": "Let’s return to that early morning. What was going on immediately before you wanted nicotine?",
+      "exchange_id": "v4_e04",
+      "patient": "I’d just woken up too early. Nothing else had even gotten going yet. Then I felt my heart hitting hard, noticed my hands were cool, and suddenly I was much too awake.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_action",
+      "doctor": "Walk me through what you did after noticing those sensations.",
+      "exchange_id": "v4_e05",
+      "patient": "I got out of bed, smoked a cigarette, and used nicotine in another form too. For a little bit, I didn’t feel quite so wound up.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_effect",
+      "doctor": "What was different afterward, and what remained the same?",
+      "exchange_id": "v4_e06",
+      "patient": "The too-alert feeling eased some, but only for a while. I still couldn’t go back to sleep. I was still up earlier than I meant to be, thinking the morning might already be ruined.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "That sounds like a frightening and very uncomfortable way to wake up. Aside from the brief easing, what did using nicotine give you in that moment?",
+      "exchange_id": "v4_e07",
+      "patient": "It was something I knew how to do. Better than lying there listening to my heart bang away. It made things feel a little less hopeless, like maybe I could start moving. But honestly, I don’t know if that was the nicotine or just having the usual thing to focus on.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is how I understand it. You woke earlier than intended with a pounding heart, cool hands, and an intense sense of alertness. The keyed-up feeling eased temporarily, but you did not return to sleep, and the morning still seemed in danger of being lost. It also tells us nothing about the towel plan because the planned dishes-to-counter transition did not clearly occur. What would you correct in that summary?",
+      "exchange_id": "v4_e08",
+      "patient": "Most of it is right. One thing, though—I didn’t exactly get going right after I used them. I was up, yes, but the morning still felt shaky, like it could fall apart.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "That correction matters. I would treat the towel-and-one-surface plan as not initiated, rather than attempted and ineffective. The specific transition was not clearly encountered, so there was no actual opportunity to begin wiping before smoking and the goal was not reached. Continued nicotine use therefore cannot tell us whether that plan would have helped.",
+      "exchange_id": "v4_e09",
+      "patient": "Right. That exact moment just didn’t happen for me, so I can’t really say what the towel would have done.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What would feel hardest to lose about nicotine during a morning like that?",
+      "exchange_id": "v4_e10",
+      "patient": "Having one clear thing to do. When I’m shaky and way too awake, the routine gives me somewhere to put my attention. It can feel like it helps me start, even though I’m not sure which part is actually helping.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "What concerns you most about leaving that pattern unchanged?",
+      "exchange_id": "v4_e11",
+      "patient": "I don’t want those mornings to feel doomed from the minute I wake up. And I don’t like how fast I go straight to cigarettes and the other nicotine without really deciding. Still, I’m nervous about losing the familiar thing that gives me something to do.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "The morning episode suggests that the familiar routine provided focus, while the morning itself remained unsettled and you did not get moving immediately. Because the dishes-to-counter opportunity never clearly arose, there is no reason yet to discard the original approach or pile a new task onto difficult mornings. I recommend retaining only its smallest element: at the clear transition from putting away the final dish to reaching the counter, keep the towel in your hand and begin wiping one surface before smoking. Nothing more is required, and what happens after that remains your decision. How does that recommendation sit with you?",
+      "exchange_id": "v4_e12",
+      "patient": "I could probably handle one wipe if it really ends there. I don’t want one surface quietly turning into the whole counter, and I don’t want to owe anything later if I smoke first.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "One surface is the full task, not the beginning of a cleaning job. If smoking begins first, that occasion is over and there is no make-up action. What, if anything, still feels unclear?",
+      "exchange_id": "v4_e13",
+      "patient": "That clears it up. I mainly needed to know I wouldn’t have to clean extra afterward just because I’d already smoked.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Then the recommendation is specific: only when you clearly put away the last dish and move to the counter, keep hold of the towel and start wiping one surface before smoking. Once that surface has been started, you may stop or continue as you choose, with no requirement to finish the counter. If smoking has already begun, skip the action entirely—no catch-up cleaning and no tracking. Is that the version you are willing to try?",
+      "exchange_id": "v4_e14",
+      "patient": "Yes. Last dish, then the counter, and I start one surface while I still have the towel. After that, it’s up to me. If I’m already smoking, I leave it alone—no extra chore and no writing it down.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle_off_table_ack",
+      "doctor": "We have enough information that the option involving that approach is a poor fit. I will leave it out. What would make a different option usable?",
+      "exchange_id": "v4_e15",
+      "patient": "For the choice to feel like mine, I need the plan to feel practical rather than imposed.",
+      "stage": "shared_decision_after_prior_rejection"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If the reach for the cigarette is already underway, forcing an interruption could turn this into another burden. The fallback will therefore be to let that occasion pass, without wiping afterward, compensating, or recording it. Does that protect the limit you need?",
+      "exchange_id": "v4_e16",
+      "patient": "Yeah, that’s realistic. If I’m already reaching, I don’t want to stop myself and then owe some task afterward. I can leave that time alone and wait to see if the actual dish-to-counter moment happens again.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For our review, merely holding the towel or arriving at the counter will count as preparation. The defined endpoint is beginning to wipe one surface before smoking at that exact transition. This is not a commitment to quit, reduce all nicotine use, or complete the cleaning. If smoking starts first, the action was not completed on that occasion; if the transition never happens, there is no opportunity to evaluate. Does that definition match what you are agreeing to?",
+      "exchange_id": "v4_e17",
+      "patient": "It does. It’s just one real action before I smoke, not me promising to quit or clean the whole place. I think I can do that, although when I’m exhausted I still might reach for the cigarette first.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "In your own words, what will you do at the next clear last-dish-to-counter transition, and what happens if smoking has already begun?",
+      "exchange_id": "v4_e18",
+      "patient": "When I put away the last dish and go to the counter, I’ll keep hold of the towel and start wiping one surface before I smoke. Then I choose what comes next. If I’ve already lit up, I drop it for that time—nothing extra afterward.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We have jointly chosen a narrowly limited experiment at one specific transition: begin one surface before smoking, with no catch-up if smoking starts first. After that one surface, you remain free to stop, continue, or discontinue the experiment altogether. At the next visit, we will review whether the transition occurred, whether wiping began before smoking, and how manageable the boundary felt, then decide together whether to retain, modify, or end the plan.",
+      "exchange_id": "v4_e19",
+      "patient": "Okay. I’m willing to try it only at that last-dish-to-counter moment. I might not remember before my hand goes for the cigarette, especially when I’m tired. If I’ve already started smoking, though, I’ll leave it there and won’t try to make up for it.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’ve chosen one narrowly limited step: at the clear move from putting away the final dish to reaching the counter, begin wiping one surface before smoking. You are not required to finish cleaning, and there is no catch-up if smoking has already started. What happens after that surface remains your choice. Next time, we will look only at what occurred at that transition and decide together whether to keep, revise, or end the experiment.",
+  "patient_close": "I’m willing to try it only when I put away the last dish and move to the counter. I may forget and reach for the cigarette first when I’m tired, but if smoking has already started, I’ll let that time go without doing anything to make up for it."
+}

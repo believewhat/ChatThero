@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_b2f0aa438d6e3a80",
+  "profile_id": "pt_b2f0aa438d6e3a80",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Welcome back. What has the time since our last visit been like for you?",
+      "exchange_id": "v4_e01",
+      "patient": "Up and down. I am smoking a little less, but I still smoke cigarettes. I haven't stopped.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent smoking moment would be most helpful to examine today?",
+      "exchange_id": "v4_e02",
+      "patient": "The one after my shower comes to mind. I was getting dressed, nothing needed doing right then, and I got this restless feeling in my body. I reached where I normally keep the cigarettes and smoked one. Whatever was bothering me was still there afterward, though.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "The transition felt physically unsettled, and smoking did not seem to resolve your concern. Where in your home were you?",
+      "exchange_id": "v4_e03",
+      "patient": "At home, getting dressed right after the shower. It was quiet and there wasn't anything urgent going on. The cigarettes were in their regular spot, where I carry or keep them, so I could grab one immediately.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "Walk me through what you did once you felt that agitation.",
+      "exchange_id": "v4_e04",
+      "patient": "Pretty much just reached for one and lit it while I carried on getting dressed. The timing is a little fuzzy, but there wasn't really a moment where I stopped and chose.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "Once you had smoked it, what did you notice about the urge and the concern that was already there?",
+      "exchange_id": "v4_e05",
+      "patient": "The urge had come on fast, and then I smoked while dressing. I didn't feel anything clearly ease up. The concern stayed, and I couldn't point to much that the cigarette changed.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_setting",
+      "doctor": "What was happening just before that unsettled feeling began?",
+      "exchange_id": "v4_e06",
+      "patient": "I had just come out of the shower and was finishing the grooming stuff. Everything was calm, no rush. It showed up as I moved on to the next part of getting ready.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_action",
+      "doctor": "Walk me through what happened with the one-evening spare-room experiment we had discussed.",
+      "exchange_id": "v4_e07",
+      "patient": "I didn't remember it until I was already thinking, basically, that I was going to smoke. So I missed that first obvious urge and never went into the spare room the way we'd talked about.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_outcome",
+      "doctor": "What came of that moment once the plan occurred to you?",
+      "exchange_id": "v4_e08",
+      "patient": "I smoked during the urge. Remembering it made me wait a little, but not long, and the urge didn't seem any different. It wasn't that getting up seemed like a huge burden. I just didn't do it, and the moment carried on the same way.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_setting",
+      "doctor": "Where did that selected moment take place?",
+      "exchange_id": "v4_e09",
+      "patient": "At home. I'd showered and was finishing getting ready, with nothing urgent happening. I was moving into the next part of my routine when that restless feeling came.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_action",
+      "doctor": "When the spare-room idea finally came to mind, what did you do?",
+      "exchange_id": "v4_e10",
+      "patient": "I stopped for a second, but by then I was already headed toward smoking. I didn't stand up or go to the other room. I smoked the cigarette.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_outcome",
+      "doctor": "After that brief pause and the cigarette, what did you notice?",
+      "exchange_id": "v4_e11",
+      "patient": "I had one cigarette. The urge didn't noticeably shift, and the thing I was concerned about was still there. That tiny pause wasn't difficult, but it didn't seem useful either.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_setting",
+      "doctor": "Take me back to the very beginning of the episode. Where were you and what first stood out?",
+      "exchange_id": "v4_e12",
+      "patient": "I was home, just out of the shower and still getting ready. It was quiet, no pressure to hurry. As I moved into the next part of the routine, I first noticed that physical restlessness.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_action",
+      "doctor": "Describe what you did from that first restless feeling onward.",
+      "exchange_id": "v4_e13",
+      "patient": "I got a cigarette from its usual place and smoked it while I kept dressing. Then I carried on with what I was doing. The concern didn't go away.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_effect",
+      "doctor": "Right after smoking, what was different and what remained unchanged?",
+      "exchange_id": "v4_e14",
+      "patient": "Honestly, I can't name an immediate difference. I kept getting dressed, and the concern was still with me. I'm not even sure the urge changed.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What were you wanting the cigarette to provide at that point in your evening?",
+      "exchange_id": "v4_e15",
+      "patient": "A proper pause, I think. Something that said, okay, now I'm done moving around and can settle. I'm not sure it calmed the restless feeling or fixed the concern. It mostly marked the stop.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Let me organize what we know. You were home after your shower, still getting dressed, when physical agitation appeared. The spare-room plan came to mind only after you were already moving toward smoking, and you did not go to the room. Also, because this occurred while you were getting ready rather than during the specified screen-related urge, it does not test the planned experiment. Have I understood the episode correctly?",
+      "exchange_id": "v4_e16",
+      "patient": "Yes. I was still dressing after the shower, and by the time I thought about the spare room, it was too late. I never actually went there.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would treat the spare-room plan as not started: you remembered it late and paused, but you never made the planned move. We therefore have no result showing whether that experiment would help. The cigarette after your shower also occurred outside the defined screen-related situation, so it is not evidence that the spare-room experiment failed.",
+      "exchange_id": "v4_e17",
+      "patient": "Right. I thought of it late, waited a second, and still didn't get up. And this happened while I was getting ready after the shower, not with that screen urge we'd picked.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What is most valuable to you about having that clear stopping point?",
+      "exchange_id": "v4_e18",
+      "patient": "It separates the parts of the evening. I'm done walking around and doing things, and then I can sit down and settle. The cigarette draws that line. Maybe it doesn't make me feel better, exactly, but I don't want that clean break taken away.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "If this pattern stayed exactly as it is, what would trouble you most over time?",
+      "exchange_id": "v4_e19",
+      "patient": "I'd rather be able to go from doing things to settling down without having to smoke. I still need it to feel like a real pause, though—not something I rush through or some routine somebody makes me follow.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "My recommendation is to adjust the existing one-urge experiment so the first physical agitation becomes the cue, rather than waiting until the thought of smoking is fully underway. On the selected evening, if that keyed-up feeling appears while you are settling in front of the screen, stand and go to the spare room before reaching for a cigarette. Make the decision there, and limit the experiment to that one urge. This fits the evidence because smoking did not clearly change the agitation or concern, while remembering the plan late gave the planned pause no real opportunity to occur. What is your reaction to that adjustment?",
+      "exchange_id": "v4_e20",
+      "patient": "I get the idea. I'm just not sure I'll spot the feeling that soon. I could try getting up before I reach for the cigarette if I catch it, but I don't want every restless feeling turned into a rule.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_1",
+      "doctor": "Your limit is important: you are willing to consider one small experiment, not a standing instruction for every moment of restlessness. I would keep it only to the screen-related urge on the one evening you select. The after-shower episode would not trigger this plan. During the chosen screen moment, the move would occur only if you notice that keyed-up feeling before reaching for the cigarette. What boundary would help this remain acceptable to you?",
+      "exchange_id": "v4_e21",
+      "patient": "I need it to stay private and just that one time. I'm not signing up to manage every twitchy feeling, and I don't want to feel watched. One evening, one screen urge. That's as far as I'd go.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_2",
+      "doctor": "Then I would frame it as a single private test of whether the pause can begin before the cigarette does. For the selected screen-related urge only, you would go to the spare room before reaching, then decide there. It would not create any obligation to respond that way to later restlessness. How well does that purpose match what you want from the pause?",
+      "exchange_id": "v4_e22",
+      "patient": "Not completely. If I go sit in the spare room, I'll probably just be waiting to return to the screen. That sounds more like breaking up the transition than getting a definite pause. I could do it once in private, but I'm doubtful that leaving out the cigarette for those first few minutes would tell me much.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "strategy_switch",
+      "doctor": "That concern changes my recommendation. The spare-room strategy interrupts the very transition you want to feel complete, so continuing to refine it would miss the main issue. Instead, postpone the cigarette decision until the routine reaches its own natural stopping point. If the agitation appears while you are dressing after a shower, finish dressing and become genuinely settled before deciding whether to smoke. This keeps the pause private and tests whether completing the transition itself can create the definite break, without adding another room or a substitute ritual. How does that approach sit with you?",
+      "exchange_id": "v4_e23",
+      "patient": "That sounds closer. I could wait until I'm dressed and properly settled before deciding, but only once and in private. I don't want it applied to every cigarette or every time I feel restless. Once I'm settled, the choice still has to be mine.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Here is the specific test I recommend: during one private after-shower episode, if agitation starts while you are still dressing, leave the cigarette decision open. Finish getting dressed, settle, and only then choose for yourself whether to smoke. Nothing in this plan requires you to repeat it with other urges or cigarettes. We will be testing whether the completed transition provides the distinct pause you want. Is that the limited test you are willing to make?",
+      "exchange_id": "v4_e24",
+      "patient": "Yes. One time after the shower, privately. If I get restless before I'm dressed, I'll finish up and settle before I decide. That's not an agreement to do it with every cigarette.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with waiting until you are dressed and settled?",
+      "exchange_id": "v4_e25",
+      "patient": "The cigarettes are right where I always put them, and that restless feeling can come up fast. My hand might already be reaching before I remember I'm meant to wait.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "For that one episode, I recommend a simple fallback: if you first become aware of the plan after your hand has started toward the cigarette, stop the reach at that point. Then finish dressing and settle before making the decision. You would not need to rewind the moment or use this fallback anywhere else. Does that seem workable?",
+      "exchange_id": "v4_e26",
+      "patient": "As a backup, yes. If I catch my hand moving, I can stop there and finish getting dressed before I decide. I might not catch it every time because the feeling comes so quickly, but I wouldn't try to start the whole moment over.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "Let me define the outcomes clearly. For this one private after-shower episode, the tobacco-use outcome is reaching the point of being dressed and settled without smoking that cigarette before or during the settling point. If you notice the reach, stop it, and finish dressing, that means that part of the plan was used; you began the plan, although that step alone does not establish the tobacco-use outcome. Does this match the test you have agreed to?",
+      "exchange_id": "v4_e27",
+      "patient": "Yes. What matters to me is finding out whether I can reach that real stopping place without smoking on the way there. Once feels possible, but not easy. The cigarette is close and the restlessness is quick, so I may not notice until my hand is already moving. If I do catch it, I think I can finish dressing and settle first.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "To check that I was clear, tell me what you will do if the agitation begins while you are dressing after the shower.",
+      "exchange_id": "v4_e28",
+      "patient": "I'll keep getting dressed, get settled, and wait until then to choose about smoking. If I notice that I've already started reaching, I'll stop when I catch it and do the same thing. No trying to rewind.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "So your choice is one private after-shower episode in which you finish dressing and settle before deciding about the cigarette. It does not apply to any other urge or cigarette, and the decision remains yours once you are settled. At the next visit, we will review when you noticed the agitation, whether you reached the settling point before smoking, how definite the pause felt without a cigarette on the way there, and what affected the attempt. If the opportunity passes before you begin, we will treat it as not started rather than as a personal failure.",
+      "exchange_id": "v4_e29",
+      "patient": "Yes, that's what I'm willing to do. One private time after the shower, and I wait until I'm dressed and settled before deciding. I still might not notice soon enough, but if I catch it, I'll wait and then make my own choice.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You have chosen a one-time, private after-shower test: finish dressing and become settled before making the cigarette decision, while keeping full control of what you choose afterward. Next time we will look at what actually occurred and how the pause felt. If you remember too late or never begin, we will call that not started—not failure.",
+  "patient_close": "Okay. I'll try it once, privately, after my shower. I'll wait until I'm dressed and settled before I decide about the cigarette. I'm just not sure I'll notice the restlessness before my hand starts reaching."
+}

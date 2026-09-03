@@ -1,0 +1,269 @@
+{
+  "patient_id": "pt_fbce55365c20d1f7",
+  "profile_id": "pt_fbce55365c20d1f7",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_status",
+      "doctor": "Welcome. Where would you like us to begin today?",
+      "exchange_id": "v1_e01",
+      "patient": "I am trying to figure out why I always end up smoking again. I can go without cigarettes for a while, but then the cravings get really loud. I am smoking now, and I had one this morning.",
+      "stage": "opening_and_current_status"
+    },
+    {
+      "controller_key": "daily_smoking_pattern",
+      "doctor": "Please walk me through your smoking on a typical day, starting with when you wake up.",
+      "exchange_id": "v1_e02",
+      "patient": "Most days, I smoke five or six cigarettes. A rough day at work can push it to seven or eight. The first one is usually within thirty minutes of waking, or sometimes closer to forty-five minutes. I do a few things first, but I still smoke fairly early. Cigarettes are the only tobacco or nicotine product I use. I do not use nicotine pouches, cigars, smokeless tobacco, or anything else.",
+      "stage": "daily_smoking_pattern"
+    },
+    {
+      "controller_key": "craving_and_withdrawal_pattern",
+      "doctor": "Tell me about your last cigarette today and what you experience when the gap between cigarettes becomes longer than usual.",
+      "exchange_id": "v1_e03",
+      "patient": "The last one was roughly forty minutes ago. After three or four hours, the urge starts nagging at me. I keep wondering when I can step outside, and it is hard to stop thinking about it. I get a bit irritable and restless too. I fidget and can be sharp with people, though I usually manage to keep doing my work.",
+      "stage": "craving_and_withdrawal_pattern"
+    },
+    {
+      "controller_key": "mood_sleep_concentration_and_appetite",
+      "doctor": "Apart from the craving and restlessness, what changes do you notice during those longer gaps?",
+      "exchange_id": "v1_e04",
+      "patient": "Sometimes I feel more anxious, but anxiety is already an issue for me, so I cannot tell how much comes from not smoking. I would not say I get depressed. I have been sleeping normally, and I have not noticed any real appetite change. I can mostly concentrate, except the craving breaks into my thoughts and makes me read the same thing again.",
+      "stage": "mood_sleep_concentration_and_appetite"
+    },
+    {
+      "controller_key": "functioning",
+      "doctor": "How does this pattern affect your daily responsibilities and the people around you?",
+      "exchange_id": "v1_e05",
+      "patient": "I still get through the day. I have not missed work or quit doing chores. I do plan my breaks around cigarettes, though, and if I have been holding off, I can get snippy with my partner.",
+      "stage": "functioning"
+    },
+    {
+      "controller_key": "panic_like_episode",
+      "doctor": "Have you recently had any experience around smoking that felt more alarming than your usual cravings?",
+      "exchange_id": "v1_e06",
+      "patient": "Yes. Last week, a few minutes after I smoked, I had what I call a panic attack. My heart was pounding, my chest tightened, and my hands tingled. It passed after about fifteen minutes. The timing frightened me, but I do not know if the cigarette caused it. It was unusual, and it does not happen whenever I smoke.",
+      "stage": "panic_like_episode"
+    },
+    {
+      "controller_key": "immediate_physical_safety",
+      "doctor": "That sounds frightening, especially because the timing did not make the cause clear. I want to check your immediate physical safety. Please tell me whether everything has resolved and whether you fainted or had severe continuing chest pain or trouble breathing.",
+      "exchange_id": "v1_e07",
+      "patient": "Everything is gone now. I did not pass out, and I was able to breathe. The tight feeling in my chest was gone in maybe fifteen minutes.",
+      "stage": "immediate_physical_safety"
+    },
+    {
+      "controller_key": "acute_emotional_safety",
+      "doctor": "During that episode, were you able to keep yourself safe, including from any urge to harm yourself?",
+      "exchange_id": "v1_e08",
+      "patient": "Yes. I was scared, but I was not going to hurt myself. I feel safe now too.",
+      "stage": "acute_emotional_safety"
+    },
+    {
+      "controller_key": "prior_quit_attempts",
+      "doctor": "Tell me about your serious efforts to stop or substantially reduce smoking, including how long the longest effort lasted.",
+      "exchange_id": "v1_e09",
+      "patient": "There were three serious ones. Maybe four, if I include a shorter effort. The longest lasted around six to eight weeks.",
+      "stage": "prior_quit_attempts"
+    },
+    {
+      "controller_key": "cessation_aid_history",
+      "doctor": "Please tell me about any nicotine replacement or prescription stop-smoking medicine you used during those attempts.",
+      "exchange_id": "v1_e10",
+      "patient": "I tried a nicotine patch once and nicotine gum once. I have never used lozenges, varenicline, or bupropion.",
+      "stage": "cessation_aid_history"
+    },
+    {
+      "controller_key": "patch_and_gum_experience",
+      "doctor": "How did the patch and nicotine gum go for you?",
+      "exchange_id": "v1_e11",
+      "patient": "I kept the patch on for about five days. It might have softened the morning craving a little, but my skin got itchy and irritated, so I quit using it. Five days may not have been enough to tell. With the gum, I only lasted a couple of days, and I think I chewed it the way I would regular gum. I got hiccups and a bad taste. I used it so inconsistently that I really cannot say if it helped.",
+      "stage": "patch_and_gum_experience"
+    },
+    {
+      "controller_key": "cessation_aid_history_summary",
+      "doctor": "Both medication plans were brief. The patch may have reduced the morning craving, but the skin irritation led you to stop after about five days. The gum caused hiccups and an unpleasant taste, probably because it was chewed like ordinary gum, and we have not seen what difference it makes yet because use was brief and inconsistent. You have not used lozenges, varenicline, or bupropion. Have I understood that correctly?",
+      "exchange_id": "v1_e12",
+      "patient": "Yes, you have it right.",
+      "stage": "cessation_aid_history_summary"
+    },
+    {
+      "controller_key": "readiness_and_ambivalence",
+      "doctor": "Without asking you to choose treatment or name a quit date, where do you find yourself with smoking now?",
+      "exchange_id": "v1_e13",
+      "patient": "I want to understand what keeps pulling me back, and I am getting myself ready to try quitting again. Still, I do not want to act as if the cravings will be simple. One side of me wants cigarettes out of my life, while another side still wants that fast relief. I am not setting a quit date today.",
+      "stage": "readiness_and_ambivalence"
+    },
+    {
+      "controller_key": "previous_coping",
+      "doctor": "What did you naturally do that made urges more manageable during your stronger quit efforts?",
+      "exchange_id": "v1_e14",
+      "patient": "At home, walking around the block sometimes helped. Sending my brother a text could help too. Tea replaced a piece of the routine. Most of that was harder to do while I was at work.",
+      "stage": "previous_coping"
+    },
+    {
+      "controller_key": "recent_work_episode",
+      "doctor": "Let us examine one recent cigarette closely. Think back to a time when you meant to wait but ended up smoking. What was going on?",
+      "exchange_id": "v1_e15",
+      "patient": "Yesterday, my supervisor emailed me about a project that had fallen behind. It had been about three hours since my last cigarette. As soon as I read the message, I felt irritated and stuck.",
+      "stage": "recent_work_episode"
+    },
+    {
+      "controller_key": "recent_episode_sequence",
+      "doctor": "Walk me through what happened from that point until you smoked.",
+      "exchange_id": "v1_e16",
+      "patient": "My jaw tightened, and I could not sit still. I remember thinking something like, \"I cannot concentrate until I smoke,\" though those might not be the exact words. The pack was already in my bag. I looked at the clock, read the email again, then went outside and had a cigarette.",
+      "stage": "recent_episode_sequence"
+    },
+    {
+      "controller_key": "recent_episode_effects_and_warning_signs",
+      "doctor": "What did you notice before and after the cigarette?",
+      "exchange_id": "v1_e17",
+      "patient": "Beforehand, I drank some water, but I was still set on smoking. I did not go for a walk or text anyone because all I could think about was getting through the work. After I smoked, the craving was quieter, and I had been away from the screen for a few minutes. I felt calmer briefly. The email and the late project were waiting for me when I came back, so the real problem had not moved. Now that I think about it, checking the time and rereading that email were probably the earliest signs.",
+      "stage": "recent_episode_effects_and_warning_signs"
+    },
+    {
+      "controller_key": "prior_social_lapse",
+      "doctor": "You said your longer period without smoking eventually ended. What do you recall about the first cigarette afterward?",
+      "exchange_id": "v1_e18",
+      "patient": "That was about six months ago. I had gone around six weeks without smoking. I was outside a restaurant with coworkers, feeling tired and tense, and one of them offered me a cigarette. I accepted almost immediately.",
+      "stage": "prior_social_lapse"
+    },
+    {
+      "controller_key": "social_lapse_function",
+      "doctor": "What made accepting the cigarette appealing at that moment?",
+      "exchange_id": "v1_e19",
+      "patient": "I wanted the break, and I did not feel like explaining why I was not smoking. It let me stay in the social moment and gave me a little relief. Then I thought I had probably wrecked the whole quit. I had also had two drinks, so alcohol might have mattered there, but it is definitely not part of every craving I have.",
+      "stage": "social_lapse_function"
+    },
+    {
+      "controller_key": "lapse_to_relapse_chain",
+      "doctor": "How did your smoking develop after that first cigarette?",
+      "exchange_id": "v1_e20",
+      "patient": "It came back gradually. I did not have another cigarette that night. The next day, though, I bought a pack. By day three, I was smoking a few, and within a week I was back to my normal amount.",
+      "stage": "lapse_to_relapse_chain"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "That first cigarette would be described as a lapse, while the gradual return to your regular pattern would be a relapse. The cigarette was important because it started the chain, but it did not cancel the six weeks when you did not smoke. Once you viewed the quit as finished, buying a pack the next day no longer felt like a fresh decision that you could interrupt.",
+      "exchange_id": "v1_e21",
+      "patient": "Yes. In my head, it was already over. Because of that, buying the pack barely felt like a new choice.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "maintaining_factors",
+      "doctor": "How did the work cigarette serve you compared with the cigarette outside the restaurant?",
+      "exchange_id": "v1_e22",
+      "patient": "At work, there was the physical urge, plus feeling trapped by a difficult job. Going out to smoke gave me permission to leave the computer for a few minutes. It was not about judging myself as a person. I was overloaded and wanted a quick escape. At the restaurant, it was more about the group, being worn out, not wanting questions, and maybe the two drinks.",
+      "stage": "maintaining_factors"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "You smoke cigarettes every day, usually five or six, with seven or eight on especially stressful workdays. At about three or four hours without smoking, the craving becomes insistent, and irritability and restlessness can appear. Your sleep and appetite have remained fairly stable, and you continue functioning, although cravings interrupt concentration, organize your work breaks, and sometimes affect how you speak to your partner. How well does this account fit your experience?",
+      "exchange_id": "v1_e23",
+      "patient": "Mostly well. I just want to be clear that the panic thing was out of the ordinary. It is not what usually happens when I smoke, and I still do not know if the cigarette had anything to do with it. Other than that, yes. The strong urge and needing a quick way out are the biggest pieces.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "panic_uncertainty_and_safety_boundary",
+      "doctor": "The panic-like event occurred within minutes of smoking and included a pounding heart, chest tightness, and tingling, and then it resolved. That sequence does not show whether smoking contributed, whether another physical or emotional process was involved, or whether the timing was coincidental. We will not treat it as proof that smoking caused the event or that relaxation would resolve it. What feels realistic or unrealistic about that?",
+      "exchange_id": "v1_e24",
+      "patient": "I understand. That seems reasonable.",
+      "stage": "panic_uncertainty_and_safety_boundary"
+    },
+    {
+      "controller_key": "initial_option_A",
+      "doctor": "At the first clock-check or the second reading of the same email, you would take no more than three minutes to name what is due, choose the next visible fifteen-minute task, and identify any question that truly prevents progress. How does it sound to you?",
+      "exchange_id": "v1_e25",
+      "patient": "Work is probably where I need the most help right now. Still, writing out a structure could feel like extra work when I am already behind. I also do not want my supervisor pulled into this.",
+      "stage": "initial_option_A"
+    },
+    {
+      "controller_key": "initial_option_B",
+      "doctor": "You would keep your attention on the room rather than examine the panic-like event, loosen your jaw and shoulders, tense and release your hands and upper arms in turn, and allow your breathing to settle naturally while standing or moving slowly. If time is short, you would do one round of muscle release while keeping your attention on the task. What is your reaction?",
+      "exchange_id": "v1_e26",
+      "patient": "I do not want that one frightening episode to take over the plan. Paying close attention to my body after it happened might make me more nervous, not less.",
+      "stage": "initial_option_B"
+    },
+    {
+      "controller_key": "initial_option_C",
+      "doctor": "Before one or two selected social events, you would privately note the risky moment: being tired or tense outside with coworkers, particularly after drinking, and you would arrange a short check-in with your brother. If offered a cigarette, you would give a simple refusal, leave the smoking area, and return to the non-smoking part of the event. How would that fit?",
+      "exchange_id": "v1_e27",
+      "patient": "I really do not want a repeat of what happened at the restaurant. But I do not want to check in with my brother before every social event. I would rather call or text him if I smoke or if I truly need the help.",
+      "stage": "initial_option_C"
+    },
+    {
+      "controller_key": "objections_confirmed",
+      "doctor": "Those are reasonable boundaries rather than unwillingness to change. Have I captured your limits?",
+      "exchange_id": "v1_e28",
+      "patient": "Yes. It needs to be something I can do at work without explaining myself, and I do not want the panic episode driving everything. My brother should only be involved if I smoke or decide I need him. I am also still not choosing a quit date today.",
+      "stage": "objections_confirmed"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "I recommend revising the work plan instead of asking you to work harder at a bad match. During the next five workdays, use the plan in two selected work blocks on separate days, with no more than one extra use if the same pressure pattern appears. Before each chosen block, keep the cigarette pack closed and beyond immediate reach rather than in the work area; you do not have to throw it away. How usable does this revised version seem?",
+      "exchange_id": "v1_e29",
+      "patient": "This one feels more manageable. I can use it for two work blocks because it stays private and has a clear end. I am not expecting it to erase the craving or fix the whole project.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "revised_work_plan_targets_and_boundaries",
+      "doctor": "We will count whether both planned uses occurred, whether you completed one defined work step during each, whether the break became separate from smoking, and whether the cigarette was delayed, skipped, or still chosen afterward. The individual outcomes will not by themselves establish success or failure. If a planned use does not happen, that tells us about fit and does not invalidate a later quit effort. Does that match what you are willing to try?",
+      "exchange_id": "v1_e30",
+      "patient": "I can do that. I will try not to use every result as a reason to tell myself I should already have quit.",
+      "stage": "revised_work_plan_targets_and_boundaries"
+    },
+    {
+      "controller_key": "revised_social_lapse_plan",
+      "doctor": "I also recommend making the social plan fully private. You will not have to send a message beforehand, accept monitoring, or avoid all coworkers, restaurants, settings involving alcohol, or social contact. Stop at that cigarette, do not buy a pack that day, notice what made accepting it easier, and contact your brother only if you want his support. How does that revised plan sit with you?",
+      "exchange_id": "v1_e31",
+      "patient": "I could use it if that kind of situation happens. What matters to me is that calling my brother is my choice and that one cigarette does not have to mean I have blown everything.",
+      "stage": "revised_social_lapse_plan"
+    },
+    {
+      "controller_key": "revised_social_plan_fallbacks_and_boundaries",
+      "doctor": "If the pressure continues, return to a non-smoking area inside or leave safely. If your brother is unavailable, use the same-day stopping and review steps on your own rather than postponing them until someone can respond. Your safety comes first if social pressure becomes threatening, and no one else is responsible for controlling your smoking. Does that match what you are willing to try?",
+      "exchange_id": "v1_e32",
+      "patient": "Those limits work for me. I do not want to give up seeing people, and I do not want anyone watching me.",
+      "stage": "revised_social_plan_fallbacks_and_boundaries"
+    },
+    {
+      "controller_key": "option_B_not_selected",
+      "doctor": "Because focusing on physical sensations could increase your uneasiness, we will leave out the movement-based relaxation plan for now. The unusual event will remain separate rather than becoming the focus. We would only reconsider a less inward version if it later seemed acceptable to you, and leaving it out does not imply any conclusion about what caused the event.",
+      "exchange_id": "v1_e33",
+      "patient": "Good. I am glad we are leaving it out for now.",
+      "stage": "option_B_not_selected"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "If our schedules allow, we will meet again in about one to two weeks and review smoking, cravings, work functioning, social functioning, and the actual fit of each plan separately. Next time, tell me what happened, what felt usable, and what got in the way. We can keep, revise, replace, pause, or leave unresolved any part according to what actually occurs. Does that match what you are willing to try?",
+      "exchange_id": "v1_e34",
+      "patient": "That sounds fair. I would rather find out what happens than decide ahead of time that it is going to work.",
+      "stage": "review_plan"
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "Several matters remain unknown.",
+      "exchange_id": "v1_e35",
+      "patient": "Right. We still do not know those things.",
+      "stage": "remaining_uncertainties"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "This is sufficient for today. Your agreement is limited to trying a small plan; it does not mean treatment has already succeeded or that you have committed to quitting completely. What happens will guide us in changing anything that does not suit you.",
+      "exchange_id": "v1_e36",
+      "patient": "Yes. I can try it during the two work blocks, and I can use the social plan if that situation actually happens. I can try the agreed step, but I may still smoke. I may try it without knowing whether the urge will shift. It just feels more workable than the earlier version.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "This is a practical starting point. We will adapt the plan to your experience instead of demanding more effort from something that does not fit.",
+      "exchange_id": "v1_e37",
+      "patient": "Okay. I can give it a try without acting as though I am already sure about quitting.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "This is a practical starting point. We will adapt the plan to your experience instead of demanding more effort from something that does not fit.",
+  "patient_close": "Okay. I can give it a try without acting as though I am already sure about quitting."
+}

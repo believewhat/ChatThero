@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_963190a85d2e05b7",
+  "profile_id": "pt_963190a85d2e05b7",
+  "difficulty": "hard",
+  "visit_id": 6,
+  "pairs": [
+    {
+      "exchange_id": "v6_e01",
+      "controller_key": "patient_report_current_smoking",
+      "stage": "patient_report_current_smoking",
+      "doctor": "Tell me what has happened with smoking since our last meeting and how you interpret the pattern now.",
+      "patient": "I went about two days without smoking and then had one cigarette during a work break. After that, some days were smoke-free, and on separate days I smoked one or two cigarettes."
+    },
+    {
+      "exchange_id": "v6_e02",
+      "controller_key": "patient_report_current_smoking_clarification_1",
+      "stage": "patient_report_current_smoking_clarification_1",
+      "doctor": "How did the smoking pattern itself unfold after that?",
+      "patient": "I did not keep an exact count and did not return to smoking about a pack a day. I am not committing to quit or promising that the reduction will continue."
+    },
+    {
+      "exchange_id": "v6_e03",
+      "controller_key": "current_smoking_and_readiness",
+      "stage": "current_smoking_and_readiness",
+      "doctor": "Let me summarize what you have just reported. Since we last met, you went about two days without smoking and then had one cigarette during a work break. Afterward, some days were smoke-free, while on separate days you smoked one or two cigarettes. You have not kept an exact count, and you have not returned to smoking about a pack each day. At the same time, you are not committing to quit, remain smoke-free, or maintain this reduction. Is that accurate?",
+      "patient": "That summary matches what I reported, including that I am not making a promise about what happens next."
+    },
+    {
+      "exchange_id": "v6_e04",
+      "controller_key": "prior_body_approach_review",
+      "stage": "prior_body_approach_review",
+      "doctor": "I also want to settle the status of the earlier body routine. You completed some of its steps for about four minutes. It helped a little for a short time, but the number of steps made it too burdensome, so we paused it. Does that still match your experience?",
+      "patient": "Yes. I got through some of it for around four minutes, and it took the edge off a little. There was too much to remember for such a small effect, so I am fine leaving it paused."
+    },
+    {
+      "exchange_id": "v6_e05",
+      "controller_key": "prior_evening_observation_review",
+      "stage": "prior_evening_observation_review",
+      "doctor": "The separate evening idea was simpler and was available once in an ordinary setting. Please tell me how that evening unfolded.",
+      "patient": "One night after dinner, I was already washing dishes and putting things away. I just kept going until I was done. I did not time it, keep checking the urge, or make an exercise out of it."
+    },
+    {
+      "exchange_id": "v6_e06",
+      "controller_key": "prior_evening_observation_review_clarification_1",
+      "stage": "prior_evening_observation_review_clarification_1",
+      "doctor": "How long did that difference last, and what remained unresolved?",
+      "patient": "It kept my hands busy and gave me a brief pause, but I still wanted a cigarette. I did not smoke while I was doing it, although I smoked later that night. It was okay in that moment and helped some, but it was not easy or long-lasting."
+    },
+    {
+      "exchange_id": "v6_e07",
+      "controller_key": "prior_work_observation_and_appraisal",
+      "stage": "prior_work_observation_and_appraisal",
+      "doctor": "Let us review the first work break on its own. What did you do when that situation came up?",
+      "patient": "The cigarette crossed my mind while I was wrapping up a small task before heading to my locker. I finished what I was doing at the usual pace, took my normal break, and smoked."
+    },
+    {
+      "exchange_id": "v6_e08",
+      "controller_key": "prior_work_observation_and_appraisal_clarification_1",
+      "stage": "prior_work_observation_and_appraisal_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "I did not go somewhere special, move the pack, walk around, check the craving, repeat a phrase, or bring anyone else into it."
+    },
+    {
+      "exchange_id": "v6_e09",
+      "controller_key": "prior_work_observation_and_appraisal_clarification_2",
+      "stage": "prior_work_observation_and_appraisal_clarification_2",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "Finishing the task gave me a little breathing room, but I still wanted the cigarette. It mattered that the break stayed normal."
+    },
+    {
+      "exchange_id": "v6_e10",
+      "controller_key": "prior_work_observation_and_appraisal_clarification_3",
+      "stage": "prior_work_observation_and_appraisal_clarification_3",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I do not want smoking later, getting only a small benefit, or missing some future chance to be taken as meaning that I did not bother. The more formal work routine never suited the timing, the lack of privacy, or how noticeable it would have felt."
+    },
+    {
+      "exchange_id": "v6_e11",
+      "controller_key": "recent_lapse_functional_chain",
+      "stage": "recent_lapse_functional_chain",
+      "doctor": "A small benefit followed by smoking still tells us something about the situation and does not cancel what you did. Now, please take me through the work cigarette that followed the two smoke-free days, starting with what was happening before the break.",
+      "patient": "It was the first break at work. I had been waiting for it, and I started thinking about a cigarette while I was finishing a task."
+    },
+    {
+      "exchange_id": "v6_e12",
+      "controller_key": "recent_lapse_functional_chain_clarification_1",
+      "stage": "recent_lapse_functional_chain_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "I had a strong craving, felt restless and edgy, and wanted something in my hands. Mostly, I wanted the cigarette and a real pause. My pack was easy to reach in the locker, and the regular smoking group was there."
+    },
+    {
+      "exchange_id": "v6_e13",
+      "controller_key": "recent_lapse_functional_chain_clarification_2",
+      "stage": "recent_lapse_functional_chain_clarification_2",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "I opened the locker, got a cigarette, went over to the group, and smoked it. The craving settled down for a while, and I got the break I wanted."
+    },
+    {
+      "exchange_id": "v6_e14",
+      "controller_key": "recent_lapse_functional_chain_clarification_3",
+      "stage": "recent_lapse_functional_chain_clarification_3",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "I was still annoyed about work, though. Later, the restless feeling returned, and another cigarette came to mind. I did not buy a pack or start smoking throughout the day again."
+    },
+    {
+      "exchange_id": "v6_e15",
+      "controller_key": "contributors_and_uncertainty",
+      "stage": "contributors_and_uncertainty",
+      "doctor": "As you look back on that sequence, what seemed to be driving it before the work annoyance became part of the picture?",
+      "patient": "The craving was first, along with wanting a pause and needing something for my hands. I was restless too. Work was getting on my nerves, but that was not the whole reason."
+    },
+    {
+      "exchange_id": "v6_e16",
+      "controller_key": "contributors_and_uncertainty_clarification_1",
+      "stage": "contributors_and_uncertainty_clarification_1",
+      "doctor": "When that opportunity arose, which steps were usable and which were not?",
+      "patient": "I still cannot sort out how much is nicotine, habit, the usual routine, stopping weed, having extra empty time, doing less hand-to-mouth stuff, being around smokers, having cigarettes close by, or simply wanting a break."
+    },
+    {
+      "exchange_id": "v6_e17",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "You have described craving, restlessness, irritability, and somewhat more snacking. Sleep and concentration remain mostly okay, and you are continuing to work and handle ordinary chores. You have not reported a severe mood change, feeling unsafe, or thoughts of harming yourself. Is there anything important that this summary leaves out?",
+      "patient": "No. My partner says I have been more irritable, but I am still getting through my usual responsibilities. I have not felt unsafe, and I have not thought about hurting myself."
+    },
+    {
+      "exchange_id": "v6_e18",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "My clinical understanding is that the most immediate sequence begins with the predictable first work break. You anticipate the break, think about a cigarette before reaching the locker, feel craving and restless hands, and then encounter both easy access to the pack and the usual smoking group. Smoking briefly eases the craving, occupies your hands, and provides a pause, but it does not resolve the work annoyance or prevent the restlessness from returning. The earlier body routine was only partly completed and is paused because its mild, brief benefit did not justify its burden. The evening option was carried out in one natural situation and was acceptable, with a short pause and useful hand activity, but the effect was limited to that moment and did not last. The narrow work option was also used when its cue appeared: finishing the task normally created a little space, while the craving remained and smoking followed. Neither result establishes that these methods help people stop smoking. Broader influences may include nicotine, habit, routine, stopping weed, increased empty time, reduced hand-to-mouth activity, social cues, easy cigarette access, and the wish for a pause. We cannot determine how much each factor contributes. I am not diagnosing definite nicotine withdrawal or another disorder, and nothing here suggests that this is mainly a crisis, an identity problem, or a statement about your worth. Your reduction from the previous pack-a-day pattern is real, although its stability is uncertain because you are not counting cigarettes and do not want tracking. Clinically, I would describe the work cigarette as a lapse because it was a brief return to smoking after two smoke-free days, not because it reflects a moral failing or a return to regular smoking. What would you change in that formulation?",
+      "patient": "Most of it sounds right. For me, the cigarette craving and wanting a break or something in my hands came before the stress. I do not want one cause singled out because it still feels like several things mixed together."
+    },
+    {
+      "exchange_id": "v6_e19",
+      "controller_key": "shared_formulation_clarification_1",
+      "stage": "shared_formulation_clarification_1",
+      "doctor": "How long did that difference last, and what remained unresolved?",
+      "patient": "I had two days without cigarettes before that one at work, and I have not gone back to my old all-day pattern. I also did the small home and work pieces when those moments came up, even though neither changed everything."
+    },
+    {
+      "exchange_id": "v6_e20",
+      "controller_key": "initial_planning_and_patient_objection",
+      "stage": "initial_planning_and_patient_objection",
+      "doctor": "Because you are open to examining the pattern without committing to quit, I do not recommend a quit date or a larger schedule. My initial recommendation is one small plan that preserves the two parts that gave you some breathing room while keeping the contexts separate. The evening part is based on your report that ordinary hand activity supplied a short pause without requiring you to stop smoking later. At most once during the next seven days, if restlessness, empty time, or wanting something for your hands appears and a normal household activity is readily available, you would begin it in the usual way and continue for about ten minutes without having to finish. You would briefly notice whether it supplied structure, hand activity, or a pause, and then decide freely what to do next, including smoking. It would use only ordinary items already present, such as dishes or belongings being put away, with no scheduled practice and no other person involved. You would not create an opportunity if none arose. If it felt like homework, increased your focus on the cigarette, or created pressure to perform, finish, or prove anything, you could stop or carry on normally. This would be a context-specific behavioral exercise, not a proven stand-alone way to stop smoking. The work part is based on the cigarette thought appearing before you reached the locker and on finishing an existing task giving you a little more space. At no more than one naturally occurring first work break during the next seven days, if the thought appears before you retrieve the pack, you would recognize the craving and restlessness without arguing with them, pretending they are gone, repeating a fixed phrase, or promising not to smoke. You would allow the ordinary transition to continue without stretching it out, take your normal break, and decide freely whether to get a cigarette and smoke. There would be no rehearsal, helper, partner or coworker involvement, script, replacement product, new material, special route, or special place. If awareness comes too late, retrieval has begun, the break is underway, or the situation feels uncomfortable, you would continue normally and would not recreate it. The aim is only to see whether catching the earliest cue makes the sequence slightly less automatic; it is not expected to remove craving or guarantee less smoking. What is your reaction to this recommendation?",
+      "patient": "The home part still turns something I already do into homework. The ten-minute mark makes it feel assigned, and I do not want to check whether it worked. The work part also sounds like a routine I have to perform before I can get the cigarette."
+    },
+    {
+      "exchange_id": "v6_e21",
+      "controller_key": "initial_planning_and_patient_objection_clarification_1",
+      "stage": "initial_planning_and_patient_objection_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I do not want to hold off on purpose, watch myself, go somewhere special, or have people at work wondering what I am doing. I am not agreeing to complete both parts, and I do not want to account for every time one of them does not happen."
+    },
+    {
+      "exchange_id": "v6_e22",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Your concern makes sense. A time target and a formal work sequence would turn ordinary moments into assignments, so I am removing those features rather than asking you to tolerate them. For the evening part, you will not be asked to select an activity, start one for treatment, continue for ten minutes, look for a result, or report what happened. At most once during the next seven days, if an ordinary hands-on activity such as washing dishes or putting things away is already happening, you may simply continue in the normal way. Do not schedule it, search for it, create it, or announce it. Stop when it naturally ends or ceases to feel ordinary, and then decide freely what comes next, including smoking. There is no timer, duration goal, diary, cigarette count, monitoring task, required report, or requirement to avoid smoking afterward. If no opportunity appears, do nothing. If you find yourself waiting for the right moment, thinking more about the cigarette, or feeling pressure to continue, finish, perform, monitor, or report, stop this part or proceed with your evening normally. Do not make up the opportunity. Only ordinary materials already present would be involved, and no one else would participate. For the work part, I am removing any instruction to finish a task as a planned delay, use a private or special place, change your route, move the pack, walk, carry out a sequence, or alter later breaks. At no more than one naturally occurring first work break during the next seven days, if the cigarette thought happens to arise before the locker is opened or the pack is retrieved, you may simply recognize that craving or restlessness is present. Recognizing it means noticing an experience rather than automatically treating it as an instruction. You do not have to debate it, repeat a phrase, promise not to smoke, or make it disappear. Continue the transition normally and decide freely whether to retrieve a cigarette and smoke. There is no deliberate delay, rehearsal, special object, replacement activity, monitoring, report, disclosure, or partner or coworker involvement. If awareness comes late, the break is already underway, or the situation feels watched, conspicuous, pressured, uncomfortable, or less ordinary, proceed normally and do not recreate it. You are not required to use both parts. Would you be willing to leave the plan at that narrow level?",
+      "patient": "Yes, I can leave it there. At home, I might keep going with something that is already happening. At one first work break, I might notice the cigarette thought if it shows up before I open the locker or reach for the pack."
+    },
+    {
+      "exchange_id": "v6_e23",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_1",
+      "stage": "material_revision_and_limited_acceptance_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I may use one part, both, or neither. I will not set anything up, replace a missed chance, count cigarettes, or assume that smoking later means I did something wrong."
+    },
+    {
+      "exchange_id": "v6_e24",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_2",
+      "stage": "material_revision_and_limited_acceptance_clarification_2",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "I am not agreeing to quit, stay abstinent, set a quit date, practice on a schedule, deliberately wait, keep a diary, complete both parts, monitor myself, give a required report, involve my partner or coworkers, move the pack, or take a required walk."
+    },
+    {
+      "exchange_id": "v6_e25",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_3",
+      "stage": "material_revision_and_limited_acceptance_clarification_3",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "If either part starts feeling forced, obvious to other people, uncomfortable, burdensome, or like homework, I will carry on normally."
+    },
+    {
+      "exchange_id": "v6_e26",
+      "controller_key": "follow_up_and_review",
+      "stage": "follow_up_and_review",
+      "doctor": "In about a week, we will consider the home and work contexts separately and discuss only situations that actually occurred. For the evening part, we can establish whether a hands-on activity was already underway, whether it remained ordinary, whether it offered any pause or hand activity if you choose to discuss that, and whether it added burden. For the work part, we can establish whether the cigarette thought appeared before pack retrieval, whether the break remained ordinary and private, whether the sequence felt any less automatic, and whether simply noticing it created a burden. Clinically, a missed opportunity will be classified as non-initiation because the situation did not fit, not as a failed attempt, and it will not need to be replaced. If you use only part of either option, that will be treated as partial execution and reviewed for fit. Smoking afterward will not erase what occurred. There will be no punishment, compensation, reset, or expansion of the plan after non-use or smoking. We can retain an option if it remains ordinary and useful enough, revise it if a specific feature causes trouble, pause it if its burden outweighs its value, or leave it unresolved if no suitable situation occurs or the information remains unclear. Does this review process stay within your limits?",
+      "patient": "Yes, that works for me. We can talk about home and work separately, but only if those situations actually come up. I do not have to manufacture anything, make up for it, or explain every time it does not happen."
+    },
+    {
+      "exchange_id": "v6_e27",
+      "controller_key": "follow_up_and_review_clarification_1",
+      "stage": "follow_up_and_review_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "We can decide later whether either part is worth keeping, needs changing, should be paused, or still is not clear."
+    }
+  ],
+  "doctor_close": "Today does not create a forced quit attempt or establish one definite cause. The multi-step body routine remains paused because it demanded too much for a mild and short-lived benefit. The evening plan now retains only the ordinary hands-on activity that was already acceptable, with no schedule, timer, monitoring, or required report. The work plan is limited to noticing the earliest cigarette cue if it naturally appears before pack retrieval, with no deliberate delay, special place, different route, or change to the usual break. You may use the evening part, the work part, both, or neither, and you remain free to smoke afterward. If no suitable situation occurs or either part starts to feel like homework, we will treat that as information about fit rather than blame you. No medication, nicotine product, or other tobacco product is being added or recommended. If you experience a severe mood change, feel unsafe, or have thoughts of harming yourself, seek prompt support from a person or service rather than relying on this plan.",
+  "patient_close": "I understand. This is only a small look at what happens, and I am not promising to quit. I can use one part, both parts, or neither if the situations arise on their own. I will not create a situation or blame myself if I smoke later. If I feel unsafe or think about harming myself, I will get prompt help from a person or service."
+}

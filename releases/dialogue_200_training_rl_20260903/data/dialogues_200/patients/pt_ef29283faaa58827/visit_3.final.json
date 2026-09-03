@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_ef29283faaa58827",
+  "profile_id": "pt_ef29283faaa58827",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Please tell me what has happened since our last visit with cannabis, smoking, and the two optional activities.",
+      "exchange_id": "v3_e01",
+      "patient": "I still smoke every day, and cannabis is still the bigger issue for me. I did not do either activity.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "cannabis_pattern",
+      "doctor": "Please walk me through your cannabis use over the past week.",
+      "exchange_id": "v3_e02",
+      "patient": "I used cannabis on about five evenings, usually after dinner or later at night. Sometimes I used it again before bed. I do not measure the amount well. It may be a few inhalations or part of what I prepared, and it varies. I am usually at home and often alone. I am more likely to use it after a day when I got little done, when I feel restless or flat, when I keep scrolling without settling down, or when I am worried about sleeping. Having it where I can see it can also make me think about using it.",
+      "stage": "cannabis_pattern"
+    },
+    {
+      "controller_key": "cannabis_function_and_effects",
+      "doctor": "How does cannabis affect you at the time and afterward?",
+      "exchange_id": "v3_e03",
+      "patient": "It gives me something to do and quiets my mind for a while. I may relax at first, and sometimes I get sleepy. It does not reliably improve my sleep, though, and I can feel groggy the next day. It also does not consistently take away the low feeling or loneliness. Cannabis is still my main concern, but I have not found a clear way to cut down or stop.",
+      "stage": "cannabis_function_and_effects"
+    },
+    {
+      "controller_key": "cannabis_lower_or_later_use",
+      "doctor": "What was different on the evenings when your cannabis use was lower or started later?",
+      "exchange_id": "v3_e04",
+      "patient": "I stayed out longer on two nights, and on another night I was around other people, so I had less opportunity to use it. I had not decided on a method or made a firm choice to stop. Once I was home alone again, I returned to my usual pattern.",
+      "stage": "cannabis_lower_or_later_use"
+    },
+    {
+      "controller_key": "cannabis_nicotine_relationship",
+      "doctor": "How were smoking and cannabis use arranged across those evenings?",
+      "exchange_id": "v3_e05",
+      "patient": "The order was different from one night to the next. Sometimes I smoked before I wanted cannabis, and sometimes I used cannabis first and smoked afterward. At times, there was a long gap between them. I cannot tell whether nicotine, the routine, or something else is the stronger link.",
+      "stage": "cannabis_nicotine_relationship"
+    },
+    {
+      "controller_key": "current_nicotine_state",
+      "doctor": "Please describe your current pattern of smoking.",
+      "exchange_id": "v3_e06",
+      "patient": "Smoking is the only tobacco use I have, and I smoke every day. The total amount seems about the same, although I may smoke more on difficult evenings. I cannot count the puffs reliably. I usually first smoke within twenty minutes of waking, and sometimes I smoke before getting out of bed.",
+      "stage": "current_nicotine_state"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "How have you been doing lately when you cannot smoke and during the rest of your daily life?",
+      "exchange_id": "v3_e07",
+      "patient": "When I realize I cannot smoke, I crave it and become irritable and restless. I can go longer without thinking about it when I am busy, but I have not had a sustained period without nicotine. I am still sleeping poorly, and my concentration comes and goes. Starting tasks is hard, so I put things off more. My appetite has not changed. I am still working, have not missed any shifts, and handle my basic responsibilities. I spend more time alone in the evenings.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "standing_movement_trial_review",
+      "doctor": "What happened with the standing movement option when the familiar flat, anxious, physically wound-up feeling appeared?",
+      "exchange_id": "v3_e08",
+      "patient": "That kind of evening happened twice, although I am sure about only one of those times. I noticed the buzzing feeling, but I was already on the couch or in bed and did not get up. I did not intentionally relax my hands, shoulders, and legs while looking around the room. I did not take a shower instead.",
+      "stage": "standing_movement_trial_review"
+    },
+    {
+      "controller_key": "standing_movement_outcome",
+      "doctor": "The situation probably arose, but starting a separate activity while you felt drained did not fit the moment, so we cannot judge what the movement would have done. What kept you from beginning it?",
+      "exchange_id": "v3_e09",
+      "patient": "Getting up and starting something felt like work. I may have been tired or low on energy, or it may simply have felt like one more task. I am not sure. It did not feel unsafe, but I kept telling myself I could do it later, and then I never did. Because I did not try the movements, I cannot say whether they would have eased the buzzing, helped me stay aware of what was happening, or changed my smoking.",
+      "stage": "standing_movement_outcome"
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "standing_movement_outcome_followup_1",
+      "stage": "standing_movement_outcome",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not see it as a failure because I never really tried it."
+    },
+    {
+      "controller_key": "body_agitation_trial_status",
+      "doctor": "I will keep the body-agitation option in your history with its outcome unresolved, rather than making it more demanding. Since you did not intentionally use it, we cannot know whether it would have helped, caused harm, or affected agitation, awareness, smoking, cannabis use, mood, sleep, or concentration. Did I understand that correctly?",
+      "exchange_id": "v3_e11",
+      "patient": "Yes, you understood it correctly. I never intentionally did it, so I do not know what it would have changed.",
+      "stage": "body_agitation_trial_status"
+    },
+    {
+      "controller_key": "audio_trial_review",
+      "doctor": "What happened with the audio option when you were moving between your phone and the television and reached over to smoke?",
+      "exchange_id": "v3_e12",
+      "patient": "That happened several times. I reached over to smoke while switching between my phone and the television, but I never played an audio segment. I did not change chairs, move my smoking supplies, or wait before smoking. I carried on as usual.",
+      "stage": "audio_trial_review"
+    },
+    {
+      "controller_key": "audio_trial_outcome",
+      "doctor": "Remembering and selecting audio added a demand when you already felt stuck, and its effects remain unknown because you never started it. How did the reminder feel to you?",
+      "exchange_id": "v3_e13",
+      "patient": "It felt like one more thing I was expected to remember. I did not feel unsafe, and I cannot say it made the agitation, loneliness, or desire for cannabis worse. I did feel pressured because I thought I should have remembered it. Since I never pressed play, I do not know whether it would have kept my attention, eased the buzzing, or helped me notice that first reach.",
+      "stage": "audio_trial_outcome"
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "audio_trial_outcome_followup_1",
+      "stage": "audio_trial_outcome",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not want this described as me refusing or failing."
+    },
+    {
+      "controller_key": "other_historical_plan_review",
+      "doctor": "Please tell me what happened with the earlier flexible walk and the private note.",
+      "exchange_id": "v3_e15",
+      "patient": "I did not take the full walk or the shorter walk, and I did not write the note. Since I did neither one, I cannot say what would have happened. I do not want that called a failure.",
+      "stage": "other_historical_plan_review"
+    },
+    {
+      "controller_key": "recent_nicotine_chain",
+      "doctor": "Please describe one recent evening when the pressure to smoke felt especially strong.",
+      "exchange_id": "v3_e16",
+      "patient": "A few nights ago, I came home after a day when I had barely done anything. I was alone and felt flat, anxious, and physically wound up. I kept going between the television and my phone without settling on either one. Everything I needed to smoke was beside me, so I did not have to get up or make much of a choice. I expected smoking to take the edge off and give me something to focus on. The first puffs eased the buzzing briefly, and then I continued smoking while I scrolled, almost without noticing.",
+      "stage": "recent_nicotine_chain"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "What was weighing on you before you started smoking that evening?",
+      "exchange_id": "v3_e17",
+      "patient": "I had put off an email and a couple of ordinary tasks. By the time I got home, I felt stuck and disappointed that I had wasted the day. The apartment was quiet, and I did not want to call or message anyone. I mainly wanted my body to settle down and my mind to focus on something. I was not making a deep judgment about who I am or what I am worth. I still cannot tell whether anxiety, low mood, tiredness, or my usual routine made it so hard to begin anything.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "immediate_effect",
+      "doctor": "How did the first puffs affect what you were feeling?",
+      "exchange_id": "v3_e18",
+      "patient": "The buzzing eased for a short while, and I had something to focus on. I still felt lonely, anxious, unmotivated, and unable to sleep well. I kept scrolling and smoking, so the relief did not last. Even then, I did not feel ready to stop, and I continued.",
+      "stage": "immediate_effect"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What has helped at least a little on evenings like that?",
+      "exchange_id": "v3_e19",
+      "patient": "A shower can help a little, and sometimes going outside helps. The hard part is getting started when I already feel low and restless. Being with someone can make the evening feel less empty, but I do not want a friend to be responsible for my smoking or my mood. I did not do any of those things that evening.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "lapse_and_relapse_language",
+      "doctor": "How do you view the earlier six days without nicotine and the return to smoking that followed?",
+      "exchange_id": "v3_e20",
+      "patient": "Part of me still thinks that going back means I cannot change, but I know those six days happened. I was not trying to quit again this week, so I do not want every time I smoke described as a relapse.",
+      "stage": "lapse_and_relapse_language"
+    },
+    {
+      "controller_key": "language_correction",
+      "doctor": "That difference is important. A lapse can describe a brief first return after an effort to stop, while a relapse can describe a return to the ongoing smoking pattern. Neither word is a judgment of you. Since you did not agree to a new quit attempt this week, your continued smoking is not a failed quit attempt. The six days without nicotine remain part of your history.",
+      "exchange_id": "v3_e21",
+      "patient": "That wording feels more accurate. I want you to understand what happened without judging me for it.",
+      "stage": "language_correction"
+    },
+    {
+      "controller_key": "mood_and_safety",
+      "doctor": "Please update me on how you have felt and how safe you have been since the last visit.",
+      "exchange_id": "v3_e22",
+      "patient": "Nothing has changed sharply. I still feel low and anxious in the evenings, sleep poorly, and have trouble starting things. I have not had thoughts of suicide or self-harm, and I have had no intent or plan. I feel safe and have not felt unable to protect myself.",
+      "stage": "mood_and_safety"
+    },
+    {
+      "controller_key": "prior_aid_history",
+      "doctor": "Since our last visit, please tell me whether you have used any smoking-cessation medication or nicotine replacement, including a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion. I am updating your medication history, not recommending these options today.",
+      "exchange_id": "v3_e23",
+      "patient": "I have not used any of them since the last visit. Years ago, I wore a nicotine patch for about four days and took it off at night. It made my skin itch, so I stopped using it, and I cannot tell whether it helped. I also tried one piece of nicotine gum. It tasted awful and made my mouth sore, so I never used it again. I have never taken varenicline or bupropion.",
+      "stage": "prior_aid_history"
+    },
+    {
+      "controller_key": "readiness_and_boundary",
+      "doctor": "How do you feel now about stopping nicotine or trying any period without it?",
+      "exchange_id": "v3_e24",
+      "patient": "I am not ready to quit nicotine, and I have not promised to quit. I do not want these visits to focus on a nicotine-free period, changing my access to smoking, medication, or nicotine products. Cannabis is still the issue that matters most to me.",
+      "stage": "readiness_and_boundary"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is that you used cannabis on about five evenings, generally at home and often alone. You did not intentionally begin either the standing movement or the audio option, so their effects are unknown. We still do not know whether low mood, anxiety, tiredness, depletion, pressure from tasks, routine, sleep, cannabis, nicotine, or something else is the main reason you struggle to start things. What have I misunderstood or left out?",
+      "exchange_id": "v3_e25",
+      "patient": "Most of it fits. Cannabis is the main thing I want us to understand. I used it less or later because I stayed out longer or was with other people, not because I had figured out a method. Smoking settles the physical buzzing for a short time and gives me something to do, but it does not fix the rest of the evening. I never did the movements or played the audio, and I do not want that called a failure. I still cannot tell whether I am too tired, anxious, low, or caught in the same routine when I cannot get started.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "formulation_agreement",
+      "doctor": "I will leave those questions open. I will not automatically use smoking to explain cannabis, and I will keep cannabis, nicotine, mood, sleep, and concentration separate rather than treating them as evidence of one diagnosis. We will begin with cannabis at the next visit.",
+      "exchange_id": "v3_e26",
+      "patient": "Yes, I want to begin with cannabis next time. I do not want everything treated as though it comes from the same cause.",
+      "stage": "formulation_agreement"
+    },
+    {
+      "controller_key": "initial_planning_offer",
+      "doctor": "Because you are not choosing a nicotine quit attempt, I am not recommending a quit date, abstinence from nicotine, a nicotine-free evening, a delay before smoking, reduced access to smoking, help from a friend, medication, or nicotine replacement. Once during the next seven days, if pressure from the postponed email or one other specific task is clearly building, you could spend no more than ten minutes on one concrete part using your usual device or materials. You could leave your smoking supplies beside you or hold them, and you could smoke before, during, or after the audio. How does this plan sound to you?",
+      "exchange_id": "v3_e27",
+      "patient": "It still sounds like extra work, especially the part involving the task. I do not want a day when I got little done turned into more homework, and I do not want to feel judged for not being productive. The audio already felt like one more thing to remember. Neither option feels connected to cannabis or large enough for how low I feel. I want to leave tracking and reminders out. I want to keep the plan private and under my control.",
+      "stage": "initial_planning_offer"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Making an unproductive day feel like more homework could add the pressure we are trying to understand, so I am reducing the daytime option rather than asking you to push through that feeling. If you could not start, stopped early, found that the task was outside your control, or felt pressure, shame, exhaustion, or judgment, we would leave the result open. Cannabis will still be our first topic at the next visit. Would this narrower version be acceptable if the exact situation occurs naturally?",
+      "exchange_id": "v3_e28",
+      "patient": "Maybe, if the exact situation comes up on its own. I can leave each option as something I might do once. I can try the agreed step, but I may still smoke. If I do nothing, I do not want it called a failure. Cannabis still needs to come first next time.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "limited_acceptance_and_status",
+      "doctor": "Those are the agreed limits. The narrowed daytime activity and the already limited audio option are each available once during the next seven days, and only if the exact circumstances occur naturally. You may smoke before, during, and after the audio. We are not assuming that either option will produce any particular result. Not beginning, stopping partway, becoming confused, or continuing to smoke will not be treated as resistance or failure. What stands out to you about what happened?",
+      "exchange_id": "v3_e29",
+      "patient": "I agree to those limits. If either situation happens, I can tell you about it. I can try it without predicting the outcome.",
+      "stage": "limited_acceptance_and_status"
+    }
+  ],
+  "doctor_close": "In summary, cannabis remains your main concern. We will start the next visit with cannabis and review its timing, amount, frequency, setting, triggers, urges, purpose, effects on sleep, and relationship with your evening mood. We will discuss either one only if it happens. The standing movement option remains part of the history with no known outcome, and we will review it separately only if you intentionally use it.",
+  "patient_close": "That summary feels accurate. If either situation happens, I can tell you about it. I can try it without predicting the outcome. I want us to begin with cannabis next time."
+}

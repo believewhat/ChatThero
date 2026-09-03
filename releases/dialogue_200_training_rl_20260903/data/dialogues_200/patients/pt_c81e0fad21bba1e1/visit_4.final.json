@@ -1,0 +1,248 @@
+{
+  "patient_id": "pt_c81e0fad21bba1e1",
+  "profile_id": "pt_c81e0fad21bba1e1",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "exchange_id": "v4_e01",
+      "controller_key": "opening_and_current_status",
+      "stage": "opening_and_current_status",
+      "doctor": "Tell me how the past week has gone.",
+      "patient": "I still have not smoked. It has been around twenty-five days since my last cigarette, give or take a day."
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "opening_and_current_status_followup_1",
+      "stage": "opening_and_current_status",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "There has been no puff, no purchase, and no nicotine from anything else."
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "current_symptoms_and_functioning",
+      "stage": "current_symptoms_and_functioning",
+      "doctor": "What changes have you noticed in your urges, health, and ability to manage daily life?",
+      "patient": "The urges keep coming, mostly after dinner or when I am stuck on work. Every so often one appears for no clear reason. I get restless, and my jaw and shoulders tense up. Sometimes I feel jittery. I am still irritable, though less than I was earlier. Sleep is broken, and I snack more at night. Complicated work is slow. I reread the same thing or sit there before I can begin. I am getting my work and household tasks done, but everything takes more effort and I am not moving at my normal pace."
+    },
+    {
+      "exchange_id": "v4_e04",
+      "controller_key": "substance_and_medication_history",
+      "stage": "substance_and_medication_history",
+      "doctor": "Managing those responsibilities with disrupted sleep and concentration sounds demanding. Please tell me about any substance use or smoking-cessation aids since we last met; I am reviewing the history, not proposing a medication change.",
+      "patient": "I am still not using alcohol or cannabis. I have not used nicotine patches, gum, lozenges, or any other nicotine product. I have never taken varenicline or bupropion, and I have never used nicotine replacement, so I have no benefits or side effects from those to report."
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "safety_and_breathing",
+      "stage": "safety_and_breathing",
+      "doctor": "Since our last visit, what has happened with your safety and with the breathing problem?",
+      "patient": "I have not had severe shaking, confusion, hallucinations, or a major change in my mood. I have not thought about hurting myself or anyone else, and I have felt safe. The breathing still bothers me, but it is about the same. It has not suddenly become worse or felt like an emergency. I still have not gotten it checked."
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "symptom_attribution_boundary",
+      "stage": "symptom_attribution_boundary",
+      "doctor": "The breathing remains a separate medical issue that has not been reviewed. Because nicotine, alcohol, and cannabis were stopped at about the same time, we also cannot tell which change is responsible for the sleep disruption, restlessness, or concentration problems. Does that fit your experience?",
+      "patient": "Yes. I cannot sort out whether nicotine, alcohol, cannabis, or all three are behind those changes. My breathing has not changed suddenly, but the problem is still there."
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "prior_plan_review_orientation",
+      "stage": "prior_plan_review_orientation",
+      "doctor": "I want to review the car, dinner, and work parts separately, along with the recovery backup and safety guidance. Next time, tell me what happened, what felt usable, and what got in the way. Those are different outcomes, and none of them will be treated as refusal.",
+      "patient": "Good. I did some of it, but not every time. When something did not fit the situation, I do not want that turned into me doing something wrong."
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "car_access_and_after_dinner_plan_review",
+      "stage": "car_access_and_after_dinner_plan_review",
+      "doctor": "Walk me through what happened with the cigarette-free car and the after-dinner routine.",
+      "patient": "The car stayed free of cigarettes. I did not put a pack in the glove box, go back out to the car, or search for cigarettes. The dinner urge came on most nights, probably five times. Three evenings, I noticed it, got up, brushed my teeth, and did some normal cleanup. I moved right away once. The other two times, I had already been sitting there for a while. On two more nights, dinner was late and I was worn out, so I just went on to something else that did not involve smoking."
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "car_access_and_after_dinner_plan_review_followup_1",
+      "stage": "car_access_and_after_dinner_plan_review",
+      "doctor": "How did the home part compare?",
+      "patient": "I did not walk because we had already taken that requirement out, and I did not call my partner. The earlier dinner walks were hit-or-miss and mostly did very little, so I still do not want walking made compulsory."
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "after_dinner_episode_effects",
+      "stage": "after_dinner_episode_effects",
+      "doctor": "Please describe the evening when the routine was most useful, including what it changed and what it did not change.",
+      "patient": "As soon as I put my fork down, I caught myself looking around for a cigarette, and my jaw was tight. I stood up right then, brushed my teeth, and cleaned for a few minutes. The urge backed off a little, and the thought of going to the store dropped away. I was still tired and annoyed, and I still wanted a break. The craving was not gone. On the nights when I waited, the same routine barely changed anything. It was easier to tolerate than walking, but getting started late at night when I was exhausted was still difficult."
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "after_dinner_episode_effects_followup_1",
+      "stage": "after_dinner_episode_effects",
+      "doctor": "What else stood out to you?",
+      "patient": "So, it helped a bit that one time when I moved quickly. It is not something that fixes the whole problem."
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "car_and_meal_plan_appraisal",
+      "stage": "car_and_meal_plan_appraisal",
+      "doctor": "How did removing access through the car differ from using the indoor routine?",
+      "patient": "With no cigarettes in the car, opening the glove box cannot automatically lead to one anymore. I can still want a cigarette, though. The indoor steps sometimes broke up what I was about to do next, even while the urge stayed. Nothing dangerous happened, and they did not bring on any new symptom. I just do not want them becoming a chore I am expected to perform every evening. I chose not to call my partner; I did not forget."
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "meal_plan_boundary_confirmation",
+      "stage": "meal_plan_boundary_confirmation",
+      "doctor": "I understand. Calling your partner was optional, and choosing not to call was not an omitted task. Your partner is not being assigned to watch your smoking, and the evening routine will not be judged by nightly completion.",
+      "patient": "Exactly. I only want to contact my partner if I actually feel like doing it. I do not want anyone checking whether I completed the routine every night."
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Tell me what happened during the work-pressure episodes and what you did in each one.",
+      "patient": "There were three. First, my manager sent a follow-up email. The priority really was unclear, so I wrote down one next step and sent a short, factual question asking which item came first. I skipped the shoulder and jaw movement because I needed to answer quickly. Another time, I noticed myself pacing with tight shoulders. I did the brief movement and picked one thing to do next. The third time, I was too tired and scattered to begin any of it. I did not make the big deliverables list, set up a daily work block, keep a diary, or give the cravings numbers."
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "work_plan_review_followup_1",
+      "stage": "work_plan_review",
+      "doctor": "And after that?",
+      "patient": "None of those was in the smaller version we had agreed on."
+    },
+    {
+      "exchange_id": "v4_e16",
+      "controller_key": "work_plan_effects_and_appraisal",
+      "stage": "work_plan_effects_and_appraisal",
+      "doctor": "What difference did those responses make during the three episodes?",
+      "patient": "The manager question cleared up what I was supposed to tackle first, and that made it somewhat easier to get back into the task. I did not go looking for cigarettes. Still, the project felt stressful, and the craving hung around. The shoulder movement was okay to do, but it did not seem to help much by itself. On the third occasion, I was so tired that I never started. The part that really helped was the question in the manager-email situation. I have no idea whether it would help with work stress in general."
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "work_plan_effects_and_appraisal_followup_1",
+      "stage": "work_plan_effects_and_appraisal",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "A large list, a fifteen-minute deliverables exercise, a fixed work period, or something I had to do daily would have felt like extra work, so I did not do those."
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "work_plan_interpretation",
+      "stage": "work_plan_interpretation",
+      "doctor": "The manager-email episode was a time you used every step with a narrow benefit: clarification addressed a real uncertainty and helped you return to the task, but it did not remove the stress or craving. The second episode included only the body step and one action, with little benefit from the body step itself. The larger list, fixed block, and daily cue has been set aside as bad matches rather than uncompleted assignments. What would you change or emphasize in that summary?",
+      "patient": "Yes, that is how it felt. Asking about the actual unclear priority was useful. I do not want that expanded into several things I am supposed to do whenever work gets tense."
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "lapse_backup_review",
+      "stage": "lapse_backup_review",
+      "doctor": "The recovery backup was reserved for an actual cigarette or first puff, which would be a lapse; movement back toward your former regular smoking pattern would be relapse. Did anything occur that activated that backup?",
+      "patient": "No. I did not smoke or take a puff, so there was no reason to use it. I remember that one cigarette would matter, but it would not wipe out all the days before it. The backup stayed unused because nothing happened that called for it."
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "safety_guidance_review",
+      "stage": "safety_guidance_review",
+      "doctor": "What happened with arranging the breathing review and with the earlier urgent-safety guidance?",
+      "patient": "I still have not scheduled the breathing appointment. Since it stayed about the same, I did not see it as an emergency, but I know it has not been sorted out. There were no severe warning signs, thoughts about hurting anyone, or moments when I could not keep myself safe."
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "reasons_and_ambivalence",
+      "stage": "reasons_and_ambivalence",
+      "doctor": "What keeps you interested in not smoking, and what is making that hardest now?",
+      "patient": "I want to keep going without cigarettes. I am fed up with planning my day around them, and I do not want smoking to be my automatic exit when work feels overwhelming. The breathing problem matters too, even though I do not know what it means medically. The hard part is that a cigarette still looks like a fast break sometimes. I know it would not fix the work or make me less exhausted, but the idea still comes up."
+    },
+    {
+      "exchange_id": "v4_e22",
+      "controller_key": "concrete_recent_work_episode",
+      "stage": "concrete_recent_work_episode",
+      "doctor": "Please take me through a recent work-related urge from the first thing you noticed.",
+      "patient": "The clearest one happened at home after I had already worked late. My manager emailed again about the project. I felt behind, and honestly, I was embarrassed that I was still stuck on it. My shoulders and jaw tightened. I got jittery and started pacing around the room. Then I was telling myself that taking five minutes away would not make any difference. A cigarette seemed like a way to stop deciding what to do for a moment. It did not seem like it would fix the project. Nobody offered me one, and there was no pack waiting in the car."
+    },
+    {
+      "exchange_id": "v4_e23",
+      "controller_key": "concrete_recent_work_sequence",
+      "stage": "concrete_recent_work_sequence",
+      "doctor": "What happened from the thought of smoking through your return to the work?",
+      "patient": "For a moment, I thought about going to the store. I never left the house. Instead, I wrote down one thing I could do and sent my manager the short question about priority. Then I went back to that task. Once I knew what came first, starting was a little easier, and I stopped thinking about the store. The craving was still somewhere in the background. The project still felt stressful, and I still wanted a break. It got me moving on the work again, but it did not take away the workload or the urge."
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "concrete_recent_after_dinner_sequence",
+      "stage": "concrete_recent_after_dinner_sequence",
+      "doctor": "Please describe a separate after-dinner urge from its earliest sign.",
+      "patient": "One night after a late dinner, I put my fork down and immediately started looking around for a cigarette. My jaw felt tight. I was tired and cranky, and I wanted a clean break between the long day and whatever came next. It felt more like the old after-meal habit than a thought about a specific work problem. Nobody offered me a cigarette, and there was not one available. I got up, brushed my teeth, and cleaned for a little while. The urge softened some, but I stayed tired and kept wanting that break for a while."
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "underlying_pressure_and_uncertainty",
+      "stage": "underlying_pressure_and_uncertainty",
+      "doctor": "Without adding an explanation that feels too deep or unsupported, what seems to be underneath those two experiences?",
+      "patient": "At work, I felt overloaded and could not decide where to begin. I wanted a quick interruption from that decision. After dinner, it was mostly the old routine and wanting some separation after a long day. Both can make smoking look like a pause, but they do not feel like the same thing. I do not see some deeper cause. It is not about how I felt about myself, and I do not connect it to childhood or trauma. Some of the urges that come out of nowhere still do not make sense to me."
+    },
+    {
+      "exchange_id": "v4_e26",
+      "controller_key": "changed_factors",
+      "stage": "changed_factors",
+      "doctor": "What recent circumstances have affected whether these responses are practical for you?",
+      "patient": "Work has gone late on a few days. Then dinner is late too, and I have less energy to get up and do anything afterward. At work, the response is easiest if I notice what is happening early and there is one real decision that is unclear. It is much harder when a deadline is already on top of me or my thoughts are all over the place. The empty car still takes away easy access to cigarettes. My breathing is not different enough to tell me anything new."
+    },
+    {
+      "exchange_id": "v4_e27",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "Urges continue after dinner, under work pressure, and occasionally without an identifiable cue. At work, the useful approach was narrow: a factual question resolved a genuinely unclear priority after a manager email, and choosing one action helped you re-engage. We do not know that this will help with work pressure more generally. What needs correcting or greater emphasis?",
+      "patient": "That sounds right. The work piece only helped when I had an actual question for my manager. It did not make work pressure easier across the board. After dinner, getting up quickly helped a little once, but doing it late or when I was exhausted barely changed anything. An empty car changes what I can reach, not how much I want a cigarette. Those late and tired evenings were about the timing and my energy, not me doing something wrong."
+    },
+    {
+      "exchange_id": "v4_e28",
+      "controller_key": "tentative_formulation_followup_1",
+      "stage": "tentative_formulation",
+      "doctor": "What did you notice about the urge itself?",
+      "patient": "We still do not know what is causing the other symptoms, the breathing still needs checking, and I cannot give you a deeper reason for the sudden urges."
+    },
+    {
+      "exchange_id": "v4_e29",
+      "controller_key": "initial_planning_proposal",
+      "stage": "initial_planning_proposal",
+      "doctor": "At work, use the response only when a real manager follow-up, a genuinely unclear priority, or an early sign such as pacing or shoulder tension appears. Send one brief factual question only if clarification is actually needed; if the priority is already clear, choose one visible next action instead. Return to it for about five to ten minutes when feasible, with the body movement entirely optional. How does this recommendation sit with you?",
+      "patient": "I understand why the situations are different, but doing both in one week still sounds like a new assignment. The work part only helped when I truly had something to ask my manager. I do not want the body movement or even five to ten minutes of work turned into a rule. If I already know the priority, I am not going to invent a question."
+    },
+    {
+      "exchange_id": "v4_e30",
+      "controller_key": "initial_planning_proposal_followup_1",
+      "stage": "initial_planning_proposal",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "After a late dinner, when I am wiped out, I do not want to be expected to get up and clean. I might try something when it actually fits."
+    },
+    {
+      "exchange_id": "v4_e31",
+      "controller_key": "initial_planning_proposal_followup_2",
+      "stage": "initial_planning_proposal",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I will not keep a diary, and I am not saying any of it will help."
+    },
+    {
+      "exchange_id": "v4_e32",
+      "controller_key": "revision_after_objection",
+      "stage": "revision_after_objection",
+      "doctor": "Send one concise factual question about which priority comes first, then return to one selected action for as long as is practical, with no minimum duration. If exhaustion or scattered concentration prevents a start, next time, tell me whether the situation arose, what you tried, and what made it easier or harder. For dinner, I recommend moving the cue earlier and reducing the response. What feels realistic or unrealistic about that?",
+      "patient": "That is much closer to what I could handle. If my manager follows up and I honestly do not know which priority comes first, I can send the question. On an evening when I have the energy, I can try getting up right away. I am not doing either one every day. If I am exhausted or the situation does not match, I want that written down plainly instead of held against me."
+    },
+    {
+      "exchange_id": "v4_e33",
+      "controller_key": "limited_acceptance_and_review_plan",
+      "stage": "limited_acceptance_and_review_plan",
+      "doctor": "It contains no daily assignment, fixed return-to-work period, body exercise, deliverables list, diary, numerical rating, app, walking requirement, scheduled partner contact, partner monitoring, or expectation of perfect completion. We will review one or two memorable work episodes and one or two after-dinner episodes in ordinary language. We can then keep it, revise it, replace it, pause it, or leave it unresolved. Does that match what you are willing to try?",
+      "patient": "I can do that for a week on those terms. I cannot predict what it will do to the urge. Since I have not used this smaller version yet, I cannot say how it will go."
+    },
+    {
+      "exchange_id": "v4_e34",
+      "controller_key": "safety_and_medical_follow_up",
+      "stage": "safety_and_medical_follow_up",
+      "doctor": "Apart from the smoking plan, please arrange a prompt medical review for the persistent breathing problem rather than assuming nicotine caused it. Seek urgent help if the breathing becomes worse or alarming, or if you develop severe shaking, confusion, hallucinations, a major mood change, an inability to remain safe, or another serious symptom.",
+      "patient": "I understand. The breathing problem is still separate and has not been explained. It has not suddenly changed, and none of those serious warning signs has happened."
+    }
+  ],
+  "doctor_close": "You report about twenty-five days without smoking or using nicotine, and your goal remains to stay nicotine-free without pretending the urges are resolved. For the next seven days, continue keeping the car free of cigarettes. Use the manager-priority response only when a real follow-up creates genuine uncertainty, and use the earlier after-dinner transition only when the timing and your energy make it practical.",
+  "patient_close": "This feels more manageable. I can try those specific steps when the situation actually fits without making them daily duties. I am not counting on either one to make every craving go away."
+}

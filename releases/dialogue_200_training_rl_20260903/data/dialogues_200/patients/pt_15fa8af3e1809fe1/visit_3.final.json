@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_15fa8af3e1809fe1",
+  "profile_id": "pt_15fa8af3e1809fe1",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "interval_update_and_current_nicotine_state",
+      "doctor": "Bring me up to date on the past week, including how the trial fit into real situations and what your smoking has looked like.",
+      "exchange_id": "v3_e01",
+      "patient": "I did use it in a few real moments. It helped some, but work pressure is still the big trigger. I still smoke most days, here and there through the day, and sometimes I reach for it without really deciding. I did not count puffs, and I do not want to. I still cannot tell you the exact amount or the nicotine strength. I have not smoked a cigarette since 2016, and I am not worried that I have returned to cigarettes. I have not started using any other tobacco or nicotine product.",
+      "stage": "interval_update_and_current_nicotine_state"
+    },
+    {
+      "controller_key": "higher_use_and_lapse_status",
+      "doctor": "Tell me about any period when your smoking rose above the better days, and how you understood it afterward.",
+      "exchange_id": "v3_e02",
+      "patient": "One evening I smoked more after a difficult email. It was more than on the better days, but it did not take off the way it did last winter. I had not stopped completely before that evening, so I am not sure I would call it a lapse. I did not slide back into a much heavier pattern.",
+      "stage": "higher_use_and_lapse_status"
+    },
+    {
+      "controller_key": "work_plan_opportunity_review",
+      "doctor": "Walk me through what you actually did when difficult or open-ended emails appeared.",
+      "exchange_id": "v3_e03",
+      "patient": "It came up twice. The first time was at home. I opened the email and worked out that I needed to draft a reply. I put the draft into my regular calendar with a place to stop, worked on it for twelve minutes, and then stopped with the next step where I could see it. The second email came up somewhere else. I realized I was missing specific information, but a meeting was about to begin. I put the question and a later work block into the system I already use, then finished that block when the opening came.",
+      "stage": "work_plan_opportunity_review"
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "work_plan_opportunity_review_followup_1",
+      "stage": "work_plan_opportunity_review",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "I did not write a separate note, keep a log, message my manager, or track anything extra."
+    },
+    {
+      "controller_key": "work_plan_effect_and_burden",
+      "doctor": "What did you notice while using the work route and after you stopped?",
+      "exchange_id": "v3_e05",
+      "patient": "The first time, knowing where I could stop made me feel a little less cornered. I waited until the block was over before smoking, although I did smoke afterward. The second time helped because the missing information turned into one actual question instead of a vague mess. Pulling up the calendar was harder while I was moving around, and it added some pressure, but it never became a separate log. The emails and deadlines were still there. It did not somehow fix the work or make smoking disappear.",
+      "stage": "work_plan_effect_and_burden"
+    },
+    {
+      "controller_key": "work_plan_feasibility_and_effort",
+      "doctor": "You followed through despite demanding work and also caught where the route created strain. How did your sleep, mood, and energy affect its fit?",
+      "exchange_id": "v3_e06",
+      "patient": "I have been tired and sleeping about six hours. My mood has been low off and on. Once work starts piling up, getting started takes more out of me. I could still do the steps, but they were not easy. They felt tolerable, especially when the stopping point was obvious.",
+      "stage": "work_plan_feasibility_and_effort"
+    },
+    {
+      "controller_key": "access_and_movement_opportunity_review",
+      "doctor": "Describe how the device placement and movement interruption unfolded in the situations where you used them.",
+      "exchange_id": "v3_e07",
+      "patient": "At the beginning of both work situations, when it was practical, I put the device and liquid in a closed drawer instead of beside me. I kept them, though. During the first situation I used the work steps and did not add the movement break. During the second, a meeting was too close for the full eight minutes, so I left the device in the drawer and stretched at the next safe break. The most complete time was when coffee had me reaching automatically at home.",
+      "stage": "access_and_movement_opportunity_review"
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "access_and_movement_opportunity_review_followup_1",
+      "stage": "access_and_movement_opportunity_review",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I left the screen, ignored work messages, stood up, loosened my hands and shoulders, and did the stretch sequence for about eight minutes. Then I went back and decided what I wanted to do."
+    },
+    {
+      "controller_key": "access_and_movement_effect",
+      "doctor": "What difference did the access and movement steps make in your experience?",
+      "exchange_id": "v3_e09",
+      "patient": "The coffee break actually felt like a break. My shoulders loosened, and I was not as wound up for a while. The urge returned in another wave, and I eventually smoked, but it was less automatic than reaching straight from the screen. Stretching at the next break during work also helped me get out of my body tension for a moment. The email and deadline had not gone anywhere. I cannot say the movement reduced my cravings overall or changed how much I smoked for the whole day.",
+      "stage": "access_and_movement_effect"
+    },
+    {
+      "controller_key": "access_and_movement_burden_and_safety",
+      "doctor": "How did the placement and stretching fit with your safety, privacy, and ordinary responsibilities?",
+      "exchange_id": "v3_e10",
+      "patient": "At home it was manageable. Keeping everything closed away was more awkward when I changed locations. The stretching did not hurt, make me dizzy, or get in the way of basic responsibilities. It felt a little strange at work, but in private it did not feel like some new performance task. I would not do it in public or force it when there was no safe break.",
+      "stage": "access_and_movement_burden_and_safety"
+    },
+    {
+      "controller_key": "conditional_lapse_containment_review",
+      "doctor": "After you smoked following one of the interruptions, what did you do with the rest of the episode and the day?",
+      "exchange_id": "v3_e11",
+      "patient": "I smoked after the coffee interruption. When I finished, I put the device back in the closed place. At the next cue, I started fresh from there instead of deciding the day was ruined or waiting for some new start date. I did not contact my friend because I did not feel that I needed to. I cannot tell whether putting it away stopped more smoking, but things did not build into an all-day increase.",
+      "stage": "conditional_lapse_containment_review"
+    },
+    {
+      "controller_key": "lapse_relapse_language_and_appraisal",
+      "doctor": "I use lapse for a single slip or return to smoking and relapse for the old regular pattern taking hold again over the following days. A smoking episode can matter without proving the whole effort has ended, and I would not impose the lapse label on an evening that does not fit it. How does that distinction fit your experience?",
+      "exchange_id": "v3_e12",
+      "patient": "I understand the distinction. I still would not call that evening a separate lapse because I had not been abstinent before it. Putting the device away and coming back at the next cue may have helped me avoid using the episode as permission to smoke nonstop. It was not harmless, and I would not call it a win. I just did not write off the rest of the day.",
+      "stage": "lapse_relapse_language_and_appraisal"
+    },
+    {
+      "controller_key": "concrete_recent_functional_chain",
+      "doctor": "Take me through one recent work-related smoking episode from the setting and earliest warning signs through what happened next.",
+      "exchange_id": "v3_e13",
+      "patient": "It was late afternoon at home, and I had slept badly the night before. My mood had been low for several days. I opened an email asking why a project was behind, and then my stomach tightened and my shoulders lifted. I kept reading the same lines. I felt wound up and cornered because answering seemed likely to bring more demands with no obvious place to stop. The device was in the closed drawer, but getting it was still easy enough. Nobody offered it to me. I took it out and smoked on and off for around fifteen to twenty minutes.",
+      "stage": "concrete_recent_functional_chain"
+    },
+    {
+      "controller_key": "underlying_meaning_and_immediate_effects",
+      "doctor": "Describe what you needed in that moment and what smoking changed without assuming why it worked.",
+      "exchange_id": "v3_e14",
+      "patient": "Mostly, I needed a real pause and some sense that I was allowed to stop for a few minutes. I was thinking, \"I cannot take another demand right now. I need to get away from this screen.\" Smoking slowed my breathing and took the edge off the agitation for a short time. It also gave me a reason to switch away from the work. The email, deadline, and unfinished task were waiting when I came back. My mood was not much better, and then I was irritated with myself. I honestly cannot separate the nicotine from simply stepping away.",
+      "stage": "underlying_meaning_and_immediate_effects"
+    },
+    {
+      "controller_key": "warnings_and_other_coping",
+      "doctor": "Walk me through the early warning signs and anything besides smoking that offered even a small amount of help.",
+      "exchange_id": "v3_e15",
+      "patient": "My stomach starts pulling tight, my shoulders rise, and I reread the same thing. I also notice my hand or my attention drifting toward the device. Coffee can set off the reach even when I am not especially upset. The standing stretch gave me a genuine break once. A short walk or making tea has sometimes bought enough time for an urge to pass, but tea is not some dependable replacement for me. I might text my friend if I wanted support. I did not do that this week.",
+      "stage": "warnings_and_other_coping"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "Tell me how delaying smoking affects you and how you are functioning day to day.",
+      "exchange_id": "v3_e16",
+      "patient": "The cravings roll in and out. I get restless, irritable, and keyed up, but I would not call it panic. My concentration gets worse for a while, and I end up reading things again. If I delay, falling asleep can take longer, and I snack a little more. I am still handling basic responsibilities and the important work. Some things take longer, though, and I still put off hard emails. Smoking also occupies more of my head than I want.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "mood_and_safety",
+      "doctor": "The low mood deserves attention in its own right. Have you had thoughts of harming yourself, ending your life, or not wanting to be alive?",
+      "exchange_id": "v3_e17",
+      "patient": "No. The low mood comes and goes, and it is worse when work backs up. I have not thought about hurting or killing myself, and I have not wished I were dead. I feel safe. I still do not know whether using less nicotine changes my mood, and I do not want to assume a connection.",
+      "stage": "mood_and_safety"
+    },
+    {
+      "controller_key": "medication_and_nicotine_aid_history",
+      "doctor": "For the medication history, have you started any new medicine, nicotine product, or aid intended to help you stop smoking since we last met?",
+      "exchange_id": "v3_e18",
+      "patient": "No, nothing new. The patch, nicotine gum, and varenicline are all from the past. I wore the patch for about five days, but the itching and vivid dreams made me stop before I knew whether it helped. I only used nicotine gum a few times. I disliked the taste and never used it consistently. I took varenicline for about a week, maybe slightly longer, and quit taking it because of nausea and difficult dreams. I have never used lozenges, and I have never taken bupropion.",
+      "stage": "medication_and_nicotine_aid_history"
+    },
+    {
+      "controller_key": "overall_appraisal_and_remaining_uncertainty",
+      "doctor": "Looking back over the interval as a whole, what stands out to you about the benefit, effort, and unanswered questions?",
+      "exchange_id": "v3_e19",
+      "patient": "I did the pieces when the situation allowed it. They helped a little, not a lot. Breaking the work into something limited made a couple of demands feel less endless, and moving gave me a real interruption. Still, the same trigger is there, and I smoke on most days. It took some effort, especially while changing locations or trying to find a private break, but it was not unbearable. I still cannot tell how much relief comes from nicotine and how much comes from getting away.",
+      "stage": "overall_appraisal_and_remaining_uncertainty"
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "overall_appraisal_and_remaining_uncertainty_followup_1",
+      "stage": "overall_appraisal_and_remaining_uncertainty",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "I do not know if cutting back affects my mood, how much alcohol matters outside the work pattern, or whether the slight change in automatic reaching will last."
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "Let me check that I have this right. More broadly, an open-ended demand seems to combine with poor sleep, intermittent low mood, body tension, rereading, and feeling trapped. This supports a loop involving work pressure, access, a need for interruption, and smoking, but it does not show how much of the relief comes from nicotine rather than the break. What needs correcting in that understanding?",
+      "exchange_id": "v3_e21",
+      "patient": "That is mostly how it felt. I just do not want a small improvement turned into a big change in my smoking. Feeling cornered and needing an actual break are still the main things. The work steps did not suddenly make every demand manageable. The movement helped because I got out of the same channel for a while, and I do not know that it lowered the craving itself. Poor sleep and low mood probably make these moments harder, but I cannot say exactly how.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "treatment_choice_explanation_and_patient_objection",
+      "doctor": "The earlier plan was too complicated for the moment it was meant for. Let’s narrow it. Keep the nicotine product out of arm’s reach when the situation allows it. If the situation does not allow it, leave the step for that occasion. At the next visit, we’ll look at whether the step fit the situation and what followed. What would you change to make that workable this week?",
+      "exchange_id": "v3_e22",
+      "patient": "I would leave adding another work step out of the plan. At the peak of the urge, I need a step that does not depend on extra tasks.",
+      "stage": "treatment_choice_explanation_and_patient_objection"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out adding another work task. Before considering anything else, what would make the next plan feel usable?",
+      "exchange_id": "v3_e23",
+      "patient": "When I need the plan to be least demanding, the next option needs to reduce pressure instead of adding it.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "revised_access_movement_and_recovery_route",
+      "doctor": "You can leave the plan open, or consider body-focused exercises because it fits the limit you just set. That plan asked you to remember too much. We can make it much simpler. If your body feels keyed up, give the short movement or breathing option one try when it is safe. If the situation does not allow it, leave the step for that occasion. At the next visit, we’ll look at whether the step fit the situation and what followed. Which part of that feels most usable to you?",
+      "exchange_id": "v3_e24",
+      "patient": "That is simple enough for me to try. I could give the brief movement one try when I catch the cue early.",
+      "stage": "revised_access_movement_and_recovery_route"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "We’ve narrowed this to one manageable plan. If your body feels keyed up, give the short movement or breathing option one try when it is safe. When the step would create a problem, do not force it; simply notice that it did not fit. At the next visit, we’ll look at whether the step fit the situation and what followed. Does that keep the plan within the limits you wanted?",
+      "exchange_id": "v3_e25",
+      "patient": "This version feels workable. Using one short physical reset feels manageable. For now, I want to try only the step and leave the quitting decision open.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "Let’s stop there for today. Keep the experiment limited to the one practical action. We’ll review what helped or got in the way.",
+  "patient_close": "That works for me. I can use the brief body-based step when it is practical. I’ll tell you whether it felt natural or burdensome."
+}

@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_13d2406e96093e60",
+  "profile_id": "pt_13d2406e96093e60",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "exchange_id": "v4_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Before we change anything, what has happened with smoking since our last visit? Was there any change, close call, or purchase?",
+      "patient": "It has been steadier than the week before, though not entirely smooth. I did use both simpler plans. I went about six days without smoking, then had one cigarette at work yesterday. I have not smoked since."
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "What have smoking and access to cigarettes looked like over this interval?",
+      "patient": "I was not keeping an exact count, but yesterday was the only cigarette since the last visit. I have not bought a pack or kept cigarettes with me. They are usually around only when somebody at work is smoking or offers me one. Apart from yesterday, I have not smoked, and I have not used nicotine gum, pouches, chewing tobacco, or snuff."
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "cravings_withdrawal_and_functioning",
+      "stage": "cravings_withdrawal_and_functioning",
+      "doctor": "How have the urges and your day-to-day functioning been lately?",
+      "patient": "I notice urges maybe three or four times a day, but I am not counting carefully. They usually hang around for five to ten minutes. Sudden changes at work and getting stuck are the worst times. I am still irritable and worn out, and falling asleep takes longer. Once the pressure rises, I lose concentration and read the same thing again. My appetite seems about the same. I am still working and handling things at home, but everything takes more effort, especially work."
+    },
+    {
+      "exchange_id": "v4_e04",
+      "controller_key": "medical_safety_review",
+      "stage": "medical_safety_review",
+      "doctor": "What has happened with the shallow breathing or tightness since our last visit?",
+      "patient": "It still comes briefly when I am very wound up, and then it passes. It has not become constant or suddenly worse. I can walk and speak normally. There has been no chest pain, fainting, confusion, blue lips, or trouble getting through a full sentence. I have not made the medical appointment yet."
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "emotional_safety_review",
+      "stage": "emotional_safety_review",
+      "doctor": "How have you been coping emotionally with the work pressure and yesterday's cigarette?",
+      "patient": "I have been overwhelmed, but I have not felt unsafe or out of control. I have not thought about harming myself."
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "recent_lapse_chain",
+      "stage": "recent_lapse_chain",
+      "doctor": "Please tell me the story of what led up to yesterday's cigarette.",
+      "patient": "It was yesterday afternoon at work. Several things were unfinished when a new request came in, and I could not figure out the next move on the task in front of me. I was tired and tense, with that buzzy, stuck feeling, and my shoulders tightened. Mostly, I wanted away from the screen and a reasonable excuse to stop for a few minutes. I did not want to make one more decision. I still cannot tell whether the physical feeling was anxiety or plain overload."
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "recent_lapse_access_and_action",
+      "stage": "recent_lapse_access_and_action",
+      "doctor": "What happened from the moment you got up until you returned to work?",
+      "patient": "I caught myself standing up and turning toward the smoking route, but I caught it later than I wanted. I kept walking toward the area. A coworker offered me a cigarette, and I said, \"No, thanks,\" at first. I stayed because I still wanted the break and did not want to explain myself. When the coworker offered again, I took one and smoked it. I did not buy a pack. Then I left the area and went back inside to work."
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "recent_lapse_effects_and_warning_signs",
+      "stage": "recent_lapse_effects_and_warning_signs",
+      "doctor": "Looking back at the minutes before and after the cigarette, what stands out to you?",
+      "patient": "My hands steadied, and I felt calmer for a few minutes. Smoking also gave me an acceptable reason to get away from the screen. But the work was still sitting there, and I still did not know the next step, so the pressure returned. Before I went out, I had been rereading the same material, feeling exhausted and trapped, and searching for a reason to take a smoking break. The clearest physical sign was getting up and turning toward that route."
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "coping_and_broader_context",
+      "stage": "coping_and_broader_context",
+      "doctor": "Where else did smoking risk show up during the week, and what did you do?",
+      "patient": "A few other times, I noticed myself starting toward the route, turned away, and kept working. Yesterday, I caught it too late. I did not get tea or walk before smoking, but afterward I left and did not have another cigarette. Work is still the main problem setting. Alcohol had nothing to do with it, and neither driving nor ordinary social situations led to smoking. I got irritated at home once, but I did not smoke there."
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "lapse_relapse_reframe",
+      "stage": "lapse_relapse_reframe",
+      "doctor": "I understand why this felt frightening after nearly a week without smoking. One cigarette followed by an immediate return to not smoking is a lapse or slip. A relapse would involve movement back toward your former regular pattern over time. You stopped after one, bought no pack, and have not smoked again, so a lapse is the more accurate description here. Does that distinction fit what happened?",
+      "patient": "Yes, it fits. It scared me because it resembled how the old pattern began, but I did not return to smoking every day or start buying cigarettes again."
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Let us examine the work plan on its own. The cue was repeated rereading or being unable to see the next action, followed by one line in your existing note, a fifteen-minute work block, or a clearly unblocked task if necessary. Tell me how you actually used it.",
+      "patient": "The cue came up several times, although I did not keep a count. On two occasions, I stopped opening new tasks, wrote the next step in my usual note, and worked on it for fifteen minutes. Another time, the original task was blocked, so I picked something that was clearly available and worked on that. Once I wrote the next step but stopped before the block was over because another request arrived. Yesterday, I was already turning toward the smoking area by the time I registered how stuck I felt, so I left without writing anything."
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "work_plan_review_followup_1",
+      "stage": "work_plan_review",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I did not keep an end-of-day record or involve my manager, a coworker, or my partner."
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "work_plan_fit_and_effects",
+      "stage": "work_plan_fit_and_effects",
+      "doctor": "How did that work plan fit when you tried to use it?",
+      "patient": "It was doable when I noticed the problem early, though it still took some effort. A single line sometimes showed me where to begin, and twice the fifteen-minute block got me moving. It did nothing about new work continuing to arrive, and it did not take away the tired, trapped feeling. When I was completely worn down, even one line seemed like an extra chore. The timed block could also feel like one more test when I was already behind. I cannot tell whether it prevented any smoking."
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "work_plan_fit_and_effects_followup_1",
+      "stage": "work_plan_fit_and_effects",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "It had some use when I caught the moment soon enough, but it did not fix the workload or consistently change the urge to leave."
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "route_plan_review",
+      "stage": "route_plan_review",
+      "doctor": "Now I want to consider the route plan separately. Its cue was standing or turning toward the smoking area, with the aim of leaving that route, declining an offer briefly, using an ordinary workable break when available, and returning to not smoking after any cigarette. Tell me what happened when that cue arose.",
+      "patient": "I started to stand or turn toward the route several times. Twice, I noticed soon enough to turn away and carry on with work. On one occasion, I said, \"No, thanks,\" and kept walking. Another time, a regular non-smoking break was available, so I stepped away from the screen and had tea. It did feel like a real break, just not quite as natural as going out with the smokers used to feel. Yesterday, I noticed too late, stayed in the smoking area, and took the cigarette after refusing the first offer."
+    },
+    {
+      "exchange_id": "v4_e16",
+      "controller_key": "route_plan_review_followup_1",
+      "stage": "route_plan_review",
+      "doctor": "How did the other person fit into this?",
+      "patient": "I did not use a reminder or timer, ask coworkers to help, or have my partner watch me."
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "route_plan_fit_and_effects",
+      "stage": "route_plan_fit_and_effects",
+      "doctor": "How usable was the route plan in real workplace conditions?",
+      "patient": "It fit better than the older version because I did not have to remember a reminder, watch a timer, arrange a special break, or explain anything. The hard part was noticing the movement before I had already joined the smokers. The regular break was allowed and got me away from the screen, but it did not always settle me in the same way. Sometimes no break felt workable at all. There were times when the rule helped me turn away or leave, but it did not erase the urge, and it did not stop me yesterday once I noticed too late."
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "lapse_recovery_review",
+      "stage": "lapse_recovery_review",
+      "doctor": "What did you do once that cigarette was finished?",
+      "patient": "I stopped at one, did not buy a pack, and left the smoking area. Later that afternoon, I went over what had led into it: the new request, being tired, rereading the same material, and having no clear next move. I chose not to contact my partner because I did not want to feel watched. I went back to not smoking that day, and I have not smoked since. That recovery part mattered to me because the one cigarette did not turn into more."
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "overall_plan_appraisal",
+      "stage": "overall_plan_appraisal",
+      "doctor": "How do the work step, the route rule, and the recovery rule compare in your experience?",
+      "patient": "The work step sometimes helped me see what to do next. The route rule got me away from the smoking area a few times. After yesterday's cigarette, stopping at one kept me from buying a pack and carrying on. Sudden work demands, fatigue, and that trapped feeling were still there. I cannot tell whether the plans were the reason I had smoke-free days, and I do not think they caused yesterday either. I learned when parts were easier or harder to use, but I still do not know whether they will change my smoking overall."
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "historical_cessation_aids",
+      "stage": "historical_cessation_aids",
+      "doctor": "For the history, tell me about any quit-smoking medicines or nicotine replacement you have tried and what happened with them.",
+      "patient": "Nicotine gum is the only one I tried, and I used it for about three days. I chewed it like ordinary gum, so I may have been using it the wrong way. It possibly eased one or two urges for a short time, but it gave me hiccups and mild nausea, so I stopped. I have never used a nicotine patch, a lozenge, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "concrete_underlying_pressure",
+      "stage": "concrete_underlying_pressure",
+      "doctor": "Without trying to diagnose it, how would you describe the practical pressure underneath these episodes?",
+      "patient": "I have several unfinished tasks open, and more work keeps landing before I know where to stop or what to do next. When I am tired, sitting at the screen starts to feel like being trapped. Smoking gives me quick permission to walk away and spend a few minutes without deciding anything. I honestly do not know whether the buzzy feeling is anxiety, overload, both, or something unrelated."
+    },
+    {
+      "exchange_id": "v4_e22",
+      "controller_key": "patient_meaning_and_boundary",
+      "stage": "patient_meaning_and_boundary",
+      "doctor": "What do you need me to avoid assuming about what happened?",
+      "patient": "Please do not take the cigarette as a sign that I do not care or that I am fighting the plans. I did use them, and some pieces helped, but being exhausted or noticing too late still tripped me up. I also do not want the body feeling automatically called anxiety. The breathing needs a medical review instead of being blamed on smoking or stress."
+    },
+    {
+      "exchange_id": "v4_e23",
+      "controller_key": "formulation_check",
+      "stage": "formulation_check",
+      "doctor": "The cigarette briefly provides a socially acceptable exit, steadier hands, and some settling, but it neither identifies the next work action nor reduces the unfinished demands, so the pressure returns. The work note made starting easier on some early-caught occasions, and the route rule interrupted access several times. The main limitations were late timing and added burden during exhaustion. What should I change or place more weight on?",
+      "patient": "That sounds right. I would put more weight on what I did after the cigarette, because stopping at one felt especially important. The note got me started a couple of times, and the route rule helped sometimes, but neither made the pressure or the wish to escape disappear. I was trying to use them. The biggest problem was catching the moment late, especially when I was exhausted and even a small step felt heavy. Please keep the breathing separate and leave the body feeling unnamed unless there is information."
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "historical_plan_boundaries",
+      "stage": "historical_plan_boundaries",
+      "doctor": "I also want to preserve the limits you set earlier. The daily worksheet and immediate manager discussion were rejected because they would add another performance demand and workplace burden. Coworker coordination and workplace disclosure were ruled out because you did not want to explain the quit attempt or rely on coworkers. Contact with your partner may be used for support, but monitoring and smoking reports remain outside the plan. Are those boundaries unchanged?",
+      "patient": "Yes, they are unchanged. I do not want a daily worksheet, a manager meeting, coordination or disclosure with coworkers, reminders, timers, or monitoring by my partner. Asking for support when I choose is not the same as being watched."
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "initial_treatment_options",
+      "stage": "initial_treatment_options",
+      "doctor": "For the work part, use the arrival of a new request while another task remains unfinished, or the first repeated rereading without a clear next action, as the cue to stop opening tasks. For the access part, use tightened shoulders, the buzzy or trapped feeling, or the first movement toward the smoking route as the cue to interrupt the route. What is your reaction to this initial version?",
+      "patient": "I understand why you separated the work part from the smoking route, but the work part still feels like an assignment. When a new request lands and I am already behind, sorting priorities and doing a timed block might make the trapped feeling worse. I may also miss the physical feeling until I have started walking. I do not want to rely on finding a non-smoking place if it feels lonely. I also do not want another routine, a timer, an explanation for coworkers, or check-ins with my partner."
+    },
+    {
+      "exchange_id": "v4_e26",
+      "controller_key": "initial_treatment_options_followup_1",
+      "stage": "initial_treatment_options",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "I cannot say either part would change the urge or prevent another cigarette."
+    },
+    {
+      "exchange_id": "v4_e27",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out body-focused exercises and adding another work task. Before considering anything else, what would make the next plan feel usable?",
+      "patient": "When we narrow this down, I need it to be simpler."
+    },
+    {
+      "exchange_id": "v4_e28",
+      "controller_key": "route_plan_material_revision",
+      "stage": "route_plan_material_revision",
+      "doctor": "You can leave the plan open, or consider changing the route because it fits the limit you just set. For the access part, your episode shows that identifying the buzzy feeling and arranging a timed replacement break are too complicated when the cue is already late. I recommend returning to one physical trigger: the first act of standing or turning toward the smoking route. Use the next ordinary permitted non-smoking break only when it is truly available, does not feel isolating or punishing, and gives you a real pause from the screen. How does this version sit with you?",
+      "patient": "It takes out the parts that were hardest to use. I can try noticing when I stand or turn, although I may still catch it late. I cannot promise that a break will be available or feel anything like a smoking break. I also cannot promise that I will always use a replacement, turn down every offer, or avoid another cigarette."
+    },
+    {
+      "exchange_id": "v4_e29",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Are you willing to try these two revised parts for seven days while we judge them by actual fit rather than by perfect performance?",
+      "patient": "Yes, within those limits. I will try the one-line work action or the unblocked-task fallback, along with the single route rule and the steps after any cigarette. I can try the agreed step, but I may still smoke. I do not know whether it will change the urge."
+    },
+    {
+      "exchange_id": "v4_e30",
+      "controller_key": "agreement_documentation",
+      "stage": "agreement_documentation",
+      "doctor": "We have a small plan rather than a guarantee. I will review the work part and the route part separately, including whether each was available in time, whether it performed its intended job, what burden it created, and what happened with smoking. A late or missed step, a break that is unavailable or isolating, or another cigarette will be treated as a clue about timing and fit, not proof that you failed. Does that match what you are willing to try?",
+      "patient": "Those terms feel fair to me. I can give both parts a try."
+    }
+  ],
+  "doctor_close": "Today we described yesterday's cigarette as a work-related lapse, not proof that you do not care and not a return to your former daily smoking pattern.",
+  "patient_close": "That works for me. I will try the two limited plans and make the medical appointment. If I notice a step late, cannot take a useful break, or smoke another cigarette, I understand that we will use that as a reason to change what does not fit instead of treating it as my failure."
+}

@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_8265bd1b4a18c1dc",
+  "profile_id": "pt_8265bd1b4a18c1dc",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "interval_update",
+      "doctor": "Welcome back. Tell me how smoking or nicotine use has gone and what happened when the work step came up.",
+      "exchange_id": "v4_e01",
+      "patient": "I still have not smoked or used any nicotine, and I am still not drinking. I did not count the days again. Work has been up and down. A few quick thoughts about going out for a cigarette came up when work got rough, and one stronger urge settled down after several minutes. I can tell you how the work step fit when it came up.",
+      "stage": "interval_update"
+    },
+    {
+      "controller_key": "current_use_and_safety",
+      "doctor": "Since we last met, what nicotine use, if any, has occurred, and what have you noticed about your health, daily functioning, and safety?",
+      "exchange_id": "v4_e02",
+      "patient": "There has been no cigarette, puff, purchase, accepted offer, smoking, chewing tobacco, nicotine gum, lozenge, pouch, or any other nicotine. The urges are short and usually show up with work pressure. They are not there all day. I have not kept track of exactly how often they happen, how strong they are, or how long they last. I get irritable when deadlines move or stack up. My sleep and appetite are mostly normal. I can usually concentrate unless I get caught rereading the same thing. I am working, handling normal daily tasks, and driving safely.",
+      "stage": "current_use_and_safety"
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "current_use_and_safety_followup_1",
+      "stage": "current_use_and_safety",
+      "doctor": "What did you notice afterward or the next day?",
+      "patient": "I have not had a severe mood change that lasted, lost the ability to function, or thought about hurting myself."
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "What, if anything, has changed with alcohol, medication, or nicotine products since the last visit? Your earlier experiences with nicotine patches, nicotine gum, lozenges, varenicline, and bupropion remain historical information rather than part of the current plan.",
+      "exchange_id": "v4_e04",
+      "patient": "Nothing has changed. I am still alcohol-free, but I do not have an updated day count. Since the last visit, I have not taken a medication for this or used a nicotine product. The earlier experiences are still just part of my history.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "work_pressure_episode",
+      "doctor": "Please describe one recent work episode from before smoking entered your mind.",
+      "exchange_id": "v4_e05",
+      "patient": "I was sitting at my desk when my manager moved a due date and sent another round of revisions. I kept reading the same material and could not see where to start. Then I began checking the clock. That came before anything else. After that, my chest tightened, I got restless and frustrated, and I felt completely drained.",
+      "stage": "work_pressure_episode"
+    },
+    {
+      "controller_key": "smoking_function_and_access",
+      "doctor": "The work shifted while you were already having trouble finding a starting point, and the strain kept building. What did a cigarette seem capable of doing for you in that moment?",
+      "exchange_id": "v4_e06",
+      "patient": "I thought, \"I could just go get one.\" A cigarette looked like an excuse to stop, get away from the screen, and feel in control for a few minutes. I had none with me, although the shop was close. Nobody at work offered me one. It was not about thinking badly of myself.",
+      "stage": "smoking_function_and_access"
+    },
+    {
+      "controller_key": "response_and_outcome",
+      "doctor": "What happened from there?",
+      "exchange_id": "v4_e07",
+      "patient": "I stayed where I was instead of heading toward the shop. I pulled up the project list I already use, picked one small thing to do next, paused the screen for a moment, and started. The urge got easier to sit with, although it did not vanish. I moved the task forward a little. The changed deadline, the revisions, and the rest of the unfinished work were all still there.",
+      "stage": "response_and_outcome"
+    },
+    {
+      "controller_key": "prior_coping",
+      "doctor": "Based on your past experience, what makes coping easier and what makes it feel like extra work?",
+      "exchange_id": "v4_e08",
+      "patient": "Short walks have helped, and so has skipping the smoking breaks I used to take automatically. I texted my partner during an earlier urge, and that helped then, but I do not want it built in as a requirement.",
+      "stage": "prior_coping"
+    },
+    {
+      "controller_key": "work_plan_v4_review",
+      "doctor": "When the early work trigger appeared, tell me what you actually did from the fourth version of the work plan.",
+      "exchange_id": "v4_e09",
+      "patient": "The due date changed, more revisions came in, and I was rereading without knowing how to begin. I opened my usual project list and tried to find the item with the most immediate consequence. I chose one action I could see and started it. I did not rearrange the project, write anything for a report, set a timer, contact my manager, save a priority question, or intentionally do a fifteen-minute work block.",
+      "stage": "work_plan_v4_review"
+    },
+    {
+      "controller_key": "work_plan_v4_appraisal",
+      "doctor": "You started the step but could not finish it in that situation. The small amount of progress does not tell us that the plan caused it, and there is no clear evidence that the work response changed the smoking urge. How did using those parts feel to you?",
+      "exchange_id": "v4_e10",
+      "patient": "It did give me somewhere to begin. Still, working out which item had the clearest consequence felt like one decision too many. I was already worn out, and choosing became another job. I only used pieces of the plan and moved forward a little. I cannot say the plan made that happen, and I did not notice a definite change in the urge because of it.",
+      "stage": "work_plan_v4_appraisal"
+    },
+    {
+      "controller_key": "urge_route_v4_review",
+      "doctor": "A relevant strong urge also arose. Please describe what you did from the fourth version of the access-boundary plan.",
+      "exchange_id": "v4_e11",
+      "patient": "My chest was tight, I felt restless, and I was thinking that I could go buy a cigarette. No one offered me one, so I did not need to refuse an offer. I never headed for the shop or the smoking area. I stayed at my desk instead of using the non-smoking place I had chosen. I paused the screen briefly, kept away from the route to the shop, and went back to the next item on my list. I did not contact my partner. I was not at the point of deciding to buy anything, so there was no extra delay step.",
+      "stage": "urge_route_v4_review"
+    },
+    {
+      "controller_key": "urge_route_v4_appraisal",
+      "doctor": "What did you notice after using the desk-based pieces of the route?",
+      "exchange_id": "v4_e12",
+      "patient": "The urge became somewhat easier to handle, but it stayed with me for a while. Not going toward the shop and taking that brief screen pause both felt doable. I cannot untangle those from the fact that I kept using the list. I got back to work without becoming more agitated. I used the desk pieces, not the whole route, so I would not want anyone claiming it either worked or failed.",
+      "stage": "urge_route_v4_appraisal"
+    },
+    {
+      "controller_key": "lapse_safety_net_review",
+      "doctor": "A smaller plan fits what you described better. Keep the nicotine product out of arm’s reach when the situation allows it. If the step is not practical or safe, skip it rather than force it. At our next conversation, we’ll review how well it fit and what happened afterward. Could you see yourself trying that when the cue comes up?",
+      "exchange_id": "v4_e13",
+      "patient": "For me, that step is not the useful part of this idea. If the idea does not fit what I already do, I need a version that is easier to change or stop.",
+      "stage": "lapse_safety_net_review"
+    },
+    {
+      "controller_key": "root_meaning",
+      "doctor": "At the center of that episode, what were you trying to escape or get back?",
+      "exchange_id": "v4_e14",
+      "patient": "I mainly wanted out of that loop of reading the same thing and having no idea which task mattered first. I wanted a break and a little control over the next few minutes. Being alone can make it worse, but it is not the main reason. The work kept changing, and I could not find a starting point.",
+      "stage": "root_meaning"
+    },
+    {
+      "controller_key": "formulation_correction",
+      "doctor": "What I’m hearing is that nicotine abstinence is continuing, with no current indication that alcohol or persistent withdrawal is driving these episodes. Smoking then appears to offer a quick break and temporary control, although it would leave the deadline, revisions, and unfinished work untouched. What have I misunderstood?",
+      "exchange_id": "v4_e15",
+      "patient": "That is mostly right. The pressure, getting stuck, and wanting out matter much more than withdrawal. Drinking is not behind this now, and being by myself is not the main thing either. I did not manage to use the work step enough to know whether it helped. The work piece cannot turn into a test of how productive I am, and the smoking piece should not come out every time I feel tense.",
+      "stage": "formulation_correction"
+    },
+    {
+      "controller_key": "mechanism_explanation",
+      "doctor": "I’d like to keep the next test focused and easy to remember. When work starts looping, choose one visible next task in your usual system and begin there. If the step is not practical or safe, skip it rather than force it. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Does that feel simple enough to test once or twice?",
+      "exchange_id": "v4_e16",
+      "patient": "Yes, it does. Trouble starting the work comes first, and the risk of going after a cigarette is a later problem. Fixing one does not automatically mean the other has been handled.",
+      "stage": "mechanism_explanation"
+    },
+    {
+      "controller_key": "initial_planning_and_objection",
+      "doctor": "That version put too much on you at once. Let’s make the next step smaller. When work feels stuck, use the system you already have and begin one clear next action. When the step would create a problem, do not force it; simply notice that it did not fit. At the next visit, we’ll look at whether the step fit the situation and what followed. Would that be realistic to try before we meet again?",
+      "exchange_id": "v4_e17",
+      "patient": "The part I am willing to try is choosing one next action when the pressure starts to build. Leaving it alone sometimes needs to remain acceptable.",
+      "stage": "initial_planning_and_objection"
+    },
+    {
+      "controller_key": "material_revision_after_objection",
+      "doctor": "You’ve identified too many moving parts. Let’s keep only the most workable step. When the work pressure builds, name the next practical task and begin only that task. If it cannot be done safely in that moment, use no substitute and move on. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. What would you change to make that workable this week?",
+      "exchange_id": "v4_e18",
+      "patient": "Choosing one next task from the system i already use feels manageable. I do not want to add anything else to it yet.",
+      "stage": "material_revision_after_objection"
+    },
+    {
+      "controller_key": "revised_plans_and_limited_acceptance",
+      "doctor": "That plan asked you to remember too much. We can make it much simpler. If a work message leaves you stuck, identify one concrete next move and start it without reorganizing everything. If it cannot be done safely in that moment, use no substitute and move on. Next time, we’ll review whether it was usable and what happened with smoking. Have I kept this to what you actually agreed to try?",
+      "exchange_id": "v4_e19",
+      "patient": "I am open to using my usual work system for one clear next action as the one change. Keeping it to that one action is important.",
+      "stage": "revised_plans_and_limited_acceptance"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "Let’s turn what you noticed into a short, practical plan. When work starts looping, choose one visible next task in your usual system and begin there. If the setting gets in the way, skip the plan that time instead of adding pressure. At the next visit, we’ll look at whether the step fit the situation and what followed. Could you see yourself trying that when the cue comes up?",
+      "exchange_id": "v4_e20",
+      "patient": "For now, I can try opening the work tool I already use and beginning one defined action. One action is enough for this round.",
+      "stage": "review_plan"
+    }
+  ],
+  "doctor_close": "Let’s finish with that. Keep to the one step we discussed. At follow-up, we’ll decide whether anything needs changing.",
+  "patient_close": "I can give that a try. I’ll use the one action from my usual work system only when the moment allows it. Next time, we can look at the result without judging it."
+}

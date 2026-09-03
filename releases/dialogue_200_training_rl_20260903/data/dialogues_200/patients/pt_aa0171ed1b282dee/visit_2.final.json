@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_aa0171ed1b282dee",
+  "profile_id": "pt_aa0171ed1b282dee",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_state",
+      "doctor": "Since our last visit, what happened with smoking or nicotine use, and when was the most recent use?",
+      "exchange_id": "v2_e01",
+      "patient": "The week was uneven. I did not return to smoking regularly, but work breaks were rougher than mornings, and the cravings kept coming. I smoked one cigarette during a late shift on Wednesday. I did not buy a pack, and I have not smoked since then. Apart from that cigarette, I did not use nicotine gum, a patch, a lozenge, any quit-smoking medicine, or any other nicotine product this week. The gum only helped during an older attempt.",
+      "stage": "opening_and_current_smoking_state"
+    },
+    {
+      "controller_key": "cravings_and_withdrawal",
+      "doctor": "What have you noticed about the cravings and how you have felt physically or emotionally?",
+      "exchange_id": "v2_e02",
+      "patient": "They still arrive in waves, especially after coffee and around breaks at work. I have felt a bit keyed up and easier to annoy. It is uncomfortable, but sometimes the feeling fades and I do not smoke.",
+      "stage": "cravings_and_withdrawal"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How have you been managing in your daily life, including your safety?",
+      "exchange_id": "v2_e03",
+      "patient": "My sleep is mostly normal again, though it was light after the late shift. I can concentrate, but a strong craving slows me down. I have been eating more snacks. I am still working and doing the usual things. I feel safe. I get tired and irritated, but I have not felt severely depressed or had thoughts of hurting myself.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "morning_plan_opportunities",
+      "doctor": "I want to examine each of the three plans on its own and separate a missed choice from a situation where there was no practical opportunity. The old twice-daily seated routine was already replaced because it felt burdensome, so it does not count as something you were expected to try. Tell me what happened with the revised three-minute standing movement during morning coffee. What felt useful, and what did not fit?",
+      "exchange_id": "v2_e04",
+      "patient": "I drank coffee at home on five mornings, and I did it each time. On three mornings, I used the shoulder and arm movements and slowed my breathing. The breathing felt awkward on two mornings, so I only did the movements. On the other two mornings, I was drinking coffee while heading out to work, so doing it at home was not really possible.",
+      "stage": "morning_plan_opportunities"
+    },
+    {
+      "controller_key": "morning_plan_effects_and_appraisal",
+      "doctor": "What did you notice on the mornings when you used the movement sequence?",
+      "exchange_id": "v2_e05",
+      "patient": "My shoulders loosened a little. Once or twice, it helped me keep eating breakfast instead of sitting there waiting for the urge to leave. I could not tell that the craving itself changed. I did not get dizzy or more agitated. Tying it to coffee made it manageable, although I still had to remember. I never smoked during morning coffee, but I do not know whether the movements had anything to do with that. The cigarette came later at work.",
+      "stage": "morning_plan_effects_and_appraisal"
+    },
+    {
+      "controller_key": "work_break_plan_opportunities_and_steps",
+      "doctor": "Please walk me through what happened with the private break plan during your late shifts.",
+      "exchange_id": "v2_e06",
+      "patient": "There were three late shifts. Before two ordinary ones, I quietly picked an allowed place where people were not smoking. I took my break before checking whether my coworker was outside, stayed there for about ten minutes, and kept away from the smoking area. I caught myself thinking about the break and went ahead with it instead of looking for my coworker. It felt like an actual ten-minute break. Nobody offered me a cigarette, so I did not have to explain or refuse anything. The third shift was chaotic.",
+      "stage": "work_break_plan_opportunities_and_steps"
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "work_break_plan_opportunities_and_steps_followup_1",
+      "stage": "work_break_plan_opportunities_and_steps",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "There was no allowed place available that seemed workable. I checked for my coworker before I had figured out anywhere else to go, and I wound up near the usual smoking area."
+    },
+    {
+      "controller_key": "work_break_plan_effects_and_appraisal",
+      "doctor": "What did you notice about the usefulness and burden of the work-break change?",
+      "exchange_id": "v2_e08",
+      "patient": "Picking the place ahead of time was one small extra task, but I could live with it. No one questioned me, and it did not cause trouble. On the two normal shifts, the breaks felt solid, like I truly had ten minutes to myself. I did not notice much difference in the craving, but I did not smoke on either shift. During the chaotic one, I drifted toward the usual spot without much thought and smoked that cigarette. It works for me when there is an allowed nonsmoking place. When there is nowhere to go, I cannot make it happen.",
+      "stage": "work_break_plan_effects_and_appraisal"
+    },
+    {
+      "controller_key": "lapse_chain",
+      "doctor": "Several pressures converged during that chaotic shift. Please take me through Wednesday from the first warning sign onward.",
+      "exchange_id": "v2_e09",
+      "patient": "Work ran late, and everything got messy. I first noticed myself thinking about a break and looking to see whether my coworker was outside. My shoulders felt tight. I was worn out and irritated. I kept thinking that I needed ten minutes without anyone asking me for something.",
+      "stage": "lapse_chain"
+    },
+    {
+      "controller_key": "underlying_pressure_and_access",
+      "doctor": "How did that pressure lead to the cigarette becoming available?",
+      "exchange_id": "v2_e10",
+      "patient": "I wanted a break that actually felt separate from the unfinished work, not a few minutes with the job still running through my head. I was craving a cigarette too, but I honestly do not know which mattered more. My coworker had a pack and offered me one. I had none with me, but I said yes and smoked the entire cigarette.",
+      "stage": "underlying_pressure_and_access"
+    },
+    {
+      "controller_key": "lapse_immediate_effect_and_limits",
+      "doctor": "What was different immediately after you smoked?",
+      "exchange_id": "v2_e11",
+      "patient": "For about ten minutes, the craving eased and the break felt more real. The unfinished work was still waiting, though. I was still tired, and I still needed time that felt protected.",
+      "stage": "lapse_immediate_effect_and_limits"
+    },
+    {
+      "controller_key": "lapse_recovery",
+      "doctor": "Stopping after one cigarette instead of continuing required a deliberate change in direction. What did you do afterward?",
+      "exchange_id": "v2_e12",
+      "patient": "I stopped with that cigarette. Once it was safe, I left the area, and I never bought a pack. I wrote a short note on my phone about the late shift, the offer, and how I had been feeling. I went back to not smoking that same day instead of choosing some later date to start over.",
+      "stage": "lapse_recovery"
+    },
+    {
+      "controller_key": "lapse_recovery_effect_and_appraisal",
+      "doctor": "How did those actions affect what happened after the cigarette?",
+      "exchange_id": "v2_e13",
+      "patient": "I did not wake up the next morning and buy a pack, so it stayed at one cigarette instead of stretching into days. The steps were not much trouble, and I felt less ashamed than I did when I used to tell myself everything was ruined. They did not fix whatever pushed me toward the cigarette in the first place. I smoked once, stopped, and did not go back to five or six a day.",
+      "stage": "lapse_recovery_effect_and_appraisal"
+    },
+    {
+      "controller_key": "other_triggers",
+      "doctor": "Did you notice any other clear smoking trigger or have any other smoking episode?",
+      "exchange_id": "v2_e14",
+      "patient": "No, there was no other cigarette.",
+      "stage": "other_triggers"
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "other_triggers_followup_1",
+      "stage": "other_triggers",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I had a few urges when I was tired, but I cannot tell whether tiredness is its own trigger or just part of what happens at work."
+    },
+    {
+      "controller_key": "summary_and_correction",
+      "doctor": "The morning sequence was completed at every workable time. It was acceptable and sometimes eased your shoulder tension, but there is no clear indication that it changed craving or caused the smoke-free mornings. You completed the recovery steps, and they interrupted the next-pack pattern without changing the pressure that came before the cigarette. What needs correcting in my summary?",
+      "exchange_id": "v2_e16",
+      "patient": "That is mostly accurate. The morning routine did not do everything, but it was not pointless either. Also, getting a protected break may have mattered just as much as wanting the cigarette. I still cannot separate those two.",
+      "stage": "summary_and_correction"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Possible nicotine withdrawal and physical tension may be contributing, but the need for a definite break during an exhausting late shift may be equally important. The movement sequence touched the shoulder tension a little without showing a clear effect on craving or smoking, so I would retain it only as an optional aid for tension rather than treat it as the main smoking plan. How well does that fit your experience?",
+      "exchange_id": "v2_e17",
+      "patient": "It fits if withdrawal stays a maybe and not a sure explanation. At times, I wanted the break more than I wanted nicotine. The movements helped my shoulders some, and stopping after the cigarette kept the rest of the week from going the same way as before.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "upstream_option_and_objection",
+      "doctor": "For the workplace access problem, my first suggestion is a very brief private check before a late shift that is expected to run over. How does this recommendation land with you?",
+      "exchange_id": "v2_e18",
+      "patient": "It still sounds like one more thing I have to remember, and checking ahead cannot make a place appear. I am not willing to ask anyone at work about it. I also do not want my coworker brought into the plan or wondering what I am doing.",
+      "stage": "upstream_option_and_objection"
+    },
+    {
+      "controller_key": "proximal_option_and_objection",
+      "doctor": "Because Wednesday moved from checking for your coworker to a direct offer and then a cigarette, I recommend one linked late-shift plan that also addresses that immediate social cue. Before the first relevant shift, you would rehearse the response once. For a direct offer, the full response can be, \"No thanks.\" You would then continue toward the next permitted nonsmoking break or remain in the safest allowed nonsmoking setting until a break becomes available. What is your reaction?",
+      "exchange_id": "v2_e19",
+      "patient": "I am fine with saying no. My problem is that I still need a real break when the shift turns chaotic. I do not want a quick refusal treated as if it solves the whole situation.",
+      "stage": "proximal_option_and_objection"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "A refusal cannot produce an allowed break, and the absence of a workable place will not be treated as a failure on your part. Are you willing to try this revised plan for seven days when it is safe, permitted, and feasible?",
+      "exchange_id": "v2_e20",
+      "patient": "Yes, I can try it for a week. When I know a late shift is coming, I can do the quick check, and I can give the short answer if my coworker offers me a cigarette. If there is no allowed place, I do not want that treated as me not trying. If I smoke, I will stick with not buying a pack. I may try it without knowing whether the urge will shift.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Use the brief private preparation only when a late shift is expected.",
+  "patient_close": "Okay. One week feels reasonable. I would rather come back with what really happened than promise more than that."
+}

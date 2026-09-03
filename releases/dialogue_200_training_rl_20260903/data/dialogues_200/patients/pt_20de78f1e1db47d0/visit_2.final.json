@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_20de78f1e1db47d0",
+  "profile_id": "pt_20de78f1e1db47d0",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Before we make any new plans, tell me what has happened with your smoking and with the steps you agreed to try.",
+      "exchange_id": "v2_e01",
+      "patient": "I still want to stop, but I am smoking every day and I have not settled on when to quit. I did some of what we discussed. There was one stretch at work that went a little better, but I smoked after it, so I do not know what to make of that.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Describe a usual day of smoking for me now.",
+      "exchange_id": "v2_e02",
+      "patient": "It is still around a pack each day, sometimes more if work is rough. I have not begun a quit attempt or picked a date. I usually smoke the first one within fifteen minutes of getting up.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "prior_plan_opportunities",
+      "doctor": "What did you actually do from the preparation plan?",
+      "exchange_id": "v2_e03",
+      "patient": "I sat down for both of the evening planning times. I went all the way through the first one, but the second lasted only seven or eight minutes. I also had one real chance to use the work routine. I left coffee alone.",
+      "stage": "prior_plan_opportunities"
+    },
+    {
+      "controller_key": "planning_block_one",
+      "doctor": "Tell me how the first evening planning block went.",
+      "exchange_id": "v2_e04",
+      "patient": "I used about fifteen minutes to look at the next day's deadline. I picked one email to deal with first and decided that water and a granola bar were realistic. Knowing the next step helped. It did not make me feel any surer about handling the urge, though, and keeping an eye on the time made it feel like one more job.",
+      "stage": "planning_block_one"
+    },
+    {
+      "controller_key": "planning_block_two",
+      "doctor": "You followed the first block through even though it added some pressure and did not increase your confidence. What got in the way during the second evening?",
+      "exchange_id": "v2_e05",
+      "patient": "I started late, after a long workday. I chose a task, but I never figured out the food or the break part. My mind kept running through all the things that could change, and I got annoyed. I was not trying to avoid it. I just could not keep every step straight by then.",
+      "stage": "planning_block_two"
+    },
+    {
+      "controller_key": "protected_work_interval",
+      "doctor": "The second block was started but only partly carried out because the number of decisions became too much. Now walk me through the work episode from the first cue onward.",
+      "exchange_id": "v2_e06",
+      "patient": "It was a deadline day, and I had about twenty minutes before I needed to return to the next task. Leaving my jacket away from the desk felt safe enough, so the cigarettes stayed in it. I checked my pocket before going for the jacket and had the thought that I needed five minutes away. Instead, I got water and a snack, stood up for a break without smoking, and then went back to the email I had picked. I did not smoke for about twenty minutes.",
+      "stage": "protected_work_interval"
+    },
+    {
+      "controller_key": "withdrawal_and_craving_sequence",
+      "doctor": "What did you notice while those twenty minutes were passing?",
+      "exchange_id": "v2_e07",
+      "patient": "About ten minutes in, the urge got really loud. My jaw tightened, and I felt keyed up and impatient. I kept thinking about the cigarettes in the jacket. I could keep working on the email, but I had to read parts again. Mostly, I was waiting for the feeling to let up.",
+      "stage": "withdrawal_and_craving_sequence"
+    },
+    {
+      "controller_key": "smoking_function",
+      "doctor": "At that point, what did smoking seem likely to give you?",
+      "exchange_id": "v2_e08",
+      "patient": "A definite break. I could stop forcing myself through the work for a few minutes without feeling that I had to earn it first. It was not some big thought about who I am. I was stuck on the task and wanted the pressure off me for a little while.",
+      "stage": "smoking_function"
+    },
+    {
+      "controller_key": "post_interval_outcome",
+      "doctor": "What happened at the end of the smoke-free period?",
+      "exchange_id": "v2_e09",
+      "patient": "When the first safe break came, I picked up the jacket and smoked one cigarette pretty fast. I felt less on edge for a few minutes, and going out felt like a proper break. The deadline had not moved, the job was no easier, and the urge was back in roughly half an hour.",
+      "stage": "post_interval_outcome"
+    },
+    {
+      "controller_key": "same_day_lapse_response",
+      "doctor": "The planned work interval itself was completed, and the cigarette occurred afterward. What did you do during the rest of that day?",
+      "exchange_id": "v2_e10",
+      "patient": "I stopped after that cigarette at work, and I did not buy another pack. Later, I could see that checking my pocket and wanting an allowed break had come first. I did not go through the whole work routine again that day. Once I was home, I smoked several more cigarettes that evening.",
+      "stage": "same_day_lapse_response"
+    },
+    {
+      "controller_key": "lapse_appraisal",
+      "doctor": "I would call the cigarette a lapse. The recovery plan was partly carried out because you stopped at one initially, avoided buying another pack, and identified the early cues, but you did not resume the work sequence and smoking returned at home. How did you experience that difference from the previous pattern?",
+      "exchange_id": "v2_e11",
+      "patient": "It was a little different because I did not immediately tell myself the entire day was ruined. Not buying a pack mattered. Still, I smoked again at home, so it did not feel like much. I am not convinced that I could usually leave it at one cigarette.",
+      "stage": "lapse_appraisal"
+    },
+    {
+      "controller_key": "other_opportunity",
+      "doctor": "What happened on the next pressured afternoon when this plan might have been relevant?",
+      "exchange_id": "v2_e12",
+      "patient": "There was no way to protect a pause, and I did not have anywhere safe to leave the cigarettes. I just smoked the way I normally would. There was not really a chance to do the work routine.",
+      "stage": "other_opportunity"
+    },
+    {
+      "controller_key": "untested_or_deferred_plans",
+      "doctor": "I would record that afternoon as no opportunity, not as a failed attempt to start the interval. Tell me what became of the parts that were deferred or never accepted.",
+      "exchange_id": "v2_e13",
+      "patient": "I did not change anything around coffee, and coffee still pulls at least as strongly as work does. I never agreed to the twice-daily muscle exercise, so I did not use it. I also held off on picking a quit date because I wanted to see what happened with these work steps first.",
+      "stage": "untested_or_deferred_plans"
+    },
+    {
+      "controller_key": "other_coping",
+      "doctor": "So the coffee change remains untested, and the muscle routine was not tried because it was never accepted. What gave you any relief during the urges?",
+      "exchange_id": "v2_e14",
+      "patient": "Regular chewing gum took the edge off once for maybe ten minutes, and walking did about the same on another occasion. Neither carried me through the whole urge. Water and the snack helped with being hungry, but they did not give me the same clear reason to leave the desk.",
+      "stage": "other_coping"
+    },
+    {
+      "controller_key": "current_functioning",
+      "doctor": "How does waiting longer for a cigarette affect your day-to-day functioning now?",
+      "exchange_id": "v2_e15",
+      "patient": "The craving gets loud within about half an hour, and it can happen sooner when I am already stressed. I get short-tempered and keyed up, and focusing takes more effort. I am sleeping okay, and my appetite is mostly the same. I can work, drive safely, look after myself, and do normal daily things, but my work goes more slowly.",
+      "stage": "current_functioning"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "Have you started any medication or nicotine product for smoking since our last visit?",
+      "exchange_id": "v2_e16",
+      "patient": "No, I have not. I have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion, and I have not used any other nicotine product. For now, I am still trying to understand what happens when I change my behavior.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "other_contexts",
+      "doctor": "What have you noticed about smoking outside the work situation?",
+      "exchange_id": "v2_e17",
+      "patient": "After a couple of drinks, giving in still gets easier, but I have not really looked closely at that. I never smoke while I am driving. I have not used cannabis, and the occasional thought about it has not had any clear link with wanting a cigarette. I still do not know much about the social side of my smoking.",
+      "stage": "other_contexts"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have any new safety concerns come up with the cravings, irritability, or harder concentration?",
+      "exchange_id": "v2_e18",
+      "patient": "No, I have not had thoughts of hurting myself or anyone else, and I have not felt unsafe. There has been no severe change in my mood, and I have not become unable to function. I can drive safely. If distraction ever became too much, I would pull over first.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "concrete_underlying_pressure",
+      "doctor": "When you look beneath the urge during work, what is making that moment especially difficult?",
+      "exchange_id": "v2_e19",
+      "patient": "The craving is there, but I am also behind, sometimes hungry, and stuck at the desk. I want to be able to take a break without finishing enough work to deserve it. A cigarette settles that question because then I definitely go outside. I cannot tell you whether there is something deeper underneath all of it.",
+      "stage": "concrete_underlying_pressure"
+    },
+    {
+      "controller_key": "patient_appraisal",
+      "doctor": "How did the plan fit you when you consider everything that happened?",
+      "exchange_id": "v2_e20",
+      "patient": "Some pieces were useful, but it was too much to keep track of. The first evening helped me know what to work on, and during the workday I noticed the pocket check and waited before smoking. After the cigarette, I managed not to buy a pack right away. Still, all the steps made me think about smoking even more. I am smoking about the same amount, and I still do not know whether I can focus while a strong urge runs its course.",
+      "stage": "patient_appraisal"
+    },
+    {
+      "controller_key": "formulation_correction",
+      "doctor": "Let me organize the result carefully. The lapse response was also partial: one cigarette did not immediately lead to another pack, but smoking returned later at home. The episode supports a working picture involving fast-building craving, strong work and coffee cues, hunger when present, feeling trapped at the desk, easy cigarette access, and the need for an unquestionably allowed break. What needs correcting in that summary?",
+      "exchange_id": "v2_e21",
+      "patient": "That is close. Please keep it to one time when I waited and one cigarette that did not immediately turn into buying another pack. I would not say I had the day under control. The biggest thing is still wanting a break that feels allowed, and I still cannot say how well I would concentrate without smoking.",
+      "stage": "formulation_correction"
+    },
+    {
+      "controller_key": "formulation_and_uncertainties",
+      "doctor": "I will keep the conclusion that limited. We do not have evidence here for abstinence, broader control, a psychiatric diagnosis, a childhood or historical cause, or a general negative belief about yourself. Is that an accurate statement of what remains unknown?",
+      "exchange_id": "v2_e22",
+      "patient": "Yes. Those things are still uncertain. I do not want that one time I waited to be used as an answer before we actually have one.",
+      "stage": "formulation_and_uncertainties"
+    },
+    {
+      "controller_key": "planning_work_option",
+      "doctor": "Given that the cigarette mainly supplied a definite, permitted work break, I recommend staying with the work setting but reducing the focus to the break cue rather than asking you to endure an entire craving. You would take the first legitimate smoke-free pause that is actually possible and then return to one step of the chosen task. Food or water would address hunger only. What is your reaction to this work-focused recommendation?",
+      "exchange_id": "v2_e23",
+      "patient": "It is pointed at the real work problem, but I am hearing a lot of things to remember again. I do not want anyone deciding that I should get through the entire urge, and I do not want one delay turned into a story about me having control. I might be able to try a break at work if there is almost nothing to keep in my head. That is outside the plan I am willing to try.",
+      "stage": "planning_work_option"
+    },
+    {
+      "controller_key": "planning_coffee_option_and_objection",
+      "doctor": "Your response tells me to simplify the work recommendation rather than add a second target. Coffee remains at least as strong a cue, but you previously deferred it and are not ready to work on it now. There will be no expectation of a smoke-free morning, and no medication, nicotine product, quit date, or monitoring will be attached to coffee. What must I keep outside the revised work plan?",
+      "exchange_id": "v2_e24",
+      "patient": "Coffee needs to stay out of it because I already said I am not ready to change that routine. The work piece has to be much smaller.",
+      "stage": "planning_coffee_option_and_objection"
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "planning_coffee_option_and_objection_followup_1",
+      "stage": "planning_coffee_option_and_objection",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not want to be graded on lasting through a full craving, and I do not want one time waiting to be described as control. I can consider one allowed break, but not a promise about the rest of the evening."
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "That boundary is clear. I recommend a materially simpler work trial because the prior interval showed that you could notice the cue and resume one email, while the planning burden and lack of an unquestionably permitted break remained problems. The revised trial applies to no more than three genuine pressured-work opportunities. Coffee, medication, nicotine products, a quit date, and outside monitoring are not part of this trial. How does this revised recommendation fit your limits?",
+      "exchange_id": "v2_e26",
+      "patient": "I can spend two minutes writing down the next thing I need to do and when I can take a real break. If it feels safe, I can put the cigarettes somewhere I cannot reach them without getting up. I am leaving coffee alone and I am not choosing a quit date.",
+      "stage": "material_revision"
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "material_revision_followup_1",
+      "stage": "material_revision",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I am not saying that I can work through the whole urge or go all evening without smoking. If I cannot take a break or this starts to feel like one more chore, I will tell you what happened."
+    },
+    {
+      "controller_key": "limited_acceptance_status",
+      "doctor": "Then your acceptance is limited to the revised work-pressure and craving-cue trial. Nothing has yet established abstinence, lower overall smoking, improved concentration, confidence, treatment success, treatment failure, resistance, or inability. Coffee remains deferred, and the same-day lapse response is available only when feasible. You may return with no opportunity, partial use, poor fit, or no benefit without being blamed. Does that match your agreement?",
+      "exchange_id": "v2_e28",
+      "patient": "Yes. I am agreeing only to this small work plan and to telling you honestly what happens.",
+      "stage": "limited_acceptance_status"
+    }
+  ],
+  "doctor_close": "We will review after three genuine pressured-work opportunities, or at the next visit if fewer than three occur. The review will include occasions when no break was available, moving the cigarettes was not safe or tolerable, or the plan was used but did not help. Depending on the actual result, we can keep, substantially revise, replace, or pause a component rather than asking for more effort. Do not carry out any smoking-plan task while a vehicle is moving. If driving ever feels unsafe, pull over safely before doing anything else. After reviewing the work opportunities, we will return to whether and when a quit start fits.",
+  "patient_close": "That sounds manageable. I can come back and describe what happened without having to grade myself."
+}

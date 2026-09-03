@@ -1,0 +1,94 @@
+{
+  "patient_id": "pt_e000ae84fa6ea78b",
+  "profile_id": "pt_e000ae84fa6ea78b",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_plan_review",
+      "doctor": "I want to look at each part of the trial on its own, without treating anything you missed as a failure. Tell me what happened with the short project step.",
+      "exchange_id": "v2_e01",
+      "patient": "I did the whole thing once. On another day, I just figured out the next step in my head and worked on it for about five minutes. The third time, I was waiting on someone else, so I only named what was blocking me. Writing the line helped me see what to do that one time, but the craving did not change, and I still had my usual cigarette.",
+      "stage": "opening_and_plan_review"
+    },
+    {
+      "controller_key": "work_plan_opportunities_and_appraisal",
+      "doctor": "That gives us one completed use, one partial use of the shorter fallback, and one situation in which there was no work step under your control. It offered a little task clarity, but remembering the sequence and adding a work period felt like another assignment. That is limited benefit after genuine effort, rather than a failed trial. Have I understood it correctly?",
+      "exchange_id": "v2_e02",
+      "patient": "Yes, that is right. It did not make anything worse, but it took more effort than I wanted to give it. It also did nothing for the craving, which is the part I care about.",
+      "stage": "work_plan_opportunities_and_appraisal"
+    },
+    {
+      "controller_key": "break_plan_opportunities_and_appraisal",
+      "doctor": "There was one day when the cafeteria was realistically available, and you completed the changed break. On the other two days, you either lacked a usable private place or did not get an ordinary break, so those were unavailable opportunities rather than noncompliance. What did you notice during the cafeteria break?",
+      "exchange_id": "v2_e03",
+      "patient": "Keeping the cigarettes in my bag was not a big problem. I got away from the project and my coworker for a few minutes, and I did not feel quite as trapped. The craving was still there, though, and I smoked afterward. I would not want to set up a special break like that every time.",
+      "stage": "break_plan_opportunities_and_appraisal"
+    },
+    {
+      "controller_key": "current_smoking_and_withdrawal_review",
+      "doctor": "What has your smoking and the craving been like since we last met?",
+      "exchange_id": "v2_e04",
+      "patient": "It is basically unchanged. I am still at about fifteen cigarettes a day, with more on some rough workdays, and I usually smoke within twenty minutes of getting up. Smoking became regular again little by little, and I honestly do not know how long it has been at this level. The craving comes and goes in waves. When I have to wait, I get irritable, my shoulders tense up, I feel restless, and it is harder to focus. A cigarette calms that down for a short while. I am still getting my work done, and my sleep and appetite are about the same.",
+      "stage": "current_smoking_and_withdrawal_review"
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "current_smoking_and_withdrawal_review_followup_1",
+      "stage": "current_smoking_and_withdrawal_review",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "Cigarettes are the only tobacco product I use. I do not vape or use cigars, smokeless tobacco, or any other nicotine product."
+    },
+    {
+      "controller_key": "safety_review",
+      "doctor": "Since our last visit, have the irritability and restlessness affected your safety or your ability to manage your usual responsibilities?",
+      "exchange_id": "v2_e06",
+      "patient": "No. I get edgy and restless, but I do not feel out of control. I can still take care of my normal responsibilities, and I have not thought about hurting myself or anyone else.",
+      "stage": "safety_review"
+    },
+    {
+      "controller_key": "readiness_and_patient_priorities",
+      "doctor": "Given what you learned from the trial, what part of the smoking pattern matters most to you now?",
+      "exchange_id": "v2_e07",
+      "patient": "The craving itself is still the biggest thing. Work stress and wanting to get away make it easier to give in, but they are not the main problem. I am not ready to promise that I will quit, and I do not want another miserable attempt.",
+      "stage": "readiness_and_patient_priorities"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "My understanding is that the craving arrives in a strong wave. Smoking then provides the quickest brief relief as well as an exit from the work situation. Unfinished or blocked work adds pressure, and easy access to cigarettes or a coworker going outside can make the movement toward smoking feel nearly automatic. The cigarette briefly settles the urge, but it does not resolve the work or the returning tension. What, if anything, would you change in that summary?",
+      "exchange_id": "v2_e08",
+      "patient": "No, that fits. The craving is more important than the work part. This is not about how I felt about myself, and I still cannot say that I want to quit.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "doctor_offers_two_distinct_approaches",
+      "doctor": "The results tell us not to keep presenting the earlier plan as a way to reduce craving, because neither part did that. It has two moments within the same work routine. During one naturally occurring break, when you first notice yourself checking the time because you are thinking about a cigarette, leave the cigarettes in your bag and use an existing non-smoking place such as the cafeteria. How does it sound to you?",
+      "exchange_id": "v2_e09",
+      "patient": "The project part sounds easier, but I do not believe sorting out the work will touch the urge. The break part still feels like the same idea coming back. I do not want to plan my day around my coworker, hunt for somewhere special, or end up with another little routine that feels like homework. If I still want a cigarette afterward, I will probably smoke one.",
+      "stage": "doctor_offers_two_distinct_approaches"
+    },
+    {
+      "controller_key": "doctor_validates_and_materially_revises",
+      "doctor": "Your concern matches the evidence. The work step did not reduce the craving, and the completed break did not prevent smoking. For the project portion, only use the entry that is already open. For the break portion, the coworker will not be the trigger. Use the step only when an ordinary break and an existing non-smoking place are already available. If the break or place is unavailable, skip the step. What is your reaction to those stricter limits?",
+      "exchange_id": "v2_e10",
+      "patient": "That deals with what was bothering me. I still expect the craving might stay exactly the same, and I might smoke once the break is over.",
+      "stage": "doctor_validates_and_materially_revises"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "That uncertainty is reasonable and does not need to be resolved today. Are you willing to try the revised experiment for three workdays without any promise to quit or reduce how much you smoke?",
+      "exchange_id": "v2_e11",
+      "patient": "I can use the project version once on each of the three workdays. I can try the cafeteria break too if the cafeteria is already an option, but I am not going to arrange it or bring my coworker into it. That is outside the plan I am willing to try.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "acceptance_boundaries_and_review",
+      "doctor": "I will document this as a limited trial for gathering information, not as a quit attempt. The break step can be used on up to three workdays, but only when an ordinary break and an existing non-smoking place are realistically available. There is no tracker, diary, cigarette count, medication or nicotine product plan, morning-cigarette delay, coworker involvement, or abstinence requirement. Does this description stay within the boundary you are accepting?",
+      "exchange_id": "v2_e12",
+      "patient": "Yes, it does. I am only seeing whether these simpler versions are manageable and help at all. I want to leave tracking and reminders out. For now I am only trying the small step, and I may still smoke.",
+      "stage": "acceptance_boundaries_and_review"
+    }
+  ],
+  "doctor_close": "For the next three workdays, treat this only as a way to learn what fits, not as a test of willpower. Use the simplified project step once each workday, and use the break step only when an ordinary break and an existing non-smoking place are genuinely available. Smoking afterward does not erase what you noticed or cancel the four years when you were smoke-free. At review, we can retain what is useful, change or drop what is not, and leave the question of quitting open.",
+  "patient_close": "Okay. I can try the simpler versions for three workdays. I still do not know whether I want to quit, and I do not want this taken as a promise. The limits make sense to me."
+}

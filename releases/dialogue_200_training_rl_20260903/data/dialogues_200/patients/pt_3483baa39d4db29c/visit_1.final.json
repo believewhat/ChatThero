@@ -1,0 +1,311 @@
+{
+  "patient_id": "pt_3483baa39d4db29c",
+  "profile_id": "pt_3483baa39d4db29c",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. Where would you like us to begin today?",
+      "exchange_id": "v1_e01",
+      "patient": "I stopped smoking at the start of July. The cravings are still pretty rough, though.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "Tell me about the last time you smoked and what has happened since.",
+      "exchange_id": "v1_e02",
+      "patient": "My last cigarette was after dinner on July 3. I have not smoked at all since.",
+      "stage": "current_status"
+    },
+    {
+      "controller_key": "pre_quit_smoking_pattern",
+      "doctor": "Before you stopped, how much were you usually smoking?",
+      "exchange_id": "v1_e03",
+      "patient": "It was around a pack most days. If work went badly, I sometimes smoked a bit more.",
+      "stage": "pre_quit_smoking_pattern"
+    },
+    {
+      "controller_key": "dependence_marker",
+      "doctor": "What was your morning smoking routine like?",
+      "exchange_id": "v1_e04",
+      "patient": "I usually had one within twenty or thirty minutes of waking up. Coffee and a cigarette happened pretty quickly.",
+      "stage": "dependence_marker"
+    },
+    {
+      "controller_key": "other_tobacco",
+      "doctor": "Did you use any tobacco product besides cigarettes?",
+      "exchange_id": "v1_e05",
+      "patient": "No. Cigarettes were the only tobacco product I used.",
+      "stage": "other_tobacco"
+    },
+    {
+      "controller_key": "withdrawal_craving",
+      "doctor": "What has stood out to you since you stopped smoking?",
+      "exchange_id": "v1_e06",
+      "patient": "The urge comes and goes in waves. I do not feel it every minute, but there is no mistaking it when it shows up.",
+      "stage": "withdrawal_craving"
+    },
+    {
+      "controller_key": "craving_pattern",
+      "doctor": "How do the stronger urges tend to unfold?",
+      "exchange_id": "v1_e07",
+      "patient": "They usually last about five or ten minutes. Coffee sets them off, and so does finishing a meal. Breaks at work are hard too, especially if somebody nearby is smoking.",
+      "stage": "craving_pattern"
+    },
+    {
+      "controller_key": "withdrawal_symptoms",
+      "doctor": "What other changes have you noticed in yourself since quitting?",
+      "exchange_id": "v1_e08",
+      "patient": "I was very irritable for the first couple of weeks, and I still lose patience more easily. I feel physically restless sometimes, but it is not panic, and I do not feel depressed. My sleep was bad at first because I kept waking up. It is mostly normal again, with an occasional rough night. Focusing takes more effort too. I can do my job, but I sometimes read the same email two or three times. I have also been snacking more in the evenings. I notice it, but it has not gotten out of hand.",
+      "stage": "withdrawal_symptoms"
+    },
+    {
+      "controller_key": "functioning",
+      "doctor": "How has all of this affected your day-to-day functioning?",
+      "exchange_id": "v1_e09",
+      "patient": "I am still working, cooking, running errands, driving, and seeing people. Some workdays are slower, but I get through them. Driving has been fine. At work, I stay away from the smoking area.",
+      "stage": "functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "How safe have you felt during the periods of poor sleep and irritability?",
+      "exchange_id": "v1_e10",
+      "patient": "I have felt safe. I get frustrated, but I have not had thoughts of hurting myself or anyone else.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "specific_recent_craving",
+      "doctor": "Please walk me through the most recent craving that came close to leading to smoking.",
+      "exchange_id": "v1_e11",
+      "patient": "It happened last Tuesday after work. I had spent the whole afternoon dealing with a problem, and I stopped for coffee before the drive home. Inside the shop, I saw the cigarette display.",
+      "stage": "specific_recent_craving"
+    },
+    {
+      "controller_key": "recent_craving_context",
+      "doctor": "What was happening inside you when you noticed the display?",
+      "exchange_id": "v1_e12",
+      "patient": "My shoulders were tight, and I felt wound up. I remember thinking, \"I could smoke one and just get through the drive home.\"",
+      "stage": "recent_craving_context"
+    },
+    {
+      "controller_key": "recent_craving_access_and_action",
+      "doctor": "Walk me through what you did once the cigarettes were within reach.",
+      "exchange_id": "v1_e13",
+      "patient": "Nobody offered me one. They were simply right there. I went inside and stood looking at them, but before I bought anything, I texted my partner. Then I walked out.",
+      "stage": "recent_craving_access_and_action"
+    },
+    {
+      "controller_key": "recent_craving_effect",
+      "doctor": "What happened after you left the shop?",
+      "exchange_id": "v1_e14",
+      "patient": "I walked around outside for a few minutes, and the urge eased up. The problem from work was still waiting for me. Walking out of the shop did not fix that part.",
+      "stage": "recent_craving_effect"
+    },
+    {
+      "controller_key": "specific_empathy",
+      "doctor": "That sounds like a very close and uncomfortable moment. You were already tense, cigarettes were easy to buy, and you created enough of a pause to leave without smoking.",
+      "exchange_id": "v1_e15",
+      "patient": "Yes, the text helped me pause. I was still irritated that the thought hit me so hard.",
+      "stage": "specific_empathy"
+    },
+    {
+      "controller_key": "prior_quit_attempt",
+      "doctor": "Before July, what serious efforts had you made to stop or reduce smoking?",
+      "exchange_id": "v1_e16",
+      "patient": "I made one serious attempt in May. I got through about five days and then went back to it.",
+      "stage": "prior_quit_attempt"
+    },
+    {
+      "controller_key": "prior_lapse_chain_setting",
+      "doctor": "What do you remember about the period leading up to that first cigarette in May?",
+      "exchange_id": "v1_e17",
+      "patient": "Work had been awful that day. A project was late, I had barely slept, and I went outside during a break. Some of the details are fuzzy now.",
+      "stage": "prior_lapse_chain_setting"
+    },
+    {
+      "controller_key": "prior_lapse_chain_body_emotion",
+      "doctor": "What were you noticing physically and emotionally at the time?",
+      "exchange_id": "v1_e18",
+      "patient": "I felt tight and unable to settle. Mostly, I wanted to be away from the work for five minutes.",
+      "stage": "prior_lapse_chain_body_emotion"
+    },
+    {
+      "controller_key": "prior_lapse_chain_patient_meaning",
+      "doctor": "What did you hope smoking would give you in that moment?",
+      "exchange_id": "v1_e19",
+      "patient": "I wanted it to give me a break. It was not about judging myself as a person. My thought was closer to, \"I cannot handle this right now.\"",
+      "stage": "prior_lapse_chain_patient_meaning"
+    },
+    {
+      "controller_key": "prior_lapse_chain_access_offer",
+      "doctor": "How did you get the cigarette?",
+      "exchange_id": "v1_e20",
+      "patient": "A coworker in the smoking area offered it to me. I could have refused, but I heard myself say yes before I had really considered it. I had not been drinking alcohol.",
+      "stage": "prior_lapse_chain_access_offer"
+    },
+    {
+      "controller_key": "prior_lapse_chain_action_effect",
+      "doctor": "What did you experience after smoking it?",
+      "exchange_id": "v1_e21",
+      "patient": "I finished the entire cigarette. For a few minutes, I was less keyed up. Mostly, standing there smoking gave me a reason not to look at the project.",
+      "stage": "prior_lapse_chain_action_effect"
+    },
+    {
+      "controller_key": "prior_lapse_chain_what_did_not_change",
+      "doctor": "What remained unchanged after the cigarette?",
+      "exchange_id": "v1_e22",
+      "patient": "The project was still late, and the pressure had not gone anywhere. I wanted another cigarette later that same day.",
+      "stage": "prior_lapse_chain_what_did_not_change"
+    },
+    {
+      "controller_key": "prior_lapse_escalation",
+      "doctor": "How did smoking develop after that first cigarette?",
+      "exchange_id": "v1_e23",
+      "patient": "It came back gradually. I told myself the first one did not really count. Two days later, I bought a pack, and before long I was smoking on most days again.",
+      "stage": "prior_lapse_escalation"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "One cigarette or a short return to smoking is a lapse. Relapse is the movement back toward the previous regular pattern. A lapse can increase the risk of relapse, but it does not cancel the smoke-free time or mean the entire effort has failed.",
+      "exchange_id": "v1_e24",
+      "patient": "I acted as if everything was finished after that one cigarette. Once I bought the pack, I quit making any effort until July.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "warning_signs",
+      "doctor": "Looking back now, what signs appeared before smoking resumed?",
+      "exchange_id": "v1_e25",
+      "patient": "I was sleeping badly and missing lunch. By the afternoon, cigarettes were already on my mind. I was also spending time near the smoking area because that coworker was there.",
+      "stage": "warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What ordinary actions have helped you get through an urge, even briefly?",
+      "exchange_id": "v1_e26",
+      "patient": "Walking has helped. Sometimes I wait ten minutes instead of fighting with myself about it. Texting my partner helped on Tuesday. Drinking water or having coffee somewhere different has helped too.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "current_and_prior_pattern_comparison",
+      "doctor": "How do the urges you have now compare with what happened in May?",
+      "exchange_id": "v1_e27",
+      "patient": "There is some overlap, but they are not exactly the same. Now I can feel it in my body, and coffee or an old routine can set it off. In May, the bigger thing was the pressure at work and wanting a quick way out of it.",
+      "stage": "current_and_prior_pattern_comparison"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "You mentioned walking as something that has helped. Where has that been practical for you?",
+      "exchange_id": "v1_e28",
+      "patient": "I have been taking a short walk after dinner. At the coffee shop, walking outside for a few minutes also helped the urge settle.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "prior_patch_history",
+      "doctor": "What have you noticed when you give an urge ten minutes instead of arguing with it?",
+      "exchange_id": "v1_e29",
+      "patient": "Sometimes it drops on its own if I wait. The waiting does not make the work pressure disappear, but it keeps me from reacting immediately.",
+      "stage": "prior_patch_history"
+    },
+    {
+      "controller_key": "prior_gum_history",
+      "doctor": "How has changing the place where you drink coffee affected the situation?",
+      "exchange_id": "v1_e30",
+      "patient": "A different place can make it easier because the usual setup is not all around me. Coffee itself still brings on a strong urge, though.",
+      "stage": "prior_gum_history"
+    },
+    {
+      "controller_key": "medication_history_boundary",
+      "doctor": "How dependable is texting your partner as an option in the moment?",
+      "exchange_id": "v1_e31",
+      "patient": "It helped on Tuesday, but I cannot count on my partner always being free to answer. I need to be able to get through it when there is no reply.",
+      "stage": "medication_history_boundary"
+    },
+    {
+      "controller_key": "current_quit_context",
+      "doctor": "What did you change in July that may have helped you remain smoke-free longer this time?",
+      "exchange_id": "v1_e32",
+      "patient": "I cleared the cigarettes out of the house and told my partner I was quitting. I started walking for a few minutes after dinner too. At work, I stopped joining the smokers for coffee breaks.",
+      "stage": "current_quit_context"
+    },
+    {
+      "controller_key": "patient_concern",
+      "doctor": "What concerns you most about the cravings at this point?",
+      "exchange_id": "v1_e33",
+      "patient": "I am afraid one terrible day will go the way May did. First it is one cigarette, and then I am buying a pack. I do not want to ignore it until I am back to smoking regularly.",
+      "stage": "patient_concern"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Here is how I understand the pattern so far. Before July 3, you smoked about a pack a day and usually smoked within thirty minutes of waking. The waves of craving, early irritability and restlessness, disrupted sleep, and mild concentration problems are consistent with nicotine withdrawal, while coffee, meals, work breaks, other people smoking, and visible cigarettes appear to activate established routines. Where does this summary miss your experience?",
+      "exchange_id": "v1_e34",
+      "patient": "Most of it fits. I would change one thing: the cigarette did not really calm me down. It mostly gave me permission to stop working for a few minutes. Also, coffee is probably a stronger trigger than I first made it sound. The urges feel partly physical, but the routines and the need for a break are mixed in too.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "That distinction is important. A self-worth exercise or a reassuring phrase would not match what you described. There are two different points to address: creating a legitimate break when work pressure rises and interrupting the coffee-to-display-to-purchase sequence. We can keep those trials separate so neither one is expected to solve the entire problem.",
+      "exchange_id": "v1_e35",
+      "patient": "Yes, separating them makes sense. Coffee and really bad days at work are the situations that worry me most.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "initial_work_option",
+      "doctor": "For the work-pressure pattern, my initial recommendation is to begin at the start of a difficult afternoon, or as soon as you notice repeated thoughts that you cannot deal with the project, tight shoulders, or movement toward the smoking area. If needed, place one specific question into the next normal work discussion. You could use your existing email, calendar, or task system rather than create a separate record. What is your reaction to that recommendation?",
+      "exchange_id": "v1_e36",
+      "patient": "I see the idea, but I do not want a worksheet every day or a lot of tracking. I also do not want regular contact with the project lead. If it starts feeling like one more work assignment, I will not keep doing it.",
+      "stage": "initial_work_option"
+    },
+    {
+      "controller_key": "initial_coffee_option",
+      "doctor": "For the coffee pattern, the recent shop episode suggests that visual access and the chance to buy cigarettes are important. My initial recommendation is to choose one alternative coffee shop before leaving work, use a route that avoids the shop with the cigarette display, and spend ten minutes outside the purchase setting if the urge rises. A brief text to your partner could mark the start of the delay. The decision would be made while safely stationary, not while driving, and the trial would last seven days. The purpose is to interrupt access and provide a real pause; it is not meant to settle the work problem. How workable does that sound?",
+      "exchange_id": "v1_e37",
+      "patient": "I do not want it to depend on one specific coffee shop. Sometimes the usual alternative will not be available. I also do not want the plan to fall apart just because my partner cannot answer.",
+      "stage": "initial_coffee_option"
+    },
+    {
+      "controller_key": "objection_reflection",
+      "doctor": "You already carry enough pressure at work, so a worksheet, repeated work contact, or required reporting to your partner would make the plan harder to use. The coffee recommendation also needs to survive a change in destination. I will simplify it: the work step will be one brief decision with no written log, the project lead will stay out of the initial trial, the fixed coffee rule will be not entering the shop with the cigarette display, and contacting your partner will remain optional.",
+      "exchange_id": "v1_e38",
+      "patient": "That fits me better. I need something that still works if a shop is closed or my partner does not respond.",
+      "stage": "objection_reflection"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "Here is the revised work-pressure trial. If you cannot pause at your desk, silently choose the next fifteen-minute action and leave the blocker for the next ordinary work discussion. Next, use the sequence at the first escalation and, if necessary, once more that afternoon during the seven-day trial. If the same specific blocker remains after two workdays, raising it will still be your choice. How does this revision sit with you?",
+      "exchange_id": "v1_e39",
+      "patient": "I can try the short next-action step once a day when the pressure starts building. I am not willing to bring the project lead into it right now.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "revised_coffee_plan",
+      "doctor": "For the revised coffee trial, decide on a route before you begin driving for coffee, and choose one that does not require entering the shop with the cigarette display. The coffee destination can change; avoiding entry into that display shop is the fixed part. If you notice the situation only after reaching the door or going inside, leave before buying cigarettes. Walking is reasonable because it helped during the recent episode. What is your response?",
+      "exchange_id": "v1_e40",
+      "patient": "I can decide before I drive and stay out of that shop. I can also give it ten minutes. I am willing to try it as long as I do not have to keep a full log and texting stays optional.",
+      "stage": "revised_coffee_plan"
+    },
+    {
+      "controller_key": "lapse_recovery_plan",
+      "doctor": "We also need a firm recovery boundary in case a cigarette is smoked. This is not permission to smoke, and it does not suggest that a lapse is harmless. Do not buy a pack or accept another cigarette that day. Leave the smoking or purchase setting, and wait until you are safely stationary before reviewing the event. Identify only the cue, the first action that created access, and the next protective action. Restart the revised coffee and work plans that same day. How does that plan sound to you?",
+      "exchange_id": "v1_e41",
+      "patient": "That gets at my main fear. If I smoke one, I do not want it to lead to another pack. I understand that what I do during the rest of that same day matters.",
+      "stage": "lapse_recovery_plan"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "The seven-day plan is therefore limited to a brief next-action step when work pressure builds, a route decision that keeps you out of the display shop, a ten-minute pause away from the purchase setting, and the same-day recovery boundary if smoking occurs. It requires no detailed tracking, no project-lead involvement, and no mandatory partner contact. How willing are you to test it within those limits?",
+      "exchange_id": "v1_e42",
+      "patient": "I am willing to try it for the week with those limits. I am less sure about what will happen on a really bad workday, but I can do the steps without involving my boss or depending on my partner.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "follow_up",
+      "doctor": "We will meet again in about seven days. We will review whether you chose the route before the coffee cue, whether you bypassed or left the display before buying, and whether the ten-minute delay was usable and felt like a genuine break. We will also examine which work situations created the strongest pressure and whether the two-minute next-action step reduced the impulse to escape or merely added burden. If a lapse occurs, we will review whether the same-day response prevented a pack purchase. Please contact a clinician sooner if you smoke, your functioning worsens substantially, or an urgent safety concern develops.",
+      "exchange_id": "v1_e43",
+      "patient": "Okay. I can notice what happens in those situations without turning it into a full tracking system.",
+      "stage": "follow_up"
+    }
+  ],
+  "doctor_close": "This is a realistic point to stop for today. Uncertainty and imperfect practice will not be treated as failure. We will review what actually happened during the week and revise the steps if they do not fit.",
+  "patient_close": "Okay. I am still uneasy about the really bad workdays, but I know what I am going to try and what I can do if my partner is not available."
+}

@@ -1,0 +1,276 @@
+{
+  "patient_id": "pt_15fa8af3e1809fe1",
+  "profile_id": "pt_15fa8af3e1809fe1",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. Where would it be most useful for us to begin today?",
+      "patient": "There is something I keep reaching for when stress builds up. I have tried using less, but lately it seems to occupy more and more of my day."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "clarifying_current_use",
+      "stage": "clarifying_current_use",
+      "doctor": "What have you been reaching for?",
+      "patient": "Nicotine. I do not smoke cigarettes now, but I still smoke with a device."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_nicotine_use",
+      "stage": "current_nicotine_use",
+      "doctor": "Please describe how you moved from cigarettes to the Vulcano and how smoking fits into your day now.",
+      "patient": "I had my last cigarette in 2016. That was when I quit cigarettes and switched to smoking with a Vulcano, and I have not bought or smoked a cigarette since. These days the device is usually right beside me, so I pick it up throughout the day without making a real decision each time. That makes it difficult to count how often I use it."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "dependence_markers",
+      "stage": "dependence_markers",
+      "doctor": "Walk me through when nicotine first enters your day now and how that compares with your cigarette use before the switch.",
+      "patient": "I usually start within about twenty minutes of waking. I can hold off longer when I make a point of it, but I definitely notice the delay. Before I switched, I smoked around ten cigarettes a day, and sometimes more during a bad stretch at work. My first cigarette was usually somewhere between half an hour and an hour after I woke up."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "other_tobacco",
+      "stage": "other_tobacco",
+      "doctor": "What other tobacco or nicotine products, if any, are part of your current use?",
+      "patient": "I do not use any others. The Vulcano is the only nicotine or tobacco product I use now. I drink coffee and sometimes alcohol, but I do not regularly combine tobacco use with anything else."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "withdrawal_and_mood",
+      "stage": "withdrawal_and_mood",
+      "doctor": "What do you notice when you go longer than usual without smoking?",
+      "patient": "The urge gets pretty strong, but it comes and goes in waves. I become restless, irritable, and wound up, though it does not feel like panic. Anxiety and low mood also show up when I am under pressure even if I am not cutting down. Using less can make me more short-tempered, but I cannot honestly say that it causes the low mood."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "withdrawal_sleep_concentration_appetite",
+      "stage": "withdrawal_sleep_concentration_appetite",
+      "doctor": "What other changes happen when you delay nicotine or reduce how much you use?",
+      "patient": "I generally sleep six or seven hours, so sleep is mostly all right. When I cut down, though, it can take longer to drift off. My focus slips for a while, and I find myself reading the same thing again even though I can still work. I snack a bit more too, but not enough to feel like a major change."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "ordinary_functioning",
+      "stage": "ordinary_functioning",
+      "doctor": "How has smoking been affecting your everyday functioning?",
+      "patient": "I still take care of the basics and finish my work. Even so, it occupies more of my attention than I want. Sometimes I put off a task and end up smoking instead of starting it."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "Since you have mentioned low mood and feeling worn down, have you had thoughts of harming yourself, not being alive, or being unable to stay safe?",
+      "patient": "I have not had thoughts of hurting myself or of not wanting to be alive. I do feel worn out at times, but I am safe."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_attempts",
+      "stage": "prior_attempts",
+      "doctor": "Tell me about the times you have tried to stop or reduce your nicotine use.",
+      "patient": "There have been several. A few ended after only several days. Last winter was the longest, when I made it about three weeks with no nicotine."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_lapse",
+      "stage": "prior_lapse",
+      "doctor": "Going three weeks required a great deal of effort. How did smoking return at the end of that period?",
+      "patient": "I went back to the device one evening. After that, it quickly became a regular thing again. My thinking was basically, \"Well, I have already blown it, so there is no point continuing.\""
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_cessation_aid_history",
+      "stage": "prior_cessation_aid_history",
+      "doctor": "For history rather than to make a treatment choice today, which quit-smoking medicines or nicotine-replacement products have you used before?",
+      "patient": "I used a nicotine patch once and tried nicotine gum a few times. I never used lozenges. I also took varenicline, but I have never taken bupropion."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_patch_and_gum_history",
+      "stage": "prior_patch_and_gum_history",
+      "doctor": "Please describe what happened with the patch and the nicotine gum.",
+      "patient": "I kept the patch on for about five days. The skin beneath it got itchy, and my dreams became unusually vivid. I stopped too soon to know whether it would have reduced the cravings. With the gum, I only used a few pieces because I hated the taste, and I never got into a consistent pattern with it."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "prior_prescription_history",
+      "stage": "prior_prescription_history",
+      "doctor": "What was your experience with varenicline?",
+      "patient": "I took it for roughly a week, possibly a little longer. It caused nausea, and the dreams were hard to deal with, so I quit taking it. I have never tried bupropion."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "recent_lapse_chain_context",
+      "stage": "recent_lapse_chain_context",
+      "doctor": "I would like to understand the evening smoking returned last winter. What had been going on during the hours beforehand?",
+      "patient": "I was at home working against several deadlines, and my mood had been low for a few days. I cannot remember the exact date. It happened late in the afternoon."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "recent_lapse_chain_setting",
+      "stage": "recent_lapse_chain_setting",
+      "doctor": "Describe the setting around you at that point.",
+      "patient": "I was by myself in the home office because my partner was out. I had also been putting off opening an email from my manager."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "recent_lapse_chain_cue",
+      "stage": "recent_lapse_chain_cue",
+      "doctor": "What occurred just before you reached for the device?",
+      "patient": "I finally opened the email, and it asked why a project was late. My stomach clenched and my shoulders tightened. It was not really a disaster, but it felt like one demand too many, and I felt cornered."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "recent_lapse_chain_meaning",
+      "stage": "recent_lapse_chain_meaning",
+      "doctor": "What were you telling yourself then?",
+      "patient": "I was thinking, \"I cannot handle one more thing right now. I need five minutes.\" The longer-term consequences were not really on my mind."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "recent_lapse_chain_access_and_action",
+      "stage": "recent_lapse_chain_access_and_action",
+      "doctor": "How did you get access to the device, and what followed?",
+      "patient": "Nobody offered it to me. I had left an old device and some liquid in a drawer, and I came across them while searching for something unrelated. I took a few pulls at first and then kept going over the next twenty minutes. I told myself it would be limited to that evening."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "recent_lapse_chain_effect",
+      "stage": "recent_lapse_chain_effect",
+      "doctor": "In the first several minutes after smoking, what felt different and what had not changed?",
+      "patient": "For a few minutes, I was not as agitated. Smoking gave me an excuse to leave the computer, and it seemed as though my breathing slowed down. The deadline and the email were still waiting, though, and my mood was no better. I felt less tense, but I was irritated with myself and still did not begin the work."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "recent_relapse_progression",
+      "stage": "recent_relapse_progression",
+      "doctor": "The smoking provided brief relief without resolving the pressure. What happened with your use after that evening?",
+      "patient": "I picked up the device again the following morning. The next day, I went out and bought more liquid. By around the third day, I was using it off and on all day again. It built quickly, even though it did not happen in one jump."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "warning_signs",
+      "stage": "warning_signs",
+      "doctor": "When you look back now, what signs suggested that you were becoming vulnerable before you smoked?",
+      "patient": "I was not sleeping well, and I kept avoiding that email. I felt wound up and was alone with the work. Having the device close by made a difference too. Even before I used it, I was looking for a quick way out."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "previously_helpful_coping",
+      "stage": "previously_helpful_coping",
+      "doctor": "What helped you get through some moments during those three nicotine-free weeks?",
+      "patient": "It helped when I stored the device somewhere that was a nuisance to get to. Sometimes I walked for a few minutes, made tea, or sent a message to a friend when I felt stuck. The craving did not disappear, but occasionally those things bought enough time for it to fade."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "Beyond nicotine craving, what do you think was pulling you toward smoking in that episode?",
+      "patient": "I think it was mostly the workload, the anxiety, and being alone with something I did not want to face. Smoking interrupted the whole situation and let me shift my attention. I honestly do not know whether the nicotine mattered more than getting a break."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "alternative_contexts",
+      "stage": "alternative_contexts",
+      "doctor": "Where else do you notice a similar pattern?",
+      "patient": "It is most obvious when work pressure follows me home. At other times, I reach for the device automatically after coffee or after reading a difficult email, even without feeling very upset. I tend to use more if I drink alcohol, but that is not the main situation."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "There is a useful distinction here. The first return to smoking after three weeks was a lapse, or a single slip. The return to your previous regular pattern over the following days was the relapse. That first episode was important, but it did not cancel the three weeks or establish that stopping was impossible for you.",
+      "patient": "I understand the difference. That night, I acted as though everything had already been thrown away. Once I saw it that way, using again over the next few days was easier to excuse."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "current_concern",
+      "stage": "current_concern",
+      "doctor": "What feels most troubling about your smoking at this point?",
+      "patient": "It happens with almost no thought now. I also use it to get away from whatever is making me anxious instead of dealing with the problem."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "current_concern_followup_1",
+      "stage": "current_concern",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not think I am about to return to cigarettes, but I do not want smoking to remain my automatic response."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "Let me organize what I have heard. You have not smoked cigarettes since 2016, while smoking with the device has become frequent and partly automatic, often beginning within twenty minutes of waking. Smoking briefly reduced your tension and created a break, but it did not improve your low mood or move the task forward. What needs correcting in that picture?",
+      "patient": "Most of it fits. I would put the feeling of being boxed in before the anxiety. Also, the chance to step away may matter just as much as the nicotine. The rest sounds right to me."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "formulation_correction_and_readiness",
+      "stage": "formulation_correction_and_readiness",
+      "doctor": "That correction matters. Our current understanding is that an avoided work demand creates a trapped feeling, while nicotine withdrawal or habit and immediate access make smoking a fast escape. We can work on the task-entry problem and the automatic smoking sequence as related but distinct targets. You are not required to promise permanent abstinence today; we can begin with a limited trial and learn from the result.",
+      "patient": "That is more comfortable for me. I want this routine to change, but I am not ready to say that I will never smoke again."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "option_one_explanation_and_initial_objection",
+      "stage": "option_one_explanation_and_initial_objection",
+      "doctor": "The earlier plan was too complicated for the moment it was meant for. Let’s narrow it. If a work message leaves you stuck, identify one concrete next move and start it without reorganizing everything. When the plan does not fit the moment, let it go and tell me what got in the way. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Which part of that feels most usable to you?",
+      "patient": "That removes some of what felt burdensome. I can work with choosing one next action when the pressure starts to build."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "shared_decision_keep_selected_plan",
+      "stage": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding another work task as the main plan, so I am leaving taking a walk out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "patient": "When I cannot leave what I am doing, the plan has to work without asking me to leave."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "material_revision_of_upstream_plan",
+      "stage": "material_revision_of_upstream_plan",
+      "doctor": "You’ve identified too many moving parts. Let’s keep only the most workable step. When work feels stuck, use the system you already have and begin one clear next action. If it cannot be done safely in that moment, use no substitute and move on. At the next visit, we’ll look at whether the step fit the situation and what followed. Which part of that feels most usable to you?",
+      "patient": "I am open to using my usual work system for one clear next action as the one change. I still need to learn whether it is usable at the actual cue."
+    },
+    {
+      "exchange_id": "v1_e34",
+      "controller_key": "material_revision_of_proximal_plan",
+      "stage": "material_revision_of_proximal_plan",
+      "doctor": "That plan asked you to remember too much. We can make it much simpler. At the first stuck point, open the work tool you already use and start one clearly defined action. If it cannot be done safely in that moment, use no substitute and move on. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Does that feel simple enough to test once or twice?",
+      "patient": "I think I could do that three times. I may still smoke if the craving is intense. Even so, moving the device out of the office and having a real break that does not immediately become smoking seem worth trying."
+    },
+    {
+      "exchange_id": "v1_e35",
+      "controller_key": "lapse_recovery_boundary",
+      "stage": "lapse_recovery_boundary",
+      "doctor": "Based on what you described, let’s keep the plan simple. When the work pressure builds, name the next practical task and begin only that task. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Could you see yourself trying that when the cue comes up?",
+      "patient": "I prefer using my usual work list for one clear next step to adding more steps. I still want to see how it fits in the actual moment."
+    },
+    {
+      "exchange_id": "v1_e36",
+      "controller_key": "limited_trial_summary",
+      "stage": "limited_trial_summary",
+      "doctor": "Based on what you described, let’s keep the plan simple. At the first stuck point, open the work tool you already use and start one clearly defined action. When the step would create a problem, do not force it; simply notice that it did not fit. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Would that be realistic to try before we meet again?",
+      "patient": "I could work with choosing one next action when the pressure starts to build. It should stay flexible rather than become a routine."
+    },
+    {
+      "exchange_id": "v1_e37",
+      "controller_key": "plan_confirmation",
+      "stage": "plan_confirmation",
+      "doctor": "Before we finish, I want to keep the plan to one clear action. When a work message leaves you stuck, identify one practical next move and start it. If it is not practical or safe, skip it rather than add another task. At follow-up, tell me whether it was usable and what happened with smoking. Does that feel workable?",
+      "patient": "I would rather keep it to using my usual work list for one clear next step. Keeping it to that one action is important."
+    },
+    {
+      "exchange_id": "v1_e38",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "Use the plan with flexibility rather than aiming for perfect performance. We need to observe what happens when an email or coffee triggers the sequence, what the break gives you in practice, and whether placing the device farther away changes what follows. Next week, we will review the actual result, including any part that was not helpful.",
+      "patient": "That sounds reasonable to me. I will see you next week."
+    }
+  ],
+  "doctor_close": "We can pause the work here. Use the small plan as agreed. We’ll talk next time about what happened in practice.",
+  "patient_close": "That is a reasonable place to start. I can try the limited work step without turning it into a larger plan. We can review what happened next time."
+}

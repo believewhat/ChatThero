@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_130ddae3357fbe03",
+  "profile_id": "pt_130ddae3357fbe03",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_state",
+      "doctor": "Let us begin with what happened when you tried the two parts of the plan and where things stand now. What have you noticed since our last visit?",
+      "exchange_id": "v2_e01",
+      "patient": "I am still smoking about the same amount overall. I did both walks and used the work break once. They helped a little at the time, but nothing lasted long enough for me to stop smoking. I have not picked a quit date.",
+      "stage": "opening_and_current_state"
+    },
+    {
+      "controller_key": "current_smoking_and_readiness",
+      "doctor": "Tell me what a usual smoking day looks like now and how far you are willing to go with quitting.",
+      "exchange_id": "v2_e02",
+      "patient": "Most days, I still smoke five or six cigarettes, and work stress can push it higher. I usually wait about forty-five minutes to an hour after waking before the first one. I want to quit, but I am not ready to set a date, promise not to smoke at all, or say I will handle every craving and bad mood perfectly.",
+      "stage": "current_smoking_and_readiness"
+    },
+    {
+      "controller_key": "movement_trial_review",
+      "doctor": "You carried out both agreed walking trials, even though remembering the sequence took effort. Please take me through what happened each time.",
+      "exchange_id": "v2_e03",
+      "patient": "The first time was at home on Saturday afternoon, after I had gone about three hours without a cigarette. The second was at home after work, when I felt restless and wound up. The urges were there, but I could still deal with them. Both times, I walked slowly for two minutes and relaxed my jaw, shoulders, and hands. Then I walked normally for three minutes and waited another five minutes before deciding about smoking. I did not do the breathing part, write anything down, or use an app. For a few minutes, the urge bothered me a little less.",
+      "stage": "movement_trial_review"
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "movement_trial_review_followup_1",
+      "stage": "movement_trial_review",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "Then it came back, and I smoked after both walks."
+    },
+    {
+      "controller_key": "movement_appraisal_and_nonuse",
+      "doctor": "How did the walking fit physically and practically when other urges came up?",
+      "exchange_id": "v2_e05",
+      "patient": "Physically, it was fine. I did not feel dizzy or panicky, and my chest did not hurt. I could tolerate it, but it was not easy to remember. At other times, I was busy, forgot the steps, or felt that the craving was already too strong, so I did not use it then.",
+      "stage": "movement_appraisal_and_nonuse"
+    },
+    {
+      "controller_key": "movement_plan_status",
+      "doctor": "You completed both walking trials as agreed and had no adverse effects. The benefit was small and brief, and we cannot separate the effect of walking from the effect of waiting. Because the sequence also felt like an extra task, I recommend dropping it as a daily routine rather than asking you to repeat it more often. How does that decision sit with you?",
+      "exchange_id": "v2_e06",
+      "patient": "That fits. Nothing bad happened, but the small change wore off, and I cannot tell whether walking mattered or whether I just waited it out. I also do not want anyone using those few easier minutes to say quitting should be easy for me.",
+      "stage": "movement_plan_status"
+    },
+    {
+      "controller_key": "work_break_review",
+      "doctor": "Now I would like to review the work break on its own. Please describe what led up to it and what happened after you returned.",
+      "exchange_id": "v2_e07",
+      "patient": "I kept rereading another message about work I had not finished. I got irritated and looked over at the cigarette bag. I left the cigarettes closed, moved the bag away, and went to the hallway without it for ten minutes. When I returned, I tried to get back to the task, but I smoked afterward. It put the cigarette off by about fifteen minutes instead of stopping it. Still, the hallway felt like a real break compared with rushing outside to smoke. The unfinished work and the pressure were waiting for me when I got back.",
+      "stage": "work_break_review"
+    },
+    {
+      "controller_key": "work_sequence_and_burden",
+      "doctor": "That was a completed use of the bagless break. It interrupted the automatic reach and gave you a more genuine pause, although it did not prevent smoking or remove the work pressure. How manageable was that change for you?",
+      "exchange_id": "v2_e08",
+      "patient": "It made me stop and choose instead of just picking up the bag. Moving the bag was easy enough, and the hallway was open. Remembering the plan felt a little awkward and took extra effort, but the break helped enough that I could live with doing it sometimes.",
+      "stage": "work_sequence_and_burden"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning_review",
+      "doctor": "What have you noticed in daily life when you put off a cigarette?",
+      "exchange_id": "v2_e09",
+      "patient": "After a few hours, the craving starts building and then comes in waves. Waiting can take the edge off, but usually it returns. I still get restless and edgy, and sometimes I snap at people. I cannot say that nicotine causes every irritable moment. Most of the time, I can concentrate, although a strong urge makes me reread things. My sleep and appetite have stayed about the same. I am doing my usual activities and finishing my work, but stopping to smoke can drag the work out.",
+      "stage": "withdrawal_and_functioning_review"
+    },
+    {
+      "controller_key": "safety_review",
+      "doctor": "You previously described mild chest tightness during a work episode, so I want to check carefully. What has happened with your physical symptoms, mood, and sense of safety since then?",
+      "exchange_id": "v2_e10",
+      "patient": "The tight feeling has still been brief and mild, like it was before. Neither walk brought it on. I have not had serious trouble breathing, fainted, or had severe chest pain. My mood has not changed in a major way, and I have not thought about hurting myself or felt unsafe.",
+      "stage": "safety_review"
+    },
+    {
+      "controller_key": "uncertainty_review",
+      "doctor": "So far, we know that the urge became somewhat less distracting during the completed walking trials and that smoking was delayed during the completed work trial. The walking result does not tell us whether movement or time made the difference, and neither result shows that the effect would last or lead to abstinence. What still feels unanswered to you?",
+      "exchange_id": "v2_e11",
+      "patient": "I still do not know what made the urge ease for those few minutes. I also have no idea whether the hallway break would help on a really bad workday. Home and social situations might be different, and I do not know how I would do if I went much longer without smoking.",
+      "stage": "uncertainty_review"
+    },
+    {
+      "controller_key": "historical_plan_boundaries",
+      "doctor": "I want to preserve the limits you set earlier. You did not accept the original daily walking schedule, breathing target, written tracking, worksheet, app, three-workday schedule, manager involvement, or recording every urge. You agreed only to two walks and one bagless work break, without choosing a quit date or committing to complete abstinence. Does that still describe your agreement accurately?",
+      "exchange_id": "v2_e12",
+      "patient": "Yes. I only agreed to the two walks and the one work break. I did not sign up for daily assignments, breathing practice, tracking, involving my manager, a quit date, or never smoking again.",
+      "stage": "historical_plan_boundaries"
+    },
+    {
+      "controller_key": "medication_and_nicotine_boundary",
+      "doctor": "Your history also remains important. You have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion. You are somewhat wary of prescription tablets, and cigarettes are the only tobacco or nicotine product you have reported using. I am not recommending or adding medication or a nicotine product today. Is all of that still accurate?",
+      "exchange_id": "v2_e13",
+      "patient": "Yes. I have never tried any of those quit-smoking products or tablets, and I have not used tobacco or nicotine other than cigarettes.",
+      "stage": "medication_and_nicotine_boundary"
+    },
+    {
+      "controller_key": "formulation_check",
+      "doctor": "My current understanding is that physical craving can build in waves after several hours without smoking. The hallway trial showed that leaving the bag behind can interrupt that automatic sequence and preserve a real break. It did not stop the later cigarette or resolve the work. Smoking appears to give you brief escape and may settle the urge for a short time, but it does not truly calm you or solve the task. What would you correct in that summary?",
+      "exchange_id": "v2_e14",
+      "patient": "Most of it sounds right. The cigarette gives me a short way out more than it calms me, and the hallway was a better break. I just do not want the slight change during the walks turned into a claim that quitting should be easy.",
+      "stage": "formulation_check"
+    },
+    {
+      "controller_key": "initial_options_and_patient_objection",
+      "doctor": "I agree that the walking result does not support that claim. At work, I would initially have you use it during two episodes, not every day. Work on that step for ten minutes, then take a ten-minute break without the bag before deciding whether to smoke or continue. This recommendation does not require the urge to decrease, guarantee fewer cigarettes, solve your workload, or commit you to abstinence. How does it fit with what you are willing to do?",
+      "exchange_id": "v2_e15",
+      "patient": "It still sounds like too much. I do not want to write anything down or turn every work cigarette into a set of instructions. The hallway helped because I got an actual break, and I do not want to earn that break by working first.",
+      "stage": "initial_options_and_patient_objection"
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "initial_options_and_patient_objection_followup_1",
+      "stage": "initial_options_and_patient_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I am not doing it twice at work."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "initial_options_and_patient_objection_followup_2",
+      "stage": "initial_options_and_patient_objection",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "At home, I am not even sure the urge feels the same, and I do not want to watch my body the whole time or turn a household task into an assignment. I am still not setting a quit date or promising complete abstinence."
+    },
+    {
+      "controller_key": "material_revision_work",
+      "doctor": "Your objection fits the result we already have: the genuine break was useful, while remembering extra steps added burden. I recommend revising the work plan instead of making you push through a poor fit. After the break, return to work. There will be no writing, phone, app, tracking, manager, supporter, work requirement before the break, quit date, or abstinence requirement. Does this revised work plan remain within your limits?",
+      "exchange_id": "v2_e18",
+      "patient": "I can do one work situation where I leave the bag and take the real break first. I do not want the five minutes of work afterward to become the price of the break, but I can try it when the next step is obvious. I want to keep the plan private and under my control. For now I am only trying the small step, and I may still smoke.",
+      "stage": "material_revision_work"
+    },
+    {
+      "controller_key": "material_revision_home",
+      "doctor": "For home, I recommend one limited trial during a normal activity that is already happening, and only when the urge is noticeable but manageable. Direct your attention to the room, the sounds, and the activity rather than monitoring your body. A visible clock or watch is optional, and there will be no phone, app, paper, diary, assigned chore, requirement for the urge to decrease, or abstinence promise. Are you willing to try this one home trial?",
+      "exchange_id": "v2_e19",
+      "patient": "I can try it once at home while I am already doing something, as long as the urge is manageable. I want to leave tracking and reminders out. I want to keep the plan private and under my control.",
+      "stage": "material_revision_home"
+    },
+    {
+      "controller_key": "bounded_patient_agreement",
+      "doctor": "Then our agreement is one revised work episode and one revised home trial, with smoking still allowed afterward and no quit date. At work, the genuine break without the bag comes first, and the five-minute mental next step is used only when a clear step is already available. Pressure, confusion, incomplete use, nonuse, or smoking afterward will guide whether we retain, revise, or drop each part rather than being treated as personal failure. Is that the agreement you intend to make?",
+      "exchange_id": "v2_e20",
+      "patient": "Yes. I can make those two small tries. I can try the agreed step, but I may still smoke. I may not use it every time.",
+      "stage": "bounded_patient_agreement"
+    }
+  ],
+  "doctor_close": "You are leaving with two small trials rather than a promise to quit. On one chosen work occasion, you will leave the cigarette bag behind and take the genuine break first. After the break, you will spend five minutes on one mental next step only if a clear step is already available. At home, during one manageable urge, you will continue an ordinary activity for ten minutes and then decide what to do. In about one to two weeks, we will review the work and home situations separately.",
+  "patient_close": "Okay. I can agree to those two limited tries as long as they do not become a pass-or-fail requirement."
+}

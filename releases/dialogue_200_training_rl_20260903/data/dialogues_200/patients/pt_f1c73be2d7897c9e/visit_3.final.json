@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_f1c73be2d7897c9e",
+  "profile_id": "pt_f1c73be2d7897c9e",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Welcome back. Tell me how smoking has gone and what happened when the brief walk came up.",
+      "exchange_id": "v3_e01",
+      "patient": "I still smoke every day. It is around six cigarettes, usually five to seven, and the first one is still about forty-five minutes to an hour after I wake up. One situation went a little better, though my smoking did not really change. I have not tried to go smoke-free again, and I have not picked a quit date. I tried the brief walk when it came up, and I can tell you what happened.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "How have you been feeling and managing day to day, including when you postpone a cigarette and whether you have had any concerns about your safety?",
+      "exchange_id": "v3_e02",
+      "patient": "The craving gets my attention, but I can handle it. I become a little impatient and restless, and smoking stays on my mind more. I do not feel seriously sick. My sleep and appetite are about the same. Concentration is mostly fine, although I sometimes have to read something again. I am working, running errands, keeping up with people, and doing what I normally need to do. My partner is irritated by the smoking, but I am still functioning. I have not felt unsafe or hopeless. I have not thought about hurting myself or anybody else.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "current_medication_and_historical_product_review",
+      "doctor": "Please update me on any medication or nicotine-product use since our last visit and on what you remember from the products you used in the past.",
+      "exchange_id": "v3_e03",
+      "patient": "Nothing has been started or restarted since then. I took varenicline once for about three weeks. The urges were quieter, and it was easier to leave them alone. My dreams may have been more vivid, but that was not a big problem. I stopped taking it after I went back to smoking. I used nicotine lozenges for about two weeks, and they seemed to take the edge off without any side effect that stands out. I tried nicotine gum once and stopped after a few days because it tasted bad. I probably chewed it as if it were regular gum.",
+      "stage": "current_medication_and_historical_product_review"
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "current_medication_and_historical_product_review_followup_1",
+      "stage": "current_medication_and_historical_product_review",
+      "doctor": "What happened next?",
+      "patient": "I have never used bupropion or a nicotine patch."
+    },
+    {
+      "controller_key": "work_boundary_opportunity_review",
+      "doctor": "Take me through what happened on the two home-work occasions you had selected for the work-transition plan.",
+      "exchange_id": "v3_e05",
+      "patient": "One of them came after a difficult message, and I really could stop then. I entered the next thing I needed to do and when I would come back to it in the task system I already use. Then I shut the screen, left the work area, made tea, and stayed away for about ten minutes. On the other day, the work was urgent and I could not safely leave the next decision for later. There was no real stopping point, so I kept working. I did not make tea or leave the area that time because the opening just was not there.",
+      "stage": "work_boundary_opportunity_review"
+    },
+    {
+      "controller_key": "work_boundary_outcome_and_burden",
+      "doctor": "That means the work-boundary plan was completed once, while the urgent day did not provide a safe opportunity to start it. On the occasion when you used it, what difference did it make and how much effort did it add?",
+      "exchange_id": "v3_e06",
+      "patient": "Work felt more clearly over, and I did not light up right away. I did smoke later, and I ended the day with about the same number as usual. Using my regular system kept it manageable. If I had to do this daily, fill out a separate sheet, or force it into an urgent day, it would feel like one more job. It helped that one time at home, but I cannot say it did more than push the cigarette back.",
+      "stage": "work_boundary_outcome_and_burden"
+    },
+    {
+      "controller_key": "automatic_reach_opportunity_review",
+      "doctor": "Please describe what happened when the early movement toward the cigarette container came up during the selected occasions.",
+      "exchange_id": "v3_e07",
+      "patient": "I kept the container where it was, closed and easy to find. Once, I caught my hand on the lid before opening it. I left it shut, walked indoors for about seven minutes, and came back before deciding what to do. Another time, I only noticed after the container was open and the cigarette was already in my hand. I did not go back and try to replay everything. Most of the time, I still realize what I am doing too late.",
+      "stage": "automatic_reach_opportunity_review"
+    },
+    {
+      "controller_key": "automatic_reach_outcome_and_burden",
+      "doctor": "You were able to complete the walk when you noticed the lid in time, while the later cue left no practical opening for the interruption. What did you notice after the walk?",
+      "exchange_id": "v3_e08",
+      "patient": "My head felt clearer, and the urge was not quite so immediate for a little while. I smoked afterward anyway. I could not see any difference in how many cigarettes I had that day. Walking was mildly irritating when work was still hanging over me, but it did not make me anxious. It only helped when I noticed early. Once I have opened the container, it is already too late for me. Moving the container before this mostly annoyed me and did not do much for my smoking.",
+      "stage": "automatic_reach_outcome_and_burden"
+    },
+    {
+      "controller_key": "conditional_plan_review",
+      "doctor": "Tell me how smoking went and how the brief walk fit when it came up.",
+      "exchange_id": "v3_e09",
+      "patient": "Nothing really came up. I was not around anyone who was smoking, and nobody offered me a cigarette. I never had a reason to step away for five minutes and decide afterward. I also was not drinking around smokers, and I still cannot give you a dependable idea of how often situations like that happen. There was no new stretch without smoking and then a cigarette, either. So I did not have to think through what to call it or what to do next.",
+      "stage": "conditional_plan_review"
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "conditional_plan_review_followup_1",
+      "stage": "conditional_plan_review",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "Saying that one cigarette does not mean everything is over still makes more sense to me, but there was no occasion to use that idea."
+    },
+    {
+      "controller_key": "cessation_scope_and_boundaries",
+      "doctor": "The plan for this week has one part. At the agreed home cue, use one familiar activity before deciding whether to smoke. Do not force it when the setting makes it impractical. Next time, we’ll decide whether to keep, change, or drop it. Is that small enough to take into the week?",
+      "exchange_id": "v3_e11",
+      "patient": "Yes, that is clear. That home step is small enough for me to consider.",
+      "stage": "cessation_scope_and_boundaries"
+    },
+    {
+      "controller_key": "recent_episode_chain",
+      "doctor": "Tell me the story of one recent cigarette, starting with the first thing you noticed and continuing through what happened afterward.",
+      "exchange_id": "v3_e12",
+      "patient": "I was at home after work. I had finished a hard message, but I was already thinking about the next decision. My shoulders were tight, and my head felt packed. I was impatient and restless, not panicked. I stood up and looked toward the door before I had really chosen anything. The container was closed, but it was easy to find. I walked over, opened it, took a cigarette, and went outside. It gave me a definite break and a reason to get away from the work area. It also drew a line between work and the rest of my evening.",
+      "stage": "recent_episode_chain"
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "recent_episode_chain_followup_1",
+      "stage": "recent_episode_chain",
+      "doctor": "What happened on the work side of it?",
+      "patient": "The tension dropped a little, but I was not actually calm. The work and the next decision were still waiting."
+    },
+    {
+      "controller_key": "meaning_warning_signs_and_available_coping",
+      "doctor": "Looking back at that episode, what stands out about what you wanted from the cigarette and when a different response was still possible?",
+      "exchange_id": "v3_e14",
+      "patient": "Mostly, I wanted a clean stopping point. It was less about calming my body and more about having permission to leave work and do something definite next. Tea or a walk can make the urge fade or matter less if I catch it soon enough. When the work is still active, though, those things do not always seem possible. Standing up, glancing at the door, or heading toward the container is usually the first sign. After I open it, remembering anything else gets much harder.",
+      "stage": "meaning_warning_signs_and_available_coping"
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "What do you still feel unsure about as you try to understand this smoking pattern?",
+      "exchange_id": "v3_e15",
+      "patient": "I do not know if the same kind of transition happens anywhere besides home. Fatigue might make it easier to fall into the routine, but I am not sure it is a major cause.",
+      "stage": "remaining_uncertainties"
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "remaining_uncertainties_followup_1",
+      "stage": "remaining_uncertainties",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I cannot tell you exactly how often cravings happen or how intense they are in different places. I also cannot give you a reliable current frequency for cannabis."
+    },
+    {
+      "controller_key": "working_formulation_and_patient_correction",
+      "doctor": "My working view is that a learned transition from work to smoking is more central here than severe physical withdrawal. The work-boundary plan was completed when a safe handoff existed; it made the ending clearer and delayed smoking, but it did not change the day's total and could not be started during urgent work. This is a tentative explanation, not a diagnosis or a judgment about you. What would you correct in it?",
+      "exchange_id": "v3_e17",
+      "patient": "That is mostly right, but the timing is the big thing for me. I can start reaching for a cigarette while work is still going on, before I can honestly call it finished. The work step helps if I truly can stop, and that does not always match when the urge shows up. Walking can clear my head, but I may still smoke afterward. The routine and needing a clear end seem more important than the physical craving, although I am not completely certain.",
+      "stage": "working_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "patient_objection_before_revision",
+      "doctor": "Let’s make the final version easy to remember. At the agreed home cue, use one familiar activity before deciding whether to smoke. If the moment gives you no real opening, let the step go. Next time, we’ll decide whether to keep, change, or drop it. Does that match what you are willing to try?",
+      "exchange_id": "v3_e18",
+      "patient": "I can work with that. I can try the short home option before deciding whether to smoke.",
+      "stage": "patient_objection_before_revision"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "That version put too much on you at once. Let’s make the next step smaller. When the home cue comes up, give the brief alternative one chance without adding a new routine. If the setting gets in the way, skip the plan that time instead of adding pressure. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Does that keep the plan within the limits you wanted?",
+      "exchange_id": "v3_e19",
+      "patient": "The workable piece is trying one familiar home activity when the cue comes up. One action is enough for this round.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "We can pause the work here. Use the agreed step only in the situation we discussed. The next visit is about whether it was usable, not whether you did it perfectly.",
+  "patient_close": "I can work with that for now. I’ll use the short home-based option only when the moment allows it. I’ll tell you whether it felt natural or burdensome."
+}

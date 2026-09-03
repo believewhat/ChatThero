@@ -1,0 +1,129 @@
+{
+  "patient_id": "pt_e9ad72aacc0f4bf7",
+  "profile_id": "pt_e9ad72aacc0f4bf7",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Welcome back. What has this stretch been like for you?",
+      "exchange_id": "v3_e01",
+      "patient": "Pretty much the same. I’m still smoking cigarettes, and there’s some other nicotine mixed in that I can’t really sort out. Nothing new happened that I can describe clearly.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful to slow down and examine?",
+      "exchange_id": "v3_e02",
+      "patient": "Probably when I was doing a regular repair around the house and got interrupted out of nowhere. I noticed being stuck in that pause. But I don’t remember a particular cigarette connected with it, so I can’t say that interruption made me smoke.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "Did the planned moment—putting away the last dish and then moving to the counter—come up since we last spoke?",
+      "exchange_id": "v3_e03",
+      "patient": "Not that I can clearly remember. The repair interruption was the nearest thing, but it wasn’t dishes and then the counter. And there wasn’t a specific smoking moment there that I can point to.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "Without one episode standing out, what do you recall about your smoking over this period?",
+      "exchange_id": "v3_e04",
+      "patient": "Honestly, not much beyond it continuing. I’m smoking cigarettes, and I’m also getting nicotine in another way that I can’t separate out very well. I can’t piece together one new incident.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What was going on for you during that unexpected pause in the repair?",
+      "exchange_id": "v3_e05",
+      "patient": "Mostly I was waiting and wanting to get on with it. The smoking thought was there, or that urge, but I don’t know what to make of it. Maybe I wanted something to fill that weird pause and get myself moving again.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is what I can say with confidence: an unexpected interruption occurred during a household repair, you noticed a smoking thought or urge, and the waiting felt awkward. There is no distinct smoking episode you can connect to that moment, so we cannot conclude that the interruption led to smoking. The planned dish-to-counter situation also did not clearly arise, which means the towel strategy has not yet been evaluated. Cigarette smoking and some additional nicotine use are continuing, although the amounts and their breakdown remain unknown. Filling the pause or getting moving again may have been relevant, but that remains tentative.",
+      "exchange_id": "v3_e06",
+      "patient": "Yeah, that’s fair. The thought came up while the repair was on hold, but I don’t have a cigarette from that moment to connect it with. I’m still smoking and using that other nicotine, and the dish-and-counter moment for the towel never really came up.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would treat the towel plan as not initiated during this period. That is different from trying it and finding it ineffective: the specific transition it was designed for was not clearly encountered. Because the repair interruption was another kind of situation, it gives us no evidence about whether the towel would help. Its effect is still unknown.",
+      "exchange_id": "v3_e07",
+      "patient": "Right. The repair thing just wasn’t the same setup. I didn’t get a clear chance with the dishes, and I don’t have some separate smoking incident to add. Cigarettes and the other nicotine are still going on, though.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What does smoking continue to give you right now?",
+      "exchange_id": "v3_e08",
+      "patient": "It gives me something familiar to do when I’m stuck waiting or trying to start up again. It makes a little pause for me. I’m not sure I’m ready to lose that, even though I’m still smoking and using nicotine.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "What troubles you about having smoking continue this way?",
+      "exchange_id": "v3_e09",
+      "patient": "How automatic it is. If I’m waiting or trying to get myself going, my hand can just go for a cigarette. I don’t like how built-in that feels. But, yeah, I’d still miss the pause.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "You want to loosen that automatic reach without having your whole pause taken away. Because the towel plan never received a real test, I do not think we should discard it or pile on a different technique. My recommendation is to use it only at the next clear dish-to-counter transition: after the final dish is put away, keep the towel in your hand and wipe one surface before smoking. Then the decision to stop or continue is entirely yours. This inserts one action already connected to the task, rather than creating a separate chore. What is your reaction to that recommendation?",
+      "exchange_id": "v3_e10",
+      "patient": "That sounds more doable if it really stays small. I could hold the towel and wipe one surface first. I don’t want that to quietly become finishing the counter or cleaning the whole place.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "The limit is one surface, and the experiment is over at that point. There is no expectation that you finish the counter or continue cleaning, and what you do next remains your choice. Is that the boundary you are willing to use?",
+      "exchange_id": "v3_e11",
+      "patient": "Yes. One surface is okay. I want to leave tracking and reminders out.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "So the plan applies only when you clearly move from putting away the final dish to wiping the counter. Keep the towel in hand, begin wiping one surface before smoking, and then decide for yourself whether to stop or continue. Nothing beyond that one surface is required. If smoking has already begun, skip the plan for that occasion—no compensatory cleaning and no tracking afterward.",
+      "exchange_id": "v3_e12",
+      "patient": "Okay. Last dish away, towel stays in my hand, and I wipe one surface before I smoke. After that I can stop or carry on. If I’ve already lit up, I leave it alone instead of trying to make up for it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to get in the way of starting that first wipe?",
+      "exchange_id": "v3_e13",
+      "patient": "I may be reaching for the cigarette before the towel even crosses my mind. Especially if I’m tired. And when the moment feels awkward, picking up the towel can feel like one more thing I have to do.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "Given that obstacle, the fallback should protect this from becoming another burden. If you are already reaching for the cigarette, smoking has started, or the moment feels too far gone, let that occasion pass. Do not add the towel afterward, clean to compensate, or record it. How does that fallback sit with you?",
+      "exchange_id": "v3_e14",
+      "patient": "That works. Once I’m already reaching—or I’ve started—trying to repair it afterward would just feel like another chore. I’d rather let that one go. No extra cleaning and no tracking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For this experiment, the goal is beginning to wipe one surface before smoking at that specific transition. Holding the towel supports the action, but merely encountering the transition does not meet the endpoint. Once one surface is wiped, whether you stop or continue is up to you. If smoking begins first, the endpoint was not reached on that occasion, and there is still no catch-up task. If the transition never occurs, there is nothing to assess. Does that match what you want this small test to cover?",
+      "exchange_id": "v3_e15",
+      "patient": "Yes. It focuses on that exact point where I tend to reach for a cigarette, and one wipe is already close to what I’m doing. I can live with that. I just need it to stay at one surface.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "Before we finish, tell me what you will do at the next clear last-dish-to-counter moment and what you will do if smoking has already begun.",
+      "exchange_id": "v3_e16",
+      "patient": "I’ll put away the last dish, keep hold of the towel, and wipe one surface before smoking. Then it’s my call whether I stop or continue. If I’m already smoking, I’ll leave that occasion alone and won’t try to make it up.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We have a shared plan: use this only at the next clear transition from the final dish to the counter, keep the towel in hand, and begin one surface before smoking. After that surface, you retain full choice about what comes next. If smoking starts first, the occasion passes without any catch-up. At our next visit, we will look at whether the transition occurred, whether wiping started before smoking, and whether the one-surface limit was manageable. A transition that never occurs will not be treated as a failure, and you remain free to continue, modify, or end the experiment.",
+      "exchange_id": "v3_e17",
+      "patient": "Yes, I’m agreeing to that. I might not catch the moment soon enough, especially when I’m tired, but I’ll try it at that one handoff. After one surface, the choice stays mine.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing one small change at one specific transition while keeping complete control after one surface. Before we meet again, at the next clear move from the final dish to the counter, keep the towel in hand and begin wiping one surface before smoking. If smoking has already started, let that occasion pass without catching up. Next time we’ll review that transition and decide together whether this experiment should continue, change, or end.",
+  "patient_close": "I’ll try it at that one transition and stop the experiment after one surface, with the next choice left to me. I’m still not sure I’ll remember quickly enough when I’m tired."
+}

@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_8d7c6816adfb702b",
+  "profile_id": "pt_8d7c6816adfb702b",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Please give me an update on your smoking and how the three workdays went.",
+      "exchange_id": "v4_e01",
+      "patient": "Overall, it is about the same. I still smoke seven to nine cigarettes a day, and most days it is around eight. I did not do the entire plan the way we discussed it. The pack is still in my desk drawer, and my last cigarette was about forty minutes ago. I do not vape or use chewing tobacco, snuff, or any other nicotine product.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "The plan did not fit neatly with what was happening at work. What have you noticed about cravings, your daily functioning, and your safety when you put off smoking?",
+      "exchange_id": "v4_e02",
+      "patient": "The craving gets pretty demanding. I become irritable and a little restless. Sometimes I read the same message over and over or keep looking at the clock, although I can usually focus once I get going. I am sleeping and eating about normally. I am still doing my job and taking care of things at home. I have not thought about hurting myself, and I am able to look after myself safely.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "first_revision_boundary_review",
+      "doctor": "Walk me through each workday when the first-revision cue might have come up.",
+      "exchange_id": "v4_e03",
+      "patient": "The days were not equally usable. Nothing relevant changed on one day. On another, the change came after I was already behind and worked up. I saw it, but then I kept rereading the message and started heading toward the drawer. On the third day, I read the change once and decided it did not affect what I was doing right then. I put it under the later heading and returned to the current task. That helped for a little while, but I did not repeat it when more messages came.",
+      "stage": "first_revision_boundary_review"
+    },
+    {
+      "controller_key": "first_revision_effects_and_appraisal",
+      "doctor": "That gives us one day with no opportunity, one late cue when the step was noticed but not started, and one completed scope decision. What did the completed decision change for you?",
+      "exchange_id": "v4_e04",
+      "patient": "It got me out of the rereading for a while, and I went back to the next thing I needed to do. I smoked later after a different change came in, so my cigarette count did not look any different to me. When I was already behind, the step felt late and like one more thing I was supposed to do correctly. Please do not count the rough day as though I did the whole sequence, and do not assume the one time I did it means it helped my smoking.",
+      "stage": "first_revision_effects_and_appraisal"
+    },
+    {
+      "controller_key": "natural_endpoint_boundary_review",
+      "doctor": "What occurred with the non-smoking boundary that depended on reaching a natural stopping point?",
+      "exchange_id": "v4_e05",
+      "patient": "I never reached a stopping place that felt real. The work kept growing, or another message was still waiting for me. I did not save and close everything, step away without the pack, stay away from messages for five minutes, and then come back to the restart line. I did not make myself do it because leaving unfinished work felt like I was abandoning it.",
+      "stage": "natural_endpoint_boundary_review"
+    },
+    {
+      "controller_key": "natural_endpoint_appraisal",
+      "doctor": "I would treat those days as having no genuine opportunity for the endpoint sequence, rather than as failed attempts. Since the sequence was never started, it also gives us no evidence about whether completing it would help. Does that description match your experience?",
+      "exchange_id": "v4_e06",
+      "patient": "Yes. There was nowhere I could safely stop. I do not want those days held against me, and if I happen to do the steps some other time, I do not want anyone to assume they helped just because I finished them.",
+      "stage": "natural_endpoint_appraisal"
+    },
+    {
+      "controller_key": "lapse_fallback_review",
+      "doctor": "Tell me what you did with the same-day lapse plan after you smoked.",
+      "exchange_id": "v4_e07",
+      "patient": "After one cigarette, I used the wording we had discussed instead of telling myself the whole effort was ruined. I did not buy another pack that day, although I already had a pack in the drawer. I honestly do not know whether I avoided buying one because of the plan, because I was busy, or simply because cigarettes were already there. I noticed the rereading, clock checking, tight jaw, and looking toward the drawer. At a later urge, some of those signs showed up again, but by then I was too close to smoking to do the earlier steps.",
+      "stage": "lapse_fallback_review"
+    },
+    {
+      "controller_key": "morning_pattern_review",
+      "doctor": "What did you notice about the morning pattern during this interval?",
+      "exchange_id": "v4_e08",
+      "patient": "I forgot to keep track of it regularly this time. On at least one morning, the urge came within a few minutes of waking, before work was on my mind, but I did not write down the time. The first cigarette has still happened at different times. I still cannot tell how much comes from habit, nicotine, or something else. Forgetting the notes should not be taken as me refusing or not trying.",
+      "stage": "morning_pattern_review"
+    },
+    {
+      "controller_key": "recent_daytime_episode",
+      "doctor": "Forgetting the observations does not make it resistance or failure. Please take me through the most recent daytime cigarette that felt tied to pressure.",
+      "exchange_id": "v4_e09",
+      "patient": "Yesterday afternoon, I was at home working when another message came in asking for more changes to a project that already seemed endless. I was behind. I read the same paragraph again, looked at the clock, glanced toward the desk drawer, and felt my jaw tighten. I remember thinking, \"I need a break I can control.\" No one gave me a cigarette. I got one from the drawer, went outside, and smoked all of it.",
+      "stage": "recent_daytime_episode"
+    },
+    {
+      "controller_key": "smoking_function",
+      "doctor": "What changed immediately after you smoked, and what was unchanged when you returned?",
+      "exchange_id": "v4_e10",
+      "patient": "For about five minutes, the craving eased and some of the tension went down. The cigarette gave me a firm reason to stop staring at the screen and go somewhere no one was asking for one more change. When I came back, the project was still late, I still had to answer the message, and I was still irritated. It got me out of there briefly, but it did not fix the work or help me know what to do next.",
+      "stage": "smoking_function"
+    },
+    {
+      "controller_key": "alternatives_and_fit",
+      "doctor": "What made the non-smoking response difficult to use in that moment?",
+      "exchange_id": "v4_e11",
+      "patient": "Walking away from the work felt like leaving it in a mess. I did not want to call or text my sister, because I do not want every urge to turn into a conversation. Staying at the desk for a short stretch was the only thing that seemed realistic, but it felt too small once I was that wound up. The short interval had helped before only when I noticed the signs early and already knew my next task.",
+      "stage": "alternatives_and_fit"
+    },
+    {
+      "controller_key": "readiness_and_goal",
+      "doctor": "Where are you now in how you feel about stopping smoking?",
+      "exchange_id": "v4_e12",
+      "patient": "I still want to stop. I am tired of planning my day around cigarettes. I am just not ready to say I will never smoke again. There was one moment when I managed to get a little control without smoking, but the rest of my smoking has not really shifted. I also still do not know what part habit or nicotine plays in those morning urges.",
+      "stage": "readiness_and_goal"
+    },
+    {
+      "controller_key": "working_formulation_and_correction",
+      "doctor": "My tentative understanding is that some daytime cigarettes follow a recognizable sequence, although this is not a diagnosis or a complete explanation. A change arrives while you are already behind, the work has no safe stopping point, and you feel boxed in with it. Smoking then gives you a definite exit and briefly lowers the craving and tension, but the uncertainty, unfinished work, and irritation remain. What needs correcting in that understanding?",
+      "exchange_id": "v4_e13",
+      "patient": "Most of it sounds right. The decision about the first revision did help once, but it did not get me through the rest of the problem. With the stopping-point idea, I simply never found a place where leaving felt safe. Work is connected to some of my daytime cigarettes, but certainly not all of them. The mornings are different and need to stay that way. This may explain one part of what happens, but it is not the whole story.",
+      "stage": "working_formulation_and_correction"
+    },
+    {
+      "controller_key": "planning_options_before_objection",
+      "doctor": "Given what happened, I recommend one linked plan aimed at the point where the work first becomes unclear and the physical urge sequence begins. If rereading, clock checking, looking toward the drawer, or jaw tension appears early, the linked body step would be to stand beside the desk for roughly two minutes, move slowly, and loosen your jaw and shoulders while allowing the urge to be present without treating it as an instruction. It would not require moving the pack, contacting your sister, promising abstinence, or inventing a stopping point. What feels unworkable about this recommendation?",
+      "exchange_id": "v4_e14",
+      "patient": "The work part sounds more realistic than setting up a whole morning routine. Still, if I am behind, even writing one thing can start to feel like another performance. I do not want it slowing down an answer or making me read the message more times. The movement part reminds me of the old break idea with different packaging. Stepping away from the screen can feel like I am deserting the work, and I do not want a timer or exercise practice on a schedule. Maybe I could do something very short if I notice my jaw before I am headed to the drawer.",
+      "stage": "planning_options_before_objection"
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "planning_options_before_objection_followup_1",
+      "stage": "planning_options_before_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I cannot say it will change whether I smoke."
+    },
+    {
+      "controller_key": "scope_plan_material_revision",
+      "doctor": "Your concerns show that the work component needs to be smaller. There will be no worksheet, morning preparation, repeated planning, timer, pack movement, or separate writing exercise. At the first genuinely ambiguous revision, read it once and use the current deliverable only when it is already visible. Make one decision about whether the revision changes that deliverable. If it does not, place it under the existing later heading and return to the action already underway. How does that plan sound to you?",
+      "exchange_id": "v4_e16",
+      "patient": "That sounds easier to live with. I can make one decision when the first real uncertainty shows up, as long as I do not have to create a worksheet or say it will keep me from smoking.",
+      "stage": "scope_plan_material_revision"
+    },
+    {
+      "controller_key": "early_cue_plan_material_revision",
+      "doctor": "I am also narrowing the body component. You will not have to leave the work area, use a timer, practice on a schedule, or call it a break or a full relaxation exercise. Use it only when rereading, clock checking, or jaw tension is noticed before you reach for the drawer. If the cue is late, you are at the drawer, the movement increases distress, or you cannot identify the next action, skip it and use the lapse fallback. How does that plan sound to you?",
+      "exchange_id": "v4_e17",
+      "patient": "I could try it when I notice the tight jaw early enough. I do not want it called a break that is supposed to demonstrate anything, and I may still smoke afterward.",
+      "stage": "early_cue_plan_material_revision"
+    },
+    {
+      "controller_key": "retained_fallbacks_and_unresolved_items",
+      "doctor": "The remaining plans also need clear limits. I am pausing the natural-endpoint sequence as a required trial because no genuine opportunities occurred. Morning observation will remain optional, with no new morning plan, because that pattern is separate and unresolved. If feasible, you may avoid buying an additional pack that day, while keeping the uncertainty about whether that step changes anything. Does this keep the limits you have asked for?",
+      "exchange_id": "v4_e18",
+      "patient": "Yes. I can keep using the wording we discussed after a cigarette, but we need to stay honest about not knowing why I did not buy another pack. I am not expecting it to ease the craving or stop me from smoking again. The stopping-point plan should not be required, and I will not invent an ending just to do it. I am fine with the morning notes being optional, as long as the daytime work idea is not used to explain those morning urges.",
+      "stage": "retained_fallbacks_and_unresolved_items"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "For the next three workdays, are you willing to try the revised first-ambiguity decision and use the brief standing movement only when you notice an early body cue? We will review each occasion separately, including days without an opportunity, cues that arrived too late, partial use, burden, whether the work became more limited, any change in the urge, whether smoking followed, and whether either component served the same function as the cigarette. This is a limited assessment of fit, not a claim that the treatment has succeeded or an expectation that your cigarette count will decrease.",
+      "exchange_id": "v4_e19",
+      "patient": "Yes, I can try those for three workdays. I can try the agreed step, but I may still smoke. I want to leave tracking and reminders out. I want to keep the plan private and under my control. Please keep the days when I do only part of it or have no chance to use it separate from the days when I actually do the steps.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "For now, the plan is to use one scope decision or one concise clarification at the first genuinely ambiguous revision on up to three workdays. Bring back what occurred, including days without an opportunity, late cues, partial use, burden, whether the work felt more limited, any change in the urge, and whether smoking followed immediately or later. We will review the three workdays and meet again in about a week. You do not need to decide about permanent abstinence today.",
+  "patient_close": "Okay. I will try it and tell you what actually happened. I am not taking this as a promise that I will not smoke or assuming the steps helped just because I managed to do them."
+}

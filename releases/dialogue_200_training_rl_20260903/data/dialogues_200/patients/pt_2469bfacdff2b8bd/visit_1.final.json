@@ -1,0 +1,290 @@
+{
+  "patient_id": "pt_2469bfacdff2b8bd",
+  "profile_id": "pt_2469bfacdff2b8bd",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Hi, I’m glad you came in. What would you like us to focus on?",
+      "exchange_id": "v1_e01",
+      "patient": "There’s one smoking moment I want to handle differently. Just that—not some full quit plan.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "why_now",
+      "doctor": "We can keep it to that one moment without assuming anything bigger. Why has it been getting your attention lately?",
+      "exchange_id": "v1_e02",
+      "patient": "It’s the part at the doorway. Same kind of thing keeps happening.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "Where does cigarette smoking stand for you right now?",
+      "exchange_id": "v1_e03",
+      "patient": "I still smoke cigarettes. I’d been trying to stop a different thing I smoked, but cigarettes aren’t a separate goal.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_amount",
+      "doctor": "What do you know about how many cigarettes you smoke on a typical day?",
+      "exchange_id": "v1_e04",
+      "patient": "Honestly, I don’t know. I haven’t kept count.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "history_first_use",
+      "doctor": "Tell me how cigarettes first became part of your life.",
+      "exchange_id": "v1_e05",
+      "patient": "I bought them myself. I was curious, wanted to know what they were like. I can’t remember exactly when I first tried one.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "history_after_first",
+      "doctor": "How did things develop from there?",
+      "exchange_id": "v1_e06",
+      "patient": "It was occasional at first. Later they started turning up between household tasks. I couldn’t tell you when it became regular.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "sustain_help",
+      "doctor": "In the situations you want to discuss, what do cigarettes give you?",
+      "exchange_id": "v1_e07",
+      "patient": "A break, mostly. A little space between one thing and the next.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "sustain_story",
+      "doctor": "What makes that bit of space useful?",
+      "exchange_id": "v1_e08",
+      "patient": "By the door, I get a minute before leaving. I don’t want that minute taken away.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "most_reluctant",
+      "doctor": "What do you most want to avoid coming out of today’s conversation?",
+      "exchange_id": "v1_e09",
+      "patient": "Some big commitment. Or a rule that covers my whole day.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_cost",
+      "doctor": "What worries you about doing that doorway moment differently?",
+      "exchange_id": "v1_e10",
+      "patient": "I might feel like I have to hurry out if I don’t get the pause.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "future",
+      "doctor": "If that moment went a little better for you, what would be different?",
+      "exchange_id": "v1_e11",
+      "patient": "Maybe I’d do the next doorway thing first. Then I could decide.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "double_reflection",
+      "doctor": "You want to preserve the pause, while also seeing whether you can move one step closer to leaving before making a smoking decision.",
+      "exchange_id": "v1_e12",
+      "patient": "Mm-hm. I want the minute. I’m just wondering if I can do one thing before reaching for them.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "clarify_contradiction",
+      "doctor": "What sense do you make of those two sides?",
+      "exchange_id": "v1_e13",
+      "patient": "Smoking may be how I stop for a second. I’m not sure I need the cigarette itself to stop, though.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "current_pattern",
+      "doctor": "How does smoking show up across your different departures?",
+      "exchange_id": "v1_e14",
+      "patient": "Not on every one. It’s more when I’m shifting from getting ready to actually going. And I still don’t know my daily number.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_1",
+      "doctor": "Please take me through one recent departure when smoking came up.",
+      "exchange_id": "v1_e15",
+      "patient": "I was at the door, about to leave for an errand. My hands were pressing together, the cigarettes were close, and my shoes were still sitting there.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_2",
+      "doctor": "Tell me about a different recent household transition when cigarettes came to mind.",
+      "exchange_id": "v1_e16",
+      "patient": "There was another time after I set down a short reading thing—or maybe a word puzzle—and had to start the next task. That one’s fuzzy.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "select_event",
+      "doctor": "The doorway event sounds clearer. May we examine that one closely?",
+      "exchange_id": "v1_e17",
+      "patient": "Sure. I remember enough about that one.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_before",
+      "doctor": "What was going on immediately before you reached for the cigarettes?",
+      "exchange_id": "v1_e18",
+      "patient": "I was at the doorway getting ready to go. My hands were together, and I still had that next step to do.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_1",
+      "doctor": "What did you do at that point?",
+      "exchange_id": "v1_e19",
+      "patient": "I grabbed the cigarettes.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_2",
+      "doctor": "What followed?",
+      "exchange_id": "v1_e20",
+      "patient": "I smoked. Afterward I got my shoes and finished getting ready.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_effect",
+      "doctor": "What difference did smoking seem to make right then?",
+      "exchange_id": "v1_e21",
+      "patient": "I got a short break. Beyond that, I can’t really say. Maybe smoking helped, or maybe I only needed a minute before getting my shoes.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "Smoking and the pause occurred together, so this episode alone cannot tell us whether the cigarette produced the relief or simply accompanied a needed minute.",
+      "exchange_id": "v1_e22",
+      "patient": "Exactly. I can’t separate which part was doing it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_after",
+      "doctor": "Once the pause ended, what happened?",
+      "exchange_id": "v1_e23",
+      "patient": "I picked up my shoes, went out, and did the errand.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "recent_skip",
+      "doctor": "Think of a recent departure that did not follow that same sequence. What happened?",
+      "exchange_id": "v1_e24",
+      "patient": "One time my shoes were already in my hands, so I went out without smoking before that step. I wasn’t making an effort to change anything.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Let me organize what we know. You currently smoke cigarettes, but you have not counted a usual daily amount or set a separate goal for them. Smoking now sometimes appears in the shift from getting ready to leaving. That episode happened before we made any plan, so it was not a failed attempt. Your interest is in seeing whether completing the next doorway step first gives you more room to choose, without turning this into a promise about every cigarette. What needs correcting?",
+      "exchange_id": "v1_e25",
+      "patient": "No, that’s about right. I’m still stuck on whether smoking makes the break happen or just gives me an excuse to take one.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "patient_elaboration",
+      "doctor": "So the question stays narrow: what happens at this doorway if you change the order, while keeping the pause and the larger cigarette question open.",
+      "exchange_id": "v1_e26",
+      "patient": "Right. I’m not trying to settle anything about all my smoking. I only want to see how that doorway goes.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "How willing are you to try something small during that one transition?",
+      "exchange_id": "v1_e27",
+      "patient": "I could do it once, on one departure. That is outside the plan I am willing to try.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What simple thing might help you get to the next step before you decide about smoking?",
+      "exchange_id": "v1_e28",
+      "patient": "Maybe I could set the cigarettes on the shelf by the door before I grab my shoes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "How would that look when you are actually standing there?",
+      "exchange_id": "v1_e29",
+      "patient": "Set them on the shelf. Get my shoes. Then see what I want to do. That’s plenty.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "scope_preference",
+      "doctor": "What limit do you want around this try?",
+      "exchange_id": "v1_e30",
+      "patient": "Only the next errand departure. I don’t want it following me around for the rest of the day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "Changing only that order would address your specific question: whether you can pick up the shoes before deciding, without requiring a conclusion about cigarettes overall.",
+      "exchange_id": "v1_e31",
+      "patient": "Yes. That keeps it small enough for me.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "May I suggest one adjustment and hear what you think?",
+      "exchange_id": "v1_e32",
+      "patient": "All right. One suggestion.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "Because the cigarettes were within easy reach while your hands were pressing and your shoes were still down, my initial thought is to place them in a drawer before picking up the shoes. That would interrupt the immediate reach while leaving the later decision to you. How would that fit?",
+      "exchange_id": "v1_e33",
+      "patient": "Maybe, but putting them away could make the whole thing feel rushed.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "easy_concern",
+      "doctor": "What about the drawer would add pressure?",
+      "exchange_id": "v1_e34",
+      "patient": "I could forget where I put them and start hunting around. I don’t want to feel hurried because I’m searching.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "easy_revision",
+      "doctor": "Then I would drop the drawer idea. My revised recommendation is to keep the cigarettes visible on the entry shelf, pick up your shoes, and decide afterward. Visibility prevents a search, and doing the shoes first changes only the part you want to examine without removing your pause or choice. How does that version sit with you?",
+      "exchange_id": "v1_e35",
+      "patient": "Much better. I can leave them where I see them, get the shoes, and decide after.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Here is the specific plan I recommend: on your next ordinary errand departure, place the cigarettes on the visible shelf at the doorway, pick up your shoes, and only then decide whether to smoke. It is limited to one departure, not the whole day. It fits this episode because the cigarettes remain easy to locate, while the next departure step happens before the smoking decision. Does that capture what you are agreeing to?",
+      "exchange_id": "v1_e36",
+      "patient": "Yes. One regular errand: cigarettes on the shelf where I can see them, shoes next, decision after.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What might prevent you from beginning that sequence?",
+      "exchange_id": "v1_e37",
+      "patient": "If my hands start pressing and I feel in a hurry, I might grab the cigarettes without thinking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you notice that you have already picked them up, what would you like to do?",
+      "exchange_id": "v1_e38",
+      "patient": "I can put them back on the shelf and do the next step. If I’m too rushed, I won’t force it—I’ll notice and use another departure.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Give yourself the short reminder you want to use at the door.",
+      "exchange_id": "v1_e39",
+      "patient": "Shelf. Shoes. Then decide.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "Our shared choice is one errand departure: cigarettes visible on the shelf, shoes first, and your smoking decision afterward. It preserves access to the pause and avoids searching, while letting us observe whether you can complete the next step before deciding. Are you willing to go with that?",
+      "exchange_id": "v1_e40",
+      "patient": "Yes. Just that one doorway trip—shelf, shoes, and then it’s my decision.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’ve chosen a deliberately small experiment, and the decision about smoking remains yours. Use it on the next errand departure. At our next conversation, we can review the sequence you actually followed, whether you smoked, and what you noticed.",
+  "patient_close": "I’ll give it a try the next time I leave for an errand. I still don’t know whether it’s the cigarette or the pause that matters more."
+}

@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_166eb04ffd642a7c",
+  "profile_id": "pt_166eb04ffd642a7c",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Welcome back. How have vaping and the plan been going since our last visit?",
+      "exchange_id": "v3_e01",
+      "patient": "Kind of up and down. I still haven’t smoked. I think I’m vaping a little less overall, but it’s not consistent. And there isn’t one clear incident I can walk you through this time.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "What recent moment would be worth looking at more closely?",
+      "exchange_id": "v3_e02",
+      "patient": "I keep thinking about an urge I had while eating. By the time I noticed it, I was already figuring out what I was going to do. Afterward, nothing seemed obviously different.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "Tell me where you were and what was happening when that urge appeared.",
+      "exchange_id": "v3_e03",
+      "patient": "I was sitting down having a meal. Nothing unusual that I can remember. I was just eating, and the urge showed up after I’d already started thinking about whether to vape.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "Once you became aware of it, what did you do?",
+      "exchange_id": "v3_e04",
+      "patient": "The short-message idea came back to me, but late. I was already in my head about what to do, so I never sent anything at the beginning. I didn’t notice much of a change after that.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "What do you recall happening with vaping after the meal?",
+      "exchange_id": "v3_e05",
+      "patient": "I know I didn’t send the message. Whether I vaped afterward—I honestly can’t remember. Nothing stands out as different, and I didn’t smoke.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_setting",
+      "doctor": "Where were you during the other waiting period you remember?",
+      "exchange_id": "v3_e06",
+      "patient": "I was just sitting somewhere with time to kill. It was quiet, not much happening. The exact place and the rest of it are pretty blank.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_action",
+      "doctor": "When the urge came during that wait, what did you do?",
+      "exchange_id": "v3_e07",
+      "patient": "Again, I thought of the message after I’d already started going back and forth about vaping. So I didn’t use it when the urge first came up.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_outcome",
+      "doctor": "What can you remember about vaping after that waiting period?",
+      "exchange_id": "v3_e08",
+      "patient": "At first I had this sense that the message idea helped in that quiet situation, but only there. Still, I can’t clearly remember whether I vaped later. I’m sure I didn’t smoke.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "No single episode is coming back clearly, and that is okay. You are certain you did not smoke, while the vaping details are harder to recover. Across this whole stretch, what stands out about the way vaping has been showing up?",
+      "exchange_id": "v3_e09",
+      "patient": "Mostly that it keeps changing. I have bits of the meal and that quiet wait, but I can’t put either one together from start to finish. The timing is hazy, and so is what I did afterward.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "In those moments, what did vaping seem likely to give you?",
+      "exchange_id": "v3_e10",
+      "patient": "During the waiting, it was something to do. Maybe it would make the boredom less irritating. With the meal, I don’t know. That felt more automatic—just an old, familiar pull.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is my best reading of the limited information. At the meal, the message came to mind only after you were already deciding, you did not send it, and you cannot recall whether you vaped. During the quiet wait, you initially had a sense that the option may have helped, but both the timing and the later vaping outcome are unclear. Boredom and wanting something to do were present in that waiting period; the meal urge seemed more habitual. How well does that match your recollection?",
+      "exchange_id": "v3_e11",
+      "patient": "Mostly. I’d back away from saying it helped during the quiet wait, though. I remember knowing it was available, but the rest is too blurry. The meal was more of that familiar pull, and I definitely still haven’t smoked.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "Then I would treat the prior plan as not started in either remembered urge. In both cases, you recalled the message after the decision process was already underway, and you did not send it at the intended outset. Because we do not know whether vaping followed, this interval cannot tell us whether the message would have been effective or ineffective. Remaining smoke-free is an important success of its own, but it does not establish that this particular plan worked.",
+      "exchange_id": "v3_e12",
+      "patient": "That sounds closer. I knew the message was there, but I can’t honestly claim it did anything in that waiting moment.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "You are continuing to protect your smoke-free status even though vaping has been less predictable. What would you most want to preserve about the way things work for you now?",
+      "exchange_id": "v3_e13",
+      "patient": "Sometimes vaping gives me something to do when I’m stuck waiting or bored. It’s familiar, too. It can smooth things out a little, even when I don’t exactly need it.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "Vaping still has a familiar, boredom-filling role, while quitting matters to you. If the current pattern continued, what would concern you about it over time?",
+      "exchange_id": "v3_e14",
+      "patient": "I don’t want vaping taking up so much room, especially when I’m only bored. But I also don’t want avoiding it to become this whole evening project. Part of me likes having that familiar thing, so quitting all at once doesn’t really appeal to me.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I recommend a small timing change to the existing plan. During a quiet wait, if boredom begins turning into a real possibility that you will vape, send one short message then rather than waiting until you are already deep into the decision. It could be as simple as, “I’m getting close to vaping—can you check in for a minute?” The reason is that the earlier plan was remembered too late to be tested; we do not have evidence that it failed. Limiting the message to that shift toward likely vaping also avoids making every bored or familiar feeling into an assignment. What is your reaction to that recommendation?",
+      "exchange_id": "v3_e15",
+      "patient": "I could try catching it sooner, when it starts feeling like I may actually vape. I’d need the message to stay optional, though. Just one quick check-in—not something I’m supposed to do whenever I’m a little bored.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_1",
+      "doctor": "Keeping the message optional and narrow is important to you. What worries you about using it sooner?",
+      "exchange_id": "v3_e16",
+      "patient": "It could make regular boredom seem urgent when it isn’t. Then I might start watching every little familiar urge and wondering if it’s serious enough. I don’t want to have to justify leaving an ordinary feeling alone.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_2",
+      "doctor": "That concern changes my recommendation. Do not contact anyone for ordinary boredom or a familiar passing urge. Keep the message available only if a quiet wait reaches the point where vaping feels immediate—more like, “I may do it right now.” That boundary protects ordinary waiting time from becoming an emergency or a test. How does the narrower version sit with you?",
+      "exchange_id": "v3_e17",
+      "patient": "Better. If I’m just bored or having the usual thought, I want to leave it alone. I’d only consider the message if vaping felt right there, like I might do it then. Waiting around by itself shouldn’t mean I have to send anything.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "The plan, then, applies only during a quiet waiting period when ordinary boredom changes into an immediate possibility of vaping. At that point, you may choose to send one brief request for a quick check-in. You can end the exchange there unless you want to continue talking, and the aim is to move through the moment without vaping. Passing thoughts, familiar impulses, and ordinary boredom stay outside the plan, with no message or extra task. Have I stated it accurately?",
+      "exchange_id": "v3_e18",
+      "patient": "Yes. Most bored moments get left alone. If it turns into, ‘I might vape right now,’ I can send one short message. I don’t have to keep talking afterward unless I want to, and I try to get past it without vaping.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere when one of those close moments happens?",
+      "exchange_id": "v3_e19",
+      "patient": "Probably realizing it too late. I can sit there, get bored, and be halfway through deciding before the message even crosses my mind. Or I might hold back because I don’t want to turn a normal wait into a crisis.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you remember only after the useful moment has passed, I recommend letting that opportunity go. Do not send a late message or treat the delay as an emergency. Return to whatever you were doing, and keep the message available only if vaping becomes genuinely immediate again. This adds no catch-up task. How workable does that seem?",
+      "exchange_id": "v3_e20",
+      "patient": "That’s realistic. If I remember too late, I’d rather just drop it than make myself do something afterward. If the urge gets really close again, I can still decide whether to send that one message.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For this plan, the goal is getting through a genuinely close moment without vaping. Noticing the option or sending the message are steps we can learn from, but they do not by themselves meet that endpoint if vaping still happens. If you do not vape without sending a message, the endpoint is still met, although we would learn less about whether the message contributed. Does that way of judging the result feel right to you?",
+      "exchange_id": "v3_e21",
+      "patient": "Yes. What would matter to me is having one of those really close moments and not vaping. And it feels doable because I’m not expected to message somebody over every bored minute or random thought.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "Tell me in your own words when the message is available and what would count as the result you want.",
+      "exchange_id": "v3_e22",
+      "patient": "If I’m quietly waiting and boredom turns into feeling like I may vape right then, I can choose to ask for one quick check-in. The thing that counts is making it through without vaping, not just sending the text.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We have agreed to keep the message optional, initiated by you, and limited to one brief check-in when vaping feels genuinely imminent. It is not for routine boredom or passing thoughts. Next time, we will review whether such a close moment happened, what you decided, whether you vaped, and whether the option still felt under your control. If no close moment occurs, we will simply record that and add nothing.",
+      "exchange_id": "v3_e23",
+      "patient": "That works for me. I’ll keep the message there for a moment that feels truly close. I just can’t guarantee I’ll catch the moment soon enough—or remember the message every time.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing to keep the brief message in reserve for a moment when vaping feels genuinely imminent, not for ordinary boredom or a passing urge. Getting through that close moment without vaping is the outcome that matters. At our next visit, we’ll review whether such a moment occurred, what you decided, whether vaping happened, and whether the option continued to feel under your control.",
+  "patient_close": "Yes. I’ll save the message for when vaping feels really close, not for regular boredom. I’m still not sure I’ll notice soon enough or remember it in the moment."
+}

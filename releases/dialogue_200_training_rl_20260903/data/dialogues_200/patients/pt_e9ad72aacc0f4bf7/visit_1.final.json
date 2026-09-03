@@ -1,0 +1,304 @@
+{
+  "patient_id": "pt_e9ad72aacc0f4bf7",
+  "profile_id": "pt_e9ad72aacc0f4bf7",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It’s good to see you. What feels most important for us to work on today?",
+      "exchange_id": "v1_e01",
+      "patient": "I’m pretty low on energy. Still, I’d like one small thing to try in that gap between tasks, when I start reaching for a smoke.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "why_now",
+      "doctor": "We can keep the visit focused and light. What has drawn your attention to that particular moment lately?",
+      "exchange_id": "v1_e02",
+      "patient": "I keep noticing that pause. I’m not looking for some big overhaul—just a better look at that one bit.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "Where do things stand with smoking right now?",
+      "exchange_id": "v1_e03",
+      "patient": "I still smoke. I haven’t quit.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_amount",
+      "doctor": "About how far apart are the times you smoke on an ordinary day?",
+      "exchange_id": "v1_e04",
+      "patient": "Roughly half an hour apart, I think. I don’t tally every one.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "sustain_help",
+      "doctor": "What does smoking provide during that space between one task and the next?",
+      "exchange_id": "v1_e05",
+      "patient": "It’s something I know. The change from one thing to another feels a little more settled with it.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "sustain_story",
+      "doctor": "It sounds woven into the flow of your day, without requiring much thought or effort.",
+      "exchange_id": "v1_e06",
+      "patient": "Yeah. I’m going along, then I smoke. Most of the time there isn’t much of a decision in between.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "most_reluctant",
+      "doctor": "What feels most difficult about changing that familiar pattern?",
+      "exchange_id": "v1_e07",
+      "patient": "Turning it into a whole project. I really don’t want to supervise every pause I take.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_cost",
+      "doctor": "Even in one pause, what effort would doing something different require from you?",
+      "exchange_id": "v1_e08",
+      "patient": "I’d have to catch myself and remember another move. That’s a lot harder when I’m already tired.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "future",
+      "doctor": "If a single transition went the way you wanted, what would that give you?",
+      "exchange_id": "v1_e09",
+      "patient": "Maybe a sense that I had a say in it. Just once, though—I’m not saying I’ll change everything.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "double_reflection",
+      "doctor": "The easy rhythm matters to you, and so does having at least one moment when the reach for smoking is not automatic.",
+      "exchange_id": "v1_e10",
+      "patient": "Right. Keeping it the same is easier. But I don’t love that the pause seems to make the decision before I do.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "clarify_contradiction",
+      "doctor": "Help me understand how that automatic feeling relates to your estimate of smoking about every half hour.",
+      "exchange_id": "v1_e11",
+      "patient": "The half hour is only a rough spacing. Sometimes a task ends and I’m smoking before I’ve really chosen it. I can’t give you an exact number beyond that.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "current_pattern",
+      "doctor": "So the frequency is approximate, while the reach can happen during a task change with little conscious decision. What do you notice immediately before your hand starts moving?",
+      "exchange_id": "v1_e12",
+      "patient": "Usually, not much. I finish whatever I was doing, stop for a second, and then I’m reaching.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_1",
+      "doctor": "Please take me through one recent example.",
+      "exchange_id": "v1_e13",
+      "patient": "I’d put away the last of the dishes, and the counter still needed wiping. In that little gap, I stopped and reached for smoking.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_2",
+      "doctor": "What is another recent activity change when you noticed the same pull?",
+      "exchange_id": "v1_e14",
+      "patient": "On a more structured day, I read a few pages and then meant to go back to a household job. The urge showed up in that switch too. I’m not sure whether it was the reading or just changing tasks.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "history_first_use",
+      "doctor": "Before we focus on the household pause, what can you recall about the first time you smoked?",
+      "exchange_id": "v1_e15",
+      "patient": "Not the exact first time. Smoking was around in the household, but I can’t say whose it was or how I first got into it. I don’t remember anyone handing it to me.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "history_after_first",
+      "doctor": "What, if anything, do you remember about what followed that first experience?",
+      "exchange_id": "v1_e16",
+      "patient": "That part is blank. Maybe I smoked again soon, maybe not—I honestly don’t know, and I don’t want to invent it.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "select_event",
+      "doctor": "We’ll leave those early details unknown. Which recent moment would be most useful to look at closely?",
+      "exchange_id": "v1_e17",
+      "patient": "The one between the last dish and the counter. I can describe that without claiming I know what time it was.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_before",
+      "doctor": "What was happening directly before that pause?",
+      "exchange_id": "v1_e18",
+      "patient": "I’d just finished putting the dishes away. It was a recent day that felt less structured, but I can’t place the time.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_1",
+      "doctor": "After the last dish was put away, what happened next?",
+      "exchange_id": "v1_e19",
+      "patient": "I stopped. The counter was still there to do, and my hand went toward smoking before I started it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_2",
+      "doctor": "Did the smoking happen before you began on the counter?",
+      "exchange_id": "v1_e20",
+      "patient": "Yes. I smoked, then wiped it. It was quick—I noticed the whole pause more after it happened.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_effect",
+      "doctor": "Once you had smoked, what did you notice about moving on to wipe the counter?",
+      "exchange_id": "v1_e21",
+      "patient": "It sort of marked the change in where my attention went. Maybe it made starting easier, but I’m not sure that explains all of it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "Smoking may serve as a familiar marker between tasks, although we cannot yet say that is the reason the reach happens.",
+      "exchange_id": "v1_e22",
+      "patient": "That sounds fair. It makes the switch familiar, but I don’t like realizing I did it before I really decided.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_after",
+      "doctor": "What followed the smoking?",
+      "exchange_id": "v1_e23",
+      "patient": "I wiped the counter. Nothing unusual—just the same order things usually happen in.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "recent_skip",
+      "doctor": "Think of a recent occasion when you went from the dishes to the counter without smoking. What do you remember about it?",
+      "exchange_id": "v1_e24",
+      "patient": "There was one. I went straight over to the counter, but I couldn’t tell you why. Maybe I just hadn’t stopped moving.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is what we can say with confidence: on the loosely paced day, you paused after the dishes, smoked, and then wiped the counter. On another occasion you went directly to the counter, perhaps because you stayed in motion, though that explanation remains uncertain. Because the puzzle plan did not exist yet, the smoking episode is a baseline event, not a failed attempt at the plan.",
+      "exchange_id": "v1_e25",
+      "patient": "Yes, that’s how I remember it. I don’t know exactly why the smoke fits there, but I’d still like to try changing that one moment.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "patient_elaboration",
+      "doctor": "We can focus on that one transition without treating it as an explanation for all of your smoking.",
+      "exchange_id": "v1_e26",
+      "patient": "Good. I only want to try something there, not make a theory about every smoke.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "What feels like the next useful step with this particular pause?",
+      "exchange_id": "v1_e27",
+      "patient": "I could try one thing once. I’m not up for agreeing to more than that.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What small idea has already occurred to you for that dishes-to-counter gap?",
+      "exchange_id": "v1_e28",
+      "patient": "I’ve got a little word puzzle. Maybe I could pick it up and answer one clue before I wipe the counter.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "The puzzle is something you could bring into the exact pause you identified. What would you hope one clue changes in that moment?",
+      "exchange_id": "v1_e29",
+      "patient": "Just where my attention goes for a second. One clue, then the counter—not sitting there finishing the puzzle.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "scope_preference",
+      "doctor": "What boundary would prevent this from turning into the larger project you want to avoid?",
+      "exchange_id": "v1_e30",
+      "patient": "Only that one pause. I don’t want to count what happens in all the other ones.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "What would you want to see happen during that one attempt?",
+      "exchange_id": "v1_e31",
+      "patient": "I’d do the clue and then get started on the counter without smoking first. That’s the bit I want.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "May I turn your puzzle idea and your limits into one specific recommendation?",
+      "exchange_id": "v1_e32",
+      "patient": "Sure, as long as it stays with this one changeover.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "My recommendation is this: once the last dish is away, pick up the word puzzle, complete one clue, and then begin wiping the counter without smoking. Use it for only one dishes-to-counter pause and do not track the others. This fits because the reach occurred in that brief gap, and the clue gives your attention somewhere else to land without assuming we know exactly why smoking is there. How does that plan strike you?",
+      "exchange_id": "v1_e33",
+      "patient": "That sounds close to what I meant. I just need it to remain very small.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_boundary",
+      "doctor": "How would you define small enough for the first attempt?",
+      "exchange_id": "v1_e34",
+      "patient": "One action in one transition. No more than that.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_option_set",
+      "doctor": "What additional work would push this beyond that limit for you?",
+      "exchange_id": "v1_e35",
+      "patient": "Moving the smoking things to another room would be too much. So would writing down every pause. I don’t want either of those.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_option_response",
+      "doctor": "We’ll rule out relocating the smoking materials and keeping a log. What is your reaction to retaining only the single puzzle clue?",
+      "exchange_id": "v1_e36",
+      "patient": "That I can tolerate. Not the moving-around part, not the record keeping—just the clue.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_develop_choice",
+      "doctor": "Then the recommendation remains one clue before you begin wiping, rather than doing the clue after smoking. Does that match what you are agreeing to?",
+      "exchange_id": "v1_e37",
+      "patient": "Yes. Puzzle clue first, then I wipe. I’m choosing that instead of smoking first.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Say the sequence in your own words, beginning with the last dish.",
+      "exchange_id": "v1_e38",
+      "patient": "Last dish put away. I pick up the puzzle, get one clue, and start on the counter. That’s it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere before you pick up the puzzle?",
+      "exchange_id": "v1_e39",
+      "patient": "Forgetting. Especially when I’m tired or already moving—my hand could be reaching for smoking before the puzzle occurs to me.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you remember only after your hand has moved and the clue never begins, I would treat that as not starting the planned step, not as evidence that the clue was ineffective. What will you do in that moment without creating another assignment?",
+      "exchange_id": "v1_e40",
+      "patient": "I’ll go ahead and wipe the counter and just notice that I missed it. I don’t want to add something else.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine you have just put away the final dish. What comes next?",
+      "exchange_id": "v1_e41",
+      "patient": "Brief pause. Puzzle. One clue. Then wipe the counter. Yeah, I can see it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "The plan is limited to one chosen transition, and if you remember too late, you simply proceed to the counter without adding another task. Does one attempt still feel manageable?",
+      "exchange_id": "v1_e42",
+      "patient": "Yes. One clue at that changeover, and then I try to start wiping without smoking first.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You chose a deliberately small experiment rather than a larger project: one puzzle clue after the last dish, followed by beginning the counter without smoking. Next time, we’ll review what happened, including whether the clue was started and whether you reached the counter without smoking.",
+  "patient_close": "I’ll give it one try before I come back. I’m not sure I’ll remember soon enough, before my hand is already moving toward smoking."
+}

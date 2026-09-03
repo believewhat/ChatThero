@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_76944826ef99d45b",
+  "profile_id": "pt_76944826ef99d45b",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening_and_current_status",
+      "stage": "opening_and_current_status",
+      "doctor": "Welcome. Please tell me what you want us to address today and where smoking stands for you right now.",
+      "patient": "I want to talk about smoking. I keep thinking I should stop, but I do not know if I am ready. Gaining weight worries me. I am still smoking, and I had a cigarette this morning before coming here."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "smoking_pattern",
+      "stage": "smoking_pattern",
+      "doctor": "Walk me through how much you usually smoke in a recent day and when the first cigarette tends to happen after you wake up.",
+      "patient": "It is usually about eighteen cigarettes, though some days it reaches twenty. Bad days at work push it higher. The first one is generally within twenty or thirty minutes after I wake up. Sometimes it is sooner because I wake up already wanting it."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "other_tobacco_or_nicotine",
+      "stage": "other_tobacco_or_nicotine",
+      "doctor": "Do you currently use any tobacco or nicotine product besides cigarettes?",
+      "patient": "No. Cigarettes are the only tobacco product I use."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "craving_and_withdrawal",
+      "stage": "craving_and_withdrawal",
+      "doctor": "Describe what you notice when a cigarette is delayed and what changes once you smoke.",
+      "patient": "The urge gets hard to ignore. I become fidgety and irritable, and I start looking for a chance to get away. If I go a couple of hours without smoking, it keeps getting stronger. A cigarette settles it for maybe ten minutes, but the wanting comes back later."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "sleep_concentration_and_appetite",
+      "stage": "sleep_concentration_and_appetite",
+      "doctor": "How have sleep, attention, and appetite been recently, including when you postpone smoking or try to stop?",
+      "patient": "My sleep is mostly all right, although I sometimes wake earlier than I want. If I am waiting to smoke, I lose my place and have to read things again. My appetite seems normal now. The last time I stopped, though, I felt hungry constantly and kept grabbing snacks."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How have smoking urges and irritability affected your everyday functioning and safety?",
+      "patient": "I still do my job and take care of things at home. I just step away more often, and I can snap at my partner if I have waited too long. I have never thought about hurting myself, and I have not felt out of control. It makes me less patient, but I can still work and drive safely."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "reasons_for_change",
+      "stage": "reasons_for_change",
+      "doctor": "Why has changing your smoking become important enough to discuss now?",
+      "patient": "I hate how much cigarettes seem to run my day. They smell, and they cost more than I want to spend. I would like to be done with them. Then I think about my weight, and I pull back."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "weight_concern",
+      "stage": "weight_concern",
+      "doctor": "Help me understand what happened with hunger and weight during your last attempt and why it mattered so much.",
+      "patient": "I felt hungry almost nonstop. The scale went up about four pounds in less than two weeks, although I was ordering more takeout then too. Seeing the higher number made me think quitting might not be worth it if that was what came with it."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "prior_quit_attempt",
+      "stage": "prior_quit_attempt",
+      "doctor": "How many days were you able to stay smoke-free during that attempt?",
+      "patient": "I made it twelve days. I had not gone that long in years."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_lapse_setting_and_emotion",
+      "stage": "prior_lapse_setting_and_emotion",
+      "doctor": "Twelve days required sustained effort. Please take me through the situation just before the first cigarette, including what was happening around you and what you felt.",
+      "patient": "It happened at work late in the afternoon. My supervisor suddenly moved a deadline up, and I was already behind. I had barely slept the night before. I went outside feeling completely wound up. My shoulders were tight, and the workload felt like it had me boxed in. I was mostly frustrated, not sad."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_lapse_thoughts_and_access",
+      "stage": "prior_lapse_thoughts_and_access",
+      "doctor": "What were you telling yourself at that point, and how did you come to have a cigarette?",
+      "patient": "I was thinking, \"I cannot take one more thing right now.\" I was not criticizing myself. I just wanted to be out of there for a few minutes. I had left my cigarettes at home because I had not planned to smoke. A coworker was outside smoking and offered me one, and I agreed almost immediately."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_lapse_effect_and_escalation",
+      "stage": "prior_lapse_effect_and_escalation",
+      "doctor": "Tell me what the cigarette changed in the moment and how your smoking unfolded afterward.",
+      "patient": "For a few minutes, I was calmer, and holding it gave my hands something to do. The work was still waiting, and I was still behind. By that evening, I felt tense again. I told myself one cigarette was not a big deal. The next day I bought a pack and smoked two or three. By the weekend, I was smoking my normal amount again."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "lapse_and_relapse_education",
+      "stage": "lapse_and_relapse_education",
+      "doctor": "That first cigarette would be considered a lapse or slip, while relapse refers to the later movement back toward your previous regular pattern. A lapse deserves attention because it can begin that progression, but it does not cancel the twelve days you did not smoke. Your return happened across the next several days rather than being complete at the first cigarette.",
+      "patient": "That makes sense. Once I smoked it, I figured I had already ruined everything. After that, stopping again did not seem worth trying."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "early_warning_signs_and_prior_coping",
+      "stage": "early_warning_signs_and_prior_coping",
+      "doctor": "Looking back across those twelve days, describe what signaled increasing difficulty and anything you did that made the days easier.",
+      "patient": "Cigarettes were on my mind more and more. I quit taking my after-dinner walk because I was tired, and I started snacking more. I kept putting the cravings off in my head and saying I would handle them later. The walks helped some. Sugar-free gum gave my mouth something to do, and I texted my sister twice. I never told her that I had smoked, though. I was embarrassed, so I kept quiet."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "empathy_and_learning",
+      "stage": "empathy_and_learning",
+      "doctor": "You had maintained twelve smoke-free days before poor sleep, an abruptly changed deadline, intense tension, and an unexpected offer converged. Then embarrassment left you dealing with the return by yourself, while hunger and the scale were already making the effort feel less worthwhile. I can understand why that was discouraging.",
+      "patient": "It really was. The cigarette did not do anything about the deadline, either. It only let me step away for a moment."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "recent_smoking_episode",
+      "stage": "recent_smoking_episode",
+      "doctor": "I do not want to assume this morning's cigarette served the same purpose. Please describe what was happening before it and what smoking meant at that moment.",
+      "patient": "I was home drinking coffee and reading work messages. Nothing urgent was happening. I noticed myself waiting for a cigarette so I could get going. It was a restless sort of anticipation, but not a strong emotion. Mostly, it was automatic. Smoking felt like the thing that marked the start of the day."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "recent_episode_access_and_effect",
+      "stage": "recent_episode_access_and_effect",
+      "doctor": "How did you get the cigarette, and what was different after you finished it?",
+      "patient": "The pack was right there on the counter, so I barely had to think about it. Nobody gave it to me. I smoked while finishing my coffee. The wanting became quieter, and I got a small pause. The messages were still there, and the day did not seem any easier."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "current_warning_signs",
+      "stage": "current_warning_signs",
+      "doctor": "What early signs tell you that you are moving closer to smoking on a day like that?",
+      "patient": "I check the pack to see how many are left, or I start coming up with reasons to step away. A lot of coffee might be part of it. Missing a proper meal might matter too, but I honestly do not know which one has more effect."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "prior_patch_history",
+      "stage": "prior_patch_history",
+      "doctor": "What nicotine-replacement products have you tried during earlier attempts, and what happened with each one?",
+      "patient": "I tried the nicotine patch once and nicotine gum once. I have never tried lozenges. I wore the patch for about four days, but the skin beneath it became red and itchy, so I stopped. Four days was too short for me to know whether it reduced the cravings."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "prior_gum_and_prescription_history",
+      "stage": "prior_gum_and_prescription_history",
+      "doctor": "Please describe how you used the nicotine gum and any past experience with varenicline or bupropion.",
+      "patient": "I had only a few pieces of nicotine gum during one day. I chewed it the way I would chew regular gum. The taste was unpleasant, and it made my mouth feel odd, so I did not keep using it. I cannot say whether it would have helped. I have never taken varenicline or bupropion because I have usually wanted to try quitting without prescription medication."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "readiness_and_uncertainty",
+      "stage": "readiness_and_uncertainty",
+      "doctor": "As you consider stopping now, what do you feel certain about and what still gives you pause?",
+      "patient": "I know I want to stop at some point. I am not convinced I can deal with being so hungry or worrying about my weight. Work scares me too. I remember how fast accepting one cigarette led to buying a whole pack."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "tentative_summary",
+      "stage": "tentative_summary",
+      "doctor": "Let me organize what I have heard, and you can correct it. Even so, you remain able to work, manage home responsibilities, and drive safely, and you have not reported an immediate safety concern. Some cigarettes belong to an established routine involving coffee, work messages, and a pack within reach. Under sharper work pressure, smoking can instead provide a temporary exit from feeling trapped, although it does not resolve the work demand. What needs correcting in that summary?",
+      "patient": "Most of it fits. Work stress is not behind every cigarette. Plenty of them are simply built into my routine. Also, I worry about the scale before I even stop, not only after my weight changes. You are right that once I smoked one, I basically gave up."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "formulation",
+      "stage": "formulation",
+      "doctor": "Those distinctions change the understanding. First, there is a strong dependence and routine pattern around morning coffee, work messages, and easy access. We also cannot say that stopping alone caused the roughly four-pound increase because takeout intake changed at the same time. You do want to stop eventually, but you are not choosing a quit date today. Preparation is still possible without pretending that you have committed to abstinence. Does this reflect where you are?",
+      "patient": "Yes, it does. I want something I could actually use. I just do not want you to turn that into me saying I am ready to quit today."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "initial_planning_options",
+      "stage": "initial_planning_options",
+      "doctor": "Three times, write one work step, take a short nonsmoking break if practical, and return to it. If a cigarette occurs in a future quit attempt, stop if possible, avoid a pack that day, and continue. This week, use an ordinary meal or snack at no more than one relevant episode, without dieting or counting. Before bed, keep the pack closed but accessible so the morning cigarette is less automatic. How does this fit?",
+      "patient": "The work part feels like it matches what happened. I like that you are thinking about the days after the first cigarette too, not only that one moment. I am more hesitant about the food and morning pieces. Anything that feels like tracking food or watching my weight could make me even more stuck on the number."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "objection_and_boundaries",
+      "stage": "objection_and_boundaries",
+      "doctor": "I hear that food recording, weight checks, moving the pack, and adding several morning steps could become another set of rules when you have not chosen to quit. At work, a full break may not be available, and neither a supervisor conversation nor contact with your sister should be treated as required. I do not want the plan to depend on ideal conditions or turn support into surveillance. Have I understood the boundary you are setting?",
+      "patient": "Yes. I will not do a food diary or weigh myself every day. I also do not want to earn my morning cigarette by completing a routine first. Sometimes I cannot leave work for a real break, and I definitely do not want my sister checking up on whether I smoked."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "plan_revision",
+      "stage": "plan_revision",
+      "doctor": "Those limits are reasonable, so I am revising the recommendation. When hunger, a missed meal, or repeated snacking appears connected with an urge to smoke, you would simply notice whether you are hungry. If ordinary food is available, you would eat your usual meal or snack before deciding what to do next. We would stop or revise it if it increased anxiety about food or weight, repeated checking, meal restriction, guilt, bingeing, dizziness, or a sense that you were being tested. How does that plan sound to you?",
+      "patient": "I could probably manage one word or just remember one time it happened. I am willing to try that as long as the scale is not involved."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "revised_work_and_lapse_plan",
+      "stage": "revised_work_and_lapse_plan",
+      "doctor": "The smoking-related options discussed were one brief next action or question about the work message in your usual system and keeping the pack farther from immediate smoking access. This limited trial is not a promise to quit. Next time, we will review what fit and what got in the way. What is your reaction to this revised version?",
+      "patient": "This sounds more realistic. I can try the hunger check without getting on the scale. If a deadline suddenly changes, I can jot down the next thing I need to do. I am not saying I will quit now, and I cannot promise I would always refuse a cigarette. I could at least try not to follow one cigarette by going out for a pack."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "I understand this as limited agreement to a seven-day preparation trial and the workday lapse-interruption plan, not a commitment to stop smoking today. The useful outcome for this period is noticing one relevant hunger or work episode and trying the revised sequence when feasible. It is not perfect abstinence, a particular weight, or flawless documentation. If the plan adds burden or intensifies concerns about eating or weight, we will revise it rather than ask you to force it. At review, we will consider smoking, hunger, work functioning, and any lapse separately.",
+      "patient": "I can agree to that much. I will give it a try, but I am still not sure about actually stopping."
+    }
+  ],
+  "doctor_close": "Before we end, we are not adding medication or a nicotine product today. Your past use of the nicotine patch and nicotine gum remains part of the history, including the patch-related redness and itching and the gum's unpleasant taste and unusual mouth sensation. For no more than the next seven days, notice only hunger-related episodes that seem relevant, without weighing yourself; one word or one remembered example is enough. At the next work-pressure episode, privately write one immediate work step and use either the workstation version or a short non-smoking break when it is safe and practical. If you have a cigarette during a future quit attempt, respond on the same day instead of treating the attempt as finished. Bring back what actually occurs, including if the plan does not help at all. You do not have to select a quit date today. At the next review, we can keep the plan, substantially revise it, replace it, or pause it according to your experience. This is enough for today. We have a specific trial with clear permission to change it, and being uncertain does not mean you have failed.",
+  "patient_close": "All right. I can try this without claiming that I am ready to quit. I will let you know if it makes the weight worry or the pressure at work worse."
+}

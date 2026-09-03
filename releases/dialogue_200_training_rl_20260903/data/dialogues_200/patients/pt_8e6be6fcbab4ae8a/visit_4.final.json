@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_8e6be6fcbab4ae8a",
+  "profile_id": "pt_8e6be6fcbab4ae8a",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "current_smoking_state_and_symptoms",
+      "doctor": "Tell me how smoking and your general well-being have been since our last visit.",
+      "exchange_id": "v4_e01",
+      "patient": "I went several days without smoking, and then work pressure piled up. I smoked a few cigarettes across two days. I stopped again, and I have not smoked today. I am not back to smoking every day or going through a pack a day. The urges still hit in waves, especially during work and as I am leaving. Some of it feels very physical, and some comes with familiar situations. My jaw clamps down, my shoulders pull up, and I feel restless and wound tight. By later in the day, I am more irritable and tired.",
+      "stage": "current_smoking_state_and_symptoms"
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "current_smoking_state_and_symptoms_followup_1",
+      "stage": "current_smoking_state_and_symptoms",
+      "doctor": "What happened on the work side of it?",
+      "patient": "My sleep keeps breaking up, I snack more, and my thinking feels slower even though I can still concentrate. Mornings, coffee, meals, difficult messages, and leaving work bring the strongest urges."
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "With the fatigue, irritability, and disrupted sleep, how are you managing your responsibilities and your safety?",
+      "exchange_id": "v4_e03",
+      "patient": "I am worn down and less patient, but I am still going to work and handling what has to be done. I have not missed a shift. Nothing has felt out of control, and I feel safe. There has been no panic, major drop in my mood, or thought of hurting myself or anybody else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "prior_work_plan_review",
+      "doctor": "Walk me through how the earlier work-boundary plan went whenever a difficult message, deadline, or project issue came up.",
+      "exchange_id": "v4_e04",
+      "patient": "It came up three times. The first problem showed up during the workday, and there was an actual break in what I was doing. I sent one clarification and stopped there. The next time, I decided it could wait until the next scheduled work period, so I left it alone. The third message arrived while I was trying to leave. I skipped the work step, shut things down, and went. I did not stay late or start sorting out the whole project. Making the earlier choices took some effort, but I could do them.",
+      "stage": "prior_work_plan_review"
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "prior_work_plan_review_followup_1",
+      "stage": "prior_work_plan_review",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "Being allowed to leave the late message alone kept the day from stretching out. It did not noticeably ease the craving or the urge I had while leaving. The clarification made that one issue a little clearer, but I was still tense and carrying work pressure. It was a useful limit, not a fix for smoking."
+    },
+    {
+      "controller_key": "prior_store_threshold_plan_review",
+      "doctor": "Now tell me what happened with the separate plan concerning cigarette access and the convenience store.",
+      "exchange_id": "v4_e06",
+      "patient": "Most days, I left cigarettes out of my work bag. I went past the store several times. On some trips, I stayed on my normal route without going inside, and once I saw the store and simply kept moving. When I smoked, though, I was exhausted and worked up. I walked in and bought a pack before there was any moment that felt useful. Nobody at work, or anywhere else, offered me a cigarette. On one hard day, I washed up and changed after I got home. It was tolerable, but it also felt like one more chore, and I could not tell that it changed the urge.",
+      "stage": "prior_store_threshold_plan_review"
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "prior_store_threshold_plan_review_followup_1",
+      "stage": "prior_store_threshold_plan_review",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "Leaving cigarettes out of my bag meant they were not right beside me, but the store still made them easy to get. I do not know whether any of those steps had anything to do with the days I did not smoke."
+    },
+    {
+      "controller_key": "prior_lapse_recovery_plan_review",
+      "doctor": "Tell me how the recovery backup unfolded once the purchase and smoking had begun.",
+      "exchange_id": "v4_e08",
+      "patient": "It did not come to mind before I entered the store or lit the first cigarette. Later, when I was somewhere safe, I remembered it. I stopped before having the next cigarette, put the rest of the pack where I could not reach it easily, and did not buy another pack. I threw the pack away later. I did not call my sister or tell anyone. The steps were not especially hard once I remembered them. I just could not bring them to mind while I was so keyed up. I also already wanted to stop, so I cannot separate that from what I did with the pack.",
+      "stage": "prior_lapse_recovery_plan_review"
+    },
+    {
+      "controller_key": "historical_product_review",
+      "doctor": "For history only, what nicotine or tobacco products have you used since our last visit apart from the cigarettes you reported?",
+      "exchange_id": "v4_e09",
+      "patient": "None. Cigarettes were the only tobacco product I used. I have not used the patch, vaped, smoked cigars, used chewing tobacco, or used nicotine gum or lozenges since the last visit. Earlier in this quit attempt, I wore one patch each morning for the first three mornings. The cravings seemed less sharp, but they still came often. My skin itched on the first day. I had vivid dreams for a few nights, including one night after I stopped the patch, so I still do not know whether the patch, stopping it, quitting smoking, or something else caused them.",
+      "stage": "historical_product_review"
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "historical_product_review_followup_1",
+      "stage": "historical_product_review",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "I stopped using it when smoking resumed because I was unsure what I was supposed to do. I have never taken varenicline or bupropion. The time I stayed smoke-free for about nine months was without medication."
+    },
+    {
+      "controller_key": "recent_episode_reconstruction_and_function",
+      "doctor": "Please take me through the most recent smoking episode from the first sign of trouble onward.",
+      "exchange_id": "v4_e11",
+      "patient": "A difficult project message arrived near the end of the workday, and the issue was still hanging there when I left. I was tired, frustrated, and stuck thinking about it. My jaw was tight, my shoulders were up, and I felt restless and wound up. Then I started telling myself that one cigarette might help. I did not have cigarettes with me, but the convenience store was right on my usual route. I wanted the tension to let up for a few minutes. Mostly, I wanted my attention somewhere else and something for my hands to do.",
+      "stage": "recent_episode_reconstruction_and_function"
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "recent_episode_reconstruction_and_function_followup_1",
+      "stage": "recent_episode_reconstruction_and_function",
+      "doctor": "What happened with smoking after that?",
+      "patient": "Once I stepped inside, buying the pack barely felt like a decision. I smoked outside while I walked away. It seemed small in the moment, even though I knew it might lead to more smoking."
+    },
+    {
+      "controller_key": "episode_effects_and_warnings",
+      "doctor": "What did you notice from just before the cigarette through the minutes afterward?",
+      "exchange_id": "v4_e13",
+      "patient": "Right afterward, I was less wound up for a few minutes. The urge quieted down, and the cigarette kept my hands occupied. Nothing about the work situation actually changed. The message and the unfinished problem were still waiting, I was still tired, and I took all of that home with me. Beforehand, my jaw was tight, my shoulders were raised, and I was restless and exhausted. I could not stop circling back to the unresolved issue. I was also thinking, just one cigarette. Having the store right there made it much easier.",
+      "stage": "episode_effects_and_warnings"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What helped you get through any of the other urges during this period?",
+      "exchange_id": "v4_e14",
+      "patient": "A walk took the edge off one urge after dinner. Regular gum helped my mouth and hands another time, and water helped a little once. None of it changed the work problem. I also did not use any of it before the cigarette connected with work. I still do not want every craving to mean I have to call my sister.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "When you stay with what you can directly recognize, what seems to be driving the pressure to smoke?",
+      "exchange_id": "v4_e15",
+      "patient": "I honestly do not know of anything deeper. The physical craving gets going, and the unfinished work keeps me tense. I want the feeling to ease, my mind to go somewhere else for a minute, and my hands to have something to do. I do not want this turned into a story about my worth, identity, trauma, or character.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "A brief return to smoking after smoke-free time is generally called a lapse, while relapse usually means returning to an ongoing smoking pattern. You smoked a few cigarettes over two days and then stopped again without resuming your former daily pattern. I would describe this cautiously as a lapse followed by partial recovery rather than a full relapse. How does that description fit your experience?",
+      "exchange_id": "v4_e16",
+      "patient": "That sounds fair. I am not saying the cigarettes did not matter, because they did. At the same time, I have not gone back to the way I used to smoke. I do not want those two days treated like they erased everything.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is that this was a brief lapse with partial recovery, not a return to regular daily smoking. Smoking briefly quieted the craving, shifted your attention, and occupied your hands, but it did not address the message, the work problem, your fatigue, or the work you carried home. You passed without entering on several occasions, but there was no usable interruption before the purchase, so we cannot say the access steps caused the smoke-free days. What needs to be corrected in that understanding?",
+      "exchange_id": "v4_e17",
+      "patient": "Most of it is right. The store is the point that feels closest to what actually happened. The work limit helps me leave without dragging the day out, but it does not do much for the craving itself. The cigarette also gave my hands something to do, which matters. I still want it left open whether carrying no cigarettes or going straight home made any difference on the days I did not smoke. The small steps can be usable, but they are not magic. I am still wary of anything that grows into another project.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_planning_options",
+      "doctor": "Based on this review, I recommend one private seven-day plan linking a narrow work boundary to an interruption of the store-access chain. We would revise the plan if the work step prolonged the day, created pressure without clarity, or became project management, and we would revise the store portion if no usable moment appeared before purchase, the pause added pressure, the home activity remained neutral or worsened the urge, the route was unsafe, or an unchanged craving was treated as failure. What is your reaction to this recommendation?",
+      "exchange_id": "v4_e18",
+      "patient": "I get why the two parts are separate, but I do not expect the work decision to change what I do at the store. The purchase is where smoking really happened. A pause at the door does not sound realistic once I am already worked up, and I do not want another routine waiting for me at home.",
+      "stage": "initial_planning_options"
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "initial_planning_options_followup_1",
+      "stage": "initial_planning_options",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "Gum could help with my hands sometimes, but I will not make it a rule for every urge. I could try something limited. I am not saying it will reduce the craving. I can try the agreed step, but I may still smoke."
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "initial_planning_options_followup_2",
+      "stage": "initial_planning_options",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am not assuming the craving will improve."
+    },
+    {
+      "controller_key": "material_revision_and_revised_plans",
+      "doctor": "Your objection fits the evidence. If there is no real pause or the message arrives as you are leaving, there is no work step; leave it for the next scheduled period and go. When feasible, do not carry cigarettes in your work bag, and continue along your usual safe route without turning the store into a fresh decision point. There is no bypass, roadside pause, additional walking or commute time, required water or gum, home routine, sister contact, disclosure, medication or nicotine product change, or absolute promise not to smoke. How does this revised recommendation fit your limits?",
+      "exchange_id": "v4_e21",
+      "patient": "I can make the quick work choice when there is a real pause, and I am fine with leaving a late message until the next work period. Before I reach the store, I can try to keep going on my normal route without turning in. I can also leave cigarettes out of my bag when that is possible. If I notice that I am already inside, I can try to walk back out. I might chew regular gum if I happen to have it, but it cannot be mandatory. I can try the agreed step, but I may still smoke. I still need to learn whether it helps in the moment.",
+      "stage": "material_revision_and_revised_plans"
+    },
+    {
+      "exchange_id": "v4_e22",
+      "controller_key": "material_revision_and_revised_plans_followup_1",
+      "stage": "material_revision_and_revised_plans",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "If I buy a pack or smoke, the stop-before-the-next-one step can remain in the background."
+    },
+    {
+      "controller_key": "close_and_follow_up",
+      "doctor": "You are agreeing to a limited seven-day test, not predicting success. We will document which opportunities occurred, whether each step was available, what you used, how much burden it added, and what happened with craving, store entry, pack purchase, and smoking. We will also note whether optional regular gum helped with the mouth-and-hands need. We will meet again in about seven days and base the next decision on what occurs.",
+      "exchange_id": "v4_e23",
+      "patient": "All right. I will try the limited plan for the week, but I want us to be straightforward about whatever happens.",
+      "stage": "close_and_follow_up"
+    }
+  ],
+  "doctor_close": "You are agreeing to a limited seven-day test, not predicting success. We will document which opportunities occurred, whether each step was available, what you used, how much burden it added, and what happened with craving, store entry, pack purchase, and smoking. We will also note whether optional regular gum helped with the mouth-and-hands need. We will meet again in about seven days and base the next decision on what occurs.",
+  "patient_close": "All right. I will try the limited plan for the week, but I want us to be straightforward about whatever happens."
+}

@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_1e219103f04427ec",
+  "profile_id": "pt_1e219103f04427ec",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_status",
+      "doctor": "Tell me how the week went with smoking and the evening routine we agreed on.",
+      "exchange_id": "v2_e01",
+      "patient": "I did not smoke or use any other tobacco product. I did not buy a pack, carry the remaining cigarettes, or get offered one. About half a pack is still sealed in the dark bag, but it is in the hall cupboard now instead of the kitchen drawer. I still know it is there, and the shops are close. The week did not suddenly become easy, but I could handle the urges. I used the after-dinner routine on some of the evenings.",
+      "stage": "opening_and_current_smoking_status"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "How have the urges and the adjustment to not smoking affected your mood, body, safety, and daily functioning? We are focusing on your current condition today and have not reviewed your broader health history.",
+      "exchange_id": "v2_e02",
+      "patient": "The urges still show up mostly with coffee, after food, or when I am moving from one thing to the next. They usually pass within five or ten minutes. I am about as irritable and restless as I was at the last visit. I have been eating a few more snacks. My sleep is the same, and I can mostly concentrate, although an urge sometimes makes me read something twice. I am keeping up with work and things at home. My mood has not changed sharply. I feel safe, and I have not thought about hurting myself.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "evening_plan_opportunities",
+      "doctor": "Walk me through how many evenings actually included dinner at home followed by the usual kitchen cleanup.",
+      "exchange_id": "v2_e03",
+      "patient": "That happened on five evenings. I ate out one night. On another night, I came home late, grabbed something quick, and did not have the normal cleanup afterward. I did not count those two nights because the usual situation never came up.",
+      "stage": "evening_plan_opportunities"
+    },
+    {
+      "controller_key": "evening_plan_use",
+      "doctor": "What did you actually do on those five home evenings?",
+      "exchange_id": "v2_e04",
+      "patient": "I sealed the cigarettes and put them in the hall cupboard on the first evening. They stayed there all week, and I never carried them. On three evenings, I put the food away, left the dishes safely, walked for ten minutes, and came back to finish cleaning. One night I was too tired to walk. I made everything safe, but I did not take the backup break, and I finished the cleanup later. On the remaining night, I forgot about the break and cleaned up without walking. The urge passed anyway.",
+      "stage": "evening_plan_use"
+    },
+    {
+      "controller_key": "evening_plan_effects_and_burden",
+      "doctor": "The full sequence was completed on three of the five evenings, part of it was used on one, and it was not started on one. What did you notice about its usefulness and its burden?",
+      "exchange_id": "v2_e05",
+      "patient": "When I walked, it felt like a real pause, and coming back to the dishes was less jarring. I still noticed the urge, though. Across the week, the urges did not seem less common or obviously weaker, and nothing changed with the coffee urges. On the night when I was especially tired, the walk felt like one more job. It was not a huge burden, but I noticed it. Nothing unexpected happened, and I did not smoke on any of those five evenings.",
+      "stage": "evening_plan_effects_and_burden"
+    },
+    {
+      "controller_key": "evening_plan_appraisal",
+      "doctor": "You reached the smoking outcome on all five evenings, but the routine was only partly carried out, so we cannot say it caused that outcome. It did provide a useful break on three nights and became mildly burdensome when you were very tired. How does that summary sit with you?",
+      "exchange_id": "v2_e06",
+      "patient": "That sounds right. At home after dinner, the walk was useful because I got an actual break and still went back to clean. I could not tell that it changed the craving itself. It would not make sense for coffee, work, or every meal. I also still do not want to be required to throw the cigarettes away or turn all my routines into things I have to do correctly.",
+      "stage": "evening_plan_appraisal"
+    },
+    {
+      "controller_key": "lapse_plan_opportunity_and_testing",
+      "doctor": "What happened this week with the boundary we made for the first cigarette, if that situation arose?",
+      "exchange_id": "v2_e07",
+      "patient": "It never arose because I did not smoke. I did not have to leave a smoking place, stop after one cigarette, or keep myself from buying a pack afterward. I did not keep a daily record or send a message, and I knew I was not required to. I remembered the boundary once during an urge, but I was not about to smoke then. It did not feel burdensome.",
+      "stage": "lapse_plan_opportunity_and_testing"
+    },
+    {
+      "controller_key": "lapse_plan_appraisal",
+      "doctor": "Because there was no first cigarette, the lapse steps were not tried. Remaining smoke-free is important, but this week cannot tell us whether those steps would contain a lapse. How do you feel about keeping the boundary available?",
+      "exchange_id": "v2_e08",
+      "patient": "I still like the idea of not letting one cigarette turn into buying a pack. I just do not want the plan credited for a situation that never happened. I also do not want a log or a clinic message added as a rule later.",
+      "stage": "lapse_plan_appraisal"
+    },
+    {
+      "controller_key": "historical_lapse_context",
+      "doctor": "We are keeping that boundary because of what happened before. You smoked one cigarette, treated the next one as if it did not matter, smoked again with coffee the following morning, bought a pack after work, and returned to daily smoking over roughly a week. That history identifies a sequence worth interrupting, but it does not predict that every future lapse will follow it. Does that match your understanding?",
+      "exchange_id": "v2_e09",
+      "patient": "Yes. That is how it went before, so one cigarette deserves attention. Still, another time would not have to unfold in exactly the same way.",
+      "stage": "historical_lapse_context"
+    },
+    {
+      "controller_key": "historical_cessation_aid_update",
+      "doctor": "You had previously found that waiting ten minutes could help you get through an urge. Did you use that ordinary delay at any point this week?",
+      "exchange_id": "v2_e10",
+      "patient": "Yes. One morning, the first sip of coffee brought the urge on. I waited for about ten minutes, and by then it had settled. I did not smoke.",
+      "stage": "historical_cessation_aid_update"
+    },
+    {
+      "controller_key": "recent_urge_chain",
+      "doctor": "Tell me the full story of the most recent stronger urge.",
+      "exchange_id": "v2_e11",
+      "patient": "It was last night while I was putting dishes away after dinner. I felt tired and a little restless, but I was not upset or falling apart. I wanted a proper break and some sign that dinner and cleaning were over. I thought a cigarette would make that change easier. The cigarettes were in the hall cupboard rather than beside me, and no one offered me one. I went for the walk instead. Then I came back and finished the kitchen. The walk gave me a pause and changed what I was doing for a while.",
+      "stage": "recent_urge_chain"
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "recent_urge_chain_followup_1",
+      "stage": "recent_urge_chain",
+      "doctor": "What did you notice afterward or the next day?",
+      "patient": "I was still tired afterward, and the cleaning still needed to be done."
+    },
+    {
+      "controller_key": "coffee_cue_comparison",
+      "doctor": "How does the urge with coffee compare with the tired, after-dinner urge?",
+      "exchange_id": "v2_e13",
+      "patient": "They overlap, but they are not quite the same. With coffee, the first sip seems to make my hands expect a cigarette, and the morning feels unfinished without one. I waited around ten minutes, and it eased. I could not find some big feeling underneath it. Coffee definitely sets it off, but I doubt that coffee explains every urge.",
+      "stage": "coffee_cue_comparison"
+    },
+    {
+      "controller_key": "underlying_pattern_and_uncertainty",
+      "doctor": "What does a cigarette seem to provide in those moments, in your own everyday experience?",
+      "exchange_id": "v2_e14",
+      "patient": "It is mostly the familiar routine. It gives my hands something to do and marks the point where one part of the day ends. It also feels like permission to take a break. Being tired makes that stronger after dinner. I do not know that there is some deeper reason, and I am not sure the explanation is identical every time.",
+      "stage": "underlying_pattern_and_uncertainty"
+    },
+    {
+      "controller_key": "changed_factors_and_future_risk",
+      "doctor": "What seems different now from the last visit, and what still concerns you?",
+      "exchange_id": "v2_e15",
+      "patient": "The cigarettes are not right at hand anymore because they are in the hall cupboard. Moving them made it less automatic to reach for one, although I know exactly where they are and could still go to a nearby shop. The urges, irritability, and restlessness do not seem clearly different. The walk was useful only in the after-dinner setting. I am still worried that, after another week or two, I might stop being careful and tell myself one cigarette does not count.",
+      "stage": "changed_factors_and_future_risk"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "Here is my current understanding of the week. You remained smoke-free, continued functioning at work and home, and had brief, manageable urges with mild irritability and restlessness that did not clearly improve or worsen. It provided a real break but did not clearly reduce cravings and was mildly burdensome when you were exhausted. We still cannot separate exactly how much tiredness, habit, transition, wanting a break, and access contribute on each occasion. What needs correcting?",
+      "exchange_id": "v2_e16",
+      "patient": "That is close. I would put more weight on the walk giving me a proper break at home, even though the urge itself did not seem different. Having the cigarettes farther away stopped the immediate reaching, but I still notice that they are available. Coffee and the tired evening feeling are connected to habit in different ways. I cannot say either plan changed the cravings overall.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_bounded_options_and_objection",
+      "doctor": "I do not recommend repeating the walk with more effort, because it helped as a break but did not clearly alter the urge and sometimes became another chore. You would keep the cigarettes in the cupboard, finish the coffee, and then begin the usual morning activity. It requires no forms, purchases, equipment, or help from another person, and it carries no promise that cravings will decrease. What is your reaction to that recommendation?",
+      "exchange_id": "v2_e17",
+      "patient": "I do not want to replace the walk with another evening routine that I have to get right. When I am exhausted, sitting somewhere with music could feel like one more assignment. I also need the coffee part kept very narrow. I do not want changing one cup to spread into managing my whole morning or every coffee.",
+      "stage": "initial_bounded_options_and_objection"
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "initial_bounded_options_and_objection_followup_1",
+      "stage": "initial_bounded_options_and_objection",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I might tolerate a limited version, but I will not promise that it will make the urge smaller."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your concern changes my recommendation. For the next week, use an evening break only when you are at home, tiredness is part of the urge, and you truly want a pause. Do not set up a special break on evenings when the tired-and-needing-a-pause pattern is absent. If moving the coffee is impractical on a particular morning, keep the cigarettes out of reach, leave the old smoking position after the coffee, and use the familiar ten-minute wait. How usable is this revised plan?",
+      "exchange_id": "v2_e19",
+      "patient": "I can try moving only my first coffee at home for one week. In the evening, I will take a break only when I am tired and honestly want one. I can make the kitchen safe first and go back to the cleanup afterward. The walk can stay optional. If a break feels pointless, I will just deal with the cleanup without calling the evening ruined. I am not saying the urges will improve. I also do not agree to disposal, records, or required messages. The cigarettes can remain sealed outside the kitchen, and I will not carry them.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "same_day_lapse_boundary",
+      "doctor": "The separate lapse boundary remains available, but we are not treating it as effective based on this week. If you smoke one cigarette, the immediate aim is to stop there, leave the smoking setting, avoid a second cigarette that day, and avoid buying a pack when it is reasonably safe and possible. You would then interrupt the old next-morning and after-work sequence, return to the next smoke-free routine, and bring the event to review without treating it as the end of the attempt. Calling the clinic sooner remains your choice rather than a requirement. Is that boundary still acceptable?",
+      "exchange_id": "v2_e20",
+      "patient": "Yes, I can keep that in mind. If I smoke one, I will try to leave, not smoke a second one, and not buy a pack that day when I reasonably can. I will also try not to slide into the old coffee-and-after-work pattern. Then I can return to not smoking and tell you what happened at the review. I cannot guarantee that I will never smoke. That is outside the plan I am willing to try.",
+      "stage": "same_day_lapse_boundary"
+    }
+  ],
+  "doctor_close": "You remained smoke-free this week. For the next seven days, the active cue change is limited to the first coffee at home, while an evening break is optional and reserved for times when you are tired and truly want one. There is no required disposal, record, or message. We will review what happened, including anything that was burdensome or did not help, and revise the plan rather than asking you to try harder.",
+  "patient_close": "Yes, that is what I am willing to do for the next week. I will move only my first coffee at home, and I will take an evening break only when I am tired and really want one. The walk is optional. The sealed cigarettes can stay in the hall cupboard, and I will not carry them. That is outside the plan I am willing to try. I can try the agreed step, but I may still smoke. Whether it changes the craving is still uncertain. I will come back and tell you what the week was actually like, including anything that did not help."
+}

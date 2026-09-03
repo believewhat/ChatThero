@@ -1,0 +1,122 @@
+{
+  "patient_id": "pt_2bbdea50e8438040",
+  "profile_id": "pt_2bbdea50e8438040",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "It is good to see you again. Please tell me what happened with smoking and with the steps we agreed to try.",
+      "exchange_id": "v2_e01",
+      "patient": "I smoked one cigarette at work after a pressured call. A coworker offered it, and I took it. I did not use the steps before I smoked, but I stopped at one and did not buy a pack.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "Before we examine that episode, how have you been doing on cigarette-free days in your daily life and in terms of feeling safe?",
+      "exchange_id": "v2_e02",
+      "patient": "The cravings still come and go. They mostly show up when work is stressful or somebody nearby is smoking. I was more short-tempered after the work problem, although I cannot tell whether that came from nicotine or from the situation. I have not felt restless or depressed. I am sleeping and eating normally, my concentration is okay, and I am handling my usual responsibilities. I was tense and annoyed, but I still felt in control and safe. I did not think about hurting myself or anyone else.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "work_plan_opportunity_and_steps",
+      "doctor": "Let us review the work plan on its own. Please walk me through what happened when the deadline changed and how far you got with the agreed steps.",
+      "exchange_id": "v2_e03",
+      "patient": "The deadline changed while I was on a live call, so I could not stop and sort anything out. When the call finally ended, a second urgent request was waiting, and I was already jumping between tasks. I kept answering whatever seemed loudest. I never chose one priority in the system, replied in the deadline thread, stayed with one task for twenty minutes, or wrote down what I was putting off.",
+      "stage": "work_plan_opportunity_and_steps"
+    },
+    {
+      "controller_key": "work_plan_fit_and_appraisal",
+      "doctor": "The live call and the next urgent request left no opening to start the work sequence. The plan was not started because of poor access in that moment, so it tells us about fit but not whether prioritizing would have reduced the pressure. How usable does the plan seem to you now?",
+      "exchange_id": "v2_e04",
+      "patient": "It did not add work because I never actually did it. Still, there was no room for it while the call was going on and everything kept changing. I stayed stuck in reaction mode and did not feel any less boxed in. The idea makes sense when things are calmer, and I do not think prioritizing is pointless. At that moment, though, it felt like one more thing I could not squeeze in.",
+      "stage": "work_plan_fit_and_appraisal"
+    },
+    {
+      "controller_key": "cigarette_episode_and_plan_use",
+      "doctor": "Now please take me through the smoking episode from the earliest sign you remember.",
+      "exchange_id": "v2_e05",
+      "patient": "The deadline mess was still hanging over me. My jaw got tight, I kept checking the clock, and I felt trapped at the desk. After the call, I headed toward the place where people smoke. A coworker offered me a cigarette, and I took it right away. I did not stop at the jaw tension, go for the walk, wait at my desk, or contact my sister. Then I smoked it.",
+      "stage": "cigarette_episode_and_plan_use"
+    },
+    {
+      "controller_key": "cigarette_effects_and_plan_appraisal",
+      "doctor": "Tell me what the cigarette changed, what remained unchanged, and how reachable the interruption steps felt by then.",
+      "exchange_id": "v2_e06",
+      "patient": "I calmed down for a few minutes, mostly because I was outdoors and nobody was asking me to work. I still cannot separate what came from nicotine from what came from leaving the desk. The deadline and the amount of work were exactly the same afterward. I did not use the planned steps. My sister was not a burden because I never texted her, but remembering several things once I was already walking toward the smokers did not feel realistic. A walk could still be useful if I caught the tight jaw sooner. This time I did not.",
+      "stage": "cigarette_effects_and_plan_appraisal"
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "cigarette_effects_and_plan_appraisal_followup_1",
+      "stage": "cigarette_effects_and_plan_appraisal",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "I did manage to stop after that cigarette, return inside, and avoid buying a pack."
+    },
+    {
+      "controller_key": "lapse_meaning_and_recovery",
+      "doctor": "I would describe the cigarette as a lapse, not a return to regular smoking. The planned interruption was not started before smoking, but afterward you successfully kept the episode from continuing. What did you do that helped it stop there?",
+      "exchange_id": "v2_e08",
+      "patient": "I was disappointed, but I did not tell myself that I had ruined everything. The cigarette felt like a warning. I went back to the task instead of searching for another one, and I decided not to buy a pack. Since I did not take cigarettes home, it was harder for the moment to keep going.",
+      "stage": "lapse_meaning_and_recovery"
+    },
+    {
+      "controller_key": "other_contexts_and_underlying_pressure",
+      "doctor": "Please tell me how smoking has or has not come up outside that work episode and what you were seeking when you accepted the cigarette.",
+      "exchange_id": "v2_e09",
+      "patient": "It has not come up anywhere else. I have not smoked while driving, at home, or because I was drinking. It still seems connected to work, although coworkers who smoke make saying yes much easier. I wanted to get away from the interruptions and from feeling responsible for the next problem while several things were unfinished. I wanted a few minutes when nobody needed me. I do not know whether the cigarette calmed me or whether being outside and stopping work did most of it. It was about the situation, not about what I think of myself.",
+      "stage": "other_contexts_and_underlying_pressure"
+    },
+    {
+      "controller_key": "change_since_prior_visit_and_boundaries",
+      "doctor": "Looking back at the episode from our last visit and this one, what has changed for you and what remains the same?",
+      "exchange_id": "v2_e10",
+      "patient": "The lead-up was almost the same. A deadline changed, my jaw tightened, I watched the clock, and I felt stuck. This time I did not buy a pack or smoke more afterward. I still tend to notice too late, and several steps are hard to remember once everything speeds up. I still want cigarettes gone, but I cannot promise that I will never smoke or that I will become nicotine-free. I do not want vaping included. I also will not discuss my smoking at work, and I want contacting my sister to remain optional.",
+      "stage": "change_since_prior_visit_and_boundaries"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "Here is how I am organizing what we know. The clearest route to a cigarette still begins with work overload or an interruption. Because neither approach was actually used at the relevant time, we cannot judge whether either one would have helped. We can separately recognize that returning to work, stopping at one cigarette, and not buying a pack kept the episode contained, even though that was not an effect of the planned techniques. What would you change in that understanding?",
+      "exchange_id": "v2_e11",
+      "patient": "You have it mostly right. I want to be clear that I did not ignore the steps because the goal does not matter to me. Things were moving too fast for them. Stopping after one and not buying a pack was better than last time, but the work pressure is still there.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "approach_one_initial_proposal",
+      "doctor": "I want to recommend a more event-based response to the work overload because the previous sequence could not begin during the live call. When a pressured call involving a changed deadline or new urgent demand ends, use the task system already open at your workstation. A message would be sent in the existing thread only when another person truly needs to decide between priorities. How does this recommendation land with you?",
+      "exchange_id": "v2_e12",
+      "patient": "It still feels like a lot when I am already overloaded. Making one more decision or sending another message could become part of the problem. I do not want this to feel like a new test of how well I perform.",
+      "stage": "approach_one_initial_proposal"
+    },
+    {
+      "controller_key": "approach_two_initial_proposal",
+      "doctor": "For the smoking pathway, I recommend protecting the break before you reach the coworkers who smoke. The main cue would be the end of the pressured call, before you begin walking toward the smoking area, with jaw tension or clock-checking as earlier cues when you notice them. I would revise it if the pause drew attention, kept you near smokers, or did not feel like a real break. What concerns you about using it at work?",
+      "exchange_id": "v2_e13",
+      "patient": "I do not want a break that is obvious enough to make people wonder what I am doing. I also do not want these two plans turned into a scorecard.",
+      "stage": "approach_two_initial_proposal"
+    },
+    {
+      "controller_key": "material_revision_work_plan",
+      "doctor": "That concern matters. After the live call ends, mark only one next task and one deferred task with a review time in the system you already use, and then begin the next task for five minutes. If the system is unavailable, make the single next-task choice mentally or in the task location already in use, and begin the item with the greatest consequence without adding documentation. Does this shorter handoff fit better?",
+      "exchange_id": "v2_e14",
+      "patient": "Yes, it feels less like I am adding a whole routine to my job. I could probably do it after the call ends. I still cannot promise that every situation will leave room for it.",
+      "stage": "material_revision_work_plan"
+    },
+    {
+      "controller_key": "material_revision_cigarette_plan",
+      "doctor": "I am also revising the smoking response so it does not rely on a visible walk or an explanation to anyone. The end of the pressured call will be the main trigger, before you start toward the smokers. Jaw tension and clock-checking remain backup cues. You will not need a phone, a message to your sister, or a long sequence. Are you willing to try this revised response and the shorter work handoff for two weeks as a check on fit rather than as a scorecard?",
+      "exchange_id": "v2_e15",
+      "patient": "Yes, I can try them for two weeks, especially after a changed deadline or a pressured call. I can also use the tight jaw if I notice it soon enough. I am not sure that I always will. I can try it without predicting the outcome.",
+      "stage": "material_revision_cigarette_plan"
+    },
+    {
+      "controller_key": "bounded_trial_and_review",
+      "doctor": "For the next two weeks, the work step will begin only after a meaningful call or deadline change, and the smoking step will use one discreet five-minute pause before movement toward smokers whenever that is possible. We will examine whether you noticed the end of the call or an earlier cue, whether the shorter handoff reduced switching or trapped feelings, whether the pause provided a genuine break, whether offers were accepted, whether any cigarettes were smoked, and whether a pack was bought or carried. Does this review plan respect the limits you have set?",
+      "exchange_id": "v2_e16",
+      "patient": "Yes, it does. I can tell you what I noticed, what I managed to do, and where there was no room for it. I am comfortable trying it as long as missing a step is not automatically treated as a lack of effort.",
+      "stage": "bounded_trial_and_review"
+    }
+  ],
+  "doctor_close": "Agreed. We will review the circumstances, what was actually used, and what followed without treating the number of cigarettes as a judgment about you. Vaping will stay unchanged unless you decide later that you want to discuss it. We can stop here for today.",
+  "patient_close": "That sounds fair. I can give it a try, but I still want us to look at whether it works in the actual situation instead of assuming I should have tried harder."
+}

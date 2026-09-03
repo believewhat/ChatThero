@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_af44aa96dda26d8f",
+  "profile_id": "pt_af44aa96dda26d8f",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "followup_opening",
+      "doctor": "Welcome back. Tell me how smoking has gone and what happened when the work step came up.",
+      "exchange_id": "v5_e01",
+      "patient": "Smoking is pretty much unchanged. It is usually four or five cigarettes on most days. I did take one break that helped a little. I tried the work step when it came up, and I can tell you what happened.",
+      "stage": "followup_opening"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Please bring me up to date on when you first smoke, when you most recently smoked, and any tobacco, nicotine products, or cessation medication you have used since our last visit.",
+      "exchange_id": "v5_e02",
+      "patient": "I usually have the first cigarette between thirty and sixty minutes after waking. The last one was around lunchtime today. Since the last visit, I have not vaped or used cigars, chewing tobacco, nicotine pouches, a patch, nicotine gum, or cessation medication. The patch and gum are still the only nicotine products I have ever tried.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "How have you been affected overall when you postpone or miss a cigarette?",
+      "exchange_id": "v5_e03",
+      "patient": "The cravings come in waves, but I can handle them, and they usually pass in about ten minutes. I get a little sharper with my partner when I put off smoking, though I am not especially restless. Sleep and mood have mostly been okay. Some evenings I eat more. I can concentrate unless I get bogged down in the project, and I am still managing work and my regular responsibilities. I have not felt unsafe, had a severe mood change, or thought about harming myself.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "prior_work_component_review",
+      "doctor": "It sounds as though the work sequence added mental load at the very time you had the least room for it. Please walk me through what you actually did when the work blockage occurred.",
+      "exchange_id": "v5_e04",
+      "patient": "It came up on a couple of afternoons. I was mostly by myself, staring at the revisions that had come back and reading the same parts again. I could not tell what needed to happen first. One time I stopped rereading and looked over the revisions, but none of them stood out clearly enough to choose. I never did the fifteen-minute work period. Most of the time I went back to rereading or just carried on with ordinary work. I could not notice any difference in how stuck or pressured I felt, how long it took, or whether I wanted a cigarette.",
+      "stage": "prior_work_component_review"
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "prior_work_component_review_followup_1",
+      "stage": "prior_work_component_review",
+      "doctor": "What happened on the work side of it?",
+      "patient": "Picking one felt like another decision I could get wrong. There was too much to remember, and it felt more like being graded on my work than being helped. I did not get far enough with it to find out whether it could help."
+    },
+    {
+      "controller_key": "prior_smoking_component_review",
+      "doctor": "You were able to interrupt the movement toward smoking once. Please take me through that occasion and what you noticed afterward.",
+      "exchange_id": "v5_e06",
+      "patient": "I had that moment several afternoons. Sometimes I stayed at work, and sometimes I went outside and smoked. I was not watching every urge, and I did not take the break each time. On one occasion, I reached toward my bag but went into the kitchen instead. I stayed there for about ten minutes without looking at the screen, doing project work, or smoking. Then I went back to work. I still smoked later that afternoon. Being away from the screen helped, and I felt less wound up for a few minutes.",
+      "stage": "prior_smoking_component_review"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "prior_smoking_component_review_followup_1",
+      "stage": "prior_smoking_component_review",
+      "doctor": "What was happening physically at that point?",
+      "patient": "It worked as an ordinary break, but I could not tell that the craving changed or that I smoked fewer cigarettes. Most of the other times, I skipped it. I left the pack where it was, recorded nothing, and did not make myself do a particular activity."
+    },
+    {
+      "controller_key": "early_warning_and_other_coping",
+      "doctor": "What do you notice as the episode begins, and what do you ordinarily do that can create some distance from the screen?",
+      "exchange_id": "v5_e08",
+      "patient": "I start reading the same thing over and checking the time. My shoulders tighten, and I feel exhausted and wound up at once. Mostly, I just want to get away. Getting up from the desk, having some water, or going for a short walk can give me a little breathing room. This week, the break without the screen helped the most, but I have no idea whether it affected my smoking.",
+      "stage": "early_warning_and_other_coping"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "How has smoking unfolded since the earlier period when you were not smoking?",
+      "exchange_id": "v5_e09",
+      "patient": "It did not stop after one cigarette. I have kept smoking on most days.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "historical_medication_and_nicotine_use",
+      "doctor": "For the historical record, please describe what happened with the patch and nicotine gum and identify the cessation medications or lozenges you have never tried.",
+      "exchange_id": "v5_e10",
+      "patient": "I wore the patch every day for about four days. My skin got itchy, and I had unusually vivid dreams, so I stopped before I knew whether it was helping. I used nicotine gum here and there for about a week, but it made me queasy. I probably chewed it the same way I would chew ordinary gum, and I never used it regularly. I have never tried varenicline, bupropion, or nicotine lozenges.",
+      "stage": "historical_medication_and_nicotine_use"
+    },
+    {
+      "controller_key": "current_reasons_and_uncertainty",
+      "doctor": "What matters most to you now about changing your smoking, and what remains uncertain about the afternoon pattern?",
+      "exchange_id": "v5_e11",
+      "patient": "I hate the smell, and the money bothers me. I am also afraid the number could start climbing. I would like to get back toward not smoking, although I am not saying I will have none today. I still cannot sort out whether the bigger issue is being alone, dealing with this project, or having no idea which task comes first. The break might keep being helpful, but maybe not if it turns into a routine I have to perform correctly.",
+      "stage": "current_reasons_and_uncertainty"
+    },
+    {
+      "controller_key": "concrete_recent_smoking_sequence",
+      "doctor": "Please describe one recent smoking episode from the first thing you noticed until you had the cigarette.",
+      "exchange_id": "v5_e12",
+      "patient": "Earlier this week, I was alone working in the afternoon after my manager sent back more revisions. I kept going over the same section and could not work out what came first. I looked at the clock and thought I was getting nowhere. My shoulders tightened. I was tired, keyed up, and irritated. The idea of a cigarette came before the craving got very strong. At that point, smoking meant I could leave the project alone for about ten minutes. I would not have to solve anything, and I could get away from the screen and focus on something else.",
+      "stage": "concrete_recent_smoking_sequence"
+    },
+    {
+      "exchange_id": "v5_e13",
+      "controller_key": "concrete_recent_smoking_sequence_followup_1",
+      "stage": "concrete_recent_smoking_sequence",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "The pack was right there in my bag, so I took it outside and smoked most of one cigarette."
+    },
+    {
+      "controller_key": "concrete_smoking_sequence_effects",
+      "doctor": "What was different immediately afterward, and what problem was still waiting for you?",
+      "exchange_id": "v5_e14",
+      "patient": "My shoulders eased a bit, and I was not quite as wound up for a few minutes. Being away from the screen was part of that. When I came back, the revisions were still confusing. I still did not know what decision came next, and smoking had not fixed the work problem.",
+      "stage": "concrete_smoking_sequence_effects"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "Let me make sure I have this right. Tension, irritation, and a need to leave the screen build, and the nearby pack makes the transition to smoking easy. Smoking gives you a brief break, another focus, and some physical relief, but it does not settle the revisions. In contrast, you completed the screen-free pause once. How well does this picture match your experience?",
+      "exchange_id": "v5_e15",
+      "patient": "It is close. When I get stuck, I want out for a few minutes, and both smoking and the kitchen break loosen me up a little. The kitchen break was easier to live with than the work idea, but I still smoked later. With the work part, I got as far as looking and then froze over what to pick. Having the pack nearby calms me down; I am not keeping it there because I have decided I want to carry on smoking. I still cannot tell which part of the situation is driving this most.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "initial_planning_options_and_objection_off_table_ack",
+      "doctor": "You have already been clear that the option involving moving the pack or changing access does not fit, so I am taking it off the table. What does the next step need to be like instead?",
+      "exchange_id": "v5_e16",
+      "patient": "At this point, I need to understand the choice without taking on several tasks.",
+      "stage": "shared_decision_after_prior_rejection"
+    },
+    {
+      "controller_key": "revised_work_route",
+      "doctor": "That version put too much on you at once. Let’s make the next step smaller. When work starts looping, choose one visible next task in your usual system and begin there. If it cannot be done safely in that moment, use no substitute and move on. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. What would you change to make that workable this week?",
+      "exchange_id": "v5_e17",
+      "patient": "That is closer to something I could try. Using my usual work list for one clear next step feels manageable. I need it to stay optional rather than become another routine.",
+      "stage": "revised_work_route"
+    },
+    {
+      "controller_key": "revised_smoking_route",
+      "doctor": "The early-thought cue also remains dropped because monitoring it repeatedly became burdensome. Take an ordinary non-work break for roughly one natural craving wave, which for you is usually around ten minutes, without timing it precisely or trying to force the craving to change. You do not have to use the pause every time or count the opportunities; one usable occasion is enough to discuss. How does this revision sit with you?",
+      "exchange_id": "v5_e18",
+      "patient": "I could go to the kitchen and take a normal break. Please keep it simple rather than turning it into something I have to record.",
+      "stage": "revised_smoking_route"
+    },
+    {
+      "controller_key": "bounded_plan_confirmation",
+      "doctor": "Here is the version we’ve settled on. Use your normal work list to choose one doable action when the task starts to feel blocked. When the plan does not fit the moment, let it go and tell me what got in the way. At the next visit, we’ll look at whether the step fit the situation and what followed. Does that match what you are willing to try?",
+      "exchange_id": "v5_e19",
+      "patient": "The workable piece is starting one concrete task without reorganizing everything. That feels clearer than several steps at once.",
+      "stage": "bounded_plan_confirmation"
+    }
+  ],
+  "doctor_close": "Let’s finish with that. Keep the experiment limited to the one practical action. We’ll review the actual situation rather than judge the result.",
+  "patient_close": "All right. I can try the small work action without turning it into a larger plan. We can use the next visit to decide what to do with it."
+}

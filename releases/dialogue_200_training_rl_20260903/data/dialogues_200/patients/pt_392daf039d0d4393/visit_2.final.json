@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_392daf039d0d4393",
+  "profile_id": "pt_392daf039d0d4393",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_overview",
+      "doctor": "Tell me how smoking has gone since our last meeting and what you have noticed most.",
+      "exchange_id": "v2_e01",
+      "patient": "I did some of what we planned. Things seemed a little different for a short while, and then I drifted back toward normal. The mornings went different ways, and I used some of the work steps once.",
+      "stage": "opening_and_interval_overview"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "What does your smoking look like now, including your usual daily amount and the timing of your first cigarette?",
+      "exchange_id": "v2_e02",
+      "patient": "I still smoke every day. Most days it is around ten cigarettes, sometimes twelve, and it can get close to fifteen on a terrible workday. I usually smoke within half an hour of waking. On work mornings, it may be ten or fifteen minutes after I make coffee. My total amount has not really gone down. Cigarettes are the only tobacco product I use; I do not use cigars, chewing tobacco, nicotine pouches, vaping products, or any similar products.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "morning_plan_opportunities_and_steps",
+      "doctor": "Please take me through what happened with the morning plan on each of the three selected days.",
+      "exchange_id": "v2_e03",
+      "patient": "Coffee happened on all three mornings. Monday, I left the pack in the fixed place away from the coffee and kept it out of my pocket. I drank the coffee in the different spot, waited five minutes, and then smoked. Wednesday, I moved the pack and waited, but I was in a hurry and had my coffee where I normally do. Friday, I forgot the whole setup and put the pack in my pocket as usual.",
+      "stage": "morning_plan_opportunities_and_steps"
+    },
+    {
+      "controller_key": "morning_plan_effects_and_outcome",
+      "doctor": "What did you notice on the two mornings when you followed at least some of the plan?",
+      "exchange_id": "v2_e04",
+      "patient": "Within a couple of minutes, I was very aware that I wanted a cigarette. I got fidgety, tightened my jaw, and kept thinking that I should just smoke and start the day. On Monday, smoking felt a little more like something I chose instead of something that happened automatically, but I did not want it any less. Wednesday felt much the same. I was snappier early in the morning, and my partner noticed my mood even though they were not checking on the plan.",
+      "stage": "morning_plan_effects_and_outcome"
+    },
+    {
+      "controller_key": "morning_plan_burden_and_appraisal",
+      "doctor": "How workable did the morning setup feel in the middle of your usual routine?",
+      "exchange_id": "v2_e05",
+      "patient": "I could do it on those two mornings, but it was fiddly. Before work, remembering the pack location, sitting somewhere else with the coffee, and waiting even five minutes felt like too much fuss. I cannot honestly say my craving changed. Maybe I noticed the routine more, but that did not feel important enough to keep doing. Once I forgot on Friday, I went back to normal.",
+      "stage": "morning_plan_burden_and_appraisal"
+    },
+    {
+      "controller_key": "empathy_after_morning_effort",
+      "doctor": "You completed all the planned steps on Monday and used part of them on Wednesday despite the inconvenience and irritability. On Friday, the plan was not started because you forgot; that says nothing about how much you care.",
+      "exchange_id": "v2_e06",
+      "patient": "Yes, that is fair.",
+      "stage": "empathy_after_morning_effort"
+    },
+    {
+      "controller_key": "work_plan_opportunities_and_steps",
+      "doctor": "Tell me what happened when work pressure brought up an opportunity to use the work plan.",
+      "exchange_id": "v2_e07",
+      "patient": "It came up on Tuesday with a spreadsheet. I saw how much was unfinished and caught myself scrolling and walking around. I picked one correction that I could see. Twelve minutes seemed impossible because I already felt behind, so I worked on it for about five minutes instead. Then I went for a cigarette. There was another bad work moment later that week, but the plan did not cross my mind until after I had smoked.",
+      "stage": "work_plan_opportunities_and_steps"
+    },
+    {
+      "controller_key": "work_plan_effects_burden_and_appraisal",
+      "doctor": "What was the experience of doing that five-minute work block and then returning to the rest of the situation?",
+      "exchange_id": "v2_e08",
+      "patient": "At least I began one small correction instead of sitting there stuck. Five minutes was less daunting than sorting through everything, and having one place to begin helped a little. Still, the rest of the spreadsheet felt huge, and I wanted the cigarette the whole time. Even figuring out which correction to choose felt like one more decision when I was behind. After the five minutes, I went outside and smoked. I got my usual quick break, but all the work and the deadline were waiting for me.",
+      "stage": "work_plan_effects_burden_and_appraisal"
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "work_plan_effects_burden_and_appraisal_followup_1",
+      "stage": "work_plan_effects_burden_and_appraisal",
+      "doctor": "What was happening physically at that point?",
+      "patient": "The pressure did not seem much different, and neither did the craving. I followed the shorter part, but I did not do every step of the longer version."
+    },
+    {
+      "controller_key": "empathy_after_work_effort",
+      "doctor": "On Tuesday, you used the planned five-minute fallback and got one correction underway. The later opportunity was not started because you remembered only after smoking. It makes sense that even choosing a task felt like added work when the larger pressure remained.",
+      "exchange_id": "v2_e10",
+      "patient": "Exactly. That is what it was like.",
+      "stage": "empathy_after_work_effort"
+    },
+    {
+      "controller_key": "concrete_recent_smoking_chain",
+      "doctor": "Walk me through the Tuesday episode from the moment the work pressure began until you decided to smoke.",
+      "exchange_id": "v2_e11",
+      "patient": "I was at my desk after lunch with the spreadsheet open and the deadline hanging over me. There were more mistakes than I expected. My shoulders got tight, my jaw clenched, and I felt impatient and boxed in by all the work. Mostly I was thinking that I needed to get away for a minute because I could not face it right then. The cigarette was an escape and a way to calm down briefly. I did not think it would fix the spreadsheet.",
+      "stage": "concrete_recent_smoking_chain"
+    },
+    {
+      "controller_key": "access_action_immediate_effect_and_warning_signs",
+      "doctor": "What happened next, from the early warning signs through what you noticed after smoking?",
+      "exchange_id": "v2_e12",
+      "patient": "The pack was in my jacket pocket, and this had nothing to do with anyone offering or pressuring me. Before I got up, I was scrolling instead of opening the file, pacing, glancing at the pack, and already thinking about smoking. Then I went outside and had one cigarette. For about five minutes, I felt better, mainly because I had left the desk and changed surroundings. The spreadsheet, deadline, and pressure had not moved. The tension came back after I returned, and later I wanted another cigarette.",
+      "stage": "access_action_immediate_effect_and_warning_signs"
+    },
+    {
+      "controller_key": "withdrawal_craving_sequence_and_coping",
+      "doctor": "Describe a recent time when you delayed smoking, including anything you did to get through the wait.",
+      "exchange_id": "v2_e13",
+      "patient": "One morning was the clearest example. A few minutes in, I felt wound up and could not settle myself. My shoulders and jaw tightened, I fidgeted, and I got impatient with my partner. I kept thinking that smoking would stop the agitation so I could get moving. I smoked when the five minutes were up. The urgent part eased for a while, although some irritability was still there. A couple of times I chewed regular gum, and once I got water. Those kept me occupied but barely touched the craving. I also walked to the restroom once, which gave me a brief break.",
+      "stage": "withdrawal_craving_sequence_and_coping"
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "withdrawal_craving_sequence_and_coping_followup_1",
+      "stage": "withdrawal_craving_sequence_and_coping",
+      "doctor": "What else stood out to you?",
+      "patient": "I was not consistent with any of it, and sometimes I remembered only after I was already annoyed."
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What changes do you notice in yourself and your daily functioning when a cigarette is delayed or you smoke less than usual?",
+      "exchange_id": "v2_e15",
+      "patient": "The craving gets loud. I become restless, keyed up, and short with people. My focus slips a little, and I have to read things again, but I can still work. I have not missed work or left other responsibilities undone because of it. My sleeping and eating have stayed about the same. I am still arranging more of my breaks around cigarettes than I want to.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety_and_partner_impact",
+      "doctor": "Tell me about the irritability at its worst, including whether anyone's safety or your relationship with your partner was affected.",
+      "exchange_id": "v2_e16",
+      "patient": "It was unpleasant, but I never felt out of control or unsafe. I have not thought about hurting myself or anybody else. I snapped at my partner on one of those mornings, but I did not threaten them or do anything physical. They were irritated with me and noticed the change in my mood. They were not keeping tabs on whether I did the plan.",
+      "stage": "safety_and_partner_impact"
+    },
+    {
+      "controller_key": "other_smoking_contexts",
+      "doctor": "What patterns, if any, did you notice around smoking in other parts of your routine?",
+      "exchange_id": "v2_e17",
+      "patient": "I am still smoking with coffee, after eating, and while I am on the phone. I drank once or twice between visits, and I think I smoked more on one of those days, but I did not count carefully. I used cannabis on a few evenings and smoked a cigarette afterward once or twice. I still cannot tell whether the cannabis had anything to do with it or whether I would have smoked anyway.",
+      "stage": "other_smoking_contexts"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "Since the last visit, have you used any nicotine-replacement product or prescription medicine intended to help you stop smoking?",
+      "exchange_id": "v2_e18",
+      "patient": "No. I have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion. We did not make a medication or nicotine product plan last time, so I have not had any benefit or side effect from one.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "When the pressure to smoke builds, what seems to be happening underneath it in your actual experience?",
+      "exchange_id": "v2_e19",
+      "patient": "It is usually both wanting the cigarette and having something unfinished hanging over me. A big task with a deadline makes me feel trapped, and I want a few minutes with the pressure turned down. The craving makes it feel urgent, so leaving seems like the quickest move. I do not really know whether work stress starts the urge or the urge makes the work seem worse. It is not about judging myself as a person.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "readiness_reasons_and_interval_meaning",
+      "doctor": "How have these experiences affected the way you think about changing your smoking in the future?",
+      "exchange_id": "v2_e20",
+      "patient": "I still want to stop someday, but I am not choosing a date or promising that I will try to quit now. I am tired of organizing my day around cigarettes. They cost money, my partner hates the smell, and I do not like the craving deciding so much for me. The morning change made me notice that coffee and smoking happen automatically, but there is also a real craving there. At work, doing one small thing got me moving briefly, but it did not make the pressure or the desire to smoke go away.",
+      "stage": "readiness_reasons_and_interval_meaning"
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "readiness_reasons_and_interval_meaning_followup_1",
+      "stage": "readiness_reasons_and_interval_meaning",
+      "doctor": "What happened with smoking after that?",
+      "patient": "Returning to my usual amount does not mean smoking has destroyed my life."
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "You were not attempting abstinence, and the plan allowed you to smoke after the delays. Those cigarettes are therefore not lapses or a relapse. A lapse refers to smoking after someone has stopped or is actively trying not to smoke, and relapse refers to returning to a regular pattern after stopping.",
+      "exchange_id": "v2_e22",
+      "patient": "That makes sense to me. I was never trying to quit during those mornings, and I do not want the week talked about as if I failed.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "Here is how I am organizing what happened. At work, Tuesday included the allowed five-minute fallback and one correction was started before you smoked; the later work opportunity was not tried because you remembered afterward. The brief task action did not clearly reduce the larger pressure, craving, or smoking. Smoking still gave a short change of setting without resolving the work. What needs correcting in that account?",
+      "exchange_id": "v2_e23",
+      "patient": "Most of it is right. I would put more weight on how badly I still wanted the morning cigarette, even when I noticed the choice more. Starting one correction at work helped for a few minutes, but the whole job still felt unmanageable. I also did not give up. I stopped carrying on with steps that felt like too much trouble. We still do not know what, if anything, cannabis has to do with my cigarettes.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "I agree with those corrections. The other involves unfinished work and deadlines creating a trapped feeling, followed by scrolling, pacing, looking at the nearby pack, and anticipating a quick exit. Smoking briefly changes your surroundings, but the task and tension remain. The work fallback got one correction started, yet it did not make the workload manageable or change the next smoking decision. Your present endpoint remains preparation and learning rather than quitting or reducing. What would you change in that summary?",
+      "exchange_id": "v2_e24",
+      "patient": "Yes, that fits. I need the craving to be taken seriously, but I do not want every morning and every work problem turned into an assignment.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "Several points remain unknown: how strong the alcohol association is; the frequency, amount, route, and direction of any cannabis association; whether concentration problems occur only during delayed smoking or also at baseline; what medical history and current medicines would matter in a future cessation assessment; and whether you would eventually prefer gradual reduction or a direct quit attempt.",
+      "exchange_id": "v2_e25",
+      "patient": "Yes. I do not have answers to those things yet.",
+      "stage": "remaining_uncertainties"
+    },
+    {
+      "controller_key": "proposed_bounded_options_and_objection",
+      "doctor": "Based on what happened, I recommend one narrowly limited follow-up plan with a separate response for each of the two established situations. It does not promise lower cravings, less smoking, or abstinence. If progress depends on missing information, you may send one factual question through the normal work channel or record it in the existing work system. End the morning step if the craving becomes too intense or irritability starts affecting your partner. How does that plan sound to you?",
+      "exchange_id": "v2_e26",
+      "patient": "I am still doubtful. The work part sounds like advice about getting more done, not help with smoking. Last time, starting a correction did not change the pressure or whether I smoked. The morning part still sounds like waiting for a cigarette that I want just as badly. I do not want more rearranging, an irritable morning for my partner, a secret quit attempt, or a project where I record everything. The craving feels bigger than these little steps.",
+      "stage": "proposed_bounded_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision_and_clarification",
+      "doctor": "Your objection is consistent with the results, and I do not want to overstate what either part can do. The work step does not treat nicotine craving directly. It should be abandoned if the work remains just as unclear, it adds another decision, it increases the sense of falling behind, or it depends on contacting someone who is unavailable or would make the communication inappropriate or nonprivate. You may end the step as soon as irritability begins affecting your partner. How does that plan sound to you?",
+      "exchange_id": "v2_e27",
+      "patient": "I might be able to live with that if the morning part is only twice and I can quit the step as soon as I get snappy. My partner cannot be involved. I would consider the work part only if the spreadsheet or deadline problem shows up on its own, and I will not push through if it makes me feel even further behind.",
+      "stage": "material_revision_and_clarification"
+    },
+    {
+      "controller_key": "deferred_options_and_no_medication_plan",
+      "doctor": "Those boundaries will remain in place. I am not adding a third routine, breathing practice, applied relaxation, or a tracking requirement. Applied relaxation was previously declined and never attempted, so there is no benefit or adverse effect to assess. I am also not recommending a cessation medication or nicotine product today.",
+      "exchange_id": "v2_e28",
+      "patient": "Good. I do not want breathing homework, another routine, medication, nicotine products, or a record-keeping job added today.",
+      "stage": "deferred_options_and_no_medication_plan"
+    },
+    {
+      "controller_key": "patient_choice_and_bounded_acceptance",
+      "doctor": "My recommendation is therefore limited to two work mornings with the revised urge-and-routine step and one naturally occurring work-pressure episode with the simplified task step. Neither is a quit attempt or a promise that smoking will change. We will examine the morning part for automaticity, craving, irritability, effects on your partner, and burden. Does that match the limit you are willing to accept?",
+      "exchange_id": "v2_e29",
+      "patient": "Yes. I can do the morning version on two work mornings if the coffee stays normal, my partner stays out of it, and I can stop when I start getting snappy. I can also use the work step once if a spreadsheet or deadline situation comes up by itself. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target. I am not counting every cigarette either.",
+      "stage": "patient_choice_and_bounded_acceptance"
+    }
+  ],
+  "doctor_close": "We are limiting the plan to one possible work episode using the simplified task-focused step and two possible work mornings using the revised urge-and-routine step. Smoking remains allowed. At the next visit, we will review what occurred, including burden and effects on your partner, and then decide together whether either part should continue, be materially changed, be replaced, be paused, or remain unresolved.",
+  "patient_close": "Yes, that is what I am agreeing to. I will keep it within those few situations, and I know I can stop either step under the limits we discussed."
+}

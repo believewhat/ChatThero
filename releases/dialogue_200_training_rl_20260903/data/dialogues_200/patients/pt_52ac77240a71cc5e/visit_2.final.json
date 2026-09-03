@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_52ac77240a71cc5e",
+  "profile_id": "pt_52ac77240a71cc5e",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Tell me how the limited smoking plan fit into your week.",
+      "patient": "I gave it a real try. I am smoking about the same, although a few parts helped some. It took more effort than I expected, and once work got badly backed up, it did not do much."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "What has your daily smoking looked like since our last visit?",
+      "patient": "I still smoke every day. It is usually around a pack, perhaps slightly less when the day is easier and more when work is rough. I was not counting closely. The first one is generally within twenty minutes of waking, though I managed to put it off a few times."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "other_nicotine_history",
+      "stage": "other_nicotine_history",
+      "doctor": "Have you used any nicotine or tobacco product besides cigarettes since we met?",
+      "patient": "Cigarettes are still the only tobacco product I use. I sometimes smoke weed, but I keep it separate from tobacco, and that has not changed."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "urge_pause_opportunities",
+      "stage": "urge_pause_opportunities",
+      "doctor": "Walk me through when those two planned urges occurred and where you stored the pack.",
+      "patient": "The morning urge showed up on all seven days, and I had the work urge on each of the five workdays. At home, the pack stayed shut in a cabinet. At work, I put it in a closed drawer instead of my pocket or on top of the desk."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "urge_pause_steps",
+      "stage": "urge_pause_steps",
+      "doctor": "What did you actually do when those urges arrived?",
+      "patient": "On four mornings, I went through the whole thing. I kept the pack closed, reminded myself that wanting one did not mean I had to act right then, stood up, drank water, moved around for a couple of minutes, and waited almost seven minutes. Twice, I only drank some water and waited briefly before smoking. After one bad night of sleep, I lit up almost at once. At work, I did the full version three times. I used the short desk version once because I could not get away, and on another day I went straight out to smoke because I was already late."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "urge_pause_effects",
+      "stage": "urge_pause_effects",
+      "doctor": "You used the full and shortened versions in several real situations. What difference did you notice before you decided about smoking?",
+      "patient": "A few cigarettes happened later than they normally would have. One morning I did not smoke then at all, although I had one later. At work, I usually smoked once the pause was over, but I was not grabbing the pack quite so automatically. The wanting did not fade much. Mostly, I had a few minutes to choose. The drawer was mildly annoying, nothing more. Getting up and moving at work felt awkward sometimes, but it did not hurt or cause any physical trouble."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "urge_pause_appraisal",
+      "stage": "urge_pause_appraisal",
+      "doctor": "The morning plan was completed four times, shortened twice, and not started once; the work version was completed three times, shortened once, and not started once. It sometimes interrupted automatic reaching without removing the craving. How tolerable was that tradeoff for you?",
+      "patient": "I could use it, but I would not call it easy. Keeping it to those two times was the reason I could do it at all. Sometimes it gave me a little space or a brief break. It did not change the fact that I want cigarettes through much of the day, and when work feels impossible, I still smoke."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "work_plan_opportunities",
+      "stage": "work_plan_opportunities",
+      "doctor": "How often did a distinct deadline or task create that boxed-in feeling at work?",
+      "patient": "That clearly happened on four days. The fifth day was busy too, but there was not one big moment that stood out as the overload point."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "work_plan_steps",
+      "stage": "work_plan_steps",
+      "doctor": "Tell me what you did with the work item that was already on your screen.",
+      "patient": "On three of those days, I opened the item, worked out what was holding it up, and spent about fifteen minutes doing something real before my usual smoking break. On one of those days, I could not tell which priority came first, so I sent a straightforward question instead. I did not make a worksheet or another list. When I missed the clear moment, I did not try to make it up later."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "work_plan_effects",
+      "stage": "work_plan_effects",
+      "doctor": "What followed after you took that work step?",
+      "patient": "On two days, it got me unstuck. I went out for a cigarette later than usual on those days, and one extra smoking break never happened. On the other two days, I still smoked after dealing with the work item. When the next move was obvious, doing it helped with the stuck feeling, but the craving barely changed. Sending the question helped a little when the priority was unclear, though I stayed tense while waiting for an answer."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "work_plan_burden",
+      "stage": "work_plan_burden",
+      "doctor": "What made that work step harder to use than it sounded?",
+      "patient": "It was definitely less of a burden than the worksheet idea. Still, when everything was piled up, deciding what the main blockage was felt like one more decision. I did not feel blamed, but it took some work. Using the item that was already open was what made it possible."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "The plan helped when a concrete next action was visible, but choosing among competing demands added strain at the point when decisions were already difficult. What is your overall view of its usefulness?",
+      "patient": "When there was one thing I could actually move along, it was worthwhile. At least I dealt with part of the work instead of only getting away from it. The bigger problem is still there, though. Several people can want different things at once, and I often cannot tell whose deadline is supposed to come first."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "future_lapse_safety_net_review",
+      "stage": "future_lapse_safety_net_review",
+      "doctor": "The lapse plan was reserved for a future smoke-free period. Did a smoke-free period begin this week?",
+      "patient": "No. I smoked during the whole week, so I never had a reason to use those steps."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "response_to_effort",
+      "stage": "response_to_effort",
+      "doctor": "That means the lapse plan was not applicable, rather than attempted and ineffective. The active plans were started, with a mixture of full use, shortened use, and missed opportunities. Their limits showed up most strongly during severe work overload, which is a fit issue rather than evidence that you did not put in effort.",
+      "patient": "Yes, that matches my week. If I had enough room to think, I could do the steps. When things were at their worst, they still took over."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "current_withdrawal_and_craving",
+      "stage": "current_withdrawal_and_craving",
+      "doctor": "What happened in your body and attention while you waited to smoke?",
+      "patient": "I wanted a cigarette most of the time anyway. Waiting made me edgy and restless, and my jaw and shoulders tightened. I also got more abrupt with people. The pause helped me hold off, but I still felt unsettled until I smoked."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "sleep_concentration_appetite",
+      "stage": "sleep_concentration_appetite",
+      "doctor": "How have sleep, concentration, and appetite been over this period?",
+      "patient": "My sleep has been uneven, and two nights were especially short. I cannot separate what comes from smoking from what comes from work. I have more trouble concentrating when I delay a cigarette or when the workload has no clear order, and I end up reading emails over again. My appetite seems unchanged."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How are you functioning and staying safe while this is going on?",
+      "patient": "I am still able to work, drive, and take care of ordinary responsibilities. Work takes me longer, and I keep taking extra cigarette breaks. My partner can tell that I am more irritable. I have not thought about hurting myself or anybody else, and I have not reached a point where I could not manage the basics. Nothing urgent has happened physically. I also have not gone through smoking-related symptoms in detail."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "historical_cessation_aids",
+      "stage": "historical_cessation_aids",
+      "doctor": "For an accurate treatment history, have you ever used a nicotine patch, nicotine gum, lozenges, varenicline, or bupropion?",
+      "patient": "I have never used patches, nicotine gum, or lozenges. I have not taken varenicline or bupropion either. Since I never tried them, there were no side effects. I still do not want pills for smoking."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "recent_episode_setting",
+      "stage": "recent_episode_setting",
+      "doctor": "Please take me through the latest time you smoked after using a pause.",
+      "patient": "It was yesterday afternoon while I was at my desk. A new deadline email came in, three items were marked as needing attention, and I was already behind. I had only slept around four or five hours the night before."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "recent_episode_body_emotion",
+      "stage": "recent_episode_body_emotion",
+      "doctor": "What was happening inside you when you saw that email?",
+      "patient": "My jaw tightened. I was restless, irritated, and boxed in all over again. I would not call it panic or depression. It just seemed like there was no space to pause and work out what to do."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "recent_episode_meaning",
+      "stage": "recent_episode_meaning",
+      "doctor": "What did smoking seem able to give you right then?",
+      "patient": "It gave me a reason to stop for five minutes. There was nothing in my head about what sort of person I was. I wanted to step outside the pressure for a minute and avoid choosing which task had to come first."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "recent_episode_access_and_action",
+      "stage": "recent_episode_access_and_action",
+      "doctor": "Describe the sequence from the work problem to the cigarette.",
+      "patient": "The cigarettes were in the closed desk drawer, and no one offered me one. First, I used the work step and sent a question asking which deadline had priority. Then I did the pause. After about seven minutes, I opened the drawer, got the pack, went outside, and smoked."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "recent_episode_immediate_effect",
+      "stage": "recent_episode_immediate_effect",
+      "doctor": "What was different once you had smoked?",
+      "patient": "For a few minutes, I was less tense. I had my break, and my mind went somewhere else. But the email and all the deadlines were waiting for me, and I still had to sort out the priorities. Smoking had not fixed any of that."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "recent_episode_continuation",
+      "stage": "recent_episode_continuation",
+      "doctor": "What happened with smoking during the rest of that day?",
+      "patient": "I had another cigarette while driving home and another after dinner, which is normal for me lately. I cannot say the desk cigarette directly led to those. It was easier to keep going after it, but I was already craving cigarettes, and the whole day was moving in that direction."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "warning_signs_and_coping",
+      "stage": "warning_signs_and_coping",
+      "doctor": "Looking back before that episode, what did you notice building up?",
+      "patient": "For a couple of days, every time I opened my inbox I was saying, \"I need a cigarette.\" I had quit taking even the short walks because I thought I was too busy, and I kept going over the same messages. A ten-minute delay helped me once. The brief pause and moving around carried me through the first few minutes. Going around the block or calling my sister was still not practical while I was sitting at work."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "What made that particular work situation so difficult to sit with?",
+      "patient": "There was too much to do, the deadlines were competing, and nobody had made the order clear. I felt as if I had to manage the mess by myself. Being alone played some part, but not as much as the workload and knowing the cigarettes were right there. The lack of sleep probably made me less able to stand it, although I cannot tell by how much."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "new_or_changed_factors",
+      "stage": "new_or_changed_factors",
+      "doctor": "What else, if anything, has changed since the previous visit?",
+      "patient": "Work is still heavy, and my sleep has been worse on certain nights. I moved the pack, but the amount I smoke has not shifted much overall. I have not begun any medicine or nicotine product. My cannabis use remains occasional and separate from tobacco. I cannot point to a change in my drinking, and we still have not discussed that pattern in detail."
+    },
+    {
+      "exchange_id": "v2_e28",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "My working summary is that you continue to smoke daily, generally around a pack on an ordinary day, with craving present even when work is calm. The access-and-pause plan was completed in some selected moments and only partly used or not started in others. It reduced automatic reaching, produced several delays, and was followed by one skipped morning cigarette, but it usually did not reduce craving or prevent smoking. That makes it partially helpful and usable with effort, rather than either wholly effective or wholly ineffective. The work plan also had a mixed outcome: it sometimes moved or clarified a real task and was associated with one fewer extra break, but its decision step became burdensome when several deadlines had no stated priority. In yesterday's episode, both planned components were completed before you smoked. The brief relief therefore does not show that the plans were never used; it shows that they did not resolve the competing workload or the continuing craving in that situation. Poor sleep may have increased the strain, but its independent effect remains uncertain. Immediate access still made smoking easy, and work pressure appears more influential than being alone. We cannot yet rank access, solitude, coworker offers, and the need for permission to pause across settings. The later cigarettes followed your current usual pattern, so we cannot conclude that the first one caused them. This is not a judgment about your character or a diagnosis. Exact smoking variation, sleep's role, detailed alcohol and cannabis patterns, medical history, and smoking-related physical symptoms also remain open. What needs correcting in that summary?",
+      "patient": "Most of it sounds right. I just do not want the work part to become the whole explanation, because I want cigarettes on quiet days too. Pausing let me make a choice, but most times I went ahead and smoked. The work step was helpful only when I could see what to do next. If nobody had set the priorities, it did not help nearly as much. Work and having the pack nearby mattered more than being alone. I am still unsure what sleep adds."
+    },
+    {
+      "exchange_id": "v2_e29",
+      "controller_key": "initial_plan_options_and_objection",
+      "stage": "initial_plan_options_and_objection",
+      "doctor": "That correction is important. The week suggests that the work bottleneck and the waking sequence need different adjustments, while a routine for constant craving would be too broad. I recommend one bounded preparation plan with a work component and a morning component. For five workdays, at the first point when you reread an email or feel boxed in, you would stay with the open item, choose the clearest stated deadline, ask the responsible person for clarification if no priority is evident, and spend about ten minutes on the next visible action. There would be no worksheet, continuing list, or catch-up work, and the purpose would be to move a real task before some extra smoking breaks rather than to erase craving. For seven mornings, the pack would remain closed in the home cabinet and stay out of the bedroom and the first place where you get ready. At the first morning urge, you would complete one ordinary getting-ready step before deciding about smoking. After poor sleep, the cabinet and one required preparation step would be the fallback. Smoking afterward would not make this a quit attempt or erase what was learned. What feels unworkable about this recommendation?",
+      "patient": "The work part is closer, but asking me to choose the clearest deadline can put me right back in the same mess. Sometimes no one has set a priority, and more effort from me will not fix that. The morning part could also become one more routine I mess up after four hours of sleep. I do not want music, reading, timers, tracking, or extra little assignments. I might manage a work rule that takes the ranking away and a morning step I already have to do. I do not want either one treated as quitting or used to blame me."
+    },
+    {
+      "exchange_id": "v2_e30",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Those objections identify two genuine design problems. Ranking deadlines repeats the exact decision burden that precedes smoking, and adding a new morning routine creates a performance demand when you are exhausted. I am revising the recommendation instead of asking for more effort. For five workdays, use the first time you reread the same email or notice yourself thinking, \"I need a cigarette,\" as the work trigger. Stop opening more messages and remain with the item already open. If it carries an explicit deadline, begin its first visible action and work on that for about ten minutes. If the priority is not stated, send one factual question through the system you already use to the person or role responsible, asking which deadline takes precedence. Do not rank the entire workload yourself. If no answer is available, return at the next natural transition and take the first visible step on the item that was open. Afterward, resume work and make a separate decision about smoking. If ten minutes is unavailable, only send the clarification or identify the visible next step and return to it at the next transition. A missed opportunity creates no catch-up task. Smoking afterward would mean that the step did not prevent that cigarette, not that you failed, and an externally unresolved workload is not yours to solve through greater effort. This requires no worksheet, diary, new tracking system, phone use, coworker monitoring, partner involvement, or contact with your sister, and nobody else is responsible for managing your smoking. Its aim is to make one work item actionable and possibly reduce or delay some extra breaks; it is not expected to remove craving or create abstinence. For seven mornings, keep the pack closed in the same home cabinet and out of both the bedroom and the first place where you prepare for the day. At the first morning urge, including after poor sleep, leave it there while you complete the first ordinary preparation step that the day already requires. Then decide whether to smoke. There is no promise to refuse the cigarette and no seven-minute wait, movement exercise, self-talk, added activity, timer, written record, or catch-up requirement. If the urge is nearly immediate after a short night, rely on the cabinet location and complete the existing step if you can. Smoking immediately afterward would show limited usefulness in that moment rather than personal failure. Do not handle cigarettes while driving; attention to the road comes first. The morning purpose is only to place a little distance between waking and reaching. A delay or occasional skipped cigarette may occur, but neither is required, and we are not claiming that craving will disappear or that smoking will stop. We should change the work rule if it still adds a decision, cannot reach anyone who can set priorities, does not move the actual work, or repeatedly cannot be done at the desk. We should change the morning rule if the cabinet is unsafe or impractical, makes you late, provides no useful transition, feels like another obligation, or increases distress without helping. In either case, we would revise the trigger, access arrangement, or fallback rather than blame you. We will review five workdays and seven mornings from rough memory, without continuous counting. The future lapse plan remains inactive unless you choose a smoke-free period later. Are you willing to try this revised plan within those limits?",
+      "patient": "Yes, I can try it that way. At work, I will not have to sort every deadline myself, and in the morning I can leave the pack in the cabinet until I finish the first thing I already need to do. I may smoke right after either step, and I am not agreeing to quit. I also will not keep count of every cigarette."
+    }
+  ],
+  "doctor_close": "We have agreed on a limited preparation trial, not a quit attempt, quit date, or promise of abstinence. For five workdays, the trigger will be rereading the same email or thinking, \"I need a cigarette.\" You will stay with the open item, take its first visible ten-minute action when the deadline is clear, or send one factual priority question when it is not. For seven mornings, the pack will remain closed in the home cabinet while you complete the first ordinary preparation step before deciding about smoking. At our next visit, we will use rough recall to review whether the work rule made an actual item clearer or more actionable, whether it reduced decision burden, whether the cabinet made reaching less automatic, whether the existing morning step created a usable transition, and whether smoking was delayed, skipped, or unchanged in those moments. We will also look for burden and poor fit. Smoking after either step will be classified as the cigarette not being prevented, not as a personal failure. There is no response required for every craving, no required walk, no sister involvement, no monitoring by your partner or coworkers, and no medication or nicotine-product recommendation. Any future smoke-free period remains your decision.",
+  "patient_close": "I can manage that for a week as long as it remains a limited trial and nobody treats it as though I already promised to quit."
+}

@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_29dedb5e8b29d596",
+  "profile_id": "pt_29dedb5e8b29d596",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Tell me how smoking and the two limited workday steps went since our last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "It went differently on the two days. I did the work step once, but there was not always time for it. One day gave me a real break, and the other really did not. I smoked one cigarette on the bad day, but I did not go out and buy another pack.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "work_task_review",
+      "doctor": "Let us start with the day when the work step was possible. Please tell me what you did and what you noticed afterward.",
+      "exchange_id": "v3_e02",
+      "patient": "I had twelve minutes before the day became busy. I picked an overdue item that actually mattered, figured out the next thing I could do, kept it open, and worked on it for the full twelve minutes. I moved it along a little and did not feel quite as stuck. For that one stretch, the work seemed more manageable. I cannot say that it changed my urge to smoke.",
+      "stage": "work_task_review"
+    },
+    {
+      "controller_key": "work_task_nonuse_and_burden",
+      "doctor": "What got in the way of using the work step on the other day?",
+      "exchange_id": "v3_e03",
+      "patient": "The pressure hit just before a meeting, so those twelve minutes were not there. I did not do the step, and I did not try to squeeze it in later. Even picking the item can feel like one more choice when I am rushing. It helped in that one very specific situation, but I cannot drop it into every stressful moment. I was not deciding against it; there simply was no room for it.",
+      "stage": "work_task_nonuse_and_burden"
+    },
+    {
+      "controller_key": "historical_plan_boundaries",
+      "doctor": "That means the step was not tried because the required opening was unavailable, not because you attempted it and failed. The earlier versions involving written tracking, observation by other people, or leaving the pack at home had already been rejected. Did any of those burdens enter what you did this time?",
+      "exchange_id": "v3_e04",
+      "patient": "No. I did not keep a diary or use an app or worksheet, and no coworker watched what I was doing. I still do not want my partner, coworkers, or supervisor monitoring me. I also kept the pack with me because leaving it at home would have felt like a much bigger promise to quit than I made.",
+      "stage": "historical_plan_boundaries"
+    },
+    {
+      "controller_key": "access_and_break_review",
+      "doctor": "Please describe how the less-immediate access and the screen-free break played out across the two days.",
+      "exchange_id": "v3_e05",
+      "patient": "The pack and lighter stayed zipped inside my bag. On the better day, I had a proper gap. I walked away from the back entrance, chewed regular gum, and stayed off the screen for around five minutes. It felt like an actual break, and I did not smoke during it. On the other day, the deadline kept shoving the break later. When I finally got outside, I was already wound up.",
+      "stage": "access_and_break_review"
+    },
+    {
+      "controller_key": "lapse_chain",
+      "doctor": "Please take me through what happened from the point when the work pressure started building until after you smoked.",
+      "exchange_id": "v3_e06",
+      "patient": "A lot of work came in together, messages were piling up, and there was nowhere sensible to stop. I had slept badly. My shoulders were tight, I felt hot and restless, and I was fed up and all over the place. I remember thinking, \"I need five minutes or I am going to snap.\" Then a coworker offered me a cigarette. It was right in front of me, so I took it. For a few minutes, it gave me a reason to step away and calmed the edge a bit. When I went back, the deadline, the messages, the unfinished work, and the tiredness had not gone anywhere.",
+      "stage": "lapse_chain"
+    },
+    {
+      "controller_key": "lapse_recovery",
+      "doctor": "The real break had disappeared, and the offer made smoking immediately easy. What happened after that cigarette?",
+      "exchange_id": "v3_e07",
+      "patient": "I did not buy a pack. I had the cigarettes I would usually have later, but it did not become a whole extra stretch of smoking. The thought that one cigarette did not really matter crossed my mind, and I started wondering about the next break. Still, I did not decide that I might as well smoke more. I was disappointed, then I went back to around three or four cigarettes on most days.",
+      "stage": "lapse_recovery"
+    },
+    {
+      "controller_key": "lapse_versus_relapse",
+      "doctor": "I would describe that as a lapse rather than a relapse. A lapse is a cigarette or brief return, while relapse would mean moving back into a sustained higher pattern. The distinction fits because you did not buy another pack or keep smoking at a higher level, but it does not make the cigarette meaningless. How does that description sit with you?",
+      "exchange_id": "v3_e08",
+      "patient": "That sounds fairer than saying everything was ruined. I do not want the cigarette brushed off, though. The missing break mattered, and so did having someone offer it to me.",
+      "stage": "lapse_versus_relapse"
+    },
+    {
+      "controller_key": "previously_helpful_coping_and_coffee_cue",
+      "doctor": "How did the ordinary things you had already tried play out, including the coffee delay?",
+      "exchange_id": "v3_e09",
+      "patient": "Getting away from the screen helped when I truly had time to do it, and regular gum helped a little. The work step made me feel less stuck, but it was not the same as having a break. The coffee urge showed up twice. One morning, I moved to a different seat to finish my coffee and waited about ten minutes. The urge eased some. The other time, I did not notice it until I was already caught up in the inbox, so I never did the delay.",
+      "stage": "previously_helpful_coping_and_coffee_cue"
+    },
+    {
+      "controller_key": "current_smoking_and_withdrawal",
+      "doctor": "Tell me what you have noticed recently about your smoking, urges, and day-to-day physical or concentration changes.",
+      "exchange_id": "v3_e10",
+      "patient": "Most days I am still at about three or four cigarettes. I had five on the worst deadline day, and I smoke less on weekends. I have not smoked yet today, and yesterday my last cigarette was in the late afternoon. The first one is still roughly an hour to an hour and a half after I wake up. The urges come in waves, especially when work is going badly, but I can manage them. They are not in charge of me. On the rough day I was irritable and restless, although I do not know how much was from waiting to smoke and how much was the deadline and poor sleep.",
+      "stage": "current_smoking_and_withdrawal"
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "current_smoking_and_withdrawal_followup_1",
+      "stage": "current_smoking_and_withdrawal",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I had only slept about five or six hours. My concentration was better after I chose the one task on the day when I had time. My appetite is the same."
+    },
+    {
+      "controller_key": "functioning_health_and_context",
+      "doctor": "What else has changed in your daily functioning, health, or substance use since we last met?",
+      "exchange_id": "v3_e12",
+      "patient": "I am getting my work done and handling what I need to handle. I have been distracted and a bit short with people, but I am functioning. I still clear my throat some mornings. It is only occasional, it has not clearly worsened, and I do not know why it happens. I have had no chest pain or shortness of breath. My daily evening dry-herb cannabis vaping has not changed, and I still have not noticed it mixing with my cigarette decisions.",
+      "stage": "functioning_health_and_context"
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "functioning_health_and_context_followup_1",
+      "stage": "functioning_health_and_context",
+      "doctor": "What did you notice from there?",
+      "patient": "I have not used nicotine gum, nicotine patches, nicotine lozenges, varenicline, bupropion, or any other cessation medication or nicotine product. The gum I chewed on the walk was ordinary chewing gum."
+    },
+    {
+      "controller_key": "safety_and_readiness",
+      "doctor": "Where are you now regarding your safety and your readiness to make a commitment about quitting?",
+      "exchange_id": "v3_e14",
+      "patient": "I feel safe, and I have not thought about harming myself. Smoking still does not seem like an emergency to me. I am not ready to choose a quit date or promise that I will stop.",
+      "stage": "safety_and_readiness"
+    },
+    {
+      "controller_key": "patient_owned_pressure",
+      "doctor": "Before I organize what we have learned, what is happening in the immediate situation when the pressure is strongest?",
+      "exchange_id": "v3_e15",
+      "patient": "Too much lands at once, there is no decent stopping point, and I feel pinned to the screen. Smoking gives me permission to walk away for a few minutes. I still cannot separate the nicotine part from simply needing a real break. I do not want this turned into some deeper mental-health explanation.",
+      "stage": "patient_owned_pressure"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "Here is my current understanding. The strongest pattern is practical work overload rather than evidence of a deeper psychological cause. When several demands arrive without a clean stopping point, you become trapped at the screen. The screen-free walk with regular gum provided a genuine nonsmoking break when time allowed it. On the rough day, the delayed break and the coworker's offer made a cigarette immediately available. What needs correcting in that understanding?",
+      "exchange_id": "v3_e16",
+      "patient": "Most of that matches what it felt like. I would give even more weight to whether the break came in time and actually felt real. The coworker putting the cigarette right there mattered more to me than the craving. The task helped in that one setting, but I could not see any difference in smoking. I also do not want this made into a story about weak motivation, low self-worth, or some hidden mental-health problem.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "initial_treatment_options",
+      "doctor": "Given what happened, I recommend one linked two-workday trial aimed at the sequence that actually showed up: a work bottleneck followed by a socially available cigarette. I also do not recommend simply repeating the old timing, because the work step depended on a rare opening and the break plan became unusable when the deadline removed the break. If another person must clarify it, send one brief factual work question. What is your reaction to this recommendation?",
+      "exchange_id": "v3_e17",
+      "patient": "I see why you connected the two pieces, but it still sounds like a couple of small moves around a serious deadline problem. The coffee wait and the walk only did anything when the timing happened to work. I do not want the message to be that I just need to control myself better. And if there is no real break. I can try it without predicting the outcome. A plan that still depends on time appearing may miss the main problem.",
+      "stage": "initial_treatment_options"
+    },
+    {
+      "controller_key": "objection_and_material_revision",
+      "doctor": "Your objection is well grounded. On a workday already expected to be deadline-heavy, the work boundary would be used at the first point when demands begin to compete, before the inbox pressure has fully accumulated, if that opening exists. The social boundary would begin at the earlier moment when a coworker offers a cigarette or the smoking group starts forming while deadline pressure is building. How does this revision fit your limits?",
+      "exchange_id": "v3_e18",
+      "patient": "That is closer. I can see trying the work part earlier if it is only about one stuck decision or the next transition, not getting more work out of me. The sentence to the coworker is private enough. I still will not promise to refuse the cigarette, and I cannot guarantee that five free minutes will exist.",
+      "stage": "objection_and_material_revision"
+    },
+    {
+      "controller_key": "bounded_trial_agreement",
+      "doctor": "Then the agreement is a limited trial rather than a quit commitment. On up to two workdays, use the earlier work boundary only when both the relevant pressure and a genuine opening occur. Use the neutral social boundary only when an offer or smoking-group cue arises and the wording feels comfortable. If either opportunity is absent, that will tell us about the plan's fit; it will not be treated as resistance or failure. Is this the limited agreement you are prepared to make?",
+      "exchange_id": "v3_e19",
+      "patient": "Yes, I can try it on as many as two workdays if the pressure and an offer actually come up. I am willing to catch the work problem earlier and use the neutral sentence if someone offers me a cigarette. I am not guaranteeing that I will refuse it or find a real break. I also do not want the coffee delay turned into one more task.",
+      "stage": "bounded_trial_agreement"
+    }
+  ],
+  "doctor_close": "For the coming week, the active plan remains intentionally small. On no more than two workdays with the relevant pressure, use the earlier work boundary once if a genuine opening exists: clarify one blocked decision or begin one clear next transition for up to ten minutes, then return to your normal work. Walking away from the smoking area and using regular gum are optional. For the work portion, we will consider the bottleneck, trapped feeling, timing, burden, and smoking pressure.",
+  "patient_close": "This feels more connected to what actually happens. I can try it when the work pressure and the offer show up, without acting as though I have promised to quit."
+}

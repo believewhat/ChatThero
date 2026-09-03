@@ -1,0 +1,262 @@
+{
+  "patient_id": "pt_f1c73be2d7897c9e",
+  "profile_id": "pt_f1c73be2d7897c9e",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. Where would it be most helpful for us to begin today?",
+      "patient": "I keep finding my way back to smoking. I want to figure out why it keeps happening."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "presenting_concern",
+      "stage": "presenting_concern",
+      "doctor": "Tell me what has been going on lately that made you want to look at this now.",
+      "patient": "I have stopped a few times. It goes okay for a bit, and then cigarettes quietly work their way back into my day before I have really chosen to start again."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_smoking_status",
+      "stage": "current_smoking_status",
+      "doctor": "What is your smoking status today?",
+      "patient": "I am smoking these days. The last one was about an hour and a half ago."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "amount",
+      "stage": "amount",
+      "doctor": "How many cigarettes do you usually smoke in a day?",
+      "patient": "Most days it is about six. Sometimes it is five, and sometimes seven, but I generally do not get through a whole pack."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "time_to_first_cigarette",
+      "stage": "time_to_first_cigarette",
+      "doctor": "When does the first cigarette usually happen after you wake up?",
+      "patient": "Usually after forty-five minutes or an hour. I drink coffee first, and if I get busy, I can wait longer."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "other_nicotine_or_tobacco",
+      "stage": "other_nicotine_or_tobacco",
+      "doctor": "Do you regularly use any tobacco or nicotine product besides cigarettes?",
+      "patient": "No. Cigarettes are the only tobacco or nicotine product I use regularly."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "withdrawal_craving",
+      "stage": "withdrawal_craving",
+      "doctor": "What happens when several hours pass and you cannot have a cigarette?",
+      "patient": "I definitely notice the urge, but it is not awful. I get slightly wound up and impatient. Mostly, the thought of smoking keeps circling in my head; I do not feel physically sick."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "withdrawal_symptoms",
+      "stage": "withdrawal_symptoms",
+      "doctor": "What changes do you notice when you reduce your smoking or go without it?",
+      "patient": "For the first day or two, I can snap at people and feel fidgety. I still sleep pretty normally. My focus is mostly fine, though sometimes I read the same thing twice. I do not notice much difference in how hungry I am."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "functioning",
+      "stage": "functioning",
+      "doctor": "How does this affect your ability to manage daily life?",
+      "patient": "At this level, it does not disrupt much. I keep working and handle what needs doing. The annoying part is how cigarettes latch onto the moments between activities and then happen without much thought. My partner gets bothered by it, but I am not missing work or falling apart."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_quit_attempts",
+      "stage": "prior_quit_attempts",
+      "doctor": "You have made several serious efforts to stop. Walk me through what you remember about those attempts.",
+      "patient": "There were quite a few. The best stretch was a little longer than a week, around nine or ten days. I have tried just smoking less too. One time I was stopping nicotine and weed together, and I got rid of the related stuff. Later I started thinking I could buy it again just for one more hit."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_cessation_aids",
+      "stage": "prior_cessation_aids",
+      "doctor": "Did nicotine replacement play any part in those attempts?",
+      "patient": "Yes. I tried nicotine gum once and lozenges on a different occasion. I have never used a nicotine patch."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_nrt_details",
+      "stage": "prior_nrt_details",
+      "doctor": "Tell me how you used the gum and lozenges and what each experience was like.",
+      "patient": "The gum did not go well. I think I chewed it the way I would chew normal gum, and I disliked the taste, so after a few days I quit using it. The lozenges suited me better. I took them for roughly two weeks during one attempt, and they softened the urge some. I cannot remember any significant side effect."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_prescription_aids",
+      "stage": "prior_prescription_aids",
+      "doctor": "Have you ever used a prescription medication to help you stop smoking?",
+      "patient": "I used varenicline once. I have not tried bupropion."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "prior_varenicline_effects",
+      "stage": "prior_varenicline_effects",
+      "doctor": "Please describe your experience with varenicline, including its effects and why you discontinued it.",
+      "patient": "I stayed on it for about three weeks. The urges seemed quieter, so it was easier to let them go without smoking. My dreams might have been more vivid, but that was not much of an issue. I stopped taking it after I went back to cigarettes. It was not useless; I do think it helped."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "recent_episode_setup",
+      "stage": "recent_episode_setup",
+      "doctor": "Rather than explain every cigarette at once, let us examine the latest one you recall clearly. What was happening beforehand?",
+      "patient": "It was after lunch today. I was working from home and had just sent a difficult email. I shut the laptop, but my mind was already stuck on the next task."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "recent_episode_body_emotion",
+      "stage": "recent_episode_body_emotion",
+      "doctor": "What were you noticing in yourself at that point?",
+      "patient": "My shoulders felt tense, and there was too much going on in my head. It was not panic. I just wanted a few minutes when I did not have to make the next decision."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "recent_episode_meaning",
+      "stage": "recent_episode_meaning",
+      "doctor": "In that moment, what did smoking seem to give you?",
+      "patient": "It drew a line between work and whatever came next. Smoking meant I was allowed to stop for five minutes. I was not sitting there feeling bad about myself."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "recent_episode_access_and_action",
+      "stage": "recent_episode_access_and_action",
+      "doctor": "Tell me how you got the cigarette and what you did.",
+      "patient": "The pack was sitting in the drawer near the door. Nobody gave me one. I opened the drawer, grabbed a cigarette, and stepped outside. I barely had to think about it."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "recent_episode_effect",
+      "stage": "recent_episode_effect",
+      "doctor": "Once you smoked, what actually changed and what remained unresolved?",
+      "patient": "Some of the tightness eased because I was away from the screen, and the cigarette gave me an excuse to stand outside. Still, the work had not gone anywhere, and I did not feel much better about it. I had only put off facing it."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "recent_episode_warnings_and_coping",
+      "stage": "recent_episode_warnings_and_coping",
+      "doctor": "How does the sequence usually unfold before you light up, including anything that sometimes interrupts it?",
+      "patient": "Usually I realize I am already on my feet and heading toward the drawer. If I make tea or take a walk around the block, smoking often fades into the background or the urge passes. The lozenges also helped during that quit attempt. The trouble is that I often remember all of this after the cigarette is already in my hand."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "prior_lapse_chain",
+      "stage": "prior_lapse_chain",
+      "doctor": "By the time the cigarette is in your hand, much of the sequence has already happened. On the day your nine- or ten-day attempt ended, what led up to smoking?",
+      "patient": "It came after a long day at work. A meeting had gone badly, and I was still wound up. Then I met a friend outside a bar and drank one beer. Parts of the conversation are fuzzy now."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "prior_lapse_body_and_context",
+      "stage": "prior_lapse_body_and_context",
+      "doctor": "What do you remember feeling just before you took that first cigarette?",
+      "patient": "I was tense and restless, and I could feel myself clenching my jaw. My friend was smoking, which made cigarettes harder to ignore. I was tired as well, though I am not sure how much that mattered."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "prior_lapse_access_and_meaning",
+      "stage": "prior_lapse_access_and_meaning",
+      "doctor": "How did the cigarette reach you, and what went through your mind before you accepted it?",
+      "patient": "My friend held one out to me. I paused, but then I told myself it could just signal that the day was done. I was not thinking, 'I am going back to smoking now.'"
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "prior_lapse_immediate_effect",
+      "stage": "prior_lapse_immediate_effect",
+      "doctor": "What followed after you smoked it?",
+      "patient": "For a little while I was less fidgety, mostly because my hands were occupied and I had a reason to remain outside. The meeting was still bad, and I was still tired. Cigarettes were on my mind more the next day, and I bought a pack two days later."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "prior_escalation_and_warnings",
+      "stage": "prior_escalation_and_warnings",
+      "doctor": "Looking across that attempt, what stands out about the path back to smoking and the days when you did not smoke?",
+      "patient": "I probably should have noticed that I kept the old lighter and spent time around smokers. I also kept saying the first cigarette did not really count. On the days I stayed away from smoking, an after-dinner walk and a lozenge helped. It was easier when there were no cigarettes at home."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "That cigarette raised the chance of further smoking, but it did not cancel the nine days before it. One cigarette is considered a lapse or slip, while relapse means returning toward the previous regular pattern. A lapse can begin that return, but it does not determine what must happen next. Does this distinction fit your experience?",
+      "patient": "Yes, it does. After the first cigarette, I acted as if I had ruined the whole thing. From there, buying a pack felt almost unavoidable. Seeing the first cigarette as one bad turn makes more sense, even though it clearly made the next cigarette more likely."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "When pressure has been high or you have tried to stop, have you felt hopeless or unsafe, or had thoughts of harming yourself or someone else?",
+      "patient": "No. I get irritated and restless, but I have not felt unsafe, and I have not thought about hurting myself or anybody else."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "What feels most important underneath the urge to smoke when you are under pressure?",
+      "patient": "Honestly, the habit and the chance to stop are bigger than the physical craving. Nicotine matters, but a cigarette gives me a dependable interruption. When my head is full, I want a clear stopping point without having to make yet another choice."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "Here is my tentative summary. During the earlier attempt, a difficult workday, fatigue, one beer, proximity to a smoker, an offered cigarette, and the belief that one cigarette did not count preceded the pack purchase two days later. Walking, tea, lozenges, and keeping cigarettes less available have sometimes helped. What needs correcting in that summary?",
+      "patient": "Most of it is right. I would put the bodily craving lower on the list. The habit and needing to stop what I am doing feel stronger. Smoking does not really settle me down; it just gives me an excuse to leave. The rest sounds accurate."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "working_formulation",
+      "stage": "working_formulation",
+      "doctor": "That correction is important. In the earlier episode, tiredness, one beer, social access to a cigarette, and the idea that it did not count increased the risk of returning to regular smoking. Interpreting the first cigarette as total failure, followed by buying a pack, helped extend that return. This remains a tentative explanation rather than a diagnosis. What would you change in that summary?",
+      "patient": "Yes, that sounds like what happens. I am open to looking at the habit, but I am not ready to say I am making a full attempt to quit."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "planning_options",
+      "stage": "planning_options",
+      "doctor": "I’d like to keep the next test focused and easy to remember. If your body feels keyed up, give the short movement or breathing option one try when it is safe. If the step is not practical or safe, skip it rather than force it. At the next visit, we’ll look at whether the step fit the situation and what followed. Could you see yourself trying that when the cue comes up?",
+      "patient": "I do not want to build the plan around a body-focused exercise. On the days when work takes everything I have, the next option needs to reduce pressure instead of adding it."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "objection_and_upstream_revision",
+      "stage": "objection_and_upstream_revision",
+      "doctor": "That plan asked you to remember too much. We can make it much simpler. When work feels stuck, use the system you already have and begin one clear next action. When the step would create a problem, do not force it; simply notice that it did not fit. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Would that be realistic to try before we meet again?",
+      "patient": "Choosing two workdays is much easier than doing this every day. I can put the next step in the system I already use, or just say it out loud. I do not want to start keeping a separate record."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "We have ruled out body-focused exercises and moving the pack or changing access. Rather than keep offering new steps, what does a workable plan need to protect?",
+      "patient": "If I have to manage the plan every day, the option should blend into the day rather than organize it."
+    },
+    {
+      "exchange_id": "v1_e34",
+      "controller_key": "conditional_social_plan",
+      "stage": "conditional_social_plan",
+      "doctor": "I’d like to keep the next test focused and easy to remember. When someone offers a cigarette, use the short response you chose and shift to a place where people are not smoking. If the step is not practical or safe, skip it rather than force it. At the next visit, we’ll look at whether the step fit the situation and what followed. Does that feel simple enough to test once or twice?",
+      "patient": "I would rather move away from a social response. For this to cover more than one setting, the next step has to make sense without a social trigger."
+    },
+    {
+      "exchange_id": "v1_e35",
+      "controller_key": "limited_acceptance_and_review",
+      "stage": "limited_acceptance_and_review",
+      "doctor": "Let me confirm the small plan you’re willing to try. Use distance from the pack or device as the one small interruption when it feels safe and private. When the step would create a problem, do not force it; simply notice that it did not fit. At the next visit, we’ll look at whether the step fit the situation and what followed. Does that keep the plan within the limits you wanted?",
+      "patient": "That approach still puts too much weight on moving the pack. Before we choose another option, I want to keep only the part that matches the actual situation."
+    },
+    {
+      "exchange_id": "v1_e36",
+      "controller_key": "close",
+      "stage": "close",
+      "doctor": "Let me confirm the small plan you’re willing to try. When the work pressure builds, name the next practical task and begin only that task. If the step is not practical or safe, skip it rather than force it. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Does any part of that still need to change before we finish?",
+      "patient": "That seems manageable enough to try. I still am not sure whether I want to stop completely, but I can watch what happens when I change the routine."
+    }
+  ],
+  "doctor_close": "That is a sensible place to pause. Keep the experiment limited to the one practical action. We’ll use the next visit to see what was workable.",
+  "patient_close": "That is clear. I’ll keep it to the small work action. Next time, I’ll tell you what happened."
+}

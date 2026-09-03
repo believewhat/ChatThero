@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_fe1a1cb77f34ded5",
+  "profile_id": "pt_fe1a1cb77f34ded5",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_status",
+      "doctor": "Tell me how things have gone since we last met.",
+      "exchange_id": "v4_e01",
+      "patient": "I still have not smoked. I did not buy cigarettes or make any attempt to get them, and nobody offered me one.",
+      "stage": "opening_and_current_smoking_status"
+    },
+    {
+      "controller_key": "overall_interval_change_and_current_symptoms",
+      "doctor": "What have you noticed in your symptoms and daily routine since the last visit?",
+      "exchange_id": "v4_e02",
+      "patient": "I am still quit, but I keep getting cravings. I could do the two current pieces, though neither one was easy. Getting beyond the store helps me through that moment, but the sign still sets me off. The urges come and go around coffee, meals, leaving work, the drive home, being tired, having nothing to do, and settling into the evening.",
+      "stage": "overall_interval_change_and_current_symptoms"
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "overall_interval_change_and_current_symptoms_detail_1",
+      "stage": "overall_interval_change_and_current_symptoms_detail_1",
+      "doctor": "How did the urge and the rest of your symptoms develop?",
+      "patient": "I am not as irritable as I was, although I still get impatient and annoyed. Sleep is somewhat better, but I wake up once on most nights. My concentration is not normal yet, and sometimes I have to read the same thing again. I am eating more snacks at night. I have not been especially restless."
+    },
+    {
+      "controller_key": "functioning_mood_and_safety",
+      "doctor": "How have you been functioning and feeling day to day, including when you drive?",
+      "exchange_id": "v4_e04",
+      "patient": "I am getting my work and chores done, even if I move more slowly sometimes. Things are okay with the people in my life, and quitting has not caused arguments. I have been driving normally. The cravings have not pulled my attention away from the road, and I have kept my phone alone while driving. I have not felt depressed, anxious, or hopeless. I have not thought about hurting myself.",
+      "stage": "functioning_mood_and_safety"
+    },
+    {
+      "controller_key": "access_and_untested_contexts",
+      "doctor": "What smoking-related access or situations actually came up during this interval?",
+      "exchange_id": "v4_e05",
+      "patient": "The easiest place would still be a convenience store along my regular drive, especially the one with the sign that catches my eye. I do not have cigarettes at home. A coworker did not offer me one, and I was hardly around anyone who was smoking. I did not drink alcohol, so I still do not know how an alcohol-related situation would go. Weekends and social situations have not tested me much yet.",
+      "stage": "access_and_untested_contexts"
+    },
+    {
+      "controller_key": "prior_plan_history",
+      "doctor": "I want to check the history before we discuss this interval. The original separate work-closing step was rejected because it felt like extra work. Its shortened version was then not started when one opportunity felt like homework and the other was rushed, so that separate cue was retired as a poor fit rather than assigned again. We changed the trigger to a handoff already occurring in your normal work. The first commute proposal involving a route change was never adopted. Later, you walked once and skipped it once, while continuing past the store appeared more useful, with the reason still uncertain. The parked pause was also not meaningfully started and was retired because it added burden. What needs correcting in that history?",
+      "exchange_id": "v4_e06",
+      "patient": "You have it right. The work piece only became something I could tolerate when it was already happening as part of my job. I never wanted to change routes, and neither the walk nor sitting in the car suited me. Driving past the store seemed to help more, but I could not tell whether it was the store, the extra distance, or just a few minutes passing.",
+      "stage": "prior_plan_history"
+    },
+    {
+      "controller_key": "work_handoff_plan_opportunities_and_steps",
+      "doctor": "Walk me through every occasion when the ordinary work handoff was available and what you did.",
+      "exchange_id": "v4_e07",
+      "patient": "It came up twice. One time I was dealing with a difficult deadline. The other time I had worked late and was still thinking about something unfinished. On the deadline day, I put the item in its normal place and reminded myself where to begin next time. I was already doing the usual handoff, so I did not write a new note. I was out the door in about twenty seconds. I handled the late-shift occasion the same way through the system we already use. I left without staying late or making another record.",
+      "stage": "work_handoff_plan_opportunities_and_steps"
+    },
+    {
+      "controller_key": "work_handoff_effect_burden_and_appraisal",
+      "doctor": "That means you completed the bounded handoff on both available occasions without adding a separate task or delaying your departure. What did you notice afterward?",
+      "exchange_id": "v4_e08",
+      "patient": "The first time, leaving work felt a little more definite. I still went over the unfinished problem in my head while I drove, so it did not get rid of that. The second time did not seem to change much. Nothing got worse, but I stayed tired and frustrated. I could live with it because it belonged to the normal work process, even though I had to make myself focus for a moment. I did it both times. It was manageable, not easy, and it fit better when it did not feel like homework. Work can still follow me into the car, so it did not fix the whole thing.",
+      "stage": "work_handoff_effect_burden_and_appraisal"
+    },
+    {
+      "controller_key": "commute_plan_opportunities_and_steps",
+      "doctor": "Please take me through each difficult commute when the store cue appeared and tell me what you did.",
+      "exchange_id": "v4_e09",
+      "patient": "There were three, all after work had run late or felt pressured. Each time, I took my usual route and drove past the store without turning into the lot. I did not sit in the car first, take a walk, switch routes, or make an extra stop. I also did not use my phone or reach out to anyone while I was driving.",
+      "stage": "commute_plan_opportunities_and_steps"
+    },
+    {
+      "controller_key": "commute_plan_effect",
+      "doctor": "What did you experience once the store was behind you?",
+      "exchange_id": "v4_e10",
+      "patient": "Two times, the urge softened some after I passed the sign and drove for a few more minutes. The third time, it stayed pretty strong for longer, but I kept going. I still cannot tell whether passing the store made the difference or whether I simply got farther away and had more time. I remained tired, and neither the frustration from work nor the long, empty evening changed.",
+      "stage": "commute_plan_effect"
+    },
+    {
+      "controller_key": "commute_plan_burden_and_appraisal",
+      "doctor": "You met the active behavioral endpoint on all three difficult commutes by continuing safely past the lot. The urge eased twice and lasted longer once, so the effect on craving remains mixed and the cause is still uncertain. How did this step fit for you in practice?",
+      "exchange_id": "v4_e11",
+      "patient": "I could manage it, but it was not automatic. For a second, I had to see what was happening and decide not to turn. My driving stayed safe, and I did not feel watched or tested on those drives. As a small, limited thing, it was usable. The store still gets to me, though. I would not call driving past it a solution, and I do not know why the urge dropped on some days. I definitely do not want this turned into a forever rule or something I have to demonstrate over and over.",
+      "stage": "commute_plan_burden_and_appraisal"
+    },
+    {
+      "controller_key": "same_day_lapse_response_review",
+      "doctor": "Did anything happen that activated the same-day backup plan?",
+      "exchange_id": "v4_e12",
+      "patient": "I did not smoke, try to purchase cigarettes, or buy a pack. I never needed the backup.",
+      "stage": "same_day_lapse_response_review"
+    },
+    {
+      "controller_key": "same_day_lapse_response_appraisal",
+      "doctor": "Because there was no cigarette or purchase attempt, the backup was not initiated and gives us no new information about how it would work. How does it fit your limits now?",
+      "exchange_id": "v4_e13",
+      "patient": "I am still okay with it if something really happens. If I smoked one cigarette or tried to buy cigarettes, I would want to stop there, avoid getting a pack or any more cigarettes, and get away safely. I could think back to one thing that had happened right beforehand and go back to not smoking that same day.",
+      "stage": "same_day_lapse_response_appraisal"
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "same_day_lapse_response_appraisal_detail_1",
+      "stage": "same_day_lapse_response_appraisal_detail_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I do not want to write a diary, punish myself, have anyone watch me, beat myself up, or wait for some later date to start again. I might contact my partner or sister if I wanted to and they were comfortable with it, but staying quit would not become their job."
+    },
+    {
+      "controller_key": "paused_evening_plan_and_support_boundary",
+      "doctor": "The scheduled evening connection plan remains paused because the planned version felt like homework. What happened naturally with support during this interval?",
+      "exchange_id": "v4_e15",
+      "patient": "I did not arrange a special time with my partner or call my sister for quitting support. My partner and I happened to talk one evening, but it was just a normal conversation. It was pleasant enough. I cannot say it changed the cravings or made the evening feel less empty. Help has to be my choice. I do not want my partner or sister reminding me, checking up on me, criticizing me, waiting for my calls, or feeling responsible for whether I smoke.",
+      "stage": "paused_evening_plan_and_support_boundary"
+    },
+    {
+      "controller_key": "concrete_pressure_chain_setting",
+      "doctor": "Take me back to one recent moment when the pressure was high and describe how it began.",
+      "exchange_id": "v4_e16",
+      "patient": "It was during my usual drive home after a hard workday that ended late. The convenience-store sign came into view, and I caught myself thinking about turning into the parking lot.",
+      "stage": "concrete_pressure_chain_setting"
+    },
+    {
+      "controller_key": "pressure_chain_body_emotion_and_meaning",
+      "doctor": "What was happening inside you, and what did a cigarette seem likely to provide at that moment?",
+      "exchange_id": "v4_e17",
+      "patient": "I felt worn out and tight. I was irritated that work had taken so long, and I wanted the day to be finished. It was not panic. It was more like being exhausted and fed up. A cigarette felt connected to that old little break between work and home. It seemed like a way to draw a line under the workday and pause for a minute. Mostly, I wanted the familiar routine and the switch from one part of the day to the next.",
+      "stage": "pressure_chain_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "pressure_chain_access_and_action",
+      "doctor": "Tell me how close the access was and what you did next.",
+      "exchange_id": "v4_e18",
+      "patient": "The store was right beside my route, so I could easily have turned in. I stayed on the road and went past the lot. No one had offered me a cigarette.",
+      "stage": "pressure_chain_access_and_action"
+    },
+    {
+      "controller_key": "pressure_chain_effect_warnings_and_coping",
+      "doctor": "What did you notice as the moment unfolded after you continued past the store?",
+      "exchange_id": "v4_e19",
+      "patient": "Once the sign was behind me and a few minutes had passed, the urge eased a little. The decision felt less close. I was still tired and annoyed, though, and I kept thinking about the unfinished work. The evening ahead still seemed long. The warning was seeing the sign and realizing I was actually considering the turn.",
+      "stage": "pressure_chain_effect_warnings_and_coping"
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "pressure_chain_effect_warnings_and_coping_detail_1",
+      "stage": "pressure_chain_effect_warnings_and_coping_detail_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "Going by the store gave me some space. I did not touch my phone or try anything else while the car was moving. Ordinary non-nicotine gum sometimes helps a little, but I only use it after I am safely parked or done driving. I did not use it then, and it is not something I have to do. Breathing deeply has never done much for me."
+    },
+    {
+      "controller_key": "lapse_relapse_distinction",
+      "doctor": "Clinically, considering the turn without smoking or attempting a purchase is a high-pressure moment or near-lapse, not a lapse. One cigarette would count as a lapse or slip, but it would not prove that the quit had ended. Buying a pack and moving back into smoking over the following days would be a relapse. How does that distinction fit with your understanding?",
+      "exchange_id": "v4_e21",
+      "patient": "It makes sense. I did not smoke or try to buy cigarettes in the car that day. If I ever had one cigarette, I would not want to tell myself that everything was already ruined, because then buying a pack could feel easier.",
+      "stage": "lapse_relapse_distinction"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "When you look beneath that moment, what seems to be creating most of the pull?",
+      "exchange_id": "v4_e22",
+      "patient": "Mostly, it is the old routine and wanting a quick break. Being tired, irritated, and stuck with unfinished work makes it stronger. Then there is the boredom and that long stretch of evening now that I do not drink or smoke after dinner. I honestly do not know whether cigarettes ever calmed me down or whether they just gave me a line between work and home. It does not feel connected to who I am or what I am worth.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "medication_nicotine_and_current_safety_history",
+      "doctor": "For historical continuity, what is the full update on quit-aid use and your general safety since our last visit?",
+      "exchange_id": "v4_e23",
+      "patient": "I have not gone back to the patch or nicotine gum, and I have not used any other quit aid. Earlier in this quit, I wore the patch for about four days. The skin underneath became itchy, I had very vivid dreams, and I could not tell whether it helped. I used one piece of nicotine gum, but the taste was bad and it made me mildly nauseated.",
+      "stage": "medication_nicotine_and_current_safety_history"
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "medication_nicotine_and_current_safety_history_clarification_1",
+      "stage": "medication_nicotine_and_current_safety_history_clarification_1",
+      "doctor": "What should I know about functioning or safety during that period?",
+      "patient": "I have never taken varenicline or bupropion, and I have never tried nicotine lozenges. I have not smoked or used any other tobacco or nicotine. I still have not had alcohol. I have not felt hopeless or thought about hurting myself. I am managing at home and at work. Driving is still safe, and no urge has interfered with my attention."
+    },
+    {
+      "controller_key": "formulation_confirmation",
+      "doctor": "My clinical summary is that you remained abstinent, with no cigarette, purchase attempt, pack purchase, or movement back toward regular smoking. The natural work handoff was completed on both available occasions and remained acceptable because it occurred inside normal work, although it did not remove unfinished-work thoughts or the larger transition pressure. You also continued past the store on all three difficult commutes without compromising driving safety. The urge eased on two drives and remained strong longer on one, so we cannot determine whether passing the store changed it or whether time and distance did. The sequence still appears to begin with a late or difficult workday, followed by fatigue, tension, frustration, and unfinished work entering the commute. The visible store and easy access then activate the familiar quick break and work-to-home boundary. Boredom and the longer evening add pressure. Smoking would not resolve the fatigue, work problem, frustration, or length of the evening. I understand this as a learned transition pattern rather than evidence about your worth or identity. What should I revise?",
+      "exchange_id": "v4_e25",
+      "patient": "That is pretty close. I could do the work piece because I was already handling the item anyway, but work still stayed in my head. Passing the store seemed to help on some drives, although I cannot say why. The biggest pull is still that familiar break and the sense that work is finally over. Stress matters, but so do boredom and the empty part of the evening. None of it feels like a statement about me as a person.",
+      "stage": "formulation_confirmation"
+    },
+    {
+      "controller_key": "planning_intro",
+      "doctor": "My recommendation is one narrowly bounded work-to-home transition arrangement, not a set of competing techniques. The separate work-closing exercise and parked pause were not started in the earlier forms, so I am keeping those cues retired as poor fits rather than asking you to make another effort at them. I am also leaving out scheduled evening work, walking, route changes, diaries, monitoring, and medication or nicotine products. The recommendation keeps only the two actions that entered your ordinary sequence: an existing work handoff when it is naturally underway and safe continuation past the store when the pull toward the lot appears. This fits the episode you described because the pressure forms during the move from work to home and becomes most immediate at the access point. It is not expected to erase cravings or become permanent. The same-day response remains only a backup.",
+      "exchange_id": "v4_e26",
+      "patient": "I can hear that out as long as it stays small. I do not want more homework, and I do not want any of this used to judge whether I am trying hard enough.",
+      "stage": "planning_intro"
+    },
+    {
+      "controller_key": "upstream_option_offered",
+      "doctor": "For the work portion, use the ordinary handoff on no more than two naturally occurring late-shift or difficult-deadline occasions over the next ten to fourteen days, and only when the unfinished item is already being handled in the usual process. Put it where it normally belongs, identify the first place to resume verbally or through the system already in use, and continue leaving within about twenty seconds. Do not create a note, tool, worksheet, diary, or role for a support person. If the handoff is not already occurring, the shift is rushed, it feels like homework, it would delay you, or you do not want to do it, leave normally and do not compensate later. The limited purpose is to see whether an existing handoff gives the workday a slightly clearer edge without claiming it will change fatigue, stress, or cravings. How does that portion fit?",
+      "exchange_id": "v4_e27",
+      "patient": "I would only do it when I already have the item in front of me as part of work. I am not willing to invent a routine for it, stay at work longer, or take on one more assignment.",
+      "stage": "upstream_option_offered"
+    },
+    {
+      "controller_key": "initial_commute_option_and_backup_offered",
+      "doctor": "For the commute portion, my initial recommendation is a trial on no more than two naturally occurring difficult drives during the same ten-to-fourteen-day period. Before leaving, while still safely parked, briefly acknowledge that the old work-to-home cue may show up. If the sign brings up the pull toward the lot, recognize it as the familiar pause-and-boundary urge and continue safely on the usual route without entering. Let the urge be present without adding a walk, parked pause, route change, extra stop, or required activity at home. Do not use a phone, text, chew gum, or contact anyone while driving, and pull over safely if your attention is affected. There is no promise that the urge will ease. If a cigarette or purchase attempt occurs, the backup remains to stop after the first event, avoid obtaining a pack or more cigarettes, leave safely, remember one preceding circumstance if possible, and return to abstinence that day without punishment, monitoring, or a later restart date. How does this whole proposal land with you?",
+      "exchange_id": "v4_e28",
+      "patient": "I do not want to sign up for another rule. The handoff is fine only when work is already taking me through it. I do not want a mental exercise before I drive, and I do not want to keep showing that driving past the store works when nobody knows why the urge changed. I am not agreeing to a different route, a pause, a walk, an evening task, tracking, or anyone checking on me. I need room to decide when I am actually there. The backup is fine only if I really smoke or try to buy cigarettes.",
+      "stage": "initial_commute_option_and_backup_offered"
+    },
+    {
+      "controller_key": "material_revision_after_objection",
+      "doctor": "Your objection is consistent with the evidence: extra exercises have reduced fit, while a choice made inside the existing situation has been workable. I am therefore removing the pre-drive acknowledgment, the assigned mental label, and the two-drive quota. The work portion will stay entirely inside an ordinary handoff that is already happening. During the commute, there will be no rehearsal, phrase to remember, pause, walk, route change, extra stop, home task, scheduled evening activity, tracking, support-person involvement, or monitoring. If you happen to notice the sign and the pull toward the lot, the response is simply to continue safely without entering. It is a choice for that moment, not a standing rule. If you do not notice the cue or continuing past is not feasible, driving safety comes first, and there is nothing to make up later. At follow-up, we can discuss whatever occurred naturally without requiring you to create or record opportunities.",
+      "exchange_id": "v4_e29",
+      "patient": "That gets rid of what was bothering me. I do not want a separate exercise or a number I am supposed to reach. If I notice the sign in the moment, I can choose to keep going. I just do not want it made permanent or turned into something I have to prove.",
+      "stage": "material_revision_after_objection"
+    },
+    {
+      "controller_key": "bounded_acceptance_after_material_revision",
+      "doctor": "The revised arrangement for the next ten to fourteen days is therefore limited as follows. On no more than two naturally occurring late shifts or difficult deadlines, you may use the ordinary work handoff only when it is already part of normal work. Place the item in its usual location, identify the first place to resume verbally or in the existing system, and leave within about twenty seconds. Skip it if it feels like homework, delays you, increases frustration, is too rushed, or is not already underway. While driving safely, if you naturally notice the store sign and the pull toward the lot, you may stay on the usual route and continue without entering or pulling into the lot. There is no commute quota and no added pause, walk, route change, stop, home assignment, phone use, gum use while driving, or contact with anyone. Pull over safely before taking any action if an urge affects attention. The scheduled evening plan remains paused. The same-day response remains an untested backup that applies only after a cigarette or purchase attempt. None of these steps promises craving relief, and any part can be stopped or changed if it becomes burdensome, unsafe, ineffective, or permanent-feeling. Is this acceptable as a temporary arrangement?",
+      "exchange_id": "v4_e30",
+      "patient": "Yes, with those boundaries. I can do the work handoff when it is already part of my job, and I can keep going if I happen to notice the store pulling me toward the lot. I do not want a quota or a separate exercise. I am not saying the cravings will get better, and I do not want anyone keeping tabs on me. I would use the same-day backup only if something actually happened.",
+      "stage": "bounded_acceptance_after_material_revision"
+    }
+  ],
+  "doctor_close": "You have remained abstinent, which is important, while cravings are still present and the earlier plans have had different results. We will meet again in about ten to fourteen days and review only the opportunities that occurred naturally, including anything skipped or unavailable, without treating nonuse as failure. If an urge eases, we will keep the cause uncertain rather than assuming it came from passing the store instead of time, distance, or a combination. Weekend, social, coworker-offer, and alcohol-related situations remain largely untested and can be discussed if they occur. Please contact us sooner if you smoke, attempt to purchase cigarettes, buy a pack, begin returning to regular smoking, experience a craving that affects driving attention or safety, feel hopeless, have thoughts of self-harm, or become unable to function.",
+  "patient_close": "That works for me. I will keep it within those limits, and I do not want to have to prove anything with these plans. I will come back and tell you what actually happened, even if nothing came up."
+}

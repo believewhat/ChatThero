@@ -1,0 +1,115 @@
+{
+  "patient_id": "pt_85af2771dc73116e",
+  "profile_id": "pt_85af2771dc73116e",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "exchange_id": "v5_e01",
+      "controller_key": "interval_smoking_status",
+      "stage": "interval_smoking_status",
+      "doctor": "Tell me how smoking has been since we last met.",
+      "patient": "It is pretty much the same. I smoke on most days, usually one blunt, although sometimes it is more. Some days I do not use at all."
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "interval_smoking_status_followup_1",
+      "stage": "interval_smoking_status",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not keep count, so I cannot be exact. I have not tried to cut down or stop, chosen a quit date, or made a plan to go without smoking."
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "lapse_and_relapse_context",
+      "stage": "lapse_and_relapse_context",
+      "doctor": "Because you did not begin a planned quit period, I would describe this as continued smoking rather than a lapse or relapse. Does that description fit your experience?",
+      "patient": "Yes, that fits. When I went a day without using, it just happened. I was not trying to quit."
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "historical_option_review",
+      "stage": "historical_option_review",
+      "doctor": "What do you remember about how the earlier shower and meal ideas went?",
+      "patient": "The shower happened later than the point we had talked about. By the time I thought about using it before smoking, I was already headed that way, and taking the shower did not change anything. With the meal, I started eating first, but I got impatient and picked up the wrap before I finished. It put smoking off for a little while, but it also made me think about smoking more. I did not keep doing either one."
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "review_of_prior_active_options",
+      "stage": "review_of_prior_active_options",
+      "doctor": "You started the step but could not finish it in that situation. The meal briefly delayed smoking without changing the overall pattern, while the shower did not occur at the intended point in the sequence. The later movement and social ideas were different because they were never tried. What happened with those ideas after our last discussion?",
+      "patient": "I did not use either one. I did not add any movement, set up time with somebody, ask anyone to watch me, or stay in a conversation because of the idea. Nothing happened that would tell me whether either one would have changed my reaching for the wrap or smoking."
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "review_of_prior_information_only_plan",
+      "stage": "review_of_prior_information_only_plan",
+      "doctor": "What was it like to talk through the after-work sequence in the visit, and what effect did that conversation have on your smoking?",
+      "patient": "It helped me put the order of things into words. Still, it took more effort than I expected, and I did not smoke any less because of it. It was useful for understanding what happens, but I do not want to keep repeating it or have to do it between visits."
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "current_pattern",
+      "stage": "current_pattern",
+      "doctor": "The in-session review was completed and gave us a clearer description, but it did not change smoking and felt too effortful to make into a repeated task. I will keep what we learned without assigning it again. How has the after-work routine been unfolding lately?",
+      "patient": "It is about the same. I come home worn out, but I am still wound up from work. I am often by myself, and there are chores waiting. The wraps and cannabis are right there where I can see and reach them. I think, \"I should make one,\" grab the wrap, make the blunt, and smoke. Once the wrap is in my hand, I usually keep going without much of a pause."
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "current_effect_and_uncertainty",
+      "stage": "current_effect_and_uncertainty",
+      "doctor": "What changes immediately when you smoke, and what has not changed once the short-term effect passes?",
+      "patient": "For a little while, I feel less wound up and more like work is actually over. Smoking is kind of my off switch. It gives me a break before I have to deal with the house or make another decision. Afterward, I am still tired, and everything I needed to do is still sitting there. I cannot untangle how much of this comes from nicotine, stress from work, being tired, coming home alone, seeing the supplies, or just being used to the routine."
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "withdrawal_and_functioning",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "What do you notice in yourself when smoking is delayed or does not happen that day?",
+      "patient": "Sometimes the urge comes up, or I keep thinking that I should make one. I can get restless or a little short with people. I honestly do not know whether that is nicotine, work, tiredness, or being thrown off my usual routine. I sleep normally, my concentration is fine, and I have not noticed a real change in my appetite."
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "safety_and_functioning",
+      "stage": "safety_and_functioning",
+      "doctor": "What safety concerns, if any, have come up around smoking since our last visit?",
+      "patient": "None have come up. I do not smoke before driving, and I have not driven while impaired. I have not had thoughts of suicide or thoughts about hurting anyone else. There has not been another unsafe situation connected with this. I also know that we did not review my broader medical history or every other safety issue today."
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "readiness_and_boundaries",
+      "stage": "readiness_and_boundaries",
+      "doctor": "What limits do you want me to respect before I make any recommendation today?",
+      "patient": "I might talk about the pattern when I feel like understanding it. I would rather try it privately without logs or monitoring. For now, I only want to try the small step, not set a quitting goal."
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "assessment_summary_check",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Let’s turn what you noticed into a short, practical plan. When the home cue comes up, give the brief alternative one chance without adding a new routine. When the plan does not fit the moment, let it go and tell me what got in the way. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. What would you change to make that workable this week?",
+      "patient": "The workable piece is trying one familiar home activity when the cue comes up. I want the larger smoking decision to stay open."
+    },
+    {
+      "exchange_id": "v5_e13",
+      "controller_key": "shared_decision_keep_selected_plan",
+      "stage": "shared_decision_keep_selected_plan",
+      "doctor": "We already have the smaller version of adding a new home routine as the main plan, so I am leaving this added version out rather than expanding it. What boundary should we keep around the plan you chose?",
+      "patient": "In the moment when I would use it, I need to understand the choice without taking on several tasks."
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "To be clear, there is no smoking exercise or quit-or-reduction goal for you to carry out now. If something useful stands out on its own, you may bring it back, but nothing is assigned. Does that match the boundary you want?",
+      "patient": "If a particular evening comes to mind and I want to understand it, I can bring it up. I understand that nothing is assigned for this week."
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Does our agreement fit if the movement and social cues remain paused and dropped from active use, the new responsibility and supply-change versions are withdrawn, and only a patient-initiated conversation remains available?",
+      "patient": "Yes. We can leave the whole thing unsettled. If I choose to bring up a real evening, we can talk separately about getting out of work mode and about the thought, the reach, making the blunt, and smoking. The movement and social ideas can stay paused, with nothing claimed from them. There is no smoking experiment for me to do."
+    }
+  ],
+  "doctor_close": "Let’s leave it there. Use only the agreed version when it is practical. We’ll use the next visit to see what was workable.",
+  "patient_close": "Okay. I am comfortable noticing things naturally without a new plan."
+}

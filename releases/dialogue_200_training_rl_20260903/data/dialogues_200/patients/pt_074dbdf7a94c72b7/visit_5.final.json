@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_074dbdf7a94c72b7",
+  "profile_id": "pt_074dbdf7a94c72b7",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "exchange_id": "v5_e01",
+      "controller_key": "opening_interval_review",
+      "stage": "opening_interval_review",
+      "doctor": "Tell me what has happened with smoking and cravings since our last visit.",
+      "patient": "It has been uneven. I started smoking again for a short while, but it was not every day or all day. Some days included smoking, and other stretches did not. I would have to check before I could give you an exact number."
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Please walk me through the most recent cigarette and the general pattern, including whether you bought a pack.",
+      "patient": "The last one I remember was yesterday afternoon. On a few days, I usually had one cigarette and sometimes two. I never bought a pack, and I did not go back to smoking about a pack a day. I have not smoked today, but I would not say I was completely smoke-free over the whole period."
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "This is a lapse or brief slip rather than a confirmed relapse to your former regular pattern. It matters because brief smoking can build momentum, but it does not mean the quit effort is finished. How well does that distinction match what happened?",
+      "patient": "That sounds right. I take the smoking seriously, but I was not back to my old routine. Please do not call it a full relapse or make it about my character."
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "recent_smoking_chain",
+      "stage": "recent_smoking_chain",
+      "doctor": "Take me through one recent cigarette, starting with where you were and what made smoking seem possible.",
+      "patient": "It was late in the workday. An urgent message had come in, and I had just dealt with a difficult email. I had slept badly, the deadline was still there, and plenty of work remained. I went outside near the smoking area while a coworker was smoking. The body urge was already going, and then the smoke and the offer put a cigarette right in front of me."
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "body_emotion_and_meaning",
+      "stage": "body_emotion_and_meaning",
+      "doctor": "Before you accepted the cigarette, what did you notice in yourself, and what were you hoping the cigarette would do?",
+      "patient": "The craving in my body came first. I was restless, tight, annoyed, and completely worn out. My chest felt tight for a short time while the urge was strong. Work felt endless, and I wanted an actual break instead of one more thing to handle. I thought the cigarette might calm my body and get me outside for five minutes. The thought was that one would be okay. I knew it would not fix the deadline or finish the work."
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "access_and_action",
+      "stage": "access_and_action",
+      "doctor": "How did the cigarette become available, and what happened next?",
+      "patient": "My coworker offered it, so there was almost nothing between the urge and having one. I took it and smoked one cigarette. There was a separate time when I was near the store and had the same thought about one being okay, but this cigarette came straight from the offer."
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "effects_warnings_and_containment",
+      "stage": "effects_warnings_and_containment",
+      "doctor": "What did the cigarette change for a few minutes, what remained afterward, and what helped you stop there?",
+      "patient": "For a few minutes, my body settled down and the tension eased. I also got a brief break outdoors. Then I still had the deadline, the unfinished email, the tiredness, and all the work, and the craving came back later. Looking back, I noticed the strong urge, the smoke, the thought that one would be fine, and then the offer. I smoked that one, went back inside, did not buy a pack, and tried again that same day. On earlier quits, going outside without smoking and chewing gum sometimes helped too."
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "You stopped the smoking from continuing even though the craving returned. In your own words, what was putting the most pressure on you in that moment?",
+      "patient": "Mostly the physical craving. After that came sleeping badly, being tired, urgent work, and badly needing a proper break. The offer mattered because it showed up at exactly the wrong time. I am not convinced there is some deeper reason."
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "The work plan allowed you to leave one next email visible before an ordinary lunch when it was naturally easy to do, then begin there during the first usual work period afterward. Urgent work allowed a skip with no replacement or catch-up. What happened when you had opportunities to use it?",
+      "patient": "There were regular lunches when the next email was already on the screen. I left one there once or twice, but I did not keep doing it. On urgent days, I just could not stop for that, and I did not try to make it up later. I could not tell that it changed the work pressure, the smoking, or the body urge. When I was exhausted, even remembering that small thing felt like one demand too many. I do not want the urgent days counted against me."
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "smoking_cue_plan_review",
+      "stage": "smoking_cue_plan_review",
+      "doctor": "You used the inbox plan on some occasions, but urgent work often blocked it. It did not clearly help pressure, craving, or smoking and added meaningful burden. Turning to the smoking-cue plan, what happened when an urge, smoke, movement toward smoking, or an immediate offer appeared?",
+      "patient": "All of those came up. I felt the body urge, saw smoke, got close to the smoking area, and had a cigarette offered to me. Once, I turned around and went back inside. Another time, the offer came so fast that I stayed there and smoked. I did not go looking for a different route. Sometimes I could turn away, but I could not count on doing that with every offer. It did not seem to change the craving itself, and when the urge was strong, deciding whether to leave felt like too much."
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "smoking_cue_plan_review_followup_1",
+      "stage": "smoking_cue_plan_review",
+      "doctor": "What else stood out to you?",
+      "patient": "It was hard to do in the moment, not something I ignored because I did not care."
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "same_day_lapse_response_review",
+      "stage": "same_day_lapse_response_review",
+      "doctor": "That smoking-cue plan was also tried in part: one early interruption ended without smoking, while a rapid coworker offer led to one cigarette. It did not clearly alter the physical craving, and the decision burden limited its fit. After the cigarettes, how did the same-day response work for you?",
+      "patient": "I stopped instead of smoking for the rest of the day. I did not buy a pack, and I went back to trying to stay quit that day. Later, I thought through what had happened instead of waiting for some fresh start. That kept one cigarette from automatically turning into a pack, but the next urge still came and the physical craving did not disappear. It is worth keeping for stopping things from spreading, not because it fixes the craving."
+    },
+    {
+      "exchange_id": "v5_e13",
+      "controller_key": "paused_and_excluded_plans",
+      "stage": "paused_and_excluded_plans",
+      "doctor": "You used the same-day response as intended, and it appears to have helped contain the smoking without affecting the next craving. Did the body-tension exercise or contact with your partner become part of what you used?",
+      "patient": "No. I did not start the exercise again. It only gave me brief relief before and did not change the craving, so I do not want it assigned again. I did not involve my partner as a monitor either. Calls, reports, and check-ins would make me feel watched."
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "withdrawal_mood_and_functioning",
+      "stage": "withdrawal_mood_and_functioning",
+      "doctor": "What changes have you noticed in your body, mood, sleep, and ability to manage work and ordinary daily life?",
+      "patient": "The physical urges still hit hard several times a day. I get restless and tense, and I am more irritable when an urge is strong. My sleep is broken, and I am tired in the daytime. I am still working and taking care of basic things, but I move more slowly and have to read work again. I have been eating more snacks. I have not missed work. Mostly I feel frustrated, tense, and worn out, but not really depressed."
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "physical_and_personal_safety",
+      "stage": "physical_and_personal_safety",
+      "doctor": "Those repeated urges and interrupted nights sound exhausting. Since the last review, have you noticed any change in the chest symptoms or in your physical or personal safety?",
+      "patient": "The chest tightness is still brief and seems to happen with a strong craving. I have not had severe chest pain that keeps going, shortness of breath, or fainting. I feel safe, and I am not thinking about hurting myself or anyone else."
+    },
+    {
+      "exchange_id": "v5_e16",
+      "controller_key": "sleep_clarification",
+      "stage": "sleep_clarification",
+      "doctor": "I want to review the sleep problem separately without assuming its cause or assigning treatment too soon. What have you noticed about the nighttime waking and its effect on daytime safety?",
+      "patient": "I think I wake up two or three times most nights, although I have not kept track. It has probably been happening for several weeks. I am in bed for around seven hours and feel tired during the day, but I have not felt sleepy while driving. I have no idea whether I snore or stop breathing."
+    },
+    {
+      "exchange_id": "v5_e17",
+      "controller_key": "historical_nicotine_information",
+      "stage": "historical_nicotine_information",
+      "doctor": "For history only, please remind me about any quit medications or nicotine replacement you have tried and any tobacco or nicotine products you have used.",
+      "patient": "On an earlier quit, I wore a nicotine patch for about three weeks. It cut down the constant urge, and I did not have major side effects. I used nicotine gum here and there. Sometimes having something to do helped, but I never used it consistently enough to call it a try, and I did not notice major side effects. I have never taken varenicline or bupropion. Cigarettes were the only tobacco product I used. I did not use vaping products, cigars, chewing tobacco, or other nicotine products."
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "longer_quit_context",
+      "stage": "longer_quit_context",
+      "doctor": "When you consider this interval alongside the longer quit, what stands out about how smoking returned?",
+      "patient": "I had been off cigarettes for about eight months. This time, the smoking was shorter and came and went, but it reminded me how quickly a strong body urge and an available cigarette can pull me in. After the first one, I did not want to decide the whole quit was ruined. I do want to stay off cigarettes. I just do not want quitting to turn into a complicated second job."
+    },
+    {
+      "exchange_id": "v5_e19",
+      "controller_key": "assessment_and_patient_correction",
+      "stage": "assessment_and_patient_correction",
+      "doctor": "My current understanding puts the physical craving first. Poor sleep, fatigue, unpredictable urgent work, and the lack of a genuine break appear to reduce the room you have to respond. Smoke exposure, the smoking area or nearby store, the thought that one cigarette would be acceptable, easy access, and an immediate coworker offer can then compress the decision into a few moments. What needs correcting in that understanding?",
+      "patient": "Most of it fits. The body craving needs to stay first. Then come the bad sleep, being tired, and wanting a real break. The offer and easy access mattered because the cigarette was right there. I did some of the plans, but I could not tell that they helped, and there was too much to remember. I did not go back to my old smoking routine, and I do not want this described as me failing. I still do not know that anything deeper is happening."
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "separate_plan_targets",
+      "stage": "separate_plan_targets",
+      "doctor": "Given that information, I recommend stopping the visible-email cue and the decision-heavy route response rather than asking you to keep using them. They were only partly usable, added burden, and did not clearly change smoking or physical craving. Neither part is intended to remove the physical craving or guarantee abstinence. How does that direction sound?",
+      "patient": "The work question could still feel like one more job when I am exhausted. I also cannot promise I will get away from every coworker who offers me a cigarette. I do not want gum, route choices, or practicing what to say added to the list. The body urge could stay just as strong."
+    },
+    {
+      "exchange_id": "v5_e21",
+      "controller_key": "separate_plan_targets_followup_1",
+      "stage": "separate_plan_targets",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "If the moment is awkward or I cannot do the work step, I do not want that held up as a failure."
+    },
+    {
+      "exchange_id": "v5_e22",
+      "controller_key": "material_revision_after_objection",
+      "stage": "material_revision_after_objection",
+      "doctor": "Those limits materially narrow the recommendation. There will be no routine tracking, required gum, route selection, route searching, rehearsal, or fixed refusal wording. The work action will occur only when urgent priorities genuinely conflict, not whenever an email is difficult. The social action will be one early movement away when leaving is safe and workable, rather than several choices during the strongest craving. What feels realistic or unrealistic about that?",
+      "patient": "That is closer. I also want no morning exercise, twice-a-day practice, extra break, diary, app, or new tracking system. I do not want my partner involved, a coworker watching me, or anything that has to be made up later. Medication and nicotine products are outside today's plan."
+    },
+    {
+      "exchange_id": "v5_e23",
+      "controller_key": "revised_work_plan",
+      "stage": "revised_work_plan",
+      "doctor": "My specific work recommendation is limited to a genuine conflict between urgent priorities. In that situation, ask the usual workplace person or use the existing work channel once to identify the single item that comes first. Use only the ordinary lunch, without trying to solve the entire workload, and return to the identified item during the first normal work period. Does this stay inside your limits?",
+      "patient": "I could ask once when I truly do not know which urgent thing comes first. I am not doing it on regular days. If asking makes things worse or is not possible, I will leave it alone and will not make it up."
+    },
+    {
+      "exchange_id": "v5_e24",
+      "controller_key": "revised_work_plan_followup_1",
+      "stage": "revised_work_plan",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I do not want it judged like a work performance target, and I am not expecting it to change the craving or the smoking."
+    },
+    {
+      "exchange_id": "v5_e25",
+      "controller_key": "revised_immediate_offer_plan",
+      "stage": "revised_immediate_offer_plan",
+      "doctor": "My recommendation for the social smoking cue is one default movement at the first approach toward the smoking area or the first immediate offer: remain inside or step away when doing so is safe and workable. Do not search for a route or choose among several responses. If a non-smoking place is already directly available during the ordinary lunch and will not make you late, you may use it; otherwise, return from where you are. What is your reaction to that version?",
+      "patient": "I can try not going into the smoking area or stepping away from an offer when I have a real chance to do it. I cannot promise every offer will be manageable or that leaving will always work. I am not saying the craving will ease or that I will stay completely off cigarettes."
+    },
+    {
+      "exchange_id": "v5_e26",
+      "controller_key": "revised_immediate_offer_plan_followup_1",
+      "stage": "revised_immediate_offer_plan",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I also do not want a coworker checking on me, and I do not want a required line to say."
+    },
+    {
+      "exchange_id": "v5_e27",
+      "controller_key": "same_day_safety_net_retained",
+      "stage": "same_day_safety_net_retained",
+      "doctor": "The same-day safety net should remain separate because it helped prevent prior cigarettes from expanding into pack purchase or all-day smoking, even though it did not reduce later cravings. Do you want to retain it?",
+      "patient": "Yes, I want to keep that. Before, it helped me stop instead of carrying on. I know it might not stop the next urge or change the physical craving."
+    },
+    {
+      "exchange_id": "v5_e28",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Are you willing to test only the simplified work action, the early movement away from the smoking interaction, and the same-day safety net for three workdays, with the focus on feasibility rather than perfect quitting?",
+      "patient": "I can try that for three workdays. I will ask about priority only when it is honestly unclear, and I will try to move away early when I can. I can try the agreed step, but I may still smoke. I may not use it every time. If something is not possible or gets awkward, please do not call that failure. I do not want anyone monitoring me between visits."
+    },
+    {
+      "exchange_id": "v5_e29",
+      "controller_key": "follow_up_review",
+      "stage": "follow_up_review",
+      "doctor": "At follow-up, we will review the parts separately. For smoking, we will examine whether any cigarette occurred, whether the pattern moved toward your former regular smoking, whether a pack was purchased, and whether the same-day response contained any cigarette. For the social step, we will examine whether moving away was possible and whether leaving or refusing created awkwardness, a safety concern, or a work problem. Does this keep the review sufficiently separated?",
+      "patient": "Yes. I want you to look at each piece on its own instead of blaming everything together. If the craving stays the same, I cannot leave, work becomes urgent, I smoke after doing part of the plan, or I have to skip something, I want you to look at what was actually possible rather than say I resisted or failed."
+    }
+  ],
+  "doctor_close": "Clarify one work priority only when urgent priorities are genuinely unclear, make one early movement away from a smoking interaction only when it is safe and workable, and use the same-day safety net if a cigarette occurs.",
+  "patient_close": "That is the agreement I can make. I will try the small steps when the situation allows. I can try the agreed step, but I may still smoke. I am not assuming the craving will improve. I understand when to seek help sooner, and I understand that no sleep treatment was started today."
+}

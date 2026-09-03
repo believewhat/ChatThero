@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_f04bb4bebd22aef1",
+  "profile_id": "pt_f04bb4bebd22aef1",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_update",
+      "doctor": "Tell me what stands out about your smoking and the small plan since our last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "I am smoking every day, pretty much as much as before. I did some of the plan. The work part helped me once at my desk, but the home pause never really happened. I cannot say that I smoked less, and I was not trying to quit during this.",
+      "stage": "opening_and_interval_update"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Walk me through your current smoking pattern, including the usual amount, the harder workdays, your first and most recent cigarettes, and any other tobacco or nicotine use.",
+      "exchange_id": "v3_e02",
+      "patient": "Most days it is ten or twelve cigarettes. On a really bad workday, it is closer to fourteen. I still have the first one within thirty minutes of getting up, usually with coffee, and the last one was about fifty minutes ago. Cigarettes are the only tobacco product I used. I did not vape or use cigars, chewing tobacco, nicotine pouches, or anything else.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "craving_withdrawal_and_symptoms",
+      "doctor": "What do you experience when more time passes between cigarettes, without needing to decide whether it is all withdrawal?",
+      "exchange_id": "v3_e03",
+      "patient": "By two or three hours, the urge is difficult to ignore. I get restless and snappier, and sometimes I feel flat but also keyed up. It can be a bodily craving even when work has nothing to do with it. I am still sleeping badly and waking with my thoughts going fast. Hard emails make it difficult to focus. I eat about the same, except that I snack when I am stressed.",
+      "stage": "craving_withdrawal_and_symptoms"
+    },
+    {
+      "controller_key": "functioning_and_physical_safety",
+      "doctor": "Give me an update on how you are functioning, the morning cough, and any urgent physical concerns related to smoking.",
+      "exchange_id": "v3_e04",
+      "patient": "I am keeping up with work and things at home, but everything takes longer, and I put off the difficult messages. I have been keeping to myself more and getting short with my partner. The cough in the morning is still there, though it does not seem any worse. There has been no chest pain, fainting, or serious trouble breathing. I have not smoked while driving.",
+      "stage": "functioning_and_physical_safety"
+    },
+    {
+      "controller_key": "mood_and_personal_safety",
+      "doctor": "What has your personal safety been like while the anxiety, low mood, poor sleep, and loneliness have continued?",
+      "exchange_id": "v3_e05",
+      "patient": "I have not thought about hurting myself or ending my life, and I feel safe today. Some evenings I want to close the door and be by myself. I mean that I want silence and no demands from anyone, not that I want to die.",
+      "stage": "mood_and_personal_safety"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history_update",
+      "doctor": "What, if anything, has changed since the last visit with medication or nicotine products used for smoking?",
+      "exchange_id": "v3_e06",
+      "patient": "Nothing has changed. Since then, I have not used a nicotine patch, lozenge, nicotine gum, varenicline, bupropion, or any other aid.",
+      "stage": "medication_and_nicotine_history_update"
+    },
+    {
+      "controller_key": "review_combined_experiment_scope",
+      "doctor": "I will review the work and home components separately so that partial use of one does not blur what happened with the other. What happened when difficult work messages arrived?",
+      "exchange_id": "v3_e07",
+      "patient": "One manager message about unfinished work came when I could still think clearly enough to do something. A second hard message came later, but I was already pacing and wound up by then. I could deal with the steps the first time. The second time, I could not get myself into them.",
+      "stage": "review_combined_experiment_scope"
+    },
+    {
+      "controller_key": "review_work_plan_steps",
+      "doctor": "Talk me through exactly what you remembered and did during each of those messages.",
+      "exchange_id": "v3_e08",
+      "patient": "For the first one, I stayed with the message that was setting me off. I picked one piece I could affect, worked on an actual next step for maybe five or six minutes, and then closed the work window. I did not need the shorter fallback. With the later message, the plan came back to me only after I had paced for quite a while. I never named the next step or closed the laptop in the planned way.",
+      "stage": "review_work_plan_steps"
+    },
+    {
+      "controller_key": "review_work_plan_burden_and_effect",
+      "doctor": "What difference did the work-message step make, including any cost or unwanted effect?",
+      "exchange_id": "v3_e09",
+      "patient": "It helped me begin that one message instead of walking around the room. The pile of work was no easier, and I smoked later anyway. Six minutes was okay when I remembered soon enough. Once I was really worked up, even that sounded like one more demand. For a moment, I worried about whether I was doing it right. At least it did not keep me working late, and I did not record or check anything.",
+      "stage": "review_work_plan_burden_and_effect"
+    },
+    {
+      "controller_key": "review_work_plan_appraisal",
+      "doctor": "That gives us one completed use that helped with starting the selected message, while smoking continued and the more intense situation was not reached by the plan. How worthwhile did it feel overall?",
+      "exchange_id": "v3_e10",
+      "patient": "It had some value that one time because I finally started. It did not make the really hard messages easier, though. I would not say my smoking changed. So it was not pointless, but it was nowhere near enough for the whole pattern.",
+      "stage": "review_work_plan_appraisal"
+    },
+    {
+      "controller_key": "review_home_plan_opportunity",
+      "doctor": "Walk me through the clearest evening when the home cue appeared and the shower could have been used.",
+      "exchange_id": "v3_e11",
+      "patient": "There was one evening when I caught myself pacing and noticed how tight my shoulders were. I was already heading toward the hall cabinet before the shower crossed my mind. The bathroom was free, so that was not the issue. By then, taking a shower felt like another chore I was supposed to complete, and I did not do it.",
+      "stage": "review_home_plan_opportunity"
+    },
+    {
+      "controller_key": "review_home_plan_steps_and_burden",
+      "doctor": "What happened next with the location, the cigarettes, the urge, and smoking?",
+      "exchange_id": "v3_e12",
+      "patient": "I stepped out of the kitchen for a little while, but I never got into the shower. The cigarettes stayed where they were in the hall cabinet, and I did not move them around or keep checking them. In the end, I smoked. I could not tell that the urge changed, and the home plan felt more like being graded than getting a break.",
+      "stage": "review_home_plan_steps_and_burden"
+    },
+    {
+      "controller_key": "home_plan_appraisal",
+      "doctor": "That evening involved partial use because you left the kitchen and did not check the cigarettes, but the shower itself was not started. Was there any additional occasion when using the shower was genuinely within reach?",
+      "exchange_id": "v3_e13",
+      "patient": "No, that was the only evening when it really seemed possible. On another night, I was exhausted and did not notice what was happening until it was too late. I was not refusing the whole idea. I just could not make it happen when I was in it.",
+      "stage": "home_plan_appraisal"
+    },
+    {
+      "controller_key": "empathy_and_no_failure_framing",
+      "doctor": "You completed the work sequence once when you noticed it early enough. At home, you carried out only part of the sequence, and the main shower step became an added demand precisely when you had the least capacity. The other evening did not provide a usable opening at all. Those are differences in timing and fit, not evidence that you lacked effort.",
+      "exchange_id": "v3_e14",
+      "patient": "That sounds fair to me. I used what I could when I caught it soon enough. When things were at their worst, there was barely any room in my head for an extra step.",
+      "stage": "empathy_and_no_failure_framing"
+    },
+    {
+      "controller_key": "smoking_outcome_and_lapse_relapse_distinction",
+      "doctor": "Tell me about any time smoking clustered or increased during this interval and what meaning you gave it.",
+      "exchange_id": "v3_e15",
+      "patient": "One night, after a difficult message from my manager, I had two cigarettes pretty close together. I did not go buy a pack or carry on with several more that night. The following day, I was back at my normal amount. I do not really know what name to give that. My usual reaction is that if I smoke, I have ruined the whole effort.",
+      "stage": "smoking_outcome_and_lapse_relapse_distinction"
+    },
+    {
+      "controller_key": "lapse_relapse_explanation",
+      "doctor": "A lapse usually refers to a cigarette or brief slip during a smoke-free effort, whereas relapse means a return toward an established regular pattern. You were already smoking daily and had not begun a new smoke-free period, so I would treat this as a two-cigarette episode within ongoing daily smoking, not the collapse of a new quit. What matters is how the episode unfolded. Please take me through it.",
+      "exchange_id": "v3_e16",
+      "patient": "My manager sent another message about the work I had not finished. I was tired and already tense, and then my thoughts took off. Even with my partner close by, I felt as if I had the problem to myself. I paced and stared at the laptop instead of answering. My chest and shoulders tightened. Then I went into the kitchen and smoked. My breathing eased a little, I stopped pacing, and my hands were occupied. When that short break was over, I smoked the second one. Nothing had actually been sorted out.",
+      "stage": "lapse_relapse_explanation"
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "lapse_relapse_explanation_followup_1",
+      "stage": "lapse_relapse_explanation",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "I did not buy a pack that night, and the next day I was smoking my usual amount again."
+    },
+    {
+      "controller_key": "underlying_current_sequence",
+      "doctor": "In plain terms, what happened inside you from the moment you saw the message until you smoked, and what remained afterward?",
+      "exchange_id": "v3_e18",
+      "patient": "That one message suddenly seemed connected to every unfinished thing. My mind went everywhere, my body tightened up, and I felt stuck with it by myself. Instead of starting, I paced. Smoking gave me a few minutes when no one was asking anything of me. My body slowed down, and it felt like a break. But the email was still waiting, the work was still there, and I was still anxious. I honestly cannot separate the nicotine urge from wanting out of that feeling for a moment.",
+      "stage": "underlying_current_sequence"
+    },
+    {
+      "controller_key": "warning_signs_and_maintaining_pressures",
+      "doctor": "What was already building before the more difficult smoking moments, and what continues to keep the pattern going?",
+      "exchange_id": "v3_e19",
+      "patient": "I was not sleeping well, I was avoiding messages, and I was pacing and thinking about cigarette breaks. The workload is still heavy. My mood drops sometimes, and work can feel lonely even with my partner in the next room. Coffee and the usual routine still pull me toward a cigarette. The pack is easy to reach in the hall cabinet. I leave it alone instead of checking it, but putting it there did not touch the bigger pressure.",
+      "stage": "warning_signs_and_maintaining_pressures"
+    },
+    {
+      "controller_key": "previously_helpful_coping_and_support_boundaries",
+      "doctor": "How did your ordinary ways of getting a little space or contact with other people show up during these two weeks?",
+      "exchange_id": "v3_e20",
+      "patient": "Once, I waited a few minutes before lighting up, but I did not keep doing it regularly. A walk after dinner still feels more normal to me than taking a shower, although walking was not part of this version. My sister and I exchanged a couple of messages, but we were not discussing my smoking. I still do not want her or my partner watching me, coaching me, or feeling responsible for whether I smoke.",
+      "stage": "previously_helpful_coping_and_support_boundaries"
+    },
+    {
+      "controller_key": "readiness_and_patient_appraisal",
+      "doctor": "Where does this leave you now in your thoughts about continuing to smoke and eventually stopping?",
+      "exchange_id": "v3_e21",
+      "patient": "I want to stop at some point, but I am not setting a date or promising no cigarettes. Doing the desk step once reminded me that there can be a little space before I smoke. In the strongest moments, though, it feels like both a real physical craving and a need to get away from the pressure.",
+      "stage": "readiness_and_patient_appraisal"
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "readiness_and_patient_appraisal_followup_1",
+      "stage": "readiness_and_patient_appraisal",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not know how long I could put up with the anxiety and irritability if I stopped. I learned a little from these two weeks, but I did not notice a clear benefit in my smoking."
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "My current understanding still has two connected sources of pressure. The work component had one completed use: it made starting one manageable message easier, carried limited burden when used early, and did not clearly alter daily smoking. Because the shower never delivered the intended interruption, we cannot conclude whether it would have changed the urge; we can conclude that it was poorly timed and felt burdensome. What needs correcting?",
+      "exchange_id": "v3_e23",
+      "patient": "Most of it is right. The bodily craving needs to stay in the picture because I get it even on days when work is not the trigger. The desk step only helped because that message was still manageable. It was no use once I was overwhelmed. The bathroom was not the problem with the shower. By that point, the shower just felt like somebody had handed me one more job. Smoking gives me a short breather, but it does not fix anything, and this pattern is not the reason for every cigarette.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "assessment_close",
+      "doctor": "We will keep physical craving prominent and retain the uncertainty about how much comes from nicotine withdrawal, baseline anxiety, poor sleep, and the effects of tobacco, cannabis, routine, and social cues. In the strongest episode disclosed today, the work message, pacing, tension, avoidance, and feeling alone were also important. I will not interpret incomplete use or the absence of a workable opening as resistance.",
+      "exchange_id": "v3_e24",
+      "patient": "Yes, that is closer to how it feels. I was open to trying the steps. I just had the hardest time remembering them at the exact moments when I most needed some room.",
+      "stage": "assessment_close"
+    },
+    {
+      "controller_key": "initial_planning_options_and_boundaries",
+      "doctor": "Given that you are preparing for possible change rather than committing to abstinence, I recommend one linked two-week trial with a desk component and a home component. If a real manager or unanswered message makes everything feel urgent while you still have room to act, you would keep only that message open, identify one part within your control, take one concrete step for no more than six minutes, and then close the work window. What concerns arise when you picture this linked trial during a difficult evening?",
+      "exchange_id": "v3_e25",
+      "patient": "It still sounds like two jobs I have to remember. I may already be pacing before I notice anything, and then trying to get the steps right could feel exactly like the shower did. Walking after dinner makes more sense to me than showering, but I do not want a scheduled walk or a rule that I must go outside when I am too worked up. The desk step helped once. I do not want it turning into extra work or keeping me at the laptop.",
+      "stage": "initial_planning_options_and_boundaries"
+    },
+    {
+      "controller_key": "revision_after_objection_and_limited_acceptance",
+      "doctor": "Your concern fits what happened, so I am narrowing the recommendation rather than asking you to manage two repeated tasks. Across the next two weeks, there will be only one unscheduled work-message test and one naturally feasible home walk. For the home opportunity, the shower is fully dropped. You may leave the kitchen and decide from another room if that is easy, but smoking is still permitted. How does this narrower version sit with you?",
+      "exchange_id": "v3_e26",
+      "patient": "That is easier to live with. I can try the desk step once if a message catches me at a workable time, and I can take one walk if it fits naturally. I can try the agreed step, but I may still smoke.",
+      "stage": "revision_after_objection_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Agreed. For the next two weeks, the only commitments are one naturally occurring work-message test and one naturally feasible walk-based home interruption within the limits we set. We will keep physical craving and the remaining uncertainty visible. At review, we will examine the openings that actually occurred, what you remembered, whether each component served its purpose, what felt burdensome, and what happened immediately with smoking.",
+  "patient_close": "That works for me. I will try those two limited situations, but I want us to look at what happened rather than grade me on it."
+}

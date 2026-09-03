@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_849a1cf56d99aac8",
+  "profile_id": "pt_849a1cf56d99aac8",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Tell me how smoking, urges, and the evening plan have gone since our last visit, including the parts that did not happen as intended.",
+      "patient": "I made it about a week with no nicotine, but then I went back to using it. I still have not smoked cigarettes. I did some of the evening plan, just not regularly. By the end, it felt like too many things to remember."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "That nicotine-free week still matters, even though use resumed. Tell me what your nicotine use has been like recently.",
+      "patient": "Now I use the disposable on most evenings, usually for a few short stretches. I cannot give you an exact amount or schedule. I last used it last night. I have not smoked cigarettes, used nicotine gum, or used any nicotine product besides the disposable."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "What do you notice when you delay using it in the evening?",
+      "patient": "I feel pulled toward it. Sometimes my hand is already moving before I even think, \"This is a craving.\" I get restless and somewhat impatient. It is milder than the urges I used to have, but it keeps returning."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "withdrawal_functioning_and_safety",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "How have you been feeling and functioning overall, including whether you have had any safety concerns or thoughts of harming yourself?",
+      "patient": "My sleep and concentration are fine. I get more impatient when I put off using it, but the irritability is not severe. My appetite is about the same. I feel disappointed, not depressed or panicked. Work, chores, and home life are still normal. I have not felt unsafe or thought about harming myself."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "medication_and_nicotine_history",
+      "stage": "medication_and_nicotine_history",
+      "doctor": "What has your current or past experience been with nicotine replacement, varenicline, bupropion, or any other medication for quitting?",
+      "patient": "I have not started any of those since the last visit. As far as I can remember, I have never used nicotine replacement, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "prior_plan_review_root",
+      "stage": "prior_plan_review_root",
+      "doctor": "Let us first review only the after-dinner plan. What did you do on the evenings when you had a real chance to use it?",
+      "patient": "There were five evenings when it could have applied. On two of them, I picked a program before dinner was over, stayed at the table, and started it without scrolling much. One night I sat at the table but had not picked anything, so I ended up scrolling. On the other two nights, I went right to the couch."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "prior_plan_review_root",
+      "stage": "prior_plan_review_root",
+      "doctor": "How did you handle the optional and missed parts of that plan?",
+      "patient": "I kept my phone and did not use a timer or record anything. I did not try to turn the evening into something more interesting. When I skipped a night, I left it alone instead of restarting or making it up."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "prior_plan_review_root",
+      "stage": "prior_plan_review_root",
+      "doctor": "What happened with the urges and nicotine use on those five evenings?",
+      "patient": "I did not use nicotine during the first three opportunities. Changing the setup kept me from going straight from dinner to the couch without thinking. The waiting and deciding were still there, though, and I still wanted to reach for the disposable. On the later nights, I went back to the couch and ended up using it."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "prior_plan_review_root",
+      "stage": "prior_plan_review_root",
+      "doctor": "It sounds as though the setup helped briefly but became difficult to sustain late in the day. How did the burden compare with any benefit you noticed?",
+      "patient": "By evening, all the steps felt like homework. The table irritated me one night. At first it broke up the routine, but it barely changed how much I wanted nicotine. Trying it for a short time was okay. I could not see myself continuing the whole thing."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "Now I want to separate out the early-reach plan. What happened when you noticed your hand beginning to move toward nicotine?",
+      "patient": "I clearly noticed it about four times. Twice I caught it soon enough. One time I stopped and did a small physical job. Another time I went to a different room and showered. On one occasion, I noticed too late and carried on. The other time, I saw what I was doing but stayed seated and did not use the task."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "When you caught the movement early, what effect did the physical task and the shower have?",
+      "patient": "I stopped before I looked for the disposable. The small job delayed me, while the shower broke the momentum more completely. After a few minutes, the urge eased. I still felt that empty gap afterward."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "What made the early-reach response harder to use?",
+      "patient": "I did not set a timer or say anything to myself. Remembering the physical job felt like one more instruction. The shower interrupted the urge better, but it also interrupted my evening. Once the new disposable was nearby, stopping became much harder after my hand was already moving."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "prior_plan_review_proximal_work",
+      "stage": "prior_plan_review_proximal_work",
+      "doctor": "Did a nicotine urge arise naturally at work when it would have been safe to use the work response?",
+      "patient": "No. I had a busy day, but I kept moving through the work in front of me and never thought about smoking. I did not manufacture a stressful situation to see what would happen."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "prior_plan_review_proximal_work",
+      "stage": "prior_plan_review_proximal_work",
+      "doctor": "There was no natural work cue, so the work response remains untested rather than unsuccessfully attempted.",
+      "patient": "Right. I still cannot say what a stressful workday would do because there was no urge there."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "access_and_changed_context",
+      "stage": "access_and_changed_context",
+      "doctor": "Removing the old disposable had reduced access at home. How did a nicotine device become available again?",
+      "patient": "The old one stayed out of the house. After several evenings of wanting nicotine, I bought a new disposable from a nearby store. I kept it in my jacket. Nobody offered it to me."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "concrete_episode_reconstruction",
+      "stage": "concrete_episode_reconstruction",
+      "doctor": "Please take me through one recent episode from the moments before the pressure started until you used the disposable.",
+      "patient": "I was home alone after dinner. I had not picked anything to watch, so I was scrolling and waiting. I felt blank and restless, not especially upset. Before I had really called it a craving, my hand went toward my jacket. Using the disposable seemed like a familiar thing to do that would make the evening shift feel normal. It was already in the jacket, so I pulled it out and took several puffs."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "concrete_episode_reconstruction",
+      "stage": "concrete_episode_reconstruction",
+      "doctor": "What was different immediately after those puffs, and what remained unresolved?",
+      "patient": "For a few minutes, the familiar feeling came back and I was less restless. I still had not picked anything to do, though. I kept scrolling and waiting, and the emptiness did not go away. I used the disposable again later that night."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "In your own words, what are you hoping the disposable will do in that after-dinner moment?",
+      "patient": "It is mostly about that space after dinner when I have not figured out what comes next. I may not notice boredom right away. Reaching for it gives me something familiar to do, but afterward I am still sitting there trying to decide."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "reason_review",
+      "stage": "reason_review",
+      "doctor": "How does this recent pattern affect your reasons for wanting to stop?",
+      "patient": "The automatic part still bothers me most. I hate that my hand can get going before I have made a choice. I also do not want using nicotine every evening to become normal again. Work stress is still in the back of my mind, but it has not actually set off an urge."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "lapse_relapse_review",
+      "stage": "lapse_relapse_review",
+      "doctor": "Clinically, the first brief return to nicotine was a lapse. Because use then continued on most evenings, the later pattern is better described as a relapse or movement back toward regular use. Those terms describe the course, not your character or effort. How does that description land with you?",
+      "patient": "That fits what happened. It began with one evening and then turned into most evenings. I am still not using all day or smoking cigarettes, but it is no longer just that one time."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "patient_appraisal_and_uncertainty",
+      "stage": "patient_appraisal_and_uncertainty",
+      "doctor": "What parts of your experience now feel clear, and where are you still unsure?",
+      "patient": "The after-dinner gap is obvious, and so is my hand moving on its own. I cannot tell whether boredom starts it or whether I only notice boredom after I have been scrolling and waiting. The work-stress part is still unknown too."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "My current understanding is that you remained nicotine-free for about a week and then returned to brief evening use on most nights, without smoking cigarettes or using nicotine throughout the day. We do not know the exact date use resumed, the amount, or the precise frequency, but you last used the disposable last night. The most consistent sequence begins after dinner while you are alone, scrolling, and waiting to decide what comes next. Your hand then moves automatically, and keeping the new disposable in your jacket allows that movement to become nicotine use quickly. The disposable supplies a familiar action and briefly reduces restlessness, but it does not resolve the empty waiting period. Nicotine relief may contribute, although the episode does not establish it as the main function. The dinner plan was partially carried out and briefly changed the route from dinner to the couch, but it left the decision gap intact. The early-reach response was also partially used and sometimes stopped the immediate action, but its multiple steps became burdensome. Changing rooms, showering, and sometimes ordinary chewing gum have helped at home, while nicotine gum and other nicotine products have not been used. The effects of work, social situations, alcohol, travel, and other settings remain unknown. What would you change in that summary?",
+      "patient": "That is close. I would put the scrolling and deciding before boredom because I may not feel bored at first. The plans helped for a little while, but there was too much to remember, so I quit doing all of it. Having the new disposable in my jacket made it much easier to follow my hand and use it. We still do not know what work stress would bring up."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "formulation_check",
+      "stage": "formulation_check",
+      "doctor": "I do not see an effort failure here. The after-dinner plan was partially completed and briefly disrupted the old transition, while the reach response was partially used and sometimes prevented an immediate search for nicotine. Neither one fully addressed the open waiting period once access returned, and the combined instructions became too demanding at the end of the day. I recommend retaining the useful interruption points while removing the table requirement and reducing the number of actions.",
+      "patient": "That feels fair. I do not want the next plan to turn my evening into an assignment."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "option_one_root_proposal",
+      "stage": "option_one_root_proposal",
+      "doctor": "My recommendation is one simplified home plan with an earlier step and an immediate-reach step. For the earlier step, use five naturally occurring evenings. Before dinner ends, queue one ordinary program on the device you normally use. Start it as dinner finishes, from your usual place, before a long period of scrolling and choosing begins. Keep your phone with you, and continue the evening normally after one ordinary segment of about ten to fifteen minutes or at a natural stopping point. If nothing is queued, start the first acceptable program already available rather than beginning a long search. There is no table rule, timer, diary, tracking, phone removal, new hobby, supporter, or make-up night. You may stop watching if it does not hold your attention. The purpose is only to shorten the waiting gap, not to eliminate urges or make the evening exciting. What concerns do you have about that part?",
+      "patient": "I am not sure that starting a program sooner will keep me from using the disposable. My hand may move before I make much of a decision. I could also want nicotine even with the program playing."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "option_two_proximal_proposal",
+      "stage": "option_two_proximal_proposal",
+      "doctor": "That concern is valid because starting the program does not directly interrupt a hand that is already moving. The immediate-reach part is therefore tied to the same home plan. Before dinner, hang your jacket at the entry rather than bringing it into the evening area. At the first movement toward the jacket or the usual device location, stand up, leave the living room, and begin a shower without debating whether the feeling qualifies as a craving. After several minutes, return to your evening without waiting to feel completely calm. If a shower is not practical, leave the room and put away a few nearby items instead. This applies only to naturally occurring home cues; you will not create stress at work to test it. At review, I will distinguish whether the reach stopped before nicotine access, whether the urge changed, whether nicotine use still occurred, and how disruptive the response felt. What is your reaction to this immediate step?",
+      "patient": "I know a shower can stop me in the moment, but it also cuts the evening in half. Putting the jacket somewhere else feels like one more rule. I am not agreeing to do anything at work, and I expect the empty feeling would still be waiting afterward."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "The disruption is important, and the shower is not meant for every urge or for fixing the empty feeling. I recommend narrowing this to one setup action and one response: place the jacket at the entry before dinner, and use the shower only when you first recognize your hand moving toward nicotine. If the shower is unavailable, leave the room and put away a few nearby items. There is no timer, repeated phrase, tracking, extra task, or requirement to become calm before returning. This part is intended only to increase the distance from the device and interrupt the reach. We would change it if moving the jacket became burdensome, the shower disrupted too much, you consistently noticed the movement after searching or use had begun, or the interruption did not help. How manageable does that narrower version seem?",
+      "patient": "It sounds simpler than doing a small job first and then deciding about a shower. I am still unsure that I will notice my hand soon enough."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "material_revision_root",
+      "stage": "material_revision_root",
+      "doctor": "That timing remains uncertain, and the trial will show whether the cue is early enough to use. I also recommend keeping the earlier step equally simple: there is no table requirement and no after-dinner search for an activity. Queue one ordinary program before dinner ends and start it when dinner is over, before scrolling and deciding take over. If this feels like homework, causes irritation or avoidance, begins only after your hand has moved, or fails to shorten the waiting period, I will retire it as a poor fit rather than add more effort. How does that revision fit your limits?",
+      "patient": "I could tolerate that better than the table plan. I would not want to record it or make up an evening that I missed."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Your agreement is limited to one two-part home plan across five naturally occurring evenings: queue and start the ordinary program after dinner, and keep the jacket at the entry with one shower response when you first notice the reach. Missed evenings are not repeated. An evening with no urge or hand movement provides no opportunity to judge the immediate step. You are not promising that the plan will prevent smoking, remove urges, fill the empty period, or guarantee abstinence. You are also not agreeing to dispose of the device, promise that you will never buy another one, or create a stressful work situation. Does that accurately describe what you are willing to do?",
+      "patient": "Yes, that is about as far as I can go. I will try both home pieces over five evenings, but I cannot promise they will stop me from using the disposable. I still have no idea what would happen at work."
+    }
+  ],
+  "doctor_close": "You are leaving with one limited home plan that addresses two points in the evening sequence, not with a promise that the urges are resolved. First, you will queue one ordinary program before the open period of scrolling and deciding begins. Second, you will place the jacket farther away before dinner and use a shower for the first recognizable reach, with leaving the room and putting away a few nearby items as the fallback when a shower is not practical. You do not need to track anything, surrender your phone, use a timer or phrase, involve another person, create work stress, or make up a missed evening. At follow-up, we will review the earlier step and the immediate-reach step separately, including genuine opportunities, occasions with no cue, partial use, confusion, burden, and what followed. We will examine whether the queued program shortened the waiting gap, whether the jacket placement and shower interrupted access to nicotine, and whether smoking occurred. Work, social situations, alcohol, travel, and other settings remain unknown unless a natural and safe opportunity arises. If another lapse occurs, we will reconstruct the sequence as soon as possible, identify the earliest changeable point, and respond without treating your earlier progress as erased. Any part that proves burdensome, disruptive, or mismatched will be changed or retired rather than met with a demand for more effort.",
+  "patient_close": "I am willing to try both home pieces over five evenings. I cannot promise they will keep me from using the disposable, and work is still an unknown for me."
+}

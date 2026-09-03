@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_ec9ef54e1331a3da",
+  "profile_id": "pt_ec9ef54e1331a3da",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "interval_review_and_current_smoking",
+      "doctor": "Tell me what has happened with your smoking and the two plans since our last visit.",
+      "exchange_id": "v5_e01",
+      "patient": "I am still smoking every day. I was not trying to quit or smoke less, and the amount seems about the same. I considered both plans, but I never really got started with either one. The work one felt like more work, and the dinner one felt too staged. Most days are probably fifteen to twenty cigarettes. A terrible workday can be closer to twenty-five, but I am not keeping count. I still have the first cigarette within half an hour of waking, usually after coffee.",
+      "stage": "interval_review_and_current_smoking"
+    },
+    {
+      "controller_key": "craving_and_withdrawal_like_experience",
+      "doctor": "What happens for you when two or three hours pass without smoking?",
+      "exchange_id": "v5_e02",
+      "patient": "I get irritable and short on patience. Sometimes I feel fidgety too, and I definitely want a cigarette. It is not a panic attack, though. I would not call every rough stretch anxiety.",
+      "stage": "craving_and_withdrawal_like_experience"
+    },
+    {
+      "controller_key": "functioning_sleep_mood_and_safety",
+      "doctor": "How have you been doing overall, including your sleep and everyday functioning?",
+      "exchange_id": "v5_e03",
+      "patient": "My sleep is still bad, and I cannot tell what is behind it. I can concentrate unless work gets intense. My appetite is unchanged. I have been stressed and a little low at times, but there has not been a big shift in my mood. I am still going to work and have not missed any days. Chores and taking care of myself are manageable. I feel safe, and I have not thought about harming myself. I have not noticed an urgent physical problem from smoking, but honestly, I have not watched closely for symptoms.",
+      "stage": "functioning_sleep_mood_and_safety"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "How are you arriving at your estimate of fifteen to twenty cigarettes on most days?",
+      "exchange_id": "v5_e04",
+      "patient": "It is a rough estimate. I am not counting them one by one. I just notice that I go through more when work is especially bad, and those days may get near twenty-five.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "lapse_and_other_contexts",
+      "doctor": "Because you were not trying to stop or reduce, this interval does not involve a lapse or a return from an attempt. What patterns have you noticed on days when you smoke more?",
+      "exchange_id": "v5_e05",
+      "patient": "The biggest thing is a bad day at work. I also sometimes smoke more when I drink alcohol, but drinking is only occasional. Mostly, the heavier days have gone along with work being awful.",
+      "stage": "lapse_and_other_contexts"
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "Walk me through what happened when the work cue appeared.",
+      "exchange_id": "v5_e06",
+      "patient": "I noticed it on two difficult days. The first time, the job already seemed enormous, and remembering the steps only made it feel like I had been given an extra task. The other time, the update was almost due, so there was no room for it. I never intentionally paused or sorted out the obstacle. I did not name the smallest thing to send, come up with a question, or spend ten minutes on it. I probably opened the file during normal work, but I was not following the plan. I smoked the way I usually do.",
+      "stage": "work_plan_review"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "work_plan_review_followup_1",
+      "stage": "work_plan_review",
+      "doctor": "Which part felt useful, and which part added effort?",
+      "patient": "I have no idea whether those steps would have made the job clearer or helped me feel less trapped."
+    },
+    {
+      "controller_key": "work_plan_empathy_and_boundary",
+      "doctor": "One occasion was a non-start because the plan itself added burden, and the second was a non-start because the cue came too late. Neither one was a completed use of the sequence, and neither indicates unwillingness or failed effort.",
+      "exchange_id": "v5_e08",
+      "patient": "Good. I do not want the late day held against me. I also do not want someone saying I resisted just because I thought about the plan and did not use it.",
+      "stage": "work_plan_empathy_and_boundary"
+    },
+    {
+      "controller_key": "after_meal_plan_review",
+      "doctor": "What happened with the dinner plan on the evenings when you were at home?",
+      "exchange_id": "v5_e09",
+      "patient": "A couple of nights I was home and the television was already on. Still, choosing a certain twenty-minute program made the whole thing feel like a rule, so I did not do it. Another dinner was too late for the plan to fit. I did not move the cigarettes for this purpose, and I did not start anything I had picked ahead of time. I might have left the table the way I normally would, but it was not planned. I did not hide or throw out the cigarettes, make myself wait, or try to make up for it later. I smoked after dinner as usual.",
+      "stage": "after_meal_plan_review"
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "after_meal_plan_review_followup_1",
+      "stage": "after_meal_plan_review",
+      "doctor": "What did you notice from there?",
+      "patient": "I cannot tell whether doing the full thing would have changed that automatic reach."
+    },
+    {
+      "controller_key": "after_meal_plan_empathy_and_boundary",
+      "doctor": "The plan was not started, so this was not an ineffective completed try. The prescribed program never fit naturally enough to enter your evening, so we cannot claim that it changed or failed to change the after-dinner habit.",
+      "exchange_id": "v5_e11",
+      "patient": "Yes, exactly. I do not want television or something I listen to turned into assigned homework. I definitely do not want every cigarette treated like some kind of test.",
+      "stage": "after_meal_plan_empathy_and_boundary"
+    },
+    {
+      "controller_key": "concrete_work_smoking_episode",
+      "doctor": "Please take me through one recent work-pressure cigarette from the first thing that happened.",
+      "exchange_id": "v5_e12",
+      "patient": "My manager asked where an update was, and I was already behind. I had slept badly and barely eaten. I kept reading the same part, looked at the clock, and felt my jaw tighten. Then I got restless and annoyed. I felt boxed in and thought, \"I need five minutes, or I am not going to manage this.\" My cigarettes were in my bag, so I went outside and smoked.",
+      "stage": "concrete_work_smoking_episode"
+    },
+    {
+      "controller_key": "upstream_context_and_uncertainty",
+      "doctor": "Walk me through what felt unclear before you went outside.",
+      "exchange_id": "v5_e13",
+      "patient": "I could not tell which part of the update mattered most. The whole thing felt too big to begin, and I was afraid I would send something unfinished. Maybe it was anxiety, or maybe I was simply exhausted, hungry, and under pressure. I do not know. Mostly, I wanted permission to get away before figuring out the next step. I do not believe there is one deep reason behind every cigarette.",
+      "stage": "upstream_context_and_uncertainty"
+    },
+    {
+      "controller_key": "smoking_function_and_immediate_effect",
+      "doctor": "What was different once you had smoked?",
+      "exchange_id": "v5_e14",
+      "patient": "For a few minutes, I was allowed to stop dealing with the demand. No one offered me a cigarette; I already had them in my bag. My breathing settled, and my head felt less jammed for maybe five minutes. But the update was still there. I was still tired, behind, and unsure what to do.",
+      "stage": "smoking_function_and_immediate_effect"
+    },
+    {
+      "controller_key": "warning_signs_and_prior_coping",
+      "doctor": "Tell me what you notice as this pressure builds and how you have handled it in the past.",
+      "exchange_id": "v5_e15",
+      "patient": "The signs are reading the same thing again, watching the clock, a tight jaw, restlessness, irritation, and that boxed-in feeling. A brief pause can create a little distance. During my old quit attempt, regular gum, walking after meals, and staying away from the smoking group at work helped for a while, but I could not keep them going when work got busy. Gum does not fix the work situation, and I usually cannot go walking when I am stuck at my desk.",
+      "stage": "warning_signs_and_prior_coping"
+    },
+    {
+      "controller_key": "pathway_separation",
+      "doctor": "How does the experience after a meal differ from what happens during work pressure?",
+      "exchange_id": "v5_e16",
+      "patient": "After eating, especially if I am alone in the evening, it is mostly automatic. Coffee is usually part of the routine too, not some huge craving. I finish the meal and reach for a cigarette without getting worked up first. That feels different from being trapped by work.",
+      "stage": "pathway_separation"
+    },
+    {
+      "controller_key": "broader_uncertainty",
+      "doctor": "What remains uncertain to you about your sleep, emotions, and physical health?",
+      "exchange_id": "v5_e17",
+      "patient": "Quite a lot, honestly. I do not know whether smoking has anything to do with my poor sleep. I am also unsure how often I get anything like anxiety away from work. I feel stressed and sometimes low, but my mood has not changed dramatically. As for physical effects from smoking, I have not paid enough attention to say much.",
+      "stage": "broader_uncertainty"
+    },
+    {
+      "controller_key": "patient_corrected_formulation",
+      "doctor": "Here is my current understanding. The after-meal pathway is mainly automatic and routine. The work pathway is different: an unclear or oversized demand can combine with deadline pressure, poor sleep, little food, and fatigue. Rereading, clock-checking, jaw tension, irritation, restlessness, and feeling cornered then build. Smoking gives you permission to step away and briefly softens the stuck feeling, while the work problem remains. What needs changing in that summary?",
+      "exchange_id": "v5_e18",
+      "patient": "Keep the two situations separate. The dinner habit is not the same as the work problem. Neither plan got off the ground, so I do not want either one described as something I tried and failed. At work, I did not know what mattered in the update, and I needed a break. Please do not decide that it was anxiety or that one hidden cause explains all of it. I am still not ready to quit or smoke less.",
+      "stage": "patient_corrected_formulation"
+    },
+    {
+      "controller_key": "assessment_confirmation",
+      "doctor": "Given what we have reviewed, what are you willing to consider at this point?",
+      "exchange_id": "v5_e19",
+      "patient": "I might consider something very limited if it fits real life. I want to leave tracking and reminders out. For now I am only trying the small step, and I may still smoke.",
+      "stage": "assessment_confirmation"
+    },
+    {
+      "controller_key": "initial_revised_options_presented",
+      "doctor": "Based on the two separate patterns, my initial recommendation is to revise each plan without setting a smoking target. For work, on no more than two difficult days, you would use the first moment when you cannot state what the update requires, provided there is still room before the deadline. You would skip it if the cue came late, it added pressure, or urgent work would be delayed. How does this recommendation fit your experience?",
+      "exchange_id": "v5_e20",
+      "patient": "I still do not see why making the work clearer would change the cigarette. The cigarette is what lets me stop, so I could sort out the update and still smoke exactly the same. Also, deciding what kind of work problem it is sounds like one more job when I am already overloaded. At dinner, picking a program ahead of time turns watching television into a rule. I do not want every cigarette examined, and I do not want smoking afterward held up as something I did wrong.",
+      "stage": "initial_revised_options_presented"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Your objections change the recommendation. Across the previous review and this one, the defining work-analysis step and the assigned dinner transition did not get started. For work, I will remove the classification task and shift the approach to a brief, permitted pause followed by one plain question about the smallest requested update. For dinner, I will drop the prescribed program and use only the natural change of setting that already follows a meal, with no assigned activity. How does that plan sound to you?",
+      "exchange_id": "v5_e21",
+      "patient": "That gets closer. Smoking still has to be up to me, and I do not want either plan turning into a test I have to pass.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "work_pressure_bottleneck_v7",
+      "doctor": "Here is the revised work recommendation. Then look at the request and ask one question: \"What is the smallest concrete update this request could be asking for?\" If you cannot answer, identify one missing fact or one straightforward clarification question. Stop if the cue is late, the question remains unworkable, urgent work would be delayed, or the step adds pressure. What is your reaction to this version?",
+      "exchange_id": "v5_e22",
+      "patient": "I could maybe do it once or twice if I notice early enough and actually have time. I do not expect it to change whether I smoke. If even that one question starts feeling like extra work or makes the pressure worse, I am dropping it.",
+      "stage": "work_pressure_bottleneck_v7"
+    },
+    {
+      "controller_key": "after_meal_habit_chain_v7",
+      "doctor": "For the separate dinner pattern, I recommend using one or two evenings over the next two weeks only when you are already home, unhurried, and expecting an ordinary evening. Finish the meal normally, leave the eating area, and go to the place where you would usually spend the evening. We will leave it aside if it makes the meal tense, feels like forced waiting, increases later smoking, or resembles hidden pressure to stop. How does that land with you?",
+      "exchange_id": "v5_e23",
+      "patient": "I might do that once when I am already home and the night is normal. I will not agree to wait if I want a cigarette. If I smoke during those minutes or right afterward, then that is simply what happened. I am not doing this after every dinner.",
+      "stage": "after_meal_habit_chain_v7"
+    },
+    {
+      "controller_key": "limited_acceptance_and_boundaries",
+      "doctor": "I will record the work plan as optional on up to two practical difficult workdays and the dinner plan as optional on one or two suitable evenings, with your current preference being to consider the dinner version once. Neither requires a change in smoking, forced waiting, compensation, tracking, or outside monitoring. You may stop either plan if it adds pressure or feels assigned. Is that the limit you intended?",
+      "exchange_id": "v5_e24",
+      "patient": "Yes. I may use the work one once or twice if I catch it early, and I may use the dinner one once if the evening happens to fit. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target.",
+      "stage": "limited_acceptance_and_boundaries"
+    },
+    {
+      "controller_key": "follow_up_plan",
+      "doctor": "We will review this in about two weeks using only what you remember from actual situations. For work, I will distinguish non-use from partial or full use and ask whether the pause or single question clarified the next step, changed the cornered feeling, or added burden. For dinner, I will ask whether leaving the eating area affected the automatic reach and whether the transition felt ordinary or rule-bound. We can note whether smoking followed and whether later smoking seemed different without requiring a count. We will then keep, change, or leave aside each plan according to fit and burden rather than judging it by whether you smoked.",
+      "exchange_id": "v5_e25",
+      "patient": "That is fine with me. I can tell you what I remember without writing anything down. I also want the work situation and the dinner habit reviewed separately.",
+      "stage": "follow_up_plan"
+    }
+  ],
+  "doctor_close": "Your readiness remains where you placed it, and neither plan is required. If the timing or setting does not fit, leave that occasion alone rather than forcing it or compensating later. In about two weeks, we will review the two patterns separately from memory and decide whether each plan should be kept, changed, or dropped. Your persistent poor sleep, uncertainty about possible physical symptoms, and broader health questions will remain open for appropriate review rather than being explained without evidence.",
+  "patient_close": "That sounds manageable. I can consider the two revised plans without acting as though I am ready to quit."
+}

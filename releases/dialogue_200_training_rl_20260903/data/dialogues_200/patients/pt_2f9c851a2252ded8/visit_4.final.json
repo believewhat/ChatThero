@@ -1,0 +1,122 @@
+{
+  "patient_id": "pt_2f9c851a2252ded8",
+  "profile_id": "pt_2f9c851a2252ded8",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_interval_review_and_safety",
+      "doctor": "Please take me through the time since our last visit, starting with nicotine use and the planned two-day trial. As you tell the story, include how you have been functioning and any safety concerns.",
+      "exchange_id": "v4_e01",
+      "patient": "It has gone back and forth. I never really got the two-day trial going. Work became intense again, and I think I used nicotine on two evenings, although the count may be off. Both times, I took a few pulls from a disposable. I did not smoke cigarettes or use pouches. I have not bought anything else, and I have not returned to smoking regularly. The latest time was probably two nights ago, but I cannot pin down the date. A coworker offered me the disposable after work. I took a few pulls and stopped.",
+      "stage": "opening_interval_review_and_safety"
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "opening_interval_review_and_safety_followup_1",
+      "stage": "opening_interval_review_and_safety",
+      "doctor": "What do you want us to leave out?",
+      "patient": "As far as I remember, I have had no nicotine since then. I am not waking up needing it. Most cravings pass quickly, but sudden changes at work make them stronger. I have been more irritable and tired, and sometimes I feel keyed up. My sleep is still broken on some nights. I am eating more snacks, and I occasionally need to read something twice. Still, I am working and taking care of the usual things. I have not felt out of control, and my mood has not changed severely. Nothing unsafe happened while I was driving."
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "opening_interval_review_and_safety_followup_2",
+      "stage": "opening_interval_review_and_safety",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I did not use my phone or look for nicotine in the car. I have had no thoughts of hurting myself or anyone else."
+    },
+    {
+      "controller_key": "work_plan_review_and_appraisal",
+      "doctor": "We can finish with one practical step. When a work message leaves you stuck, identify one practical next move and start it. When the step does not fit, do not replace it with another exercise. At our next visit, we’ll look at whether it fit the real situation. Would you change anything before we finish?",
+      "exchange_id": "v4_e04",
+      "patient": "That feels manageable. I can try starting one concrete task without reorganizing everything.",
+      "stage": "work_plan_review_and_appraisal"
+    },
+    {
+      "controller_key": "nicotine_plan_review_and_appraisal",
+      "doctor": "What happened with the nicotine plan from your arrival home through the point when nicotine was used?",
+      "exchange_id": "v4_e05",
+      "patient": "I did not do the storage check when I was calm, so there could still be something in a drawer or somewhere else at home. I did not leave my bag by the entrance on either evening. I came inside and went straight back to the work messages. Before using nicotine, I did not take a shower or go for a walk. I stepped outside afterward on one of the nights, but by then I had already taken the pulls. It was too much to remember while I was tense.",
+      "stage": "nicotine_plan_review_and_appraisal"
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "nicotine_plan_review_and_appraisal_followup_1",
+      "stage": "nicotine_plan_review_and_appraisal",
+      "doctor": "How did the home part compare?",
+      "patient": "I was supposed to check storage, put the bag in a certain place, catch the moment early, and then deal with the shower or the walk. None of that happened soon enough for me to know whether it would have helped. I noticed what was happening late, and the coworker had the disposable right there. I did not have to look for one. I stopped after a few pulls and did not buy anything, but I was not consciously working through the plan when I did that."
+    },
+    {
+      "controller_key": "concrete_recent_chain",
+      "doctor": "Please tell me the story of one recent evening, beginning with the change at work and ending with what remained after the nicotine wore off.",
+      "exchange_id": "v4_e07",
+      "patient": "A project shifted near the end of the day. I already felt behind, and there was still work hanging over me. I kept refreshing the messages because I was afraid I would miss something important. My shoulders were tight, and I was clenching my jaw. I felt wound up and irritated. Mostly, I wanted ten minutes when nobody was asking anything from me. Then my coworker offered the disposable while we were outside. Taking it seemed like the quickest way to step away from the pressure without making one more decision. I took a few pulls.",
+      "stage": "concrete_recent_chain"
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "concrete_recent_chain_followup_1",
+      "stage": "concrete_recent_chain",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "For a little while, it felt as if I was allowed to stop. Some tension eased, but only a little. The project was still unfinished, and all the messages were still waiting afterward."
+    },
+    {
+      "controller_key": "warning_signs_and_coping",
+      "doctor": "Looking back now, what do you notice about how the pressure built and what helped at any point?",
+      "exchange_id": "v4_e09",
+      "patient": "The project change came first. Then I started opening the nonurgent messages over and over, my shoulders tightened, and I felt farther behind. After that, I wanted to get away from the whole thing. I was thinking, \"I just need a few minutes.\" I was not making some careful decision to start smoking again. Sometimes going outside without nicotine helps. A short walk helped for a little while on a different day. That evening, I stopped after the few pulls and left the situation, so I did not keep using through the night.",
+      "stage": "warning_signs_and_coping"
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "warning_signs_and_coping_followup_1",
+      "stage": "warning_signs_and_coping",
+      "doctor": "What happened on the work side of it?",
+      "patient": "Stress, unfinished work, and wanting a break are the parts I can see."
+    },
+    {
+      "controller_key": "lapse_relapse_meaning",
+      "doctor": "These episodes are brief lapses rather than a return to your previous regular pattern. They increase the chance of further use, but they do not erase the nicotine-free time you had or prove that the entire effort is ruined. How does that distinction sit with you?",
+      "exchange_id": "v4_e11",
+      "patient": "That fits what happened. The few pulls still scare me. I have not gone back to smoking every evening, and I do not want one use to become an excuse to continue. What bothers me is how quickly work pressure and an easy offer pulled me toward it.",
+      "stage": "lapse_relapse_meaning"
+    },
+    {
+      "controller_key": "historical_nicotine_treatment_review",
+      "doctor": "I want to update the nicotine replacement and quit-smoking medication history. What, if anything, have you used since our last meeting?",
+      "exchange_id": "v4_e12",
+      "patient": "Other than the pulls from the disposable, I have not used nicotine gum or any nicotine product. I have never taken varenicline or bupropion. The only quit aid I tried in the past was nicotine gum. I used it for about two days and chewed it like regular gum. The taste was awful, and it made me nauseated, so I stopped. I still do not know whether that happened because of how I chewed it, the dose, or the gum itself.",
+      "stage": "historical_nicotine_treatment_review"
+    },
+    {
+      "controller_key": "readiness_and_uncertainty",
+      "doctor": "Tell me how smoking went and how the home step fit when it came up.",
+      "exchange_id": "v4_e13",
+      "patient": "I still want to stay away from it. I am just careful about what I promise. During an awful stretch at work, I cannot say I will manage this forever. They were hard to remember exactly when everything was moving fastest. I understand better that I am looking for a break from the pressure. I just do not know what I can actually do in that moment.",
+      "stage": "readiness_and_uncertainty"
+    },
+    {
+      "controller_key": "formulation_and_patient_correction",
+      "doctor": "The pattern you described points to one small next step. When a cigarette is offered, give the short answer you chose and shift to a nearby place where people are not smoking. When the step would create a problem, do not force it; simply notice that it did not fit. Next time, we’ll review whether it was usable and what happened with smoking. Which part of that feels most usable to you?",
+      "exchange_id": "v4_e14",
+      "patient": "A social response is the part that does not fit for me. Beyond the moments when someone offers, the next step has to make sense without a social trigger.",
+      "stage": "formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "initial_bounded_options_and_objection",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Your concern makes sense. I’m going to reduce this to the part most likely to help. At the first stuck point, open the work tool you already use and start one clearly defined action. If the situation does not allow it, leave the step for that occasion. At our next conversation, we’ll review how well it fit and what happened afterward. Does that feel simple enough to test once or twice?",
+      "exchange_id": "v4_e15",
+      "patient": "I would be comfortable starting one concrete task without reorganizing everything. That gives me a clear place to start.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "That plan asked you to remember too much. We can make it much simpler. Use your normal work list to choose one doable action when the task starts to feel blocked. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Does any part of that still need to change before we finish?",
+      "exchange_id": "v4_e16",
+      "patient": "That removes some of what felt burdensome. That work step is small enough for me to try at the stuck point.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "We can pause the work here. Keep the experiment limited to the one practical action. We’ll look at how it worked when we meet again.",
+  "patient_close": "The smaller version makes sense to me. I’ll try only the limited work step before we meet again. I’ll bring back what actually happened."
+}

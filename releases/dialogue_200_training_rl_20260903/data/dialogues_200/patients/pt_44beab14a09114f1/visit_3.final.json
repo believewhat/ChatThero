@@ -1,0 +1,157 @@
+{
+  "patient_id": "pt_44beab14a09114f1",
+  "profile_id": "pt_44beab14a09114f1",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to have you back. What has this stretch been like for you?",
+      "exchange_id": "v3_e01",
+      "patient": "Up and down. I haven’t had a cigarette lately, but there have been some rough, restless spots. The urge can show up fast.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful to slow down and examine today?",
+      "exchange_id": "v3_e02",
+      "patient": "Probably this morning. I was having a drink with nothing I needed to get to, and my hands started feeling fidgety. Then I wanted a cigarette pretty suddenly. I waited a bit and didn’t have one.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "Walk me through the setting just before that restlessness began.",
+      "exchange_id": "v3_e03",
+      "patient": "I was home, having an early drink. There was plenty of time and nothing really keeping me occupied. I’d sort of reached a gap between things.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "What do you recall doing with the plan to open the news item before entering one queue?",
+      "exchange_id": "v3_e04",
+      "patient": "Only bits of it. I didn’t remember the whole idea, and I can’t even say for sure whether I opened the item. Nothing stood out as different.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "What do you remember about cigarette use during that errand?",
+      "exchange_id": "v3_e05",
+      "patient": "That part is fuzzy too. I honestly don’t know whether I got through the errand without smoking.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_setting",
+      "doctor": "Returning to this morning, what was going on at the first sign of the urge?",
+      "exchange_id": "v3_e06",
+      "patient": "I was still at home with that early drink. Nothing needed my attention. I was going from doing one thing to... well, not really doing anything.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_action",
+      "doctor": "What did you do once you noticed it?",
+      "exchange_id": "v3_e07",
+      "patient": "I sat with it for a short while. Then I figured out what I was doing next. I didn’t light up.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_effect",
+      "doctor": "What did you notice in the moments after you waited?",
+      "exchange_id": "v3_e08",
+      "patient": "It had come on fast, but it didn’t keep climbing right then. I kept drinking and worked out what to do next. Maybe the pause helped, or maybe the feeling eased by itself. I can’t tell.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What seemed appealing about smoking during that empty stretch?",
+      "exchange_id": "v3_e09",
+      "patient": "Mostly having something for my hands and getting out of that blank bit of time. I don’t know that a cigarette would actually have made it better. I just wanted the fidgety feeling and the waiting around to be over.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is how I understand it. This morning, during an unoccupied transition at home with your drink, your hands became restless and the urge arrived quickly. You paused, continued with the drink, chose what to do next, and did not smoke. The urge did not intensify immediately, although we cannot tell whether the pause influenced it or whether it subsided on its own. Regarding the queue plan, your memory is incomplete: there was no noticeable difference, and neither opening the news item nor completing the errand without smoking can be confirmed. Have I represented both situations accurately?",
+      "exchange_id": "v3_e10",
+      "patient": "Yes. The queue is mostly a blur, including whether I smoked. And this morning, I really don’t know if waiting did anything or if the urge just settled a little.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "The queue experiment has to remain treated as partial or indeterminate use. You recall only part of the plan, and we cannot establish whether the news item was opened or whether the errand was completed without smoking. Therefore, it would be inaccurate to call that plan effective or ineffective. This morning’s no-smoking outcome is important, but it occurred in a different situation and does not show that the queue plan helped.",
+      "exchange_id": "v3_e11",
+      "patient": "That makes sense. I just don’t remember enough about the queue to make much of it. This morning is clearer: I waited, picked what to do, and didn’t smoke.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "Even with this recent period of not smoking, what still makes a cigarette tempting in those quiet gaps?",
+      "exchange_id": "v3_e12",
+      "patient": "It gives my hands a job and breaks up the empty time. I’m not even sure it truly helps, but losing that quick way out of the restlessness is hard.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "What worries you about leaving that pattern unchanged?",
+      "exchange_id": "v3_e13",
+      "patient": "I could slip back into reaching for a cigarette whenever there’s nothing going on, almost without thinking. Then I might lose the stretch I’ve had without smoking. I also don’t want quitting to become some huge project that runs my whole day.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I recommend focusing on one quiet morning transition rather than expanding the uncertain queue strategy. Before your drink is finished, choose the next ordinary activity; when you finish, begin that activity promptly without adding a special smoking routine. This matches what we observed this morning: you moved from an empty gap into a chosen activity and did not smoke. What is your reaction to that recommendation?",
+      "exchange_id": "v3_e14",
+      "patient": "That seems doable. Finish the drink and get on with whatever comes next, without making the cigarette the center of it. I could try that once.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_1",
+      "doctor": "To reduce the amount of deciding required while your hands are already restless, I suggest choosing the activity before the drink is finished. Then you can move straight into it. How does that adjustment sound?",
+      "exchange_id": "v3_e15",
+      "patient": "Okay, I think so. You mean I pick the thing ahead of time, not wait until the cup is empty and then try to come up with something?",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Exactly. For one quiet morning only, select an ordinary next activity before finishing the drink. Once the drink is done, start that activity promptly and do not add a smoking-focused exercise. The endpoint is getting through that single transition without smoking, not controlling the entire day. Does that feel sufficiently clear?",
+      "exchange_id": "v3_e16",
+      "patient": "Yes. I’ll know what I’m doing next before I finish, then I’ll get started without smoking. Just that one morning gap. That feels manageable.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with choosing the activity before the drink is finished?",
+      "exchange_id": "v3_e17",
+      "patient": "Remembering, probably. If I’m distracted and my hands are already jumpy, I might finish the drink without thinking and just sit there in that gap.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If that happens, the fallback is simple: as soon as you notice the drink is finished, choose one ordinary next activity and begin it promptly. There is no need to add a reminder or another routine. Would that keep the plan workable?",
+      "exchange_id": "v3_e18",
+      "patient": "Yes, that’s more realistic. If I forget beforehand, I can pick the next normal thing once I notice the drink is gone and start. I don’t want alarms or extra homework around it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "Beyond remembering the steps, what would make that one transition worthwhile to you?",
+      "exchange_id": "v3_e19",
+      "patient": "I’d feel good if I finished my drink, got on with the next ordinary thing, and didn’t smoke in between. I might not remember every time, but I think I can do it for one quiet morning.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "Tell me how you intend to handle that one quiet morning transition.",
+      "exchange_id": "v3_e20",
+      "patient": "Before I finish my drink, I’ll choose the ordinary thing I’m doing next. Then I’ll start it right away and not smoke. If I forget to choose early, I’ll decide when I see the drink is finished and get moving then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "So your chosen step is limited to one quiet morning transition: decide on the next ordinary activity before the drink ends and begin it promptly without smoking. If you forget, choose the activity when you notice the drink is finished and start then. At our next visit, we will review whether you used the plan, whether the transition remained smoke-free, and how manageable it was rather than grading you on it. Is that the commitment you want to take with you?",
+      "exchange_id": "v3_e21",
+      "patient": "Yes, that’s it. I’ll choose the next normal thing before the drink is finished and start without smoking. If I miss that part, I’ll choose once it’s done. I may forget, but keeping it to one quiet morning makes it feel possible.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’ve selected a small step that leaves you in control: one quiet morning transition, with the fallback of choosing the next ordinary activity as soon as you notice the drink is finished. When we meet again, we’ll look at whether you used it, whether you moved through that transition without smoking, and whether the approach felt manageable—not treat the result as a pass or fail.",
+  "patient_close": "Yes, that’s what I want to take forward. I might not remember before the drink is finished, but the fallback helps, and limiting it to one quiet morning feels manageable."
+}

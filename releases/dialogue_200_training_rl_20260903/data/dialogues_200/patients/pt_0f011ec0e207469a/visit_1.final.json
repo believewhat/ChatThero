@@ -1,0 +1,255 @@
+{
+  "patient_id": "pt_0f011ec0e207469a",
+  "profile_id": "pt_0f011ec0e207469a",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It is good to meet you. What would make today's conversation useful for you?",
+      "exchange_id": "v1_e01",
+      "patient": "I stopped smoking about three months ago. Work has been stressful lately, and I am worried I could end up starting again.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "smoking_history",
+      "doctor": "Tell me when you last smoked and what your usual smoking pattern had been before then.",
+      "exchange_id": "v1_e02",
+      "patient": "The last one was around June 2, I think, so about three months ago. I have not smoked since then. Before I quit, it was usually six or seven cigarettes a day, with fewer on some weekends.",
+      "stage": "smoking_history"
+    },
+    {
+      "controller_key": "dependence_and_other_nicotine",
+      "doctor": "Tell me about the timing of your first daily cigarette and any other tobacco or nicotine products you used.",
+      "exchange_id": "v1_e03",
+      "patient": "I usually waited until after breakfast, about 45 minutes after waking up. Cigarettes were the only tobacco or nicotine product I used.",
+      "stage": "dependence_and_other_nicotine"
+    },
+    {
+      "controller_key": "prior_attempts_and_aids",
+      "doctor": "Please walk me through any earlier attempt to quit, including whether you used a nicotine patch, nicotine gum, a lozenge, varenicline, bupropion, or any other quit-smoking aid.",
+      "exchange_id": "v1_e04",
+      "patient": "I tried once before, but I only made it a few days before I started smoking again. I have never gone this long before, and I have never used any of those aids.",
+      "stage": "prior_attempts_and_aids"
+    },
+    {
+      "controller_key": "withdrawal_overview",
+      "doctor": "Going from only a few days on your first attempt to roughly three months now is a major difference. What physical or emotional changes did you notice after quitting?",
+      "exchange_id": "v1_e05",
+      "patient": "The first week was the worst. I wanted cigarettes much more often, and I was pretty irritable. Both are milder now.",
+      "stage": "withdrawal_overview"
+    },
+    {
+      "controller_key": "current_craving_and_mood",
+      "doctor": "How are cravings and your emotional state showing up these days?",
+      "exchange_id": "v1_e06",
+      "patient": "On a rough workday, I might want a cigarette once or twice. It usually passes in five or ten minutes. I have not felt restless, and the work anxiety was already there before I quit. I have not been unusually down.",
+      "stage": "current_craving_and_mood"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite",
+      "doctor": "What changes have you noticed in your sleep, concentration, and appetite?",
+      "exchange_id": "v1_e07",
+      "patient": "I slept badly for the first few nights and woke up more than usual. My sleep is mostly normal again, and I can concentrate fine. I also ate more snacks for a couple of weeks, though that has eased up.",
+      "stage": "sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "Tell me how you have been functioning day to day, including whether the stress has ever made you feel unsafe or think about harming yourself.",
+      "exchange_id": "v1_e08",
+      "patient": "I am still doing what I need to do. Work is hard, but I get through it. On bad days, I have been a little sharp with my partner. I can feel overwhelmed, but I do not feel unsafe and have not thought about hurting myself.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "recent_near_lapse",
+      "doctor": "Please walk me through the most recent occasion when you nearly smoked.",
+      "exchange_id": "v1_e09",
+      "patient": "It happened at work yesterday. I had a difficult call with my manager, and afterward I headed outside toward the smoking area.",
+      "stage": "recent_near_lapse"
+    },
+    {
+      "controller_key": "episode_precursor",
+      "doctor": "What happened on that call that made the situation feel so difficult?",
+      "exchange_id": "v1_e10",
+      "patient": "He put another deadline on a project that is already late. I just felt like I could not take one more demand.",
+      "stage": "episode_precursor"
+    },
+    {
+      "controller_key": "body_emotion_and_thought",
+      "doctor": "What were you noticing in yourself just before you walked outside?",
+      "exchange_id": "v1_e11",
+      "patient": "My shoulders tightened, and my face got hot. Mostly, I was frustrated and wanted to be somewhere else for a few minutes. I remember thinking, \"I need a break. I cannot handle another request right now.\" I was not really thinking deeply about smoking. I wanted out.",
+      "stage": "body_emotion_and_thought"
+    },
+    {
+      "controller_key": "access_and_context",
+      "doctor": "Tell me how a cigarette became available and what was happening around you at that point.",
+      "exchange_id": "v1_e12",
+      "patient": "One coworker was out there with cigarettes and offered me one when they saw me. It was just the two of us. I had not had any alcohol, and the coworker offered once without pushing me.",
+      "stage": "access_and_context"
+    },
+    {
+      "controller_key": "smoking_action_and_immediate_effect",
+      "doctor": "Walk me through what you did after the offer and how the urge changed.",
+      "exchange_id": "v1_e13",
+      "patient": "I held the cigarette for a moment, then handed it back and went toward the break room. I never lit it. Maybe ten minutes later, I did not want it as much. I was still irritated, but the call did not feel quite so close.",
+      "stage": "smoking_action_and_immediate_effect"
+    },
+    {
+      "controller_key": "near_lapse_response",
+      "doctor": "You had already accepted the cigarette, yet you stopped before lighting it and left the setting. That took real effort. What did stepping away do for you, and what problem remained?",
+      "exchange_id": "v1_e14",
+      "patient": "It let me breathe for a bit. Still, the project and the deadline were waiting for me, so the actual work problem had not changed.",
+      "stage": "near_lapse_response"
+    },
+    {
+      "controller_key": "warning_signs",
+      "doctor": "When you look back now, what first indicated that you were getting close to smoking?",
+      "exchange_id": "v1_e15",
+      "patient": "I went straight toward the smoking area while my body felt tight and hot. Then I took the cigarette before I had really thought through what I was doing.",
+      "stage": "warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What have you done in the past that helped you move through a craving or a stressful moment?",
+      "exchange_id": "v1_e16",
+      "patient": "Early on, walking around the block helped. Sometimes I texted my sister and waited until the feeling passed. Yesterday, I walked and got water. I did not contact her because I did not want to turn it into a big event.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "In your own words, what was driving the pressure yesterday?",
+      "exchange_id": "v1_e17",
+      "patient": "It was the amount of work and feeling boxed in by one more demand. I think I also needed an excuse to leave for a minute. Sometimes boredom is part of it, but yesterday I was mainly frustrated.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "prior_quit_ending",
+      "doctor": "Thinking about the earlier quit attempt, what do you remember about the first time you smoked again?",
+      "exchange_id": "v1_e18",
+      "patient": "That week had been stressful. I worked late, felt exhausted, and stopped at a store on my way home. I bought a pack there.",
+      "stage": "prior_quit_ending"
+    },
+    {
+      "controller_key": "prior_episode_precursor",
+      "doctor": "What was going on immediately before you chose to buy the pack?",
+      "exchange_id": "v1_e19",
+      "patient": "Work had stacked up, and I felt wound up. Some of the details are fuzzy. What I do remember is telling myself that one cigarette would not make a difference.",
+      "stage": "prior_episode_precursor"
+    },
+    {
+      "controller_key": "prior_episode_effect_and_escalation",
+      "doctor": "Please take me from that first cigarette through the return to your previous smoking pattern.",
+      "exchange_id": "v1_e20",
+      "patient": "For a few minutes, I may have felt calmer, but nothing about the work stress was fixed. I had another cigarette the next morning. By the day after that, I was smoking my usual amount again. It happened fast. With the pack sitting there, reaching for another one was easy, and it no longer felt like a one-time thing.",
+      "stage": "prior_episode_effect_and_escalation"
+    },
+    {
+      "controller_key": "prior_warning_and_help",
+      "doctor": "What stands out now as something that moved you toward smoking or helped you stay away from it during that earlier attempt?",
+      "exchange_id": "v1_e21",
+      "patient": "Telling myself it did not matter was a bad sign. Walking did help when I bothered to do it, but once I had bought the pack, I quit going for those walks.",
+      "stage": "prior_warning_and_help"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "Because you did not light the cigarette yesterday, I would describe that as a near-lapse. A lapse means smoking one cigarette or briefly slipping, whereas relapse is a return toward the old regular pattern. Even one cigarette deserves attention because it can lead to more, but it would not cancel the three smoke-free months you have built. During your earlier attempt, the first cigarette was followed by keeping a pack nearby and then returning to regular smoking within a day or two.",
+      "exchange_id": "v1_e22",
+      "patient": "I understand the difference. Last time, once I smoked the first one, I acted as though there was no point in stopping again.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "meaning_and_motivation",
+      "doctor": "Why does continuing not to smoke matter to you personally?",
+      "exchange_id": "v1_e23",
+      "patient": "I hated arranging parts of my day around cigarettes, and I do not miss smelling like smoke. More than anything, I do not want my job to make this decision for me.",
+      "stage": "meaning_and_motivation"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "The coworker's offer then put a cigarette directly in your hand. Cravings and boredom may also contribute when no major incident has occurred, so the evidence does not support treating work stress as the only cause or assuming an unreported deeper cause. What would you change in that summary?",
+      "exchange_id": "v1_e24",
+      "patient": "Most of it fits. I would give needing to get away just as much weight as the stress. Also, I can want a cigarette even when nothing major has happened. Still, this feels more like too much work and needing an exit than some hidden issue.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "treatment_targets",
+      "doctor": "That suggests two linked treatment targets. The first is the real priority conflict at work that produces the trapped feeling. The second is the immediate path from needing a break to entering the smoking area and having access to a cigarette. A break can reduce the immediate pressure without fixing the deadline, while a workload decision may not be enough when someone is already offering you a cigarette.",
+      "exchange_id": "v1_e25",
+      "patient": "Yes, that fits. Leaving for a few minutes can help me settle down, but the deadline is still there when I return.",
+      "stage": "treatment_targets"
+    },
+    {
+      "controller_key": "initial_upstream_option",
+      "doctor": "My recommendation would initially have two connected parts. The first would address the work conflict. If your manager were unavailable, you would record the one priority question and continue the previously highest-priority task until the next routine check-in. It would be a poor fit if the worksheet increased rumination, the conversation caused conflict without giving you a useful decision, or planning consumed more time than the work itself. How does that plan sound to you?",
+      "exchange_id": "v1_e26",
+      "patient": "I see the point, but honestly, the worksheet and the talk with my manager sound like two more tasks I would have to keep track of.",
+      "stage": "initial_upstream_option"
+    },
+    {
+      "controller_key": "initial_proximal_option",
+      "doctor": "The options discussed were one brief next action or question about the work message in your usual system and a safe, available walk or indoor non-smoking break. Any involvement from your sister is optional. Next time, we will review what fit and what got in the way. How does the full recommendation sit with you?",
+      "exchange_id": "v1_e27",
+      "patient": "Going to the break room seems possible, but I do not want to message my sister every single time. That would make a regular craving seem like a crisis. I am also afraid the break could become a way to avoid the job. The worksheet still sounds like extra paperwork, and talking formally with my manager makes me nervous.",
+      "stage": "initial_proximal_option"
+    },
+    {
+      "controller_key": "objection_response",
+      "doctor": "Those are practical limits, not evidence that you are unwilling to try. A daily worksheet and a formal meeting might add the very burden we are trying to reduce. Requiring contact with your sister could also enlarge an ordinary craving unnecessarily. Your concern about avoidance is important as well. Merely walking away would not be sufficient; the break needs a clear stopping point and a specific return to the unresolved work issue.",
+      "exchange_id": "v1_e28",
+      "patient": "Exactly. I do need to step away sometimes, but I cannot let the break become an excuse to keep delaying the deadline.",
+      "stage": "objection_response"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "The options discussed were one brief next action or question about the work message in your usual system. Any involvement from your sister is optional. Next time, we will review what fit and what got in the way. How does that plan sound to you?",
+      "exchange_id": "v1_e29",
+      "patient": "That sounds more workable. If a deadline changes, I can check the calendar I already use. I am still uneasy about sending my manager a message, though a short question feels easier than a meeting. I would save texting my sister for a time when the urge was not easing.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "revised_upstream_plan",
+      "doctor": "The revised work step would begin only when a new deadline or competing demand changes what can realistically be completed. How manageable does this version seem?",
+      "exchange_id": "v1_e30",
+      "patient": "It feels easier because I would use something that is already part of my day and only when the priorities truly clash. I still have no idea how my manager will take the question.",
+      "stage": "revised_upstream_plan"
+    },
+    {
+      "controller_key": "revised_proximal_plan",
+      "doctor": "The revised break step would still begin with tight shoulders, a hot face, frustration, wanting to escape, or starting toward the smoking area. When the ten minutes ended, you would return to the work area and use the calendar-and-message step only if a real priority conflict remained. If you did not want contact or she was unavailable, remaining in the non-smoking place with walking and water would be sufficient. What is your reaction to this version?",
+      "exchange_id": "v1_e31",
+      "patient": "I am willing to try going to the break room, walking, and getting water. Keeping it to ten minutes and then facing the work again makes me less worried that I will hide there.",
+      "stage": "revised_proximal_plan"
+    },
+    {
+      "controller_key": "same_day_lapse_plan",
+      "doctor": "We also need a same-day response in case you smoke a cigarette. We would call one cigarette or a brief slip a lapse rather than declare the entire quit attempt over. The priority would be to stop smoking again that day, avoid buying or obtaining more cigarettes, leave the place where cigarettes are available when it is safe, and use the non-smoking break route. Later that day, you would review the earliest changeable link without blaming yourself and resume the smoke-free plan immediately instead of waiting for next week or a special restart date. If smoking began returning regularly, that would be relapse and would require a broader review.",
+      "exchange_id": "v1_e32",
+      "patient": "I can see why that matters. Before, I smoked once and then behaved as if quitting had already been ruined.",
+      "stage": "same_day_lapse_plan"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "With those changes in place, what are you willing to try during the coming week?",
+      "exchange_id": "v1_e33",
+      "patient": "When a deadline changes, I can check my calendar and send the short question. I can also turn toward the break room instead of the smoking area. I probably will not contact my sister unless the urge keeps going. I do not know whether any of this will stop me from smoking, but I can manage it for one week.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "commitment_boundary",
+      "doctor": "That is a sufficient commitment for an initial one-week trial. We will examine what happens rather than interpret your uncertainty as failure. You are agreeing to try a limited plan, not promising that it will remove every craving or guarantee that you remain smoke-free.",
+      "exchange_id": "v1_e34",
+      "patient": "Yes, I can give it a week. I am not saying I will follow it perfectly.",
+      "stage": "commitment_boundary"
+    },
+    {
+      "controller_key": "follow_up_plan",
+      "doctor": "When we meet in one week, we will review whether you stayed smoke-free and whether any lapse occurred. We will also examine how often cravings appeared, how long they lasted, whether the calendar and brief priority question changed an actual work conflict, and whether the non-smoking break provided enough distance while allowing you to return to work. We will watch for added avoidance, shame, workplace conflict, or burden. Based on what happened, we can retain, substantially revise, replace, or leave unresolved any part that did not fit.",
+      "exchange_id": "v1_e35",
+      "patient": "All right. We will have something concrete to review, and I do not have to pretend it will go exactly according to plan.",
+      "stage": "follow_up_plan"
+    }
+  ],
+  "doctor_close": "This week, the aim is not to eliminate every craving. The aim is to protect the smoke-free pattern by addressing a genuine work-priority conflict when it arises and turning away from the smoking route when an urge begins. If you smoke a cigarette, respond that same day instead of treating the quit as finished. We are not starting medication or a nicotine product today. In one week, we will review what happened and retain, revise, or replace any part that did not fit.",
+  "patient_close": "Okay. I can try it for the week and see how it goes without promising that I will do it perfectly."
+}

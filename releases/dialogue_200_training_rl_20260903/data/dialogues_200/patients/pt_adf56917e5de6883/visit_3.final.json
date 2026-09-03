@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_adf56917e5de6883",
+  "profile_id": "pt_adf56917e5de6883",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "current_smoking_and_cravings",
+      "stage": "current_smoking_and_cravings",
+      "doctor": "Tell me what has happened with smoking, urges, and the work and driving steps since our last visit.",
+      "patient": "I have not had another cigarette, and I have not bought a pack. I have not used nicotine gum or any other nicotine product either. I am still smoke-free and have not started smoking regularly again. The urges still hit in waves that last around five to ten minutes."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_and_cravings_clarification_1",
+      "stage": "current_smoking_and_cravings_clarification_1",
+      "doctor": "Which part of that result can you not confidently explain?",
+      "patient": "Work pressure brings them on most strongly, though coffee and the drive home can stir up the old thought too. I had a couple of strong urges in the car, but I drove home without stopping at a store. I used some of what we discussed, but it was not consistent. I am not sure the plans were why I did not smoke."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_functioning_and_safety",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "How have you been feeling and functioning, including whether anything has felt unsafe?",
+      "patient": "I felt restless one afternoon and snapped at someone at work, but it did not last all day. My sleep has mostly been normal. When work gets chaotic, I sometimes read the same message over and over, although I can still get the work done. I have missed lunch a few times because of deadlines."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "withdrawal_functioning_and_safety_clarification_1",
+      "stage": "withdrawal_functioning_and_safety_clarification_1",
+      "doctor": "What conclusion would be premature from that experience?",
+      "patient": "I honestly cannot tell if any of that has to do with nicotine or if I am simply stressed, tired, and hungry. I am still managing my responsibilities at work and at home. The urges have not interfered with my driving. I have not felt unsafe or had any thoughts about hurting myself."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "medication_and_nicotine_history",
+      "stage": "medication_and_nicotine_history",
+      "doctor": "What medication or nicotine products, if any, have you used since our last visit? Please also remind me about your earlier nicotine-treatment history so that we keep it separate from the present.",
+      "patient": "I have not used any medication or nicotine product since the last visit. The nicotine gum belongs to an old quit attempt. I used it off and on for about two weeks. I did not like the taste, and it made my jaw tired. Sometimes it seemed to soften the urge a little, but I cannot say how much it actually helped. I have never used a nicotine patch or lozenge, and I have never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "work_plan_opportunities",
+      "stage": "work_plan_opportunities",
+      "doctor": "What opportunities did you have to use the work-pressure step, and how far had the pressure built by then?",
+      "patient": "The warning signs came up several times. One afternoon was fairly normal when a delivery date moved forward and another request arrived. I noticed my shoulders getting tight before everything became a mess."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "work_plan_opportunities_clarification_1",
+      "stage": "work_plan_opportunities_clarification_1",
+      "doctor": "And what followed from there?",
+      "patient": "A similar conflict happened on another day just as I was going into a meeting. Then it happened again while I was rushing to finish something before leaving. Only the first afternoon gave me enough room to think about doing anything on purpose."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "work_plan_use_and_outcome",
+      "stage": "work_plan_use_and_outcome",
+      "doctor": "What did you do during that more manageable afternoon, and what followed?",
+      "patient": "I used our regular work channel to ask the right person which item should come first. They answered, so I worked on that item and marked the others as waiting in the system I already use. I took my usual break and ate something."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "work_plan_use_and_outcome_clarification_1",
+      "stage": "work_plan_use_and_outcome_clarification_1",
+      "doctor": "What conclusion would be premature from that experience?",
+      "patient": "That afternoon felt clearer, and I did not stay nearly as late. I did not write anything down about the urge. Later, I still had the old thought with coffee and on the drive home, so I cannot tell whether the work step changed the urge itself."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "work_plan_poor_fit",
+      "stage": "work_plan_poor_fit",
+      "doctor": "What happened with the work step in the two more pressured situations?",
+      "patient": "As I was going into the meeting, asking about priorities did not feel natural or safe, so I left it alone. I did not pause for two minutes or decide on a next step first. On the day I was trying to finish before leaving, I remembered the system, but by then using it felt like adding another procedure."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "work_plan_poor_fit_clarification_1",
+      "stage": "work_plan_poor_fit_clarification_1",
+      "doctor": "What changed afterward, and what stayed the same?",
+      "patient": "I stayed late and missed food that day. The plan did not create a separate problem. There just was not room for it once the day was moving that fast. I could only manage it when things were relatively calm."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "work_review_and_empathy",
+      "stage": "work_review_and_empathy",
+      "doctor": "You completed the priority conversation and used your existing system during one ordinary work period, and the afternoon became clearer. In the meeting and end-of-day rush, the step was not initiated because it had become another demand. That gives us a useful boundary on where it fits; it does not indicate a personal failure.",
+      "patient": "That sounds fair. I could do it when I had enough space to think. Once people were waiting or I was already running late, I could not make it happen. I just do not want one decent afternoon to be taken as evidence that I can use it in every situation."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "commute_plan_opportunities",
+      "stage": "commute_plan_opportunities",
+      "doctor": "What happened from the time you left work through the drives home when an urge appeared?",
+      "patient": "I had urges while leaving work and while driving. One day I noticed the urge before I started the car and still headed home. Another day it came up after I was already driving past the store I usually notice. I did not add a store stop on either day. My driving stayed fine, so I did not have to pull over."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "commute_plan_use_and_outcome",
+      "stage": "commute_plan_use_and_outcome",
+      "doctor": "How did you handle those drives, and what did you notice after you arrived?",
+      "patient": "I did not touch my phone, look for a store, or take a different route. I drove home safely. On the first day, I parked and stayed away from work messages for about five minutes before doing anything else."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "commute_plan_use_and_outcome_clarification_1",
+      "stage": "commute_plan_use_and_outcome_clarification_1",
+      "doctor": "Which part of that result can you not confidently explain?",
+      "patient": "That gave me a little breathing room. On the other day, I was tired and went straight inside, so I skipped the separate five minutes. Going home without stopping was manageable. I still do not know whether the pause changed much."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "commute_access_and_appraisal",
+      "stage": "commute_access_and_appraisal",
+      "doctor": "What was the drive like in terms of cigarette access, outside help, and safety?",
+      "patient": "Nobody offered me a cigarette. The store was easy to get to, but I kept driving. I did not use gum, contact my sister or anyone at work, or go near a smoking area. I drove safely the whole time. Being home and away from the messages helped some, but there was not much in the plan for me to do during the strongest part of the drive."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "same_day_lapse_contingency_status",
+      "stage": "same_day_lapse_contingency_status",
+      "doctor": "What, if anything, happened that called for the same-day response?",
+      "patient": "There was no cigarette, so I never needed it. I did not have to stop after one cigarette, leave an offer, think back to where things first started, or begin the work and driving steps again. I still understand that one cigarette would not automatically mean I was smoking regularly again. I just have not had to find out how that response would go."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "changed_factors",
+      "stage": "changed_factors",
+      "doctor": "Outside those specific opportunities, what has changed in your daily routine and pressure level?",
+      "patient": "Work is still unpredictable. I had one day that was easier to manage, but on several others the requests came too fast. When deadlines move, I still sometimes miss lunch and stay late. My sleep is about the same. Coffee still brings up the old routine, and the thought about the store still tends to appear on the drive home. I am getting through my days, but I have more doubts about how I would cope with a truly bad week."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "recent_pressure_episode",
+      "stage": "recent_pressure_episode",
+      "doctor": "Please take me through one recent work-pressure episode from its beginning.",
+      "patient": "Last week, I was at my desk trying to finish a task when my manager moved the delivery date forward. I was reading the new details when two more requests arrived. At first it did not feel like a crisis, but things piled up quickly. I had barely eaten that day."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "body_emotion_and_meaning",
+      "stage": "body_emotion_and_meaning",
+      "doctor": "What were you experiencing as the pressure built, and what did the thought of smoking represent then?",
+      "patient": "My shoulders tightened, and I got restless and annoyed. I was tired too. I kept going back over the same email without taking it in. What I wanted was five minutes when no one needed anything from me. It felt more like needing relief from the demands than needing a cigarette. It was not about showing anything about who I am."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "episode_access_action_and_effect",
+      "stage": "episode_access_action_and_effect",
+      "doctor": "What did you do next, and what changed by the end of the episode?",
+      "patient": "No one offered me a cigarette, and I did not have one. I knew the store would be easy to reach on my way home. I kept going home without stopping. After I parked, I stayed away from the messages for a few minutes. My head felt less packed for a little while, but the deadline was still there, the work was unfinished, and I was still tired."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "episode_access_action_and_effect_clarification_1",
+      "stage": "episode_access_action_and_effect_clarification_1",
+      "doctor": "What changed afterward, and what stayed the same?",
+      "patient": "I cannot sort out whether it was leaving the desk, getting away from messages, waiting, or simply choosing not to stop that helped most. Driving home and having some distance from work got me through it. I did not use gum or call anyone."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "patient_appraisal",
+      "stage": "patient_appraisal",
+      "doctor": "What is your own view of what helped, and what interpretation would feel inaccurate?",
+      "patient": "I am relieved that I did not smoke. Still, I would not say the plans deserve all the credit. The work question was useful once because the afternoon was manageable. The five minutes at home gave me a little space, but it was not something I could lean on during the worst part of the drive. Please do not say I followed everything, because I did not. Also, my being unsure does not mean I am pushing back for no reason."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "My clinical reading is that you remain smoke-free after the earlier single-cigarette lapse, with no pack purchase, return to regular smoking, or nicotine-product use. I am using lapse to mean that one break in abstinence; a relapse would involve a return to an ongoing smoking pattern. Work demands that change quickly, missed food, fatigue, coffee, the commute, the old smoking routine, and easy store access remain the main contributors we know about. The cigarette thought seems to represent a wanted interruption from demands rather than a solution to work or a statement about your worth. Distance from messages and the passage of time may have reduced the crowded feeling, but neither resolved the deadline or tiredness. The work step was completed once during an ordinary afternoon and was not initiated in the two crisis-level settings. The no-store decision was carried out on both relevant drives, while the parked pause happened once and was omitted once. Those outcomes support retaining only the parts that were usable, but they do not show that either plan caused your continued abstinence or changed the urge itself. The older crisis-time pause and special-route ideas remain poor fits and should stay retired. Your irritability, rereading, restlessness, and missed meals could reflect work stress, fatigue, lack of food, nicotine withdrawal, or a mixture, and the evidence is not strong enough to choose among those explanations.",
+      "patient": "Most of that matches my experience. I got home because I decided not to stop. The work question helped on the one day when I could actually think. Sitting away from the messages felt good once I was home, but I cannot say it made the urge disappear. I am still afraid that a much worse week could go differently."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "initial_two_approaches_and_objection",
+      "stage": "initial_two_approaches_and_objection",
+      "doctor": "I recommend one linked, two-setting plan rather than introducing a menu of new options. Its purpose is to reduce work overload before it peaks and then limit access to cigarettes during the trip home. During one or two ordinary work opportunities over the next two weeks, a changed deadline and a competing request would be the cue to stop taking in new requests briefly, use your existing system to identify the first item, and mark the others as waiting or needing clarification. If it feels natural, safe, and appropriate, you would ask one suitable work contact which item has priority, handle that item, and use the next normal meal or break when available. If no suitable person is available, your existing system remains the fallback, and an impossible workload belongs in the proper workplace channel. On the commute, home or another planned non-smoking place remains the destination, and an urge does not add a store stop. Driving safety comes first, with no phone use, store search, route change, or attempt to settle the smoking decision while the car is moving. If the urge affects driving, you would pull over only at the next safe and legal location. Once parked, you would take five minutes away from work messages. This recommendation requires no tracking, smoking disclosure, gum, medication, nicotine product, smoking-area stop, or contact with another person. What is your reaction to carrying it out in that form?",
+      "patient": "It still sounds like a whole program when I hear the sequence laid out like that. Asking the priority question can become one more demand. By the time I get home, I may be too tired to sit through a separate five minutes. I do not want this to turn into a judgment about whether I tried hard enough. I also do not want every chance recorded or a bad week used against me."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Your concern changes my recommendation. The work sequence tied to meetings or active overload has now gone unstarted across repeated reviews, so I am retiring that crisis-time cue as a poor fit rather than asking you to repeat it. The work piece will apply only once or twice during an ordinary, non-crisis period over the next two weeks. When a deadline changes and requests conflict, ask one concise priority question only if doing so feels natural, safe, and appropriate. If the conversation does not fit, use the inbox or task system you already have to choose one immediate item and mark the others as waiting or needing clarification. Work on that item, and eat the available meal or snack at the next normal break if you can. If the workload is still impossible, raise that specific conflict through the appropriate workplace channel. During a meeting or crisis, there is no work step to remember. The commute piece is narrower because the no-store decision was manageable. While the car is moving, your only tasks are driving safely and not adding a store stop. Do not use the phone, search for a store, change routes, or make a smoking decision in motion. Continue home or to another planned non-smoking place if driving remains safe. If safety is affected, pull over only at the next safe and legal location and wait for five to ten minutes. Once parked, stay away from work messages for five minutes before starting the next ordinary activity. If that location is unavailable, continue to the next safe non-smoking place rather than using a smoking area. There is no tracking, gum, medication, nicotine product, smoking disclosure, or required contact with anyone. This fits your recent experience because an ordinary-time priority answer reduced confusion once, driving home without a store stop was tolerable twice, and distance from messages gave you some space after parking. We are not claiming that any of those actions caused the urge to pass. How does this reduced version feel to you?",
+      "patient": "I can try the work part when the day is ordinary and asking fits naturally. If it does not fit, I can use the system I already have. I can also keep heading home without stopping at a store and take five minutes after I am safely parked. I am not saying either piece will stop another cigarette from happening. I still do not want a log or a new tracking routine."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "same_day_lapse_response",
+      "stage": "same_day_lapse_response",
+      "doctor": "The same-day boundary remains in place if another cigarette occurs. Clinically, that event would be another lapse unless a regular smoking pattern resumed. Stop after that cigarette rather than buying or accepting another, and leave the smoking setting or offer when it is safe. Later, when you are safe and calm, consider where the sequence first opened, and return to the revised work or commute step at the next relevant cue. One cigarette would not erase everything or prove that regular smoking had returned. Is that boundary still acceptable to you?",
+      "patient": "Yes, I am still comfortable with it. I understand that one cigarette would not automatically put me back into regular smoking. So far I have not needed those steps because no cigarette has happened."
+    }
+  ],
+  "doctor_close": "Today we preserved the important distinctions. You remain smoke-free after the earlier single-cigarette lapse, but we are not giving the plans credit for that outcome or asking you to prove anything. We retired the crisis-time work cue after it repeatedly failed to get started in real conditions. What remains is one limited work test during an ordinary opportunity: use a natural priority conversation when appropriate or the system you already have, followed by the next normal meal or break when available. The separate commute test is to continue home without adding a store stop and then spend five minutes away from work messages once safely parked. You do not need to track opportunities, involve another person, change routes, use medication or nicotine products, or promise that a worse week will go perfectly. If either piece adds pressure, feels unsafe, turns into another procedure, or does not provide the interruption you need, we will change it, replace it, or leave the question open rather than tell you to try harder. If another cigarette occurs, the same-day boundary remains available. In about two weeks, we will review the work and commute settings separately, including whether the work opportunity was ordinary or already a crisis, whether your existing system and a normal meal or break were usable, what happened with work pressure, missed food, fatigue, staying late, coffee, commute urges, store access, safe driving, and the parked interruption, and whether any cigarette or pack purchase occurred.",
+  "patient_close": "I can live with that for now. A really bad week still worries me, but this does not feel like I am agreeing to another tracking system."
+}

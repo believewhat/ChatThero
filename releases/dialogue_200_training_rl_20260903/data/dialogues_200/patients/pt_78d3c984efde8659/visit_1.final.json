@@ -1,0 +1,276 @@
+{
+  "patient_id": "pt_78d3c984efde8659",
+  "profile_id": "pt_78d3c984efde8659",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It is good to see you. What would make today's conversation useful for you?",
+      "exchange_id": "v1_e01",
+      "patient": "I have gone back to smoking. I stopped after our first child was born, but stress at work brought it back. I do not want it to feel normal again.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "What has your smoking pattern been recently?",
+      "exchange_id": "v1_e02",
+      "patient": "I smoke on most days now. Eight cigarettes is probably typical, but a really bad workday can mean ten or twelve. On a calm weekend day, it may be closer to six. I usually have the first one about forty-five minutes after I wake up, though it can be earlier after a bad night. The last cigarette was this morning before work, at about eight, I think.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "other_tobacco",
+      "doctor": "Do you use any tobacco or nicotine products besides cigarettes?",
+      "exchange_id": "v1_e03",
+      "patient": "No. I only smoke cigarettes. I do not use cigars, chewing tobacco, or any other nicotine product.",
+      "stage": "other_tobacco"
+    },
+    {
+      "controller_key": "craving_and_withdrawal",
+      "doctor": "What happens when you wait longer than usual for a cigarette?",
+      "exchange_id": "v1_e04",
+      "patient": "The craving can get pretty strong, but it comes and goes. I start watching for a chance to get outside. I also become irritable and fidgety, like I cannot settle down. It does not feel like panic or depression.",
+      "stage": "craving_and_withdrawal"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite",
+      "doctor": "How have your sleep, focus, and eating been lately?",
+      "exchange_id": "v1_e05",
+      "patient": "I sleep a little worse when work is hectic, although I still manage to sleep. My focus is mostly fine. Sometimes I read the same thing twice while I am waiting for a smoking break. My appetite is about the same, though I occasionally snack more in the evening when I am tired.",
+      "stage": "sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "functioning",
+      "doctor": "What effect has this had on your daily life at work and at home?",
+      "exchange_id": "v1_e06",
+      "patient": "I am still doing my job and taking care of my child. It is not stopping me from functioning. Still, I have less patience at home, and I am hiding the smoking more than I did before. I do not like that.",
+      "stage": "functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have you had any thoughts of harming yourself during this stressful period?",
+      "exchange_id": "v1_e07",
+      "patient": "No, I have not. I am stressed and annoyed with myself, but I feel safe.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "prior_quit_attempt",
+      "doctor": "How long were you entirely smoke-free after your child was born?",
+      "exchange_id": "v1_e08",
+      "patient": "It was about ten months. I quit when our child was born, which was roughly a year and a half ago. That is the only time I have made a full quit attempt.",
+      "stage": "prior_quit_attempt"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What made it possible to get through those ten months?",
+      "exchange_id": "v1_e09",
+      "patient": "Taking a walk after dinner helped. I also drank tea, used regular chewing gum, and told my partner when a craving was rough. The first week was hard, and then things eased up.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "During that quit attempt, did you use a nicotine patch, nicotine gum, nicotine lozenges, varenicline, or bupropion?",
+      "exchange_id": "v1_e10",
+      "patient": "No. The gum I used was ordinary chewing gum, not nicotine gum. I have never tried a patch or nicotine lozenges, and I have never taken varenicline or bupropion. I did not seriously look into medication.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "reason_for_visit",
+      "doctor": "Why does dealing with the smoking matter to you now?",
+      "exchange_id": "v1_e11",
+      "patient": "I am doing it without thinking more often. I do not want my child to see me smoking, and it is costing me money again. This past month has been worse because of a work project.",
+      "stage": "reason_for_visit"
+    },
+    {
+      "controller_key": "relapse_context",
+      "doctor": "Take me back to the period when you first smoked after those ten months. What was going on in your life?",
+      "exchange_id": "v1_e12",
+      "patient": "I cannot remember the exact day. We had a project deadline, and my child had been sick for several nights. I was getting only four or five hours of sleep, so I was already exhausted.",
+      "stage": "relapse_context"
+    },
+    {
+      "controller_key": "first_cigarette_sequence",
+      "doctor": "What do you remember about the day you had that first cigarette?",
+      "exchange_id": "v1_e13",
+      "patient": "My manager sent a late email asking for more revisions. My child had finally fallen asleep, my partner was working late, and I was staring at the project thinking it was never going to end.",
+      "stage": "first_cigarette_sequence"
+    },
+    {
+      "controller_key": "body_emotion_and_meaning",
+      "doctor": "What did you notice inside yourself at that moment?",
+      "exchange_id": "v1_e14",
+      "patient": "My shoulders were tense, and I could not sit still. I felt cornered and overloaded more than sad. I kept thinking that I could not handle one more demand. Mostly, I wanted five minutes when no one needed me.",
+      "stage": "body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "access_and_action",
+      "doctor": "How did you get access to a cigarette that night?",
+      "exchange_id": "v1_e15",
+      "patient": "No one gave me one. Cigarettes had been on my mind for a few days. I stopped at a shop for a few things, bought a pack, and smoked outside before I drove home. Standing there did not feel like some big decision. Once I was holding the pack, it felt as though the decision had already been made.",
+      "stage": "access_and_action"
+    },
+    {
+      "controller_key": "immediate_effect_and_limits",
+      "doctor": "After you smoked it, what did you experience?",
+      "exchange_id": "v1_e16",
+      "patient": "For about five minutes, I was not as wound up. It gave me a pause and a familiar thing to do. Nothing else was different, though. The project was waiting, I was still tired, and my child was still sick. Later that same night, I wanted another cigarette.",
+      "stage": "immediate_effect_and_limits"
+    },
+    {
+      "controller_key": "progression",
+      "doctor": "How did your smoking develop after that first cigarette?",
+      "exchange_id": "v1_e17",
+      "patient": "It increased over several days. I had two the next day, and a couple of days later I bought another pack. Within a week, I was at four or five cigarettes a day. From there, it slowly climbed to where it is now.",
+      "stage": "progression"
+    },
+    {
+      "controller_key": "warning_signs",
+      "doctor": "Looking back, what warned you that smoking might keep building?",
+      "exchange_id": "v1_e18",
+      "patient": "I had already been thinking about cigarettes before I bought them. Going into the shop was another sign. I had quit my evening walks, and I was working late nearly every night. I also kept telling myself that I would have only one.",
+      "stage": "warning_signs"
+    },
+    {
+      "controller_key": "social_and_alcohol_context",
+      "doctor": "What was the social context around that first cigarette and the increase afterward?",
+      "exchange_id": "v1_e19",
+      "patient": "There was no drinking or social event involved. I was mostly alone late at night. I sometimes smoke outside with coworkers now, but that is not how the return to smoking began.",
+      "stage": "social_and_alcohol_context"
+    },
+    {
+      "controller_key": "coping_during_return",
+      "doctor": "What happened with the things that had helped during your earlier quit attempt?",
+      "exchange_id": "v1_e20",
+      "patient": "The tea and regular gum were available, but I did not reach for either one. I was too wound up and wanted relief right then. I could have contacted my partner, but I felt embarrassed, so I stayed quiet.",
+      "stage": "coping_during_return"
+    },
+    {
+      "controller_key": "recent_episode",
+      "doctor": "You were exhausted, wanted immediate relief, and felt uncomfortable telling your partner. How did your most recent evening cigarette unfold?",
+      "exchange_id": "v1_e21",
+      "patient": "Last night was similar. A work email came in after dinner. I waited until my child was asleep, then went out to the back step. The cigarettes were already in my coat. I wanted one, but I also wanted to be away from the computer.",
+      "stage": "recent_episode"
+    },
+    {
+      "controller_key": "underlying_function",
+      "doctor": "In that moment, what did smoking allow you to do?",
+      "exchange_id": "v1_e22",
+      "patient": "It gave me a reason to stop working. I had unfinished work and could not see a natural place to quit for the night. Smoking put a five-minute edge around the break. I wanted the cigarette, yes, but I also wanted an escape.",
+      "stage": "underlying_function"
+    },
+    {
+      "controller_key": "uncertainty",
+      "doctor": "Can you tell what started first in that sequence?",
+      "exchange_id": "v1_e23",
+      "patient": "Not really. The craving and the wish to get away from work were tangled together. I had wanted a cigarette for a while, so I cannot honestly put them in order. I do think being alone with late work made it easier to give in.",
+      "stage": "uncertainty"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "One cigarette after a smoke-free period is often described as a lapse or slip. It raises the risk of further smoking, but it does not cancel the ten months you had already achieved. When smoking grows back into a regular pattern, we call that a relapse or a return to the previous pattern. How does that distinction sit with you?",
+      "exchange_id": "v1_e24",
+      "patient": "It fits. After the first cigarette, I thought I had blown the whole thing, so I just carried on smoking. Back then, one cigarette and being a daily smoker felt like the same thing to me.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "specific_empathy",
+      "doctor": "It makes sense that this feels discouraging. The return happened while you were short on sleep, caring for a sick child, and under heavy work pressure. You have also been careful not to claim certainty about details you cannot remember.",
+      "exchange_id": "v1_e25",
+      "patient": "Yes, that is fair. I still feel embarrassed, but I can see the way it built more clearly now.",
+      "stage": "specific_empathy"
+    },
+    {
+      "controller_key": "summary_and_correction",
+      "doctor": "Let me organize what I have heard. Smoking returned in the setting of poor sleep, family demands, late work, unfinished tasks, and being alone. The nicotine urge appears to combine with a need for a brief and predictable way out of the work. A cigarette settles the keyed-up feeling for a few minutes, but it does not change the workload, fatigue, or family pressure. What needs correcting in that summary?",
+      "exchange_id": "v1_e26",
+      "patient": "That is mostly right. I would put the work pressure and not knowing when to stop at least on the same level as the nicotine craving. I just wanted a few minutes away from all the pressure.",
+      "stage": "summary_and_correction"
+    },
+    {
+      "controller_key": "practical_formulation",
+      "doctor": "The more practical understanding has two linked elements. Delaying cigarettes produces craving and restlessness, while late requests and unfinished work leave you alone without a clear stopping point and with cigarettes close at hand. Telling yourself it would be only one was also a warning sign, because the first cigarette was followed by another cigarette and then another pack. What would you change in that summary?",
+      "exchange_id": "v1_e27",
+      "patient": "That makes more sense to me than saying it is entirely nicotine withdrawal. I am not ready to set a quit date, but I want to keep smoking from turning into something I do automatically.",
+      "stage": "practical_formulation"
+    },
+    {
+      "controller_key": "planning_overview",
+      "doctor": "The pattern offers several possible targets, but the next step should have only one. I suggest this: Use your normal work list to choose one doable action when the task starts to feel blocked. If it becomes another burden, we will not add a second exercise; we will change this one. What concern comes up first?",
+      "exchange_id": "v1_e28",
+      "patient": "I could work with using my usual work system for one clear next action. I would rather learn from that one piece first.",
+      "stage": "planning_overview"
+    },
+    {
+      "controller_key": "initial_upstream_plan",
+      "doctor": "I’d like to keep the next test focused and easy to remember. When work feels stuck, use the system you already have and begin one clear next action. If the setting gets in the way, skip the plan that time instead of adding pressure. At the next visit, we’ll look at whether the step fit the situation and what followed. Which part of that feels most usable to you?",
+      "exchange_id": "v1_e29",
+      "patient": "The part I am willing to try is using my usual work list for one clear next step. One action is enough for this round.",
+      "stage": "initial_upstream_plan"
+    },
+    {
+      "controller_key": "initial_upstream_details",
+      "doctor": "The pattern you described points to one small next step. When the work pressure builds, name the next practical task and begin only that task. If it cannot be done safely in that moment, use no substitute and move on. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Would that be realistic to try before we meet again?",
+      "exchange_id": "v1_e30",
+      "patient": "I can take on choosing one next task from the system I already use for now. I can tell you next time what got in the way.",
+      "stage": "initial_upstream_details"
+    },
+    {
+      "controller_key": "initial_proximal_plan",
+      "doctor": "The pattern you described points to one small next step. At the first stuck point, open the work tool you already use and start one clearly defined action. If the step is not practical or safe, skip it rather than force it. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Does that feel simple enough to test once or twice?",
+      "exchange_id": "v1_e31",
+      "patient": "Using my usual work system for one clear next action feels manageable. That feels more natural than taking on a list.",
+      "stage": "initial_proximal_plan"
+    },
+    {
+      "controller_key": "initial_proximal_details",
+      "doctor": "I’d like to keep the next test focused and easy to remember. At the agreed cue, move the pack or device out of easy reach and leave the rest unchanged. If the step is not practical or safe, skip it rather than force it. At the next visit, we’ll look at whether the step fit the situation and what followed. How does that sound for the next week?",
+      "exchange_id": "v1_e32",
+      "patient": "I can see the logic, but I am not sure yet. That access step is small enough for me to consider.",
+      "stage": "initial_proximal_details"
+    },
+    {
+      "controller_key": "objection",
+      "doctor": "That concern matters. Which part seems least workable in real life?",
+      "exchange_id": "v1_e33",
+      "patient": "Even if I walk away from the computer, I might come back and smoke anyway. It needs to stay private and not require records or check-ins from anyone else.",
+      "stage": "objection"
+    },
+    {
+      "controller_key": "objection_and_revision",
+      "doctor": "Those are reasonable boundaries. There will be no surveillance or required daily log, the plan will not depend on your manager changing, and a walk will not be mandatory. Smoking after a pause will not erase the part you did use. If the trial becomes one more task you can get wrong, it will not serve its purpose, so I will simplify it.",
+      "exchange_id": "v1_e34",
+      "patient": "That is better. I really do not need one more thing that makes me feel wrong.",
+      "stage": "objection_and_revision"
+    },
+    {
+      "controller_key": "revised_upstream_plan",
+      "doctor": "That plan asked you to remember too much. We can make it much simpler. Use your normal work list to choose one doable action when the task starts to feel blocked. If the setting gets in the way, skip the plan that time instead of adding pressure. Next time, we’ll review whether it was usable and what happened with smoking. Which part of that feels most usable to you?",
+      "exchange_id": "v1_e35",
+      "patient": "That work step is small enough for me to try at the stuck point. I can consider it as long as nobody else is asked to monitor me.",
+      "stage": "revised_upstream_plan"
+    },
+    {
+      "controller_key": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding another work task as the main plan, so I am leaving taking a walk out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "exchange_id": "v1_e36",
+      "patient": "When the setting limits what I can do, the plan has to work without asking me to leave.",
+      "stage": "shared_decision_keep_selected_plan"
+    },
+    {
+      "controller_key": "outcome_targets_and_review",
+      "doctor": "For follow-up, we only need a few practical details. The useful details are whether the opportunity arose, what you chose, and how the urge and smoking changed afterward. What would you want us to pay closest attention to?",
+      "exchange_id": "v1_e37",
+      "patient": "Yes, I can give those pieces a try for a week. I may keep smoking, but I want to see whether interrupting the usual routine changes anything.",
+      "stage": "outcome_targets_and_review"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Let me confirm the small plan you’re willing to try. When work feels stuck, use the system you already have and begin one clear next action. If the step is not practical or safe, skip it rather than force it. Next time, we’ll review whether it was usable and what happened with smoking. Does any part of that still need to change before we finish?",
+      "exchange_id": "v1_e38",
+      "patient": "I could work with choosing one next task from the system I already use. Trying it does not mean I expect the craving to disappear.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "We have a manageable next step. Use the small plan as agreed. At follow-up, we’ll focus on what needs adjusting.",
+  "patient_close": "I am willing to see how that goes. I’ll keep it to the small work action. I can tell you whether the opportunity came up and what followed."
+}

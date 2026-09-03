@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_44beab14a09114f1",
+  "profile_id": "pt_44beab14a09114f1",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. Tell me how the queue idea went this past week.",
+      "exchange_id": "v2_e01",
+      "patient": "I remember two times. I didn't open the news item in either one.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "Which of those moments is clearest in your mind?",
+      "exchange_id": "v2_e02",
+      "patient": "The one where I forgot and got out of line. I remember that one best.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "Set the scene for me just before you left the line.",
+      "exchange_id": "v2_e03",
+      "patient": "It was some regular errand, and I was waiting. I can't remember where exactly or how long I'd been there.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "What happened next?",
+      "exchange_id": "v2_e04",
+      "patient": "Nothing much at first. I stood there awhile, then smoking came into my head.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "What did you do when that thought showed up?",
+      "exchange_id": "v2_e05",
+      "patient": "I was going to pull up the article, but the line moved. Then I left to smoke instead.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What happened after you stepped away to smoke?",
+      "exchange_id": "v2_e06",
+      "patient": "It took the edge off for a bit. But I gave up my place, so I had to get back in line and wait again.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "What do you understand about why the urge appeared then?",
+      "exchange_id": "v2_e07",
+      "patient": "Honestly, I don't know. Maybe it was the waiting, maybe not.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "You can recall the order of events, but not what set the urge off.",
+      "exchange_id": "v2_e08",
+      "patient": "Right. I know what I did. The article just stayed closed.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "Because the article stayed closed and you smoked, I would describe this as a lapse after the plan was not tried—not as reading being tried and failing. Looking at the whole errand, what did stepping away do?",
+      "exchange_id": "v2_e09",
+      "patient": "I felt better for a short time, but the whole errand dragged on longer.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "What do you recall about the urge once you returned to the line?",
+      "exchange_id": "v2_e10",
+      "patient": "Not much, really. That part is pretty blank.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "Tell me about the other queue you remember.",
+      "exchange_id": "v2_e11",
+      "patient": "The news thing crossed my mind sooner that time. Still, I smoked before I ever opened it.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "Remembering the idea brought you closer, but the plan itself still was not started because the item never opened. What was different about that moment?",
+      "exchange_id": "v2_e12",
+      "patient": "It popped into my head earlier, that's all. I never read anything.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "Recently, what has helped you keep doing what you were doing without smoking?",
+      "exchange_id": "v2_e13",
+      "patient": "Nothing in those lines got me through. There was one evening when I kept making my drink and didn't smoke, but I don't know if that means anything for queues.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "Finishing your drink-making without smoking was a successful outcome in that evening moment, though we cannot assume it will transfer to a queue. In both queues, reading never began, so those episodes cannot tell us whether it would help. What got in the way of opening the item?",
+      "exchange_id": "v2_e14",
+      "patient": "I kept waiting until I actually wanted a smoke. By then I was watching the line, and I either forgot or felt like there wasn't time.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Both queue episodes were use failures at the starting step. They do not show that the reading itself was ineffective, because it was never used. The first few lines may still be manageable, but we cannot know their effect yet.",
+      "exchange_id": "v2_e15",
+      "patient": "That makes sense. A few lines doesn't sound hard. I just couldn't get started once smoking was already on my mind.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "You would like more control in a queue, and you also want to protect the progress you have made without letting a smoking plan organize your entire day.",
+      "exchange_id": "v2_e16",
+      "patient": "Yeah. More control in line would be good. I don't want this turning into an all-day routine.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "What small change might make the first step easier?",
+      "exchange_id": "v2_e17",
+      "patient": "Maybe have the article up before I get in line. I don't want extra stuff to do once I'm already waiting.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "How do you picture doing that for one queue?",
+      "exchange_id": "v2_e18",
+      "patient": "I could bring up one short news item before taking my place. Then it's sitting there if I get the urge.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "What limits would keep that manageable for you?",
+      "exchange_id": "v2_e19",
+      "patient": "Just the first few lines, and just one queue. I don't want to pile anything else onto it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "What would a good result look like in that queue?",
+      "exchange_id": "v2_e20",
+      "patient": "I'd stay in line, finish the errand, and leave without smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "Would you be comfortable keeping it that small before considering any larger change?",
+      "exchange_id": "v2_e21",
+      "patient": "Yes. I'd rather deal with the part I kept missing before making this any bigger.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "My recommendation is to change only the preparation step. For one queue, open one brief news item before joining the line and leave it ready. If an urge appears, read only the first few lines while remaining in line and completing the errand without smoking. This addresses the delay that stopped you from starting, without assuming the queue caused the urge or creating an all-day routine. How does that fit for you?",
+      "exchange_id": "v2_e22",
+      "patient": "That seems reasonable. It's still small, and having it open ahead of time might make it easier to use.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "What do you hope to learn from that next queue?",
+      "exchange_id": "v2_e23",
+      "patient": "Mostly whether I can turn to it when the urge comes if it's already open.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What might interfere with opening it before you join the line?",
+      "exchange_id": "v2_e24",
+      "patient": "I could get caught up in finding the line and forget again. Still, doing it first gives me a better shot.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you forget that first step again, how will you respond without treating the whole day as a failure?",
+      "exchange_id": "v2_e25",
+      "patient": "I won't write off the day. I can give the same little idea another go at the next queue.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Talk me through the next queue from the beginning.",
+      "exchange_id": "v2_e26",
+      "patient": "Before I get in line, I open a short news item. If I want to smoke, I read a few lines and keep going with the errand.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "How will you decide afterward whether the change was useful?",
+      "exchange_id": "v2_e27",
+      "patient": "Did I actually read it, stay in line without smoking, finish what I was doing—and was it a pain to manage?",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Please give me the exact plan once more in your own words.",
+      "exchange_id": "v2_e28",
+      "patient": "One queue only. I'll open one short item before joining, read the first few lines if the urge comes, and keep doing the errand without smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "So you are keeping the same brief reading idea, but moving its preparation earlier because neither previous queue episode got past the starting step.",
+      "exchange_id": "v2_e29",
+      "patient": "I'll try it once with the article already up and see if I can stay in line without smoking.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "In both queue episodes, the news item was never opened, so they cannot tell us whether reading helps. They do show that waiting until the urge appeared made starting difficult in those moments. For one next queue, you will open a brief news item before joining the line, read only the first few lines if an urge appears, and continue the errand without smoking. Next time, we will review whether you stayed in line, completed the errand without smoking, and found the change manageable.",
+  "patient_close": "Okay. I'll try it once with the article ready ahead of time. I'm still not sure I'll remember to open it before I get in line."
+}

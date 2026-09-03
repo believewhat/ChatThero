@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_166eb04ffd642a7c",
+  "profile_id": "pt_166eb04ffd642a7c",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. What has this stretch been like with vaping?",
+      "exchange_id": "v4_e01",
+      "patient": "Mostly unchanged. I still haven't smoked. Maybe I've vaped a little less, but it hasn't been steady, and I wasn't counting.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Tell me about one recent moment that would be worth examining more closely.",
+      "exchange_id": "v4_e02",
+      "patient": "There was a morning when I was about to leave home. I tried to remember what we'd discussed, but only one piece came back. It felt like work, and I couldn't tell that it helped.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "Walk me through what was happening around you when you tried to remember it.",
+      "exchange_id": "v4_e03",
+      "patient": "I was at home getting ready to go out. Just doing the usual morning stuff. Somewhere in the middle of that, I tried to pull the plan into my head.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "After you made that effort to remember, what did you do?",
+      "exchange_id": "v4_e04",
+      "patient": "Not much, really. One part came to me, but I couldn't remember the rest.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "What happened with tobacco use as you left home that morning?",
+      "exchange_id": "v4_e05",
+      "patient": "I didn't vape right then. But I don't know that remembering that one piece had anything to do with it. It mostly felt like extra effort, with no obvious payoff.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_setting",
+      "doctor": "Describe what you remember about the first quiet waiting period.",
+      "exchange_id": "v4_e06",
+      "patient": "I was sitting somewhere with time to fill. It was quiet. Where exactly? I can't remember, and I don't know what I'd been doing just before the urge came.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_action",
+      "doctor": "What did you do once you noticed that urge?",
+      "exchange_id": "v4_e07",
+      "patient": "First I went back and forth in my head about vaping. The short-message idea came to me later, and I used that part then—not at the beginning.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_outcome",
+      "doctor": "What do you recall happening with vaping after that wait?",
+      "exchange_id": "v4_e08",
+      "patient": "I know I didn't smoke. Whether I vaped afterward, I honestly can't say. That part is fuzzy.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_setting",
+      "doctor": "What can you recall about the setting of the other quiet period?",
+      "exchange_id": "v4_e09",
+      "patient": "It was another stretch of sitting around with nothing much happening. I can't place where I was, and whatever came right before the urge is gone from my memory.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_action",
+      "doctor": "How did you respond when the urge appeared that time?",
+      "exchange_id": "v4_e10",
+      "patient": "Pretty much the same way. I was already debating whether to vape before the short-message piece occurred to me. I got to it late.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_outcome",
+      "doctor": "What do you remember about how that second waiting period ended?",
+      "exchange_id": "v4_e11",
+      "patient": "Not enough to say whether I vaped afterward. I definitely didn't smoke, but the rest is a blur.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "We have fragments from the morning and the two waiting periods, but no fully remembered episode and no clear vaping outcome afterward. Looking across the whole stretch, what stands out most to you?",
+      "exchange_id": "v4_e12",
+      "patient": "Honestly, that nothing stands out very sharply. I've got pieces of those three moments, not the full story. I didn't smoke—that part I'm sure of. I just don't know what happened with vaping afterward.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What does vaping seem to provide when you are sitting in that kind of empty time?",
+      "exchange_id": "v4_e13",
+      "patient": "Sometimes it's just something to do. Waiting can feel flat, and vaping can smooth it over a little. I'm not sure that's exactly what was happening in these particular moments, though.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "My reading is that you stayed smoke-free throughout. On the morning at home, only one part of the plan came to mind; you left without vaping at that point, but there is not enough evidence to credit the plan, especially because it felt cumbersome and gave you no noticeable benefit. During both quiet waits, you got to the short-message piece only after you were already deliberating about vaping. Is that an accurate account?",
+      "exchange_id": "v4_e14",
+      "patient": "Mostly. I'd emphasize how clumsy the morning felt. There were too many pieces, and I could only grab one. During the quiet times I did get to the bit I remembered, but only after I'd already been wrestling with whether to vape.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would record this as using part of the plan with an undetermined tobacco-use outcome. The morning attempt stopped after one recalled component and was burdensome. In the quiet periods, the message component was used, but only after the vaping decision process was underway, so the intended timing was not carried out. You remained smoke-free, while later vaping and any effect of the plan remain unknown. That means we cannot reasonably call the plan either effective or ineffective.",
+      "exchange_id": "v4_e15",
+      "patient": "Yeah. In the morning it was just too much to hold onto. And during the waits, by the time I remembered the message, I was already caught up in deciding.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "As we consider changing the plan, what do you most want to preserve about those quiet moments?",
+      "exchange_id": "v4_e16",
+      "patient": "I don't want to lose every little thing that makes dead time easier. Vaping can give me something to do when I'm bored. I just don't want it running the whole moment.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "If vaping gradually became your usual response to empty time, what would concern you about that?",
+      "exchange_id": "v4_e17",
+      "patient": "I'd hate for it to become automatic whenever nothing else is going on. I still like having that small distraction sometimes, but I don't want every quiet stretch to turn into being about vaping.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I recommend reducing the plan to a single action. During a quiet wait, if you first recognize that vaping is immediately likely—essentially, “I may vape right now”—send the brief check-in message at that point. Do not monitor earlier boredom or add any other steps. This directly addresses the two problems you described: the morning plan required too much mental effort, and during the waits the message came after deliberation had already begun. It also leaves ordinary waiting alone rather than turning it into an assignment. What is your reaction to that recommendation?",
+      "exchange_id": "v4_e18",
+      "patient": "It sounds easier. I like leaving regular boredom alone and having only one thing I could do when vaping feels really close. That wouldn't make the whole wait into homework.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_1",
+      "doctor": "What concern comes up when you picture sending the message as soon as vaping feels close?",
+      "exchange_id": "v4_e19",
+      "patient": "It could make a brief bored thought seem like a bigger deal than it is. And I don't want to feel as if I have to bring another person into it every time. If I ever used it, I'd need it to be my choice, not another thing hanging over me.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "persuasion_2",
+      "doctor": "You are protecting quiet time from becoming something you must monitor, report, or justify. Given that concern, I recommend dropping the message from the active plan instead of making you decide whether each urge is serious enough to warrant contact. When vaping feels immediately likely, you can handle the decision privately, with no required message and nothing to complete afterward. That preserves your control and keeps ordinary boredom outside treatment. How does dropping the message sit with you?",
+      "exchange_id": "v4_e20",
+      "patient": "Better. I don't want a rule where I have to watch myself or explain being bored.",
+      "stage": "planning"
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "persuasion_2_followup_1",
+      "stage": "planning",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "If the urge is right there, I'd rather deal with it on my own—no message and no follow-up."
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Then the message is no longer part of the plan. The plan applies only during a quiet wait when vaping feels immediately likely: “I may vape right now.” You will make a private choice in that moment. There is no monitoring, explanation, message, later follow-up, or task to make up. Routine boredom and passing thoughts are outside the plan. The goal is getting through that immediate moment without vaping while retaining control of the choice. Does that state our agreement correctly?",
+      "exchange_id": "v4_e22",
+      "patient": "Yes. If I'm sitting quietly and vaping feels right there, I'll decide privately what to do. I don't have to contact anyone or do something later. Just being bored doesn't bring the plan in.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with that plan in the moment?",
+      "exchange_id": "v4_e23",
+      "patient": "I may not notice soon enough. Sometimes I'm already going around in circles about vaping before it hits me that the urge has gotten that close.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If awareness comes only after you are already caught in that back-and-forth, my recommendation is to let the plan go for that occasion. Do not compensate, track it, or explain it. Make your private choice and return to what you were doing. If you have already vaped, contain it to that one moment rather than allowing it to shape the remainder of the wait. How workable does that fallback seem?",
+      "exchange_id": "v4_e24",
+      "patient": "That feels realistic. If I'm late noticing, I can let that one go instead of trying to fix it afterward. And if I've already vaped, I'd rather move on than let it take over the rest of the time.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "The endpoint stays narrow: success occurs when a quiet wait includes a genuinely immediate urge and you get through that close moment without vaping. Noticing, deciding privately, and moving on are relevant details, but they are not the tobacco-use outcome itself. If you recognize the urge too late, or no clearly immediate moment occurs, we will neither label the plan a failure nor claim success; the result will remain undetermined.",
+      "exchange_id": "v4_e25",
+      "patient": "That matters to me because I don't want vaping to become the automatic thing I do in quiet moments. It sounds possible if I catch the urge as it's happening. I just can't promise I'll always catch it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "Please tell me in your own words when this applies and what success would look like.",
+      "exchange_id": "v4_e26",
+      "patient": "It's only for a quiet wait when I'm thinking, basically, “I might vape right now.” I deal with that privately. Regular boredom or a thought that passes through doesn't count. If I get through the close moment without vaping, that's success.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We are agreed, then: no required message and no additional task. During a quiet wait, the plan becomes relevant only when vaping feels immediately likely, and you keep the response private and under your control. Ordinary boredom and passing urges remain outside it. At the next visit, we will establish whether such a close moment happened, what you chose, whether vaping occurred, and how manageable the boundary felt. If there was no such moment, we will simply note that rather than treating it as a failure.",
+      "exchange_id": "v4_e27",
+      "patient": "Yes, that's what I'm willing to do. I can handle a really close urge privately if I notice it. I might not always catch it in time, and I'm still not going to keep watch over ordinary boredom.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You have set a clear boundary: this applies only to a genuinely immediate vaping urge during a quiet wait, and you will handle that moment privately without messages, monitoring, or later tasks. Next time, we will review what happened if that kind of moment arose. If it did not, we will simply record that and not call it a failure. The choice, and the direction you want to move in, remain yours.",
+  "patient_close": "That's the limit I'm comfortable with. I may not always catch the urge while it's happening, but I don't want to start tracking normal boredom."
+}

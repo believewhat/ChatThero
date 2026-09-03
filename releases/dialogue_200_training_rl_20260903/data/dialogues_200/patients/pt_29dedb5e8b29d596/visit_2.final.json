@@ -1,0 +1,136 @@
+{
+  "patient_id": "pt_29dedb5e8b29d596",
+  "profile_id": "pt_29dedb5e8b29d596",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Tell me how the plan played out on the two workdays.",
+      "exchange_id": "v2_e01",
+      "patient": "Parts of it went okay, and parts did not line up with the day. I did some of it, but the timing got in the way. I did not end up buying a fresh pack.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "work_task_review_and_appraisal",
+      "doctor": "Describe what happened when you had a chance to use the work step.",
+      "exchange_id": "v2_e02",
+      "patient": "Tuesday gave me a clear chance. I was stuck on an overdue report with a real deadline, so I picked that report and decided to check one set of figures first. I kept it open and worked on it for 12 minutes. Afterward, I felt a little less buried. Thursday was different because the pressure hit right before a meeting. There was no spare 12 minutes, so I did not do it. I was not refusing; the time simply was not there. It can help when I have a few minutes at the start, but I cannot squeeze it into every stressful moment.",
+      "stage": "work_task_review_and_appraisal"
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "work_task_review_and_appraisal_followup_1",
+      "stage": "work_task_review_and_appraisal",
+      "doctor": "What did you notice from there?",
+      "patient": "On a rushed day, even picking the item can feel like one more choice."
+    },
+    {
+      "controller_key": "prior_plan_boundaries",
+      "doctor": "Which boundaries from our earlier discussion still need to remain in place?",
+      "exchange_id": "v2_e04",
+      "patient": "They all still matter. The first work plan asked for too much writing and tracking when I was already overloaded. I do not want a diary, an app, a worksheet, or coworkers watching what I do. Leaving the pack at home felt like saying I had decided to quit, and I had not. It also made me worry that people would notice. I do not want my partner or coworkers checking on me, enforcing anything, or hearing some announcement that I am quitting.",
+      "stage": "prior_plan_boundaries"
+    },
+    {
+      "controller_key": "access_and_break_review",
+      "doctor": "What occurred with the cigarettes and the break on those two days?",
+      "exchange_id": "v2_e05",
+      "patient": "I put the pack and lighter in the zipped inside section of my bag both days. On Tuesday, I walked away from the back entrance, chewed regular gum, and stayed off the screen for around five minutes. It actually felt like a break. The gum helped a bit, and I did not smoke then. On Thursday, the deadline pushed my first break later. By the time I went outside, I was wound up. A coworker offered me a cigarette, and I took it.",
+      "stage": "access_and_break_review"
+    },
+    {
+      "controller_key": "lapse_outcome_and_recovery",
+      "doctor": "I would regard the Thursday cigarette as a lapse that occurred after the break was delayed and an offer made smoking immediately available. What happened after it that kept the lapse from expanding?",
+      "exchange_id": "v2_e06",
+      "patient": "I did not go out and buy another pack. I smoked my usual cigarettes later, but it did not become a whole extra stretch of smoking. I caught myself thinking that one cigarette was no big deal and wondering when the next break would be. Still, I did not want to buy a pack and get pulled back into the whole thing. I felt disappointed, but I did not tell myself to smoke more because the day was already ruined. After that, I was back around three or four cigarettes on most days.",
+      "stage": "lapse_outcome_and_recovery"
+    },
+    {
+      "controller_key": "coffee_cue",
+      "doctor": "How did the morning coffee situation unfold on those days?",
+      "exchange_id": "v2_e07",
+      "patient": "It showed up both mornings. On Tuesday, I moved to a different seat to finish my coffee and waited about ten minutes. The urge eased some. On Thursday, I did not notice it until I was already caught up in the inbox, so I never did the waiting part.",
+      "stage": "coffee_cue"
+    },
+    {
+      "controller_key": "lapse_functional_analysis",
+      "doctor": "Take me through the Thursday cigarette from the lead-up through what you noticed afterward.",
+      "exchange_id": "v2_e08",
+      "patient": "The deadline was closing in, and several messages were sitting there. I had only slept about five or six hours. My shoulders felt tight, I was hot and restless, and my thoughts were all over the place. I remember thinking, \"I need five minutes or I am going to snap.\" Smoking gave me a reason to stop and calmed the edge for a few minutes. When I came back, I was still tired, the messages were still waiting, and the deadline had not changed.",
+      "stage": "lapse_functional_analysis"
+    },
+    {
+      "controller_key": "current_smoking_craving_and_functioning",
+      "doctor": "Tell me how you have been doing overall since then.",
+      "exchange_id": "v2_e09",
+      "patient": "Most days, I am smoking around three or four cigarettes. I had five on the especially stressful deadline day, and I usually smoke fewer on weekends. The first one is still about an hour to an hour and a half after I wake up. The urges come and go in waves, mostly when work turns bad, but I can manage them and do not feel controlled by them. I have not smoked yet today. Yesterday, my last cigarette was in the late afternoon. I was irritable and restless on Thursday, although the deadline and the bad sleep seemed to be at least as important as the craving.",
+      "stage": "current_smoking_craving_and_functioning"
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "current_smoking_craving_and_functioning_followup_1",
+      "stage": "current_smoking_craving_and_functioning",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "My concentration was better after I settled on one task Tuesday. My appetite has stayed the same. I am still working and getting necessary things done, even though I was distracted and a little sharp with people."
+    },
+    {
+      "controller_key": "health_and_context_review",
+      "doctor": "What changes have you noticed in your health or substance use since our last visit?",
+      "exchange_id": "v2_e11",
+      "patient": "I have not had chest pain or trouble breathing. I clear my throat some mornings, but I cannot tell whether smoking has anything to do with it. It has not clearly become worse. My daily evening dry-herb cannabis vaping is the same, and I still have not noticed it connecting with cigarette decisions. I have not used nicotine gum, nicotine patches, nicotine lozenges, varenicline, bupropion, or any other cessation medication or nicotine product.",
+      "stage": "health_and_context_review"
+    },
+    {
+      "controller_key": "safety_and_readiness",
+      "doctor": "Where are you now regarding your safety and your readiness to make a quitting commitment?",
+      "exchange_id": "v2_e12",
+      "patient": "I feel safe, and I have not thought about harming myself. I am functioning. Smoking still does not feel like an emergency to me, and I am not ready to set a quit date or promise that I will stop right away.",
+      "stage": "safety_and_readiness"
+    },
+    {
+      "controller_key": "patient_owned_pressure",
+      "doctor": "What seems to put you closest to smoking?",
+      "exchange_id": "v2_e13",
+      "patient": "It is mostly when too much work lands at once and there is no natural place to stop. I sit there feeling stuck, and a cigarette makes it seem acceptable to leave the screen for a few minutes. I honestly cannot separate how much is nicotine from how much is just needing a break. I do not want it turned into some deep psychological story.",
+      "stage": "patient_owned_pressure"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "Here is how I would organize what happened. Thursday did not provide that opening, which makes the task step an occasion when the plan was not started because of timing rather than a refusal or failed effort. The Tuesday walking break was both completed and acceptable: it gave you genuine time away from the screen, the gum helped somewhat, and you did not smoke during it. Does this put the emphasis in the right place?",
+      "exchange_id": "v2_e14",
+      "patient": "Mostly, yes. I would put even more weight on the break coming too late. The work step helped a little, but I took the cigarette mainly because I needed to get away from the screen. The urges are not running my life, and I still do not want a mental-health explanation added to this.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "formulation_confirmation",
+      "doctor": "I will keep the understanding practical. We can examine work pressure and the smoking sequence without assuming nicotine accounts for everything or making the pattern a judgment about you. Several points remain uncertain: how coworker offers affect you, whether deadline days allow a genuine break, whether storing the pack less immediately remains tolerable under greater stress, and whether the morning throat clearing is related to smoking.",
+      "exchange_id": "v2_e15",
+      "patient": "That is closer to how I see it. I want to stay with what is happening during the day, not search for some hidden reason or decide that nicotine explains the whole thing.",
+      "stage": "formulation_confirmation"
+    },
+    {
+      "controller_key": "initial_treatment_options_and_objection",
+      "doctor": "Based on Tuesday and Thursday, I recommend one limited two-workday plan centered on creating a genuine break before pressure peaks, with the task step retained only as a separate check on the trapped feeling. Stay at your own desk and use only your current inbox, calendar, and computer clock. Stay away for the full break, return to work afterward, and leave any later smoking decision until later; there is no all-day abstinence promise. What concerns does this recommendation raise for you?",
+      "exchange_id": "v2_e16",
+      "patient": "The work part still sounds like it is aimed at making me more productive instead of dealing with smoking. It might get one task moving, but it does not give me the break I need. I also cannot rely on the walking part if a deadline eats up the break again. Two things to remember still feels like a lot when I do not see this as an emergency.",
+      "stage": "initial_treatment_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your objection fits the evidence. Moving a task is not a substitute for a real pause, and a token break would not address what smoking did on Thursday. There will be no quit date, all-day abstinence promise, cigarette-count goal, diary, app, new tracking system, monitoring by your partner, coworkers, or supervisor, forced disclosure, longer workday, change to evening cannabis vaping, cessation medication, or nicotine product. Would you accept this narrower version?",
+      "exchange_id": "v2_e17",
+      "patient": "I can do that on two workdays as long as the task part only happens when the time is truly there. The break also cannot be treated like something I can always create. I do not want a diary or anyone checking on me. I can try it without predicting the outcome. If the day gives me no real break, I want you to see that as the day not leaving room, not as me failing.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "accepted_plan_confirmation",
+      "doctor": "Agreed. Your acceptance is limited to this revised two-workday plan for the coming week. On each selected day, the desk-based task step may occur once for 12 minutes only if a genuine opening exists. An unavailable opportunity will not be treated as failure, and simply not smoking will not establish that the plan worked. This revised plan is accepted in a limited form, but it has not yet been carried out or reviewed. How does that plan sound to you?",
+      "exchange_id": "v2_e18",
+      "patient": "That sounds manageable. I can see what happens without acting as if I have promised to quit.",
+      "stage": "accepted_plan_confirmation"
+    }
+  ],
+  "doctor_close": "For now, keep your ordinary routine outside these narrow limits. Whether the time is available is part of judging the plan's fit, not a measure of your effort. When we meet in about a week, we will review work pressure, the availability and effect of each step, smoking and cigarette access, the coffee cue if it occurred, and whether any lapse gained momentum. If one part proves unhelpful, we will change that part instead of asking you to work harder at a poor-fitting plan.",
+  "patient_close": "That works for me. I can try the small plan and see whether the time is actually there without treating it as a promise to quit."
+}

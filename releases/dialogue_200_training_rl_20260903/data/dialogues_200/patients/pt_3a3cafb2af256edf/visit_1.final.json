@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_3a3cafb2af256edf",
+  "profile_id": "pt_3a3cafb2af256edf",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "I am glad you came in. What feels most important to discuss today?",
+      "exchange_id": "v1_e01",
+      "patient": "I need to talk about stopping smoking. I have quit before, but I am scared that I will start again.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_status_and_baseline",
+      "doctor": "Tell me about your smoking before this quit and when you last had a cigarette.",
+      "exchange_id": "v1_e02",
+      "patient": "The last one was after dinner two nights ago. I just stopped without using anything. Before then, I was usually at about a pack each day, and a rough day at work could push it higher.",
+      "stage": "current_status_and_baseline"
+    },
+    {
+      "controller_key": "dependence_and_other_nicotine",
+      "doctor": "What was your nicotine use like from the time you woke up, including any tobacco or nicotine products besides cigarettes?",
+      "exchange_id": "v1_e03",
+      "patient": "I usually smoked within ten minutes of waking up. Some mornings, I lit one before I was really out of bed. Cigarettes were the only tobacco product I used, and I did not use any other nicotine.",
+      "stage": "dependence_and_other_nicotine"
+    },
+    {
+      "controller_key": "current_cravings",
+      "doctor": "What have the cravings been like since that last cigarette?",
+      "exchange_id": "v1_e04",
+      "patient": "They keep rolling in like waves, and I am snapping at people more than usual. Coffee sets one off, and so does finishing food. Even thinking about work can do it. The worst part is probably five or ten minutes, then it backs off, but another wave comes later.",
+      "stage": "current_cravings"
+    },
+    {
+      "controller_key": "other_current_symptoms",
+      "doctor": "What other changes have you noticed in your body, thinking, sleep, or mood?",
+      "exchange_id": "v1_e05",
+      "patient": "It took me a long time to fall asleep last night. I am getting my work done, but I lose my place and read the same thing again. I have been eating more snacks too. I feel keyed up and restless, but I would not say I am depressed. Mostly, I am nervous that I will smoke.",
+      "stage": "other_current_symptoms"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "Please tell me how this is affecting daily life and whether you have had any thoughts or feelings that make you concerned about your safety.",
+      "exchange_id": "v1_e06",
+      "patient": "I am still showing up at work and handling things at home. Everything is slower, though, and I have less patience. I have not thought about hurting myself, and I am able to keep myself safe.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "reason_for_visit_and_prior_attempts",
+      "doctor": "It can be discouraging to endure several hard days and then watch smoking build again. Please tell me what worries you about that happening and what your serious quit attempts have been like.",
+      "exchange_id": "v1_e07",
+      "patient": "I am afraid I will make it through a few days, smoke one, and then be right back where I started. It is embarrassing because I have done that before. I clearly remember two real attempts. There may have been a third, shorter one. The best I managed was around a week, and the rest lasted several days. I cannot give exact dates or an exact count.",
+      "stage": "reason_for_visit_and_prior_attempts"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "On any of those attempts, did you use nicotine patches, nicotine gum, lozenges, varenicline, or bupropion long enough to notice a benefit or side effect?",
+      "exchange_id": "v1_e08",
+      "patient": "No, I have never used any of those. I cannot say that they did not work or gave me side effects because I never tried them. I only quit cigarettes cold turkey.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "prior_coping",
+      "doctor": "What gave you even a little relief during those earlier attempts?",
+      "exchange_id": "v1_e09",
+      "patient": "A walk around the block helped now and then. Sometimes I texted my brother or got in the shower. I was not very regular about doing any of it.",
+      "stage": "prior_coping"
+    },
+    {
+      "controller_key": "relapse_chain_setting",
+      "doctor": "I would like to understand the most recent return to smoking. What was going on when you had the first cigarette?",
+      "exchange_id": "v1_e10",
+      "patient": "I had gone about six days without smoking. Work had been bad all week, and one night I was still at the office late by myself. They had moved a deadline up, and the project in front of me was nowhere near finished. I had slept poorly the night before as well.",
+      "stage": "relapse_chain_setting"
+    },
+    {
+      "controller_key": "relapse_chain_body_and_meaning",
+      "doctor": "In that moment, what were you experiencing, and what did smoking seem likely to give you?",
+      "exchange_id": "v1_e11",
+      "patient": "My shoulders were all bunched up, and I was exhausted but still wound tight. It was not a panic attack. I just could not settle enough to begin the next piece of the job. I kept thinking that I needed five minutes away from it. Smoking looked like the quickest exit. I was not thinking that I was a bad person or anything like that.",
+      "stage": "relapse_chain_body_and_meaning"
+    },
+    {
+      "controller_key": "relapse_chain_access_and_immediate_effect",
+      "doctor": "Walk me through how you got the cigarette and what you noticed immediately after smoking it.",
+      "exchange_id": "v1_e12",
+      "patient": "A coworker came out and offered me one. I could have turned it down, but I did not. Alcohol was not part of it. I finished the whole cigarette. I felt a little calmer for a few minutes, and at least I was outside taking a break. I honestly do not know how much came from the nicotine. A lot of it may have been that the project was no longer in front of me.",
+      "stage": "relapse_chain_access_and_immediate_effect"
+    },
+    {
+      "controller_key": "relapse_chain_unchanged_factors",
+      "doctor": "What remained unresolved afterward, and what signs had appeared before you accepted the cigarette?",
+      "exchange_id": "v1_e13",
+      "patient": "Nothing had changed about the deadline. I went back in still behind, my shoulders tightened up again, and later I wanted another cigarette. Before I stepped outside, I had been going over the same email again and again. I had also been thinking for a while about going out. That was probably my warning.",
+      "stage": "relapse_chain_unchanged_factors"
+    },
+    {
+      "controller_key": "relapse_chain_missed_alternatives",
+      "doctor": "Thinking about what had helped before, what might have provided a break that night?",
+      "exchange_id": "v1_e14",
+      "patient": "I might have walked or sent my brother a text. I did neither one. At the time, I only wanted whatever would get me away fastest.",
+      "stage": "relapse_chain_missed_alternatives"
+    },
+    {
+      "controller_key": "lapse_progression",
+      "doctor": "How did smoking develop after that first cigarette?",
+      "exchange_id": "v1_e15",
+      "patient": "I had another one later that night. The following day, I bought a pack. I told myself I had already wrecked the quit, so a few more cigarettes would not change anything. I smoked maybe five or six that day, and within a week I was back near a pack a day.",
+      "stage": "lapse_progression"
+    },
+    {
+      "controller_key": "lapse_and_relapse_education",
+      "doctor": "I would call the first cigarette a lapse, or a slip. Relapse describes the later movement back toward your regular smoking pattern. That cigarette increased the risk, but it did not cancel the six days you had gone without smoking. How did you understand it at the time?",
+      "exchange_id": "v1_e16",
+      "patient": "I took it to mean the quit was finished and that I just could not do it. In my head, there was no difference between smoking that one cigarette and going back to buying packs.",
+      "stage": "lapse_and_relapse_education"
+    },
+    {
+      "controller_key": "current_pressure_and_cues",
+      "doctor": "What do you notice yourself seeking when pressure or a craving rises now?",
+      "exchange_id": "v1_e17",
+      "patient": "A lot of the time, I want a pause where I do not have to think about work. I get something similar when I am home alone in the evening. Coffee and the end of a meal are more automatic. I cannot really tell which part matters most.",
+      "stage": "current_pressure_and_cues"
+    },
+    {
+      "controller_key": "current_context_and_access",
+      "doctor": "How do your current workdays and evenings compare with that earlier night, including how available cigarettes are now?",
+      "exchange_id": "v1_e18",
+      "patient": "Work is busy, but it is not quite at the level it was that night. Home is very quiet in the evening, so the urges stand out more. There are no cigarettes in the house. Still, I could walk to a nearby shop.",
+      "stage": "current_context_and_access"
+    },
+    {
+      "controller_key": "support_and_differentiation",
+      "doctor": "Tell me who knows about this quit and how today's cravings compare with what happened during that work episode.",
+      "exchange_id": "v1_e19",
+      "patient": "My partner knows, and my brother does too. Right now, some of it feels physical because the urges come in waves and I am irritable. Some of it is wanting a reason to step away. That night at work was more about being stuck on the project. There is some overlap, but it does not feel identical.",
+      "stage": "support_and_differentiation"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Let me make sure I am following. You stopped cold turkey and have gone about two nights without smoking. You remain able to manage work and home, although with less speed and patience, and you have not described an immediate safety concern. Going outside briefly eased the situation, but neither the deadline nor the tension was resolved. Afterward, deciding that the quit was finished contributed to more cigarettes and then buying a pack. What needs correcting in that summary?",
+      "exchange_id": "v1_e20",
+      "patient": "Most of it is right. I would not give the cigarette all the credit for calming me down. Getting away from the desk probably helped just as much. The urges at home in the evening matter too. My body is reacting to not smoking, and I also want to escape pressure. Then, if I think I have blown the whole quit, I keep smoking.",
+      "stage": "tentative_summary"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "I see several related pathways rather than one simple cause. A separate work pathway appears when overload leaves you unable to choose the next step and wanting an immediate exit. The all-or-nothing conclusion afterward then helped a single lapse grow into renewed regular smoking. We cannot yet say how much each pathway contributes, how home urges differ from work urges, or how cravings vary across a full day because that information has not been tracked. What would you change in that summary?",
+      "exchange_id": "v1_e21",
+      "patient": "That fits with how it feels. I do not want being stuck at work turned into something wrong with my personality. I also need help getting through the body stuff and those quiet evenings. I still cannot say which one is the biggest piece.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "initial_behavioral_options",
+      "doctor": "Because these moments work differently, I recommend one short behavioral trial with a separate response for each part. At home, walk in a direction away from the shop, or shower if walking is not practical, and then return to a specific ordinary activity. A message to your brother or partner is optional and must not become monitoring. If you cannot leave at that moment, wait for the next safe break. How does this recommendation sit with you?",
+      "exchange_id": "v1_e22",
+      "patient": "I understand why the pieces are different, but I do not want the work part becoming another worksheet. I am not willing to record every urge either. I also do not want my brother getting a message every time and then checking up on me. My other concern is that a walk at work could turn into avoiding the project.",
+      "stage": "initial_behavioral_options"
+    },
+    {
+      "controller_key": "response_to_objection",
+      "doctor": "Those concerns point to genuine problems with fit, not a lack of commitment. Paperwork would add another burden, required contact could feel like surveillance, and a break without a clear return would leave the original work problem untouched. I will remove full tracking, keep all support voluntary, and connect any work break to a defined return point.",
+      "exchange_id": "v1_e23",
+      "patient": "Yes, that is better. I do not want quitting to take over my life like another major assignment, and I do not want anyone watching me.",
+      "stage": "response_to_objection"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "Here is the revised work recommendation. On each of the next two or three workdays, use one brief priority reset at the first clear bottleneck. We will reconsider it if the planning repeats, the work block leaves you just as stuck, it increases pressure or feels like a productivity test, or the immediate problem is clearly a habitual or physical craving rather than a work decision. How workable does this version feel?",
+      "exchange_id": "v1_e24",
+      "patient": "This version sounds more realistic. I can use the reset at the first obvious stuck point over the next couple of workdays. I just do not want it judged by how productive I am.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "revised_urge_plan",
+      "doctor": "For cravings and routine cues, I recommend choosing the nonsmoking exit in advance and using it at the first strong wave after coffee, after eating, while alone in the evening, or when work thoughts create an urge to escape. At home, walk away from the shop for eight to ten minutes, with a shower as the fallback when walking is not practical. If leaving is temporarily impossible, use the next safe nonsmoking break. How does this fit your evenings and other craving times?",
+      "exchange_id": "v1_e25",
+      "patient": "A walk after dinner seems doable. If I cannot walk at home, I could shower instead. I am not nearly as confident that I will remember after coffee. I still do not want to write down every craving, and texting cannot be required.",
+      "stage": "revised_urge_plan"
+    },
+    {
+      "controller_key": "revised_lapse_plan",
+      "doctor": "If one cigarette occurs, the revised safety net is a brief same-day interruption rather than a diary or permission to continue smoking. Stop the episode instead of concluding that the quit is over. Try not to buy a pack or save cigarettes for the following day. Contact your partner or brother only when you want practical help. We will review any lapse at the next contact, or earlier if smoking begins moving back toward about a pack a day. How does that boundary sound?",
+      "exchange_id": "v1_e26",
+      "patient": "I cannot promise that I will never smoke one or that I will respond perfectly if I do. I can try to stop before buying a pack, though. I could also tell my partner if I need some help.",
+      "stage": "revised_lapse_plan"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "That is a reasonable limit. You are agreeing to a brief practical trial, not promising flawless recall, guaranteed abstinence, or a perfect result. For the next couple of workdays, you will try the work reset, and after dinner you will try the walk. The remaining craving responses are available when you remember them and can use them safely. You are not agreeing to document every urge or contact your brother, and you are not claiming that the coffee cue will be easy to notice. If one cigarette occurs, the same-day interruption is available to reduce the chance of continued smoking; it is not a judgment of your character.",
+      "exchange_id": "v1_e27",
+      "patient": "Right. I can try the work reset and the after-dinner walk without making quitting into a huge project. I will use the rest when it comes to mind, but I cannot promise that I will notice every trigger or never smoke one.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "At our next contact, we will examine what actually occurred rather than expect a perfect record. We will review whether the work reset came to mind at the first stuck point, whether it produced a concrete work item or a clear priority question, and whether it avoided becoming a productivity test. We will also examine whether the after-dinner walk or any other nonsmoking break created real distance from pressure while still allowing you to return to the planned activity. How does that plan sound to you?",
+      "exchange_id": "v1_e28",
+      "patient": "That seems fair. I can give it a try over the next couple of workdays and after dinner. Then we can talk about what was useful and what was not.",
+      "stage": "review_plan"
+    },
+    {
+      "controller_key": "closing_summary",
+      "doctor": "For now, keep moving in the smoke-free direction you have already begun. At the first definite work bottleneck, use the short priority reset and begin the 15-minute work block. After dinner, and during another strong urge when it is safe and practical, take the nonsmoking walk away from the cue; at home, a shower remains the backup. If one cigarette occurs, try to stop the episode there, avoid purchasing a pack, and resume the plan that same day instead of deciding the quit is ruined. This is a limited behavioral trial, not a medication or nicotine product plan, and we do not yet know how well it will work.",
+      "exchange_id": "v1_e29",
+      "patient": "Okay. I will begin with the work reset and the walk after dinner.",
+      "stage": "closing_summary"
+    }
+  ],
+  "doctor_close": "The purpose is to see whether responding directly to the work bottleneck, while using a separate response for cravings and routine cues, makes the next few days easier to manage. It is not meant to prove anything about you. If your distress becomes unsafe or you are unable to keep yourself safe, seek immediate help from a trusted person or an emergency service. Otherwise, we will review what happened at the next contact and change whichever part did not fit.",
+  "patient_close": "Yes, that feels manageable."
+}

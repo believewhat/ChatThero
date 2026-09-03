@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_64e4ee9aa25ea68c",
+  "profile_id": "pt_64e4ee9aa25ea68c",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "exchange_id": "v5_e01",
+      "controller_key": "current_smoking_and_readiness",
+      "stage": "current_smoking_and_readiness",
+      "doctor": "Tell me how smoking has been going since we last met.",
+      "patient": "It has been pretty much unchanged. I smoke around 20 to 25 cigarettes most days, with more on some rough workdays, but I am not keeping an exact count. The first one is still within 10 to 15 minutes after I wake up."
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "current_smoking_and_readiness_clarification_1",
+      "stage": "current_smoking_and_readiness_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "Cigarettes are the only tobacco or nicotine product I use. A few times, I caught my hand moving toward the pack before I had really decided. I would like more control and might want to stop someday, but I am not promising to quit or cut down now."
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "context_review",
+      "stage": "context_review",
+      "doctor": "What has been making smoking feel easy or automatic lately?",
+      "patient": "The pressure at work is still there, and so are the bills. Coffee and meals set it off, and being alone at my desk makes it easy. The pack is right in the drawer. Boredom, taking a break, and needing something for my hands are part of it too. I notice the reaching a little more sometimes, but I still wonder whether these plans work in actual life."
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Please take me through what happened when the work plan had an opportunity to come up.",
+      "patient": "A hard revision did come in. I read the request again, began scrolling, and then touched the pack. I noticed my hand doing it, but I never picked out an obvious first change or worked on anything for three minutes. I took my regular break and smoked. I did not try to make it up later."
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "You recognized the cue, but the planned work step was never started, so this was not a test of whether that step helped. What got in the way after you noticed your hand on the pack?",
+      "patient": "Seeing the reach was easier than knowing what to do next. I would have had to figure out which part counted as the first change while I was already under pressure. That just felt like one more work problem. I only learned that I can sometimes catch the reaching sooner. I cannot say whether the rest would have helped because I did not do it."
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "after_meal_plan_review",
+      "stage": "after_meal_plan_review",
+      "doctor": "How did the water plan go when an after-meal opportunity came up?",
+      "patient": "There was a chance after dinner. I saw myself reaching, but I did not get a glass of water or move to the other place. I just smoked the usual way. Adding the step felt like giving myself an assignment and making myself wait. I was not especially upset, and it did not make me late. It just did not feel like my normal break, and I do not want to do it after every meal."
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "other_prior_plans",
+      "stage": "other_prior_plans",
+      "doctor": "I understand why something that feels like an assignment would not serve as a normal break. What happened with the paused coffee plan and the discontinued walk?",
+      "patient": "I did not try either one again. The coffee clean-up still seems vague, and it could turn into a chore or a sneaky way to delay the cigarette. I did not repeat the walk either. I do not want another walk or household task inserted before I smoke."
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "craving_and_functioning",
+      "stage": "craving_and_functioning",
+      "doctor": "What do you notice in yourself and in your day when a cigarette is delayed?",
+      "patient": "The craving gets very loud, especially first thing in the morning. I get restless and irritable, and I can be short with people. My mind keeps circling back to smoking. I can continue working if the delay lasts longer, but sometimes I reread things or lose my place."
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "craving_and_functioning_clarification_1",
+      "stage": "craving_and_functioning_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "I still sleep about six hours, which is normal for me, and my appetite is about the same. I am handling work and my usual responsibilities. I have not missed work because of smoking."
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "health_safety_and_history",
+      "stage": "health_safety_and_history",
+      "doctor": "Please update me on your physical health, safety and mood, and any cessation-aid use or quit attempts since our last visit.",
+      "patient": "I have not noticed any new breathing trouble, chest symptoms, or other physical change, although I have not watched closely. I am stressed and frustrated, but I feel safe."
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "health_safety_and_history_clarification_1",
+      "stage": "health_safety_and_history_clarification_1",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "My mood has not changed severely, and I have not thought about hurting myself or anyone else. I have never used a nicotine patch, nicotine gum, or a nicotine lozenge, and I have never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "health_safety_and_history_clarification_2",
+      "stage": "health_safety_and_history_clarification_2",
+      "doctor": "When that opportunity arose, which steps were usable and which were not?",
+      "patient": "I have never vaped or used a nicotine product other than cigarettes. I still have not made a real quit attempt, picked a quit date, or stayed off cigarettes. A few times, I have delayed one for about an hour or skipped one because I was busy."
+    },
+    {
+      "exchange_id": "v5_e13",
+      "controller_key": "event_reconstruction",
+      "stage": "event_reconstruction",
+      "doctor": "Walk me through one recent cigarette from the first sign that it was coming until you returned to what you had been doing.",
+      "patient": "I was already behind at work when another difficult revision arrived. I was alone at my desk, with the pack in the drawer. I kept reading the request, then I started scrolling and put my hand on the pack."
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "event_reconstruction_clarification_1",
+      "stage": "event_reconstruction_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "I was thinking about getting away from the desk. My jaw and shoulders tightened, and I felt trapped and irritated. I remember thinking, \"I need five minutes away from this.\" The physical craving was strong too. I went outside and smoked the whole cigarette."
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "event_reconstruction_clarification_2",
+      "stage": "event_reconstruction_clarification_2",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "For a few minutes, I was calmer. I got my break and had something to do with my hands. Then I went back, and the revision was still waiting. I had less time, and the pressure returned."
+    },
+    {
+      "exchange_id": "v5_e16",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "My current formulation puts the physical nicotine pull first, particularly in the morning. Coffee, meals, breaks, boredom, being alone, easy access to the pack, and occupying your hands strengthen the pattern. During a difficult unfinished task, rereading and scrolling can build into muscle tension, touching the pack, feeling boxed in, and wanting a few minutes away. Smoking provides brief calm, distance, and something for your hands, but the unfinished work and time pressure remain afterward. In this interval, neither new mechanism was actually tested: at work you noticed the cue but did not begin the work step, and after dinner you did not begin the water or setting step because it felt like an assignment and a delay. That tells us about poor fit, not whether either mechanism would have changed smoking. I am not adding a deeper explanation. What needs to be corrected?",
+      "patient": "The physical craving needs to stand out even more. It comes before everything else, especially in the morning. I did notice my hand reaching a little sooner, but I still smoked. When I am pressured or already ready for a cigarette, these plans may not fit."
+    },
+    {
+      "exchange_id": "v5_e17",
+      "controller_key": "shared_formulation_clarification_1",
+      "stage": "shared_formulation_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "The work instruction was not clear enough, and the water idea felt like homework. I do not see some deeper cause, and I do not want one added. I may want more control later, but I am not saying I will quit."
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "treatment_frame",
+      "stage": "treatment_frame",
+      "doctor": "We will continue to treat the physical nicotine pull as the strongest driver, especially soon after waking. The work sequence and the after-meal routine are narrower secondary targets, and they need different responses. Neither response is expected to remove nicotine craving, produce abstinence, or reduce your cigarette count. The first cigarette of the morning remains outside the plan.",
+      "patient": "That makes more sense to me. I do not want either plan turned into a quit attempt, and I do not want anyone acting as though it should overpower the physical craving."
+    },
+    {
+      "exchange_id": "v5_e19",
+      "controller_key": "work_option",
+      "stage": "work_option",
+      "doctor": "For the work setting, I recommend moving the trigger earlier because touching the pack left you with an unclear decision at the most pressured moment. At one suitable difficult revision within the next three workdays, the first rereading of the request would be the cue, preferably before your hand reaches the pack. This applies only when one requested change is obvious immediately. You would open the revision normally, begin that one clear change without trying to interpret the entire assignment, work on it for about two minutes, and then take your usual break. After the break, you may decide whether to smoke and then return to the next work step. The purpose is to see whether an already-clear start changes the rereading, scrolling, or boxed-in feeling while preserving your break, not to replace the break or overcome nicotine withdrawal. How does this recommendation strike you?",
+      "patient": "I am still uneasy about it. Even deciding whether a change is clear could become something I have to sort out while I am already stressed. I do not want to create one more work project."
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "work_option_revision",
+      "stage": "work_option_revision",
+      "doctor": "That is a reasonable limit. I am revising the recommendation so that immediate clarity is the requirement, not another judgment task. If one requested change is not obvious at once, there is no trial. The same is true if a real deadline interferes or the step starts to feel like a separate project. You would take your ordinary break, with no make-up attempt. No supervisor or coworker will be involved, and there will be no diary, worksheet, tracking, special equipment, daily practice, or requirement to use this for every stressful message. It does not require abstinence, fewer cigarettes, or any delay of the first morning cigarette. Smoking after the break remains allowed.",
+      "patient": "I could consider doing it once if the change is obvious right away. I am not going to puzzle over whether a vague instruction qualifies. I am also not agreeing to use it with every stressful message or every day. If I smoke afterward, that cannot be turned into a problem."
+    },
+    {
+      "exchange_id": "v5_e21",
+      "controller_key": "after_meal_option",
+      "stage": "after_meal_option",
+      "doctor": "For after dinner, I recommend removing the water step because it felt like an assignment and an imposed wait. The walk, chores, non-smoking delay, and pack movement also stay out. At one naturally occurring opportunity within the next week, you would finish dinner normally and take your cigarette without waiting. If a different familiar place where you already smoke is readily available, you could spend the ordinary break there, smoke immediately if you choose, finish the break, and return to your routine. The setting would be the only change. This fits your report because it preserves both the cigarette and the break while testing whether the meal-to-cigarette sequence feels any less automatic. It is not intended to change the primary physical urge. What is your reaction?",
+      "patient": "Using a different place might still feel forced, or it could become a whole new smoking routine. I do not want it expected every day. I also will not take a walk, do a chore, hunt around for somewhere else, or wait longer for the cigarette."
+    },
+    {
+      "exchange_id": "v5_e22",
+      "controller_key": "after_meal_option_revision",
+      "stage": "after_meal_option_revision",
+      "doctor": "Then the setting change will apply only if another familiar smoking place is already available with no searching, extra walking, or effort. If changing places feels artificial, burdensome, like a chore, or like quitting by stealth, you keep your ordinary routine. The same fallback applies if it causes lateness or meaningful distress, and there is no make-up attempt. Water, walking, chores, moving the pack, extended waiting, written records, abstinence, reduction, use after every meal, and any change to the first morning cigarette are all excluded.",
+      "patient": "I could consider that once if the place is already there and using it takes no extra effort. I will not wait longer. If it feels awkward or does not fit, I want to smoke in my usual place and keep the normal routine."
+    },
+    {
+      "exchange_id": "v5_e23",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "With those limits in place, are you willing to try the revised work plan once within three workdays and the revised after-dinner setting change once within one week, without any expectation of repeating either one?",
+      "patient": "I can try the work one once if a change is immediately obvious and I do not have to interpret a vague request. I can try the dinner setting once if another familiar place is already available and it adds no effort or waiting. I am not agreeing to quit, cut down, keep records, or do either plan every day. If I only do part of one, skip it, or smoke afterward, I do not want that used against me."
+    },
+    {
+      "exchange_id": "v5_e24",
+      "controller_key": "review_framework",
+      "stage": "review_framework",
+      "doctor": "We will review the two opportunities separately. For work, I will distinguish whether a suitable revision occurred, whether one change was immediately clear, what you actually did, and what happened to rereading, scrolling, the usefulness of the break, smoking, work functioning, and burden. For dinner, I will look at whether both the opportunity and an already-available familiar place existed, whether you changed settings, how the break felt, what you noticed about the routine pull and physical craving, whether you smoked, and whether the plan fit. You will not need to record or track any of this.",
+      "patient": "That is fine if we stick to what really happened. I do not want smoking afterward to be used as the reason to say the whole thing did not count."
+    },
+    {
+      "exchange_id": "v5_e25",
+      "controller_key": "poor_fit_boundaries",
+      "stage": "poor_fit_boundaries",
+      "doctor": "For the work plan, poor fit would include an unclear first change, another problem to solve, a less useful break, feeling watched or evaluated, pressure not to smoke, work conflict, meaningful distress, lateness, or increased smoking. For the dinner plan, poor fit would include having to search, walk, or make extra effort, losing the value of the break, experiencing the change as an artificial ritual, chore, hidden delay, or covert quit demand, greater distress from the urge, increased smoking afterward, or not wanting to repeat it. Those outcomes would guide whether I retire or revise the mechanism; they would not be treated as resistance or failure.",
+      "patient": "Yes. If something is confusing, awkward, or too much trouble, I want you to take that seriously without blaming me. I am not agreeing now to repeat either one or make it more involved later."
+    },
+    {
+      "exchange_id": "v5_e26",
+      "controller_key": "prior_plan_dispositions",
+      "stage": "prior_plan_dispositions",
+      "doctor": "To clarify the dispositions, I am retiring the hand-to-pack work cue because it repeatedly left the next step unclear under pressure; the replacement trigger is the first rereading, and it applies only when one requested change is immediately obvious. The water-based after-meal plan is retired because it felt like an assignment and an imposed wait. The coffee clean-up cue has also gone unused across successive reviews, so I am retiring that cue as a poor fit while leaving the coffee plan paused. The walking plan remains discontinued because it required extra effort without meaningfully changing smoking.",
+      "patient": "That matches what I understood. I do not want the walk brought back, and I am not trying the coffee plan again right now."
+    },
+    {
+      "exchange_id": "v5_e27",
+      "controller_key": "clinical_status_and_uncertainty",
+      "stage": "clinical_status_and_uncertainty",
+      "doctor": "The current clinical status is continued cigarette smoking at roughly 20 to 25 cigarettes a day, with more on some difficult workdays, and no commitment to quit or reduce. We still do not know the exact difference between workdays and weekends, the pattern while driving or around other people, what happens during a longer nicotine-free period, or whether there are smoking-related physical symptoms you have not monitored. It is also unknown whether either revised plan will be used or feel acceptable. There is no acute safety concern in what you have reported.",
+      "patient": "Yes, that is right. I am still smoking, and I have not promised to stop or cut down. I have not paid enough attention to those other situations to answer them yet. I also do not know whether I will end up doing either plan or whether either one will feel workable."
+    }
+  ],
+  "doctor_close": "This has not been turned into a quit attempt. The physical nicotine pull remains the primary part of the formulation, and nothing here challenges the first morning cigarette. The only active plans are one work trial within three workdays, used only if a requested change is immediately clear at the first rereading, and one after-dinner setting trial within one week, used only if another familiar smoking place is already available without effort. There is no quit date, cessation commitment, required reduction, medication or nicotine-replacement treatment, tracking, written record, supervisor involvement, first-cigarette delay, abstinence requirement, or presumed repetition or escalation. You may keep your ordinary routine whenever either plan is unclear, burdensome, unsafe, artificial, or feels like quitting by stealth. No make-up attempt is expected. At review, I will classify what actually occurred rather than judging it by whether you smoked. Non-initiation, partial use, continued smoking, confusion, burden, or poor fit will be used to decide whether a mechanism should be retained, revised, or retired, not treated as resistance or failure.",
+  "patient_close": "All right. I understand that these are two separate, one-time trials and not a promise to quit. I can try each one under the limits we discussed, but I am still smoking and am not agreeing to stop or cut down. If one feels wrong or does not happen, I want us to look at what got in the way without blaming me."
+}

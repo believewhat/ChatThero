@@ -1,0 +1,277 @@
+{
+  "schema_version": "chatthero.dialogue_generation_source_snapshot.v1",
+  "captured_date": "2026-09-03",
+  "generation_branch": "old_non_azure_v11",
+  "effective_entrypoint": "patient_batch_300_v11_oldcode_20260827/run_batch.py",
+  "model_ids": [
+    "gpt-5.6-luna",
+    "gpt-5.6-sol"
+  ],
+  "file_count": 44,
+  "files": [
+    {
+      "relative_path": "patient_batch_100_v11_restored_20260821/build_inputs.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_100_v11_restored_20260821\\build_inputs.py",
+      "source_sha256": "a65a37f76a84475c509cf816ff2f8924da49eaa6844380cb0e239f9b5f5e3d34",
+      "release_sha256": "a65a37f76a84475c509cf816ff2f8924da49eaa6844380cb0e239f9b5f5e3d34"
+    },
+    {
+      "relative_path": "patient_batch_100_v11_restored_20260821/package_combined_100.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_100_v11_restored_20260821\\package_combined_100.ps1",
+      "source_sha256": "d51a6aec72429fea21f9d376437209f4f81552076b7a3e24ddcf620adf345de5",
+      "release_sha256": "d51a6aec72429fea21f9d376437209f4f81552076b7a3e24ddcf620adf345de5"
+    },
+    {
+      "relative_path": "patient_batch_100_v11_restored_20260821/retry_failed_v11.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_100_v11_restored_20260821\\retry_failed_v11.ps1",
+      "source_sha256": "9aab38aff14d828c6c5e6e99055a932777e85aff73fee4e93bf65d07a0f1c31c",
+      "release_sha256": "9aab38aff14d828c6c5e6e99055a932777e85aff73fee4e93bf65d07a0f1c31c"
+    },
+    {
+      "relative_path": "patient_batch_100_v11_restored_20260821/run_restored_v11.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_100_v11_restored_20260821\\run_restored_v11.py",
+      "source_sha256": "b2f2771b690f1f3cf3c792398e0f4c5316fbca9630ef7508e6f257ca3eb620a3",
+      "release_sha256": "b2f2771b690f1f3cf3c792398e0f4c5316fbca9630ef7508e6f257ca3eb620a3"
+    },
+    {
+      "relative_path": "patient_batch_100_v11_restored_20260821/run_secure.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_100_v11_restored_20260821\\run_secure.ps1",
+      "source_sha256": "380df8c9e032bcb7e3dc5e32dc848fa12ec2842b16072f4d2bd837bec0976612",
+      "release_sha256": "380df8c9e032bcb7e3dc5e32dc848fa12ec2842b16072f4d2bd837bec0976612"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/audit_rephrase_all_20_v8_2.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\audit_rephrase_all_20_v8_2.py",
+      "source_sha256": "7e485a7b716f079c7256d094020dd81beb15a1205209c013cd6b7efa54b2bb32",
+      "release_sha256": "7e485a7b716f079c7256d094020dd81beb15a1205209c013cd6b7efa54b2bb32"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/audit_v8.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\audit_v8.py",
+      "source_sha256": "d2ed471f95c7b3a2d68f3f03bdc92b0b4997d41e0f2b475875fa2d430d362dc6",
+      "release_sha256": "d2ed471f95c7b3a2d68f3f03bdc92b0b4997d41e0f2b475875fa2d430d362dc6"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/deep_rephrase_preview_v9.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\deep_rephrase_preview_v9.py",
+      "source_sha256": "40615f5a0c37a10e39107eda3733f749f6b99cf9bb66f73f5d579118a1b78d60",
+      "release_sha256": "40615f5a0c37a10e39107eda3733f749f6b99cf9bb66f73f5d579118a1b78d60"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/diagnose_v8.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\diagnose_v8.py",
+      "source_sha256": "48108af39f81ef7371e18282b24e83b978a9d432c9784e8c3c6c7f1e6c5022a8",
+      "release_sha256": "48108af39f81ef7371e18282b24e83b978a9d432c9784e8c3c6c7f1e6c5022a8"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/generate_batch.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\generate_batch.py",
+      "source_sha256": "291e4b3497b866bd404dd6afdbfbb2efec059e8ed9c13ffe8a1b587011affc02",
+      "release_sha256": "291e4b3497b866bd404dd6afdbfbb2efec059e8ed9c13ffe8a1b587011affc02"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/rephrase_all_20_v8_2.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\rephrase_all_20_v8_2.py",
+      "source_sha256": "87ff6f364a0331edba24e97fa3f20ef48754c70e7038ce6c5c62c6872ba235ee",
+      "release_sha256": "87ff6f364a0331edba24e97fa3f20ef48754c70e7038ce6c5c62c6872ba235ee"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/rephrase_critique_v8_1.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\rephrase_critique_v8_1.py",
+      "source_sha256": "41478a6f90fb4cece05152b1bb911e65bea14bfe98aa777a7e682c45aced501d",
+      "release_sha256": "41478a6f90fb4cece05152b1bb911e65bea14bfe98aa777a7e682c45aced501d"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/run_secure_deep_rephrase_v9.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\run_secure_deep_rephrase_v9.ps1",
+      "source_sha256": "a12a5337321ce9e1ae547d0f6442f9f3531aa331974491f602ad9dd73942efe7",
+      "release_sha256": "a12a5337321ce9e1ae547d0f6442f9f3531aa331974491f602ad9dd73942efe7"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/run_secure_rephrase_all_v8_2.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\run_secure_rephrase_all_v8_2.ps1",
+      "source_sha256": "53d07cdce260de145b64bdc16a9a938770094ad550ad0a0c4b26b8400f931583",
+      "release_sha256": "53d07cdce260de145b64bdc16a9a938770094ad550ad0a0c4b26b8400f931583"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/run_secure_rephrase_v8_1.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\run_secure_rephrase_v8_1.ps1",
+      "source_sha256": "0cf96de11bd331594f735dbf760a3260328c5be7b05463a8bc20851b32fa1af6",
+      "release_sha256": "0cf96de11bd331594f735dbf760a3260328c5be7b05463a8bc20851b32fa1af6"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/run_secure_v8.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\run_secure_v8.ps1",
+      "source_sha256": "fd25d3bdebd7ccf98e3313f19292c852e8d1b12d6ddf29d7e58e7c506228c387",
+      "release_sha256": "fd25d3bdebd7ccf98e3313f19292c852e8d1b12d6ddf29d7e58e7c506228c387"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/test_deep_rephrase_v9_no_api.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\test_deep_rephrase_v9_no_api.py",
+      "source_sha256": "41b8f5edac323f3d9afd2d821ee21c64970df6da0785ea6c0dde5ee1ec79844f",
+      "release_sha256": "41b8f5edac323f3d9afd2d821ee21c64970df6da0785ea6c0dde5ee1ec79844f"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/test_rephrase_all_20_v8_2_no_api.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\test_rephrase_all_20_v8_2_no_api.py",
+      "source_sha256": "cbeeeb0ce7d0e09d5a9c92b1cc08c6b83cfcab29b62c267295e6addc7d8e9e3e",
+      "release_sha256": "cbeeeb0ce7d0e09d5a9c92b1cc08c6b83cfcab29b62c267295e6addc7d8e9e3e"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/test_rephrase_critique_v8_1_no_api.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\test_rephrase_critique_v8_1_no_api.py",
+      "source_sha256": "b698ca6e6fef252db8403e1624369b36c79e8fcbd85f3bfb4067357929fbdab1",
+      "release_sha256": "b698ca6e6fef252db8403e1624369b36c79e8fcbd85f3bfb4067357929fbdab1"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/test_v6_no_api.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\test_v6_no_api.py",
+      "source_sha256": "0faa340d3e1b1f16152bc559b6b0d26b81c60722af83fa54f75f60474e79c233",
+      "release_sha256": "0faa340d3e1b1f16152bc559b6b0d26b81c60722af83fa54f75f60474e79c233"
+    },
+    {
+      "relative_path": "patient_batch_20_mi_v1_v2_v8/test_v8_no_api.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_20_mi_v1_v2_v8\\test_v8_no_api.py",
+      "source_sha256": "a6a9df3ce9b8bdee8ae16406bc5df4b7bbb22ceea00595089cfa15c2cb803c59",
+      "release_sha256": "a6a9df3ce9b8bdee8ae16406bc5df4b7bbb22ceea00595089cfa15c2cb803c59"
+    },
+    {
+      "relative_path": "patient_batch_300_v11_oldcode_20260827/build_inputs.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_300_v11_oldcode_20260827\\build_inputs.py",
+      "source_sha256": "938ae447e6df42b8754fc8e11034e8d3becabb2ae6c9a49c397fc664b6e6ec92",
+      "release_sha256": "938ae447e6df42b8754fc8e11034e8d3becabb2ae6c9a49c397fc664b6e6ec92"
+    },
+    {
+      "relative_path": "patient_batch_300_v11_oldcode_20260827/run_batch.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_300_v11_oldcode_20260827\\run_batch.py",
+      "source_sha256": "5aefaef330d4c7264ef40961ac1285b81291067c61ed7be12bee3b838df0c115",
+      "release_sha256": "5aefaef330d4c7264ef40961ac1285b81291067c61ed7be12bee3b838df0c115"
+    },
+    {
+      "relative_path": "patient_batch_300_v11_oldcode_20260827/run_secure.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_300_v11_oldcode_20260827\\run_secure.ps1",
+      "source_sha256": "25f5e7749379ff1e76e43c3952f83a9a7b3c5ecbe49fb55d2c70d56d7680feeb",
+      "release_sha256": "25f5e7749379ff1e76e43c3952f83a9a7b3c5ecbe49fb55d2c70d56d7680feeb"
+    },
+    {
+      "relative_path": "patient_batch_50_multi_agent_longitudinal_v11/longitudinal_v10.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_multi_agent_longitudinal_v11\\longitudinal_v10.py",
+      "source_sha256": "9af00fc0d21ce0394c53aede1cdf292a1b9cd163ec6d5a1e0c63a9dd2acad03c",
+      "release_sha256": "9af00fc0d21ce0394c53aede1cdf292a1b9cd163ec6d5a1e0c63a9dd2acad03c"
+    },
+    {
+      "relative_path": "patient_batch_50_multi_agent_longitudinal_v11/merge_delivery.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_multi_agent_longitudinal_v11\\merge_delivery.py",
+      "source_sha256": "c70bc9dd55c71a24f9a2245e7d7f16b5af20cdd7ae65a3d1faf22750f6ffb580",
+      "release_sha256": "c70bc9dd55c71a24f9a2245e7d7f16b5af20cdd7ae65a3d1faf22750f6ffb580"
+    },
+    {
+      "relative_path": "patient_batch_50_multi_agent_longitudinal_v11/patch_pt40_english.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_multi_agent_longitudinal_v11\\patch_pt40_english.py",
+      "source_sha256": "5838894769a9df582e807862548cc9a9eb9f091c303544976ce9b31b2c5e21f5",
+      "release_sha256": "5838894769a9df582e807862548cc9a9eb9f091c303544976ce9b31b2c5e21f5"
+    },
+    {
+      "relative_path": "patient_batch_50_multi_agent_longitudinal_v11/run_secure.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_multi_agent_longitudinal_v11\\run_secure.ps1",
+      "source_sha256": "5a08a73a182ee6486b0ac437cdc0d82dbe231d5f36557aed2690927fabde296b",
+      "release_sha256": "5a08a73a182ee6486b0ac437cdc0d82dbe231d5f36557aed2690927fabde296b"
+    },
+    {
+      "relative_path": "patient_batch_50_multi_agent_longitudinal_v11/test_no_api.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_multi_agent_longitudinal_v11\\test_no_api.py",
+      "source_sha256": "1325d8b6140372aeb4b1ea6baf188f3e242d54d35b6c6be3673a9903fefeb7e6",
+      "release_sha256": "1325d8b6140372aeb4b1ea6baf188f3e242d54d35b6c6be3673a9903fefeb7e6"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/code_lock.json",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\code_lock.json",
+      "source_sha256": "6dff05c169f7b4a639087b6ceab1ecfce6246ccfad8e8a84c44fcc3ee7ceb6b7",
+      "release_sha256": "6dff05c169f7b4a639087b6ceab1ecfce6246ccfad8e8a84c44fcc3ee7ceb6b7"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/core.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\core.py",
+      "source_sha256": "5f523a68f3ff8bc705d268b169a0fc0b80e5da44dee184ae34061a0241927d09",
+      "release_sha256": "5f523a68f3ff8bc705d268b169a0fc0b80e5da44dee184ae34061a0241927d09"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/diversity_audit.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\diversity_audit.py",
+      "source_sha256": "7c9b3b9f0a492ed00e63cae7b2d3bacf5d506f7fe573eba18cd43a06bbc5c199",
+      "release_sha256": "7c9b3b9f0a492ed00e63cae7b2d3bacf5d506f7fe573eba18cd43a06bbc5c199"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/patient_manifest.placeholder.json",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\patient_manifest.placeholder.json",
+      "source_sha256": "34bf6b4b4f9eeef0c098966b65a31b66dc9eb4be8e2a5c5157e54e8591cea633",
+      "release_sha256": "34bf6b4b4f9eeef0c098966b65a31b66dc9eb4be8e2a5c5157e54e8591cea633"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/patient_runner.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\patient_runner.py",
+      "source_sha256": "0bbb5f29d000037ca26cf1f534004fcc54f000b754efb48d74d744afe8370fbe",
+      "release_sha256": "0bbb5f29d000037ca26cf1f534004fcc54f000b754efb48d74d744afe8370fbe"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/README.diversity_audit.md",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\README.diversity_audit.md",
+      "source_sha256": "d6a106ecccb81192859be12703c651deef5dc7dd3c90bc0cbeea82c00471020e",
+      "release_sha256": "d6a106ecccb81192859be12703c651deef5dc7dd3c90bc0cbeea82c00471020e"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/README.md",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\README.md",
+      "source_sha256": "381b249d4c30aae876a22c2064e676a8b13565aad9d4facfdb2fce6493e5b8a9",
+      "release_sha256": "381b249d4c30aae876a22c2064e676a8b13565aad9d4facfdb2fce6493e5b8a9"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/run_batch_secure.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\run_batch_secure.ps1",
+      "source_sha256": "960f8a4d9013a5ce63ba50924c5bfa65af7551d7cc674da10232c43d41c37a06",
+      "release_sha256": "960f8a4d9013a5ce63ba50924c5bfa65af7551d7cc674da10232c43d41c37a06"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/scheduler.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\scheduler.py",
+      "source_sha256": "d9810d3f175b034737216e0d31fc0e23b0f8162d621b7f6747d8420ebbc3ae7d",
+      "release_sha256": "d9810d3f175b034737216e0d31fc0e23b0f8162d621b7f6747d8420ebbc3ae7d"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/test_batch.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\test_batch.py",
+      "source_sha256": "2a647796591ea49c0e67bd56ddd065b9149278bdfb1c29eca745d2de4ae0179f",
+      "release_sha256": "2a647796591ea49c0e67bd56ddd065b9149278bdfb1c29eca745d2de4ae0179f"
+    },
+    {
+      "relative_path": "patient_batch_50_v1/test_diversity.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_batch_50_v1\\test_diversity.py",
+      "source_sha256": "a609d0858c9590029c7a4d7e603468fb5841a16cf1a513b9498a9d97660e9742",
+      "release_sha256": "a609d0858c9590029c7a4d7e603468fb5841a16cf1a513b9498a9d97660e9742"
+    },
+    {
+      "relative_path": "patient_hard_longitudinal_v7/focused_sol_cleanup.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_hard_longitudinal_v7\\focused_sol_cleanup.py",
+      "source_sha256": "b6d384e90e7542e5a3bd0705770969fca7456bc978921263ac7732327761b7bb",
+      "release_sha256": "b6d384e90e7542e5a3bd0705770969fca7456bc978921263ac7732327761b7bb"
+    },
+    {
+      "relative_path": "patient_hard_longitudinal_v7/generate_visits_1_2.py",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_hard_longitudinal_v7\\generate_visits_1_2.py",
+      "source_sha256": "02cd4c86f9fc7e0c3ec207d6302e3e8480263cd29894a79b5ed6039d8a5fb391",
+      "release_sha256": "02cd4c86f9fc7e0c3ec207d6302e3e8480263cd29894a79b5ed6039d8a5fb391"
+    },
+    {
+      "relative_path": "patient_hard_longitudinal_v7/run_focused_cleanup_secure.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_hard_longitudinal_v7\\run_focused_cleanup_secure.ps1",
+      "source_sha256": "6f3f59fe2fafc731981408d9c9b6942629c4ca373e4f5b700d01b11fb935c4f8",
+      "release_sha256": "6f3f59fe2fafc731981408d9c9b6942629c4ca373e4f5b700d01b11fb935c4f8"
+    },
+    {
+      "relative_path": "patient_hard_longitudinal_v7/run_secure.ps1",
+      "source_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-03\\new-chat\\work\\implementation\\experiments\\patient_hard_longitudinal_v7\\run_secure.ps1",
+      "source_sha256": "3323e004d04e2528f646a6a0b7458f0fbff58ccc996370ec17be4ba0042b34ef",
+      "release_sha256": "3323e004d04e2528f646a6a0b7458f0fbff58ccc996370ec17be4ba0042b34ef"
+    }
+  ]
+}

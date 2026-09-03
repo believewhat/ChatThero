@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_e45a203b93b5404b",
+  "profile_id": "pt_e45a203b93b5404b",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to see you. Since our last visit, how have smoking and your usual routine when leaving home been going?",
+      "exchange_id": "v3_e01",
+      "patient": "I still haven’t smoked. There was one time when the idea hit me pretty hard, though. I thought about where the cigarettes were, and that made me uneasy, but I left them alone.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful for us to understand today?",
+      "exchange_id": "v3_e02",
+      "patient": "Probably this lull near the edge of a casual get-together. There was a little interruption before we moved on to the next thing. I got restless, kind of foggy, and suddenly I was thinking about a cigarette. I knew where they were, but I didn’t smoke.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "Was there any departure since our last visit when the optional puzzle step had a natural place?",
+      "exchange_id": "v3_e03",
+      "patient": "No. This happened at a get-together, not while I was leaving, so the puzzle thing didn’t really belong there.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_setting",
+      "doctor": "Take me back to the start of that moment. What was going on before you noticed the restlessness and fog?",
+      "exchange_id": "v3_e04",
+      "patient": "We were between things, just a short pause before whatever came next. Something small interrupted me, and then I noticed I was restless. Or maybe it all happened close together—I’m not completely sure of the order.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_action",
+      "doctor": "Walk me through what you did once the cigarette thought appeared.",
+      "exchange_id": "v3_e05",
+      "patient": "I thought about where the cigarettes were. I felt jumpy and cloudy, but I didn’t pick one up. I didn’t smoke.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_effect",
+      "doctor": "Even with the cigarettes in mind and those feelings still present, you did not reach for one. What do you remember happening right afterward?",
+      "exchange_id": "v3_e06",
+      "patient": "The thought was still hanging around, and I was still restless and foggy. I just went along with the next thing at the gathering. I can’t really say whether the feeling changed then. I remember how I felt more than exactly how it unfolded.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "In that lull, what did the cigarette seem as though it could offer you?",
+      "exchange_id": "v3_e07",
+      "patient": "Maybe it would calm the restless feeling or clear my head for a minute. And it would give me something to do while things were awkwardly paused. I’m not totally sure. The thought came so fast that I didn’t spell it out to myself.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is how I understand it. You remain smoke-free. During a short lull near the edge of a casual gathering, a small interruption, restlessness, mental fog, and a quick cigarette thought occurred close together. You recalled where the cigarettes were, did not take one, and joined whatever happened next. We cannot confidently establish the exact sequence, whether the discomfort eased, or what may have influenced it. Because this was not a departure, the optional puzzle backup had no natural role; it was not started, so this episode tells us nothing about whether it would work. Have I captured the experience accurately?",
+      "exchange_id": "v3_e08",
+      "patient": "Yes. That’s how I remember it. The interruption and those feelings sort of blur together, but I know I thought about where the cigarettes were, didn’t take one, and carried on. And I’m still not smoking.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "Looking at the prior plan, its main outcome was effective and acceptable: you completed your departures and errands without smoking, and ordinary leaving stayed manageable. The puzzle backup was not tried because no fitting opportunity arose, so it remains untested. It was not needed for the successful outcome, and it did not create a burden.",
+      "exchange_id": "v3_e09",
+      "patient": "Right. Going out and doing errands was okay, and I didn’t smoke. There just wasn’t a time when using the puzzle felt natural.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "When you think about cigarettes and the role they used to have, what still feels difficult to let go of?",
+      "exchange_id": "v3_e10",
+      "patient": "That idea of being able to settle myself quickly. When I’m restless or my head feels cloudy, a cigarette seems like it could fill the gap. I don’t want to lose the chance to have a quick break, even though I’m not smoking.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "If those restless, foggy pauses kept directing your attention toward cigarettes, what would worry you about that?",
+      "exchange_id": "v3_e11",
+      "patient": "I wouldn’t want every weird little pause to send my mind straight to the cigarettes or where I keep them. But I still want to be able to take a minute for myself. I don’t want quitting to mean I can never have that.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I recommend keeping the part that is already working and avoiding a new procedure. When a restless, foggy lull brings up a cigarette thought, move into the next ordinary activity rather than reaching for the cigarettes. If the situation already offers a natural pause, you may take a brief break without smoking. In the recent episode, moving on coincided with staying smoke-free, but we do not know what changed the feeling, so there is not enough evidence to add a technique aimed at controlling it. What is your reaction to that approach?",
+      "exchange_id": "v3_e12",
+      "patient": "That sounds about right. I don’t want every foggy or restless minute turned into an exercise. Going on to the next thing has been doable. And if a quick break happens naturally, I’d like to take it without having to study how I’m feeling.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "You want to preserve the possibility of a break without making it another assignment. What would allow it to feel like an actual break to you?",
+      "exchange_id": "v3_e13",
+      "patient": "Just being able to step off for a minute because there’s already a pause. No deciding earlier, no special routine. If I have to plan it and remember it, then it’s another chore.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Then the recommendation is this: during a natural lull at a casual get-together, especially if a cigarette thought arrives with restlessness or fog, you may step away for one minute and then rejoin the next activity. You will not schedule the break, perform a special step, analyze the feeling, or track the event. When no natural pause is available, continue directly with what is happening and do not smoke. How does that version sit with you?",
+      "exchange_id": "v3_e14",
+      "patient": "I can do that. If the pause is already there, I can step away for a minute and come back. I don’t have to set it up. And if there’s no real opening, I’ll carry on without smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "When you picture doing this at an actual gathering, what could make the brief break difficult?",
+      "exchange_id": "v3_e15",
+      "patient": "The pause might be so short that leaving would feel noticeable or awkward. Then I’d probably stay where I was and pay attention to whatever came next. It could be harder if the cigarettes were close by.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If stepping away would feel awkward or the lull ends too quickly, skip the break. Stay with the next activity and do not go to the cigarettes. That fallback keeps the response unobtrusive and prevents it from becoming a procedure. How workable does that seem?",
+      "exchange_id": "v3_e16",
+      "patient": "Workable. If there isn’t enough time or I’d be making a production of it, I can stay put and not go after the cigarettes. I don’t need anything else added.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "The break is therefore optional, not a requirement or the standard for success. The goal is remaining at the gathering without smoking. Either stepping away briefly or staying where you are and moving on can support that endpoint. Is that distinction clear?",
+      "exchange_id": "v3_e17",
+      "patient": "Yes. What matters is getting through the gathering without smoking. Stepping away is there if it fits; it isn’t something I have to make happen or remember.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "How would you describe the agreed approach if a cigarette thought appears during a restless, foggy lull?",
+      "exchange_id": "v3_e18",
+      "patient": "If there’s a natural pause, I can step away for a minute, then come back. I don’t need to plan it or pick apart the feeling. If stepping away doesn’t fit, I stay with everyone, move on, and leave the cigarettes alone.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "Our shared plan is to let you decide in the moment whether an already-existing pause allows for a brief cigarette-free break. Continuing straight into the next activity is equally acceptable. There is nothing to arrange, analyze, or record; the outcome we are watching is whether you remain smoke-free, not whether you take a break. At the next visit, we will review what occurred, whether there was any smoking, and whether this approach felt manageable or burdensome. You can revise or abandon it at any point. Does it still feel like your decision?",
+      "exchange_id": "v3_e19",
+      "patient": "Yes, it does. I’m okay with the break being optional and just moving on if it doesn’t fit. I honestly don’t know whether I’ll end up taking one.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing an optional cigarette-free break rather than a required step. If an ordinary pause is already there, you may step away briefly and return; if it is not, you can continue with the next activity without smoking. The outcome that matters is remaining smoke-free, and next time we’ll look at what actually occurred.",
+  "patient_close": "Yes, that’s my choice. I don’t know if a natural pause will happen, but I can step away briefly if it does. Otherwise, I’ll keep going without smoking."
+}

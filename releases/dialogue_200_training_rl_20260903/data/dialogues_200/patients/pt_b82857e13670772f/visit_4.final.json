@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_b82857e13670772f",
+  "profile_id": "pt_b82857e13670772f",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_interval_review",
+      "doctor": "Tell me how things have gone since we last met, including smoking, use, urges, and anything you tried from our plan.",
+      "exchange_id": "v4_e01",
+      "patient": "Still no cigarettes or other. I had one awful work moment where I got pretty close, though. I did the desk piece and then the car piece. They helped a little, but I still felt the pressure and wanted to smoke.",
+      "stage": "opening_interval_review"
+    },
+    {
+      "controller_key": "current_nicotine_state",
+      "doctor": "What has happened with smoking or obtaining cigarettes since that episode?",
+      "exchange_id": "v4_e02",
+      "patient": "Nothing. I did not smoke or buy any cigarettes. No smoking or other either, and I have not slipped back into how I used to smoke.",
+      "stage": "current_nicotine_state"
+    },
+    {
+      "controller_key": "withdrawal_functioning_safety",
+      "doctor": "How have you been doing physically, emotionally, and in your usual day-to-day life?",
+      "exchange_id": "v4_e03",
+      "patient": "Most of the time, okay. The urges come and go, but that work one was strong. I was fidgety, my shoulders tightened up, and I was a little irritable. Sleep has mostly been fine. I can concentrate in general, although everything at work drags when I get stuck. I think I may be eating more snacks, but I cannot tell if that is from stopping, being home more, or something else. My mood is mostly okay. I am working and keeping up with the usual things at home. No major medical or home changes.",
+      "stage": "withdrawal_functioning_safety"
+    },
+    {
+      "exchange_id": "v4_e04",
+      "controller_key": "withdrawal_functioning_safety_followup_1",
+      "stage": "withdrawal_functioning_safety",
+      "doctor": "And after that?",
+      "patient": "I have not had a severe mood change, thoughts about hurting or killing myself, or a time when I could not keep myself safe."
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "What happened with the desk handoff when the deadline moved?",
+      "exchange_id": "v4_e05",
+      "patient": "I was tired, and I kept staring at the changed message because I had no idea where to begin. I read it once, figured out which deliverable it affected, and picked one concrete next thing from the task list I already use. The instructions themselves were clear, so I did not send another message. Then I left with that next thing written down. I was too overloaded to start working on it right then, so I did not.",
+      "stage": "work_plan_review"
+    },
+    {
+      "controller_key": "work_plan_effect_and_burden",
+      "doctor": "You completed the applicable handoff without adding a work start that was no longer required. What did you notice about its effect and its burden?",
+      "exchange_id": "v4_e06",
+      "patient": "It cleared up what I would do next, and I stopped looping over the email as much. But the deadline was still there, the work was still unfinished, and I still wanted a cigarette. It was manageable, just not easy. On a truly bad day, even that small step can feel like one more demand. It helped some. That is about it. I did not turn it into something I do every day or keep records on.",
+      "stage": "work_plan_effect_and_burden"
+    },
+    {
+      "controller_key": "car_plan_review",
+      "doctor": "Walk me through what happened once you reached the car.",
+      "exchange_id": "v4_e07",
+      "patient": "I caught myself reading the email again and arguing with myself about the shop, or telling myself I needed a few minutes away. I was still safely parked, so I closed it before I moved. Then I left instead of sitting there carrying on with the argument. Traffic made the route away from the shop impractical, so I just took the safest normal way home. My phone stayed put, and I did not try to sort out work while driving. The urge was still really strong when I got home, so I sat with water in the quiet for ten minutes.",
+      "stage": "car_plan_review"
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "car_plan_review_followup_1",
+      "stage": "car_plan_review",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "No music, no walk, and I did not call my sister."
+    },
+    {
+      "controller_key": "car_plan_effect_and_burden",
+      "doctor": "You carried out the parts that applied, including using an ordinary safe route when the alternative was impractical. What seemed useful, and what was still hard to make sense of?",
+      "exchange_id": "v4_e09",
+      "patient": "Getting out of the car sooner was useful. I did not just turn toward the shop without thinking. The water and quiet felt like an actual break. Eventually the urge was less bossy, but it did not go away right then, and I was still restless. Maybe leaving helped, maybe getting home and waiting helped, probably some mix. I really cannot separate it. It took effort, but I did go back to dealing with the work instead of hiding from it. And I do not want the traffic situation counted against me. Overall, it helped a bit, not a lot.",
+      "stage": "car_plan_effect_and_burden"
+    },
+    {
+      "controller_key": "concrete_interval_chain",
+      "doctor": "Take me through the episode from the first sign of work pressure until things settled down.",
+      "exchange_id": "v4_e10",
+      "patient": "The deadline got moved up while I was still at my desk. I was worn out and stressed, and I could not choose a place to start. I kept reading the same message. Then I went out to the car with the unfinished job still hanging over me. My shoulders felt tight, I could not sit still, and I was annoyed. That is when I started making deals with myself about the shop nearby. The shop was just easy to get to. Instead, I shut the email, drove home, and sat with water in the quiet. It eased up after a while.",
+      "stage": "concrete_interval_chain"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "concrete_interval_chain_followup_1",
+      "stage": "concrete_interval_chain",
+      "doctor": "What happened on the work side of it?",
+      "patient": "The deadline and unfinished work were still there, and I still had to decide where to begin."
+    },
+    {
+      "controller_key": "patient_meaning_and_uncertainty",
+      "doctor": "What were you most wanting relief from at that point?",
+      "exchange_id": "v4_e12",
+      "patient": "Having to do the task and pick where to start, at least as much as the craving itself. I wanted a short break. I was not expecting the work to somehow be solved. I do not know if there is some bigger reason underneath it. And I cannot say whether the urge eased because of what I did, because enough time went by, because I got home, or all of that together.",
+      "stage": "patient_meaning_and_uncertainty"
+    },
+    {
+      "controller_key": "near_lapse_clarification",
+      "doctor": "This episode was a near-lapse because you came close but did not smoke. It was not a relapse. How does that distinction sit with you?",
+      "exchange_id": "v4_e13",
+      "patient": "That sounds fair. I do not want this one waved away just because I did not smoke. But I also was not back at the beginning or smoking regularly again.",
+      "stage": "near_lapse_clarification"
+    },
+    {
+      "controller_key": "same_day_boundary_review",
+      "doctor": "There was no opportunity to use the same-day lapse boundary because no cigarette or pack purchase occurred. Did that contingency come into play in any other way?",
+      "exchange_id": "v4_e14",
+      "patient": "No.",
+      "stage": "same_day_boundary_review"
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "same_day_boundary_review_followup_1",
+      "stage": "same_day_boundary_review",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "There was nothing to stop after, no next pack to avoid, and no need to start over later that day. I still remember the idea: if I smoke one, stop there, notice where things first started going wrong, do not buy more if I can safely avoid it, and go back to not smoking that day instead of letting one become permission for the rest."
+    },
+    {
+      "controller_key": "other_triggers",
+      "doctor": "Apart from this work episode, what other situations have brought up smoking urges?",
+      "exchange_id": "v4_e16",
+      "patient": "A few ordinary breaks brought small urges, but not all that arguing with myself. Mornings have been okay. I have not really been in enough social situations to know yet. Alcohol had nothing to do with this episode. Work is the clearest thing so far, but I cannot say it is the only thing.",
+      "stage": "other_triggers"
+    },
+    {
+      "controller_key": "historical_medication_review",
+      "doctor": "Without reopening treatment choices, has anything changed in the smoking-related history we already recorded?",
+      "exchange_id": "v4_e17",
+      "patient": "No. The old history is unchanged, and I have not added anything new or used in another form.",
+      "stage": "historical_medication_review"
+    },
+    {
+      "controller_key": "prior_work_plan_history",
+      "doctor": "Let me organize the work-plan history. The first proposal was never tried in its original form. The next one asked you to separate fixed from controllable parts; you tried it, but it was confusing, ran closer to eight minutes, and felt like more work about work when you were overloaded. It offered a modest benefit and was tolerable, though still effortful, while leaving the pressure and craving in place. What needs correcting there?",
+      "exchange_id": "v4_e18",
+      "patient": "No, that is right. The older sorting version was too much when I was already buried, even though it gave me a little clarity. This smaller one is easier to live with. It still takes effort, though, and it does not make the pressure or the urge disappear. I would not do it as an everyday routine.",
+      "stage": "prior_work_plan_history"
+    },
+    {
+      "controller_key": "prior_car_plan_history",
+      "doctor": "The car history is similar in that the first proposal was not tried exactly as written. During the earlier lapse, you eventually closed the email while parked, went home, and used an audio break, while choosing not to walk or contact your sister. A later version moved the exit earlier and used water and quiet at home. The urge became less commanding over time, although we could not separate the response from simply waiting and arriving home. Does that preserve the history?",
+      "exchange_id": "v4_e19",
+      "patient": "Yes. What mattered more was leaving instead of staying in the car arguing with myself. The earlier time, I only did some of it and did it late. That does not mean I refused the whole thing. Water and quiet can take the edge off a little, but I cannot promise the urge will go, and I still do not know how much is just time and being home.",
+      "stage": "prior_car_plan_history"
+    },
+    {
+      "controller_key": "patient_corrections_and_boundaries",
+      "doctor": "Before I summarize the pattern, what do you most want me not to overstate?",
+      "exchange_id": "v4_e20",
+      "patient": "The timing. Leaving sooner worked better than sitting there bargaining. But writing down a work step does not prove that being organized fixes smoking, and leaving the car does not mean I will never want a cigarette. The pressure mattered, sure, but I was also trying to get away from the task and from choosing where to begin. Both things helped a little; neither solved it. And if a route is not available, or I only do part of something, I do not want to be judged for that.",
+      "stage": "patient_corrections_and_boundaries"
+    },
+    {
+      "controller_key": "formulation_confirmation",
+      "doctor": "Here is my limited understanding. A moved-up and unresolved work demand made it hard to choose a starting point, leading to repeated reading and a sense of being trapped by unfinished work. Smoking appeared to offer a familiar short escape from both the task and the decision, even though it would not alter the deadline, finish the work, or identify where to begin. Work is the clearest trigger observed so far, not an established explanation for every urge. What would you change?",
+      "exchange_id": "v4_e21",
+      "patient": "Mostly, that matches. Wanting out of the task and out of making the decision was at least as big as stress or the physical urge. Both things helped some, but they were not cures, and I cannot tell exactly why the urge eased. Other triggers are still unknown. And this time I got close, but I did not go back to smoking.",
+      "stage": "formulation_confirmation"
+    },
+    {
+      "controller_key": "initial_treatment_proposal",
+      "doctor": "Given that evidence, I recommend retaining two limited responses because they address different parts of the episode. At the desk, the job is to reduce the unresolved decision before you leave; in the car, the job is to interrupt rereading, bargaining, and movement toward the shop while preserving a non-smoking break. My initial version would include a brief decision pass and a short work start when feasible, followed by the home pause when the strong car sequence occurs. These would not be cures, guarantees, or tests of character. What is your reaction to that recommendation?",
+      "exchange_id": "v4_e22",
+      "patient": "That is where it starts sounding like two assignments. On a really bad day, a three-minute thinking period or a ten-minute break I am supposed to take can feel like more work. I do not want a timer, a mandatory start on the job, a special route as the price of doing it right, or a pause every time. Please do not bring back tracking, daily practice, walking, music, or involving my sister. What I want to keep is knowing the next thing and getting out of the car sooner. Not a score for how many pieces I managed.",
+      "stage": "initial_treatment_proposal"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Your objection identifies a burden problem in the design, so I am changing the design rather than asking you to push harder. The desk handoff will be limited to one reading, the affected deliverable, and one visible next action; when you are too overloaded, naming the next action alone is enough. Water and quiet are available only if a genuinely strong urge remains after you arrive home, and the pause is not mandatory. How does that revision land?",
+      "exchange_id": "v4_e23",
+      "patient": "Much better. It keeps the two parts I actually found useful without making the rest compulsory. If a route is not workable, I skip it. If the pause sounds unhelpful that day, I may skip that too. I do not want either choice turned into me doing the plan wrong.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "Here is the revised desk recommendation. Use it only after a real deadline change or when you are clearly trapped rereading at the desk, not for every workday or ordinary urge. There is no timer, work block, completion target, diary, tracking, daily report, perfection standard, or expectation that craving will resolve. Its purpose is to reduce rereading and make the next work move clearer when feasible. Are you willing to try that specific version?",
+      "exchange_id": "v4_e24",
+      "patient": "Only as a limited thing, yes. I can use it when a deadline really changes or I am plainly stuck at the desk. I want to leave tracking and reminders out.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "revised_car_plan",
+      "doctor": "The revised car response starts at the first recognizable rereading, bargaining, or shop-related thought during a strong work-to-car sequence. If you are in the car, close the email only while safely parked, then leave rather than remaining there to negotiate with yourself. Travel home by the safest practical route; avoiding the shop is useful only when naturally available and safe. Keep the phone put away and make no work decisions while driving. What concerns remain?",
+      "exchange_id": "v4_e25",
+      "patient": "That fits my limits. I can leave sooner and take the ordinary safest route if the other one makes no sense. Water and quiet can stay there for a strong urge, but not as something I owe you every time. I can try the agreed step, but I may still smoke. I do not know whether it will change the urge.",
+      "stage": "revised_car_plan"
+    },
+    {
+      "controller_key": "same_day_lapse_contingency",
+      "doctor": "I would treat that as important without automatically calling it a full relapse. Your sister is involved only if you independently want support. Is that still understood?",
+      "exchange_id": "v4_e26",
+      "patient": "Yes. It is a backup for what to do, not a promise that nothing can happen. I did not need it this time because I never smoked, bought anything, or had to restart later in the day.",
+      "stage": "same_day_lapse_contingency"
+    },
+    {
+      "controller_key": "follow_up_smoking_and_sequence_review",
+      "doctor": "At the next visit or within seven days, we will review the smoking outcome separately from plan use. We will note any cigarette or pack purchase, the earliest warning sign, whether the response came to mind before bargaining intensified, time spent rereading or sitting in the car, how soon you left, whether movement toward the shop became less automatic, and whether the urge lasted less time or became less commanding. The purpose is to understand the sequence, not assign a score. Does that review approach fit?",
+      "exchange_id": "v4_e27",
+      "patient": "Yes, if each piece stays separate and it does not turn into pass or fail.",
+      "stage": "follow_up_smoking_and_sequence_review"
+    },
+    {
+      "controller_key": "follow_up_fit_and_functioning_review",
+      "doctor": "We will separately review whether the desk handoff moved the task forward without becoming work about work, whether the home pause felt like a genuine break without increasing avoidance or agitation, and how both responses affected your functioning. Fit, timing, burden, confusion, rumination, agitation, and avoidance all count as treatment information. If a step fits poorly, I will change the step rather than tell you to try harder. Is that acceptable?",
+      "exchange_id": "v4_e28",
+      "patient": "Yes. I can tell you what actually happened, even if I only did some of it, an option was not available, or something just did not help. I am not keeping a daily log or making reports every day. And poor fit should not become a judgment about me.",
+      "stage": "follow_up_fit_and_functioning_review"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Your agreement, then, is a limited trial of these two low-burden responses only in the named situations, without adding a new deeper explanation. You are not promising future abstinence beyond your present decision not to smoke, complete relief from urges, perfect concentration, task completion, daily practice, tracking, a work start, a route change, walking, audio, sister contact, a home pause, or complete use. Is that the scope you accept?",
+      "exchange_id": "v4_e29",
+      "patient": "Yes. I will try the smaller versions in those situations and tell you what happened. I can try the agreed step, but I may still smoke. I may not use it every time. If something is unavailable or I only manage part, that is still what happened.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "I treat the work-linked episode as a near-lapse, not a relapse. The current evidence supports keeping two low-burden responses: a minimal desk handoff after a real deadline change or trapped rereading, and an early exit from the car when rereading or bargaining starts. The alternate route is optional when safe and practical, and water with quiet is available at home only when a genuinely strong urge remains. No component has to be completed perfectly or used every time. At the next visit or within seven days, we will review smoking, the work response, the car response, urges, functioning, timing, burden, and fit separately.",
+  "patient_close": "Yes, that is what I agreed to. I can try the smaller versions. I can try the agreed step, but I may still smoke. The effect on the craving is still an open question."
+}

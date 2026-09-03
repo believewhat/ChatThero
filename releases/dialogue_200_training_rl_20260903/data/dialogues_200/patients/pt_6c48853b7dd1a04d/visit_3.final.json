@@ -1,0 +1,157 @@
+{
+  "patient_id": "pt_6c48853b7dd1a04d",
+  "profile_id": "pt_6c48853b7dd1a04d",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open_follow_up_and_current_nicotine_state",
+      "doctor": "Since our last appointment, tell me what has happened with smoking, cravings, and any nicotine or quit-smoking products.",
+      "exchange_id": "v3_e01",
+      "patient": "I have not smoked, used nicotine, bought cigarettes, or carried any with me. It has been manageable, but it has not been easy. The urges still roll in, mainly around coffee, lunch, or that feeling that I need to get away from work for a moment. I have not used gum, a patch, vaping, or any quit-smoking medicine. The only nicotine product I ever tried was gum, and that was just once or twice. It tasted peppery and made my jaw sore, so I stopped before I knew whether it helped.",
+      "stage": "open_follow_up_and_current_nicotine_state"
+    },
+    {
+      "controller_key": "cravings_and_withdrawal",
+      "doctor": "Remaining smoke-free while these urges keep returning takes effort. What are the cravings like when they show up?",
+      "exchange_id": "v3_e02",
+      "patient": "They come and go in waves. I have not been counting them. Coffee can set one off even on an easy workday. Lunch, smoke in the air, or getting up from the screen can do it too. My hands feel fidgety, my shoulders or chest tighten, and I get impatient. Then I want to get away for a few minutes.",
+      "stage": "cravings_and_withdrawal"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How have you been managing day to day, including whether anything has felt unsafe or beyond your control?",
+      "exchange_id": "v3_e03",
+      "patient": "I am sleeping normally and eating as usual, although I still snack more at night. I am not as irritable now. Most of the time I can concentrate, but a strong craving sometimes leaves me reading the same thing again. I am still working full shifts and doing what I need to do at home. Nothing has felt unsafe or out of control. I have not thought about harming myself or anyone else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "What happened when a real work deadline changed?",
+      "exchange_id": "v3_e04",
+      "patient": "It happened once during a busy shift. I stayed on the task screen that was already open and picked one deliverable. I brought up the first thing I could actually do and started it before returning to the larger inbox. I kept at it until a call came in. I did not time myself, and there was no missing fact that I needed to ask about.",
+      "stage": "work_plan_review"
+    },
+    {
+      "controller_key": "work_plan_effect_and_burden",
+      "doctor": "You completed the shortened work sequence without adding the old sorting, timing, or documentation. How did that version affect the work moment and the craving?",
+      "exchange_id": "v3_e05",
+      "patient": "It was easier than the earlier version because I was not organizing everything or making another note. Remembering it while I was keyed up still took some effort. Starting the visible step got me out of rereading the email and back into the work. The urge did not go away, though, and the deadline was still stressful. I do not want to turn this into something I have to do every day.",
+      "stage": "work_plan_effect_and_burden"
+    },
+    {
+      "controller_key": "coffee_lunch_plan_review",
+      "doctor": "Tell me how you used the flexible coffee and lunch setting plan.",
+      "exchange_id": "v3_e06",
+      "patient": "I drank my morning coffee in the place that is less connected with smoking. Before I stood up, I tried to head in the nonsmoking direction instead of drifting onto the old route, and then I moved on to whatever I normally did next. At lunch, I stayed away from the smoking area when the break allowed it. If the break was very short, I simply did not join the smokers. I did not time anything, play audio, keep track, or score the craving.",
+      "stage": "coffee_lunch_plan_review"
+    },
+    {
+      "controller_key": "coffee_lunch_plan_effect_and_burden",
+      "doctor": "How workable were those setting changes, and what did you notice when you used them?",
+      "exchange_id": "v3_e07",
+      "patient": "Coffee could still bring on a strong urge, so moving places did not suddenly make it much smaller. Sometimes it gave me a little pause before I headed toward the old route. Staying out of the smoking area also kept me away from the smoke and the group. It was fine when I treated it as a simple change of place. It got awkward when I started wondering whether I was doing it correctly. I kept drinking coffee, eating lunch, seeing coworkers, and doing my usual activities.",
+      "stage": "coffee_lunch_plan_effect_and_burden"
+    },
+    {
+      "controller_key": "conditional_lapse_plan_review",
+      "doctor": "Did any situation arise in which the offer-and-lapse safety net became relevant?",
+      "exchange_id": "v3_e08",
+      "patient": "Nothing like that came up. I did not smoke, and nobody offered me a cigarette. I did not go to a pub, birthday, or drinking event, so alcohol is still an unknown in this quit. I never needed to turn down an offer, walk away from one, stop after a cigarette, avoid buying a pack, or contact my partner about smoking.",
+      "stage": "conditional_lapse_plan_review"
+    },
+    {
+      "controller_key": "lapse_plan_boundaries",
+      "doctor": "Because no relevant situation occurred, the safety net was not tried; that is absence of opportunity, not an unsuccessful attempt. What limits do you still want around it?",
+      "exchange_id": "v3_e09",
+      "patient": "I still do not want my partner checking on me or hearing about every ordinary urge. I am not signing up for a planned social situation, either. If someone offers me a cigarette later, I cannot guarantee that I will handle it perfectly. This week, there was simply nothing that called for those steps.",
+      "stage": "lapse_plan_boundaries"
+    },
+    {
+      "controller_key": "recent_craving_chain",
+      "doctor": "Please tell me the story of your latest strong craving, from the first cue through what happened afterward.",
+      "exchange_id": "v3_e10",
+      "patient": "It was after lunch at work. A message said a deadline had changed, and I could smell smoke from outside while someone was heading out. Nobody offered me a cigarette, and I did not have one. My hands got restless, my shoulders tightened, and I felt tired, annoyed, and impatient. I was thinking that I just needed five minutes. Mostly I wanted away from the screen; I was not deciding to start smoking regularly again. I kept going toward the nonsmoking area, got some water, and pulled up the next work action. The urge eased a bit but stayed with me.",
+      "stage": "recent_craving_chain"
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "recent_craving_chain_followup_1",
+      "stage": "recent_craving_chain",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "I was still tired, the deadline was still there, and the work problem had not changed."
+    },
+    {
+      "controller_key": "meaning_and_uncertainty",
+      "doctor": "When you put that experience into your own words, what seems to drive it and what remains unclear?",
+      "exchange_id": "v3_e12",
+      "patient": "The bodily pull is obvious, and so is wanting a few minutes away from the screen. The deadline made me more wound up, but it cannot be the whole story because coffee can do the same thing when work is going well. Smelling smoke put the idea of a cigarette right in front of me. I honestly do not know whether there is more underneath it than wanting a short break and some relief. I do not see it as a statement about my worth or who I am.",
+      "stage": "meaning_and_uncertainty"
+    },
+    {
+      "controller_key": "coping_appraisal",
+      "doctor": "As you look back on that craving, what seemed useful and what remained unchanged?",
+      "exchange_id": "v3_e13",
+      "patient": "Getting water, staying away from the smoking direction, and putting one work step in front of me all helped some. The pause let me settle enough to go back, but it did not fix the work situation. I cannot tell which part mattered most. Together, they seemed to buy me enough time, and I did not smoke. I feel good about that, but I am not acting as if the problem has disappeared.",
+      "stage": "coping_appraisal"
+    },
+    {
+      "controller_key": "lapse_language_review",
+      "doctor": "One cigarette or a brief episode that is interrupted would be called a lapse, while regular smoking returning over the next several days would be a relapse. How does that distinction fit your history without downplaying the danger?",
+      "exchange_id": "v3_e14",
+      "patient": "It fits. One cigarette could still hit me emotionally like I had failed, but not smoking afterward would be different from sliding back into the old pattern. I do not want anyone pretending one cigarette is harmless. I also do not want it treated as meaning that everything is already over.",
+      "stage": "lapse_language_review"
+    },
+    {
+      "controller_key": "historical_nicotine_information",
+      "doctor": "I want to verify the earlier history. You used cigarettes only, usually about eight per day and more when work was hectic, and your first cigarette was generally about an hour after waking or later. Apart from trying nicotine gum once or twice, you had never used a patch, lozenge, varenicline, or bupropion. Is that still accurate?",
+      "exchange_id": "v3_e15",
+      "patient": "Yes, that is accurate. Cigarettes were the only tobacco product I used. I usually smoked around eight a day, with more on hectic workdays, and I could generally wait about an hour after waking, sometimes longer. I have never used a nicotine patch, lozenge, varenicline, or bupropion. The gum was only that brief old trial; I am not using it now.",
+      "stage": "historical_nicotine_information"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "Here is my current understanding of the interval. Coffee, lunch, smoke smell, leaving the screen, and immediate access through an offer can activate a physical urge and a quick wish to escape. A changed deadline can make the state more intense, but it is not required because coffee can trigger an urge on its own. The work response was completed in the relevant episode and helped you begin one task, but it did not clearly reduce craving or work pressure. What needs correcting in that summary?",
+      "exchange_id": "v3_e16",
+      "patient": "That sounds close. Coffee or the smell of smoke can get the urge going even when work is not the problem. When someone actually offers a cigarette, it becomes much easier to take one. The work step got me unstuck, but it did not calm my body down. Changing where I went after coffee or lunch sometimes gave me a little room, but the craving still showed up. I do not want a deeper story made out of it, especially one about my worth or identity. I am still not smoking, but I am cautious. I do not feel sure that the danger has passed.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "bounded_work_and_coffee_plan",
+      "doctor": "The interval evidence supports retaining both plans only in their stripped-down forms. It should be redesigned if it becomes another worksheet, adds pressure, produces more organizing than working, or gets used when there is no work problem. There is no minimum duration, timer, audio, tracking, craving rating, requirement for perfect use, or expectation that you avoid ordinary life. How does this recommendation fit your limits?",
+      "exchange_id": "v3_e17",
+      "patient": "It fits as long as it stays this narrow. I can use the work step when a deadline really changes, start one visible action in the task view, and stop when work naturally interrupts me. I want to keep the plan private and under my control. The coffee and lunch part is manageable if it remains a loose change of direction. I do not want a set amount of time, audio, tracking, ratings, or pressure to do it perfectly. I am also not avoiding coffee, meals, coworkers, or social life.",
+      "stage": "bounded_work_and_coffee_plan"
+    },
+    {
+      "controller_key": "initial_offer_plan_and_objection",
+      "doctor": "I also recommend a separate response for a direct cigarette offer or for a cigarette that has already been smoked. Your partner would be told only about a lapse or an unusually strong urge that did not settle and would not be asked to monitor you. If your partner could not be reached, you would leave the smoking area when feasible, avoid buying or carrying cigarettes, and bring the episode here for review. What feels unacceptable or burdensome about this proposal?",
+      "exchange_id": "v3_e18",
+      "patient": "I understand why the work step could get me started, but I do not want a second routine to practice and remember. I cannot promise a perfect refusal if a cigarette is put in front of me. My partner also should not be told about normal cravings or asked to keep an eye on me.",
+      "stage": "initial_offer_plan_and_objection"
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "initial_offer_plan_and_objection_followup_1",
+      "stage": "initial_offer_plan_and_objection",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "If I smoke, I could tell them, but I do not want homework involving social events or alcohol when neither one has come up."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your objection identifies a real fit problem, so I am removing the rehearsal and all routine practice. If someone offers you a cigarette, pause before taking it and decline in your own words if you can. If you accept the offer or smoke, try to stop at that cigarette and do not purchase or carry a pack. Tell your partner only about the smoking episode or an unusually strong urge that will not settle; ordinary cravings remain private. What is your reaction to this revision?",
+      "exchange_id": "v3_e20",
+      "patient": "That feels more realistic. I can use it if something actually happens. I can try it without predicting the outcome. If I smoke, I would want to stop there if I can and avoid buying or carrying a pack. I could tell my partner about smoking or about an unusually strong urge that would not settle. I still do not want ordinary-craving reports or any monitoring. That is outside the plan I am willing to try.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "controller_key": "follow_up_framework",
+      "doctor": "At the next review, I will treat each plan according to what actually happened. Lack of opportunity will count as an occasion when the plan was not started rather than failure, and shortened, partial, or unavailable use will tell us about fit. If a step proves awkward, we will change its timing, setting, access point, support, or fallback instead of asking you to force it. How does this review framework sit with you?",
+      "exchange_id": "v3_e21",
+      "patient": "That works for me. I want us to look at what really happened, not judge me on whether I carried out a routine exactly right. I am willing to keep using these limited plans where they fit. I am not saying the cravings are gone, and I am not convinced that the risk is behind me.",
+      "stage": "follow_up_framework"
+    }
+  ],
+  "doctor_close": "You have remained smoke-free since the previous visit, have used no nicotine, and have neither bought nor carried cigarettes. The work and setting plans gave us information about usability, but they did not show that the cravings had disappeared. If you smoke, try to stop at that cigarette, do not buy or carry a pack, and tell your partner only about the smoking episode or an unusually strong urge that persists. We will revise anything that does not fit instead of blaming you.",
+  "patient_close": "That plan feels reasonable because it is based on real situations instead of making me perform and document a routine. I can keep trying the limited versions, although I am still wary of a future offer. I am not assuming the cravings are fixed or that I am past the risk."
+}

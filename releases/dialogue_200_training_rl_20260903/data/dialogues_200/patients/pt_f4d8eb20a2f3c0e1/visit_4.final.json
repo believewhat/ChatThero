@@ -1,0 +1,241 @@
+{
+  "patient_id": "pt_f4d8eb20a2f3c0e1",
+  "profile_id": "pt_f4d8eb20a2f3c0e1",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_status",
+      "doctor": "How have you been managing since our last visit?",
+      "exchange_id": "v4_e01",
+      "patient": "Things have been less steady. I smoked a few cigarettes, but then I stopped again. I have not used cannabis or any other substances. I am still working part-time and taking care of what I have to do. Evenings are rough, though. I spend far too much time in bed.",
+      "stage": "opening_and_interval_status"
+    },
+    {
+      "controller_key": "current_smoking_and_craving_state",
+      "doctor": "Please tell me what happened with smoking and what the urges have been like since then.",
+      "exchange_id": "v4_e02",
+      "patient": "I have gone about four days without smoking or using nicotine now. Before that, I smoked three cigarettes in about a day. I had two that evening and one the next morning. I did not keep smoking every day or return to how much I used before. Since I stopped again, the urges show up mostly at night when I am by myself with nothing ahead of me. It is usually once or twice a day. A strong one can hang around for ten to twenty minutes. I feel restless and kind of empty, but I am not especially irritable.",
+      "stage": "current_smoking_and_craving_state"
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "current_smoking_and_craving_state_followup_1",
+      "stage": "current_smoking_and_craving_state",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I cannot sort out whether the restlessness is nicotine, depression, or just being alone with no structure."
+    },
+    {
+      "controller_key": "sleep_concentration_appetite",
+      "doctor": "What have you noticed about sleep, concentration, and appetite around the time you smoked and stopped again?",
+      "exchange_id": "v4_e04",
+      "patient": "Those things are pretty much where they were. I sleep five or six hours and wake up early. My focus is poor, and my appetite is a little down, although I am eating. None of it suddenly changed when I stopped smoking again. It was already happening beforehand.",
+      "stage": "sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "ordinary_functioning",
+      "doctor": "How are you getting through the ordinary things you need to do?",
+      "exchange_id": "v4_e05",
+      "patient": "I still go to my part-time job, run necessary errands, and make meals. Getting started is the difficult part. Once I begin, I can usually see something through. Work makes the day feel a little lighter for a while, but evenings do not really get easier.",
+      "stage": "ordinary_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "When the pressure feels unbearable, what thoughts have you had about dying, harming yourself, or being unable to stay safe?",
+      "exchange_id": "v4_e06",
+      "patient": "I want the pressure to let up. I do not want my life to end. I have not had thoughts of suicide or hurting myself, and I have no plan or intention to do that. I feel safe going home.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "medication_and_nicotine_product_history",
+      "doctor": "Please update me on any nicotine products or prescription quit medicines you have used, including your past experience with them.",
+      "exchange_id": "v4_e07",
+      "patient": "I have not started a nicotine product or taken a prescription medicine to quit. I have never used a patch, nicotine gum, or a lozenge. I have never taken varenicline or bupropion either, so I have not had effects or bad reactions from any of them. In rehabilitation, I did not want to add another prescription. It was not because I had reacted badly to one. Before rehabilitation, cigarettes were the only nicotine I used.",
+      "stage": "medication_and_nicotine_product_history"
+    },
+    {
+      "controller_key": "changed_factors_and_tobacco_access",
+      "doctor": "What has changed in your circumstances or your access to cigarettes since we last met?",
+      "exchange_id": "v4_e08",
+      "patient": "I still live alone, and I am still working part-time. A few shifts ended later, so the meeting after work was harder to get to. I had not spoken with the recovery person again before all this happened. I have stayed away from cannabis and other substances. I did move the old half-pack and lighter out of my coat, but I only put them in a drawer. I never threw them away.",
+      "stage": "changed_factors_and_tobacco_access"
+    },
+    {
+      "controller_key": "prior_plan_review_orientation",
+      "doctor": "I will review each prior option by looking at whether there was a genuine opportunity, what steps occurred, how burdensome it felt, and what you noticed afterward. I will distinguish a plan that never started from one that was partly used, and I will not treat poor fit as lack of effort. Older versions that we already changed will stay dropped.",
+      "exchange_id": "v4_e09",
+      "patient": "I appreciate that. I do not want the smoking or the plans used to say I did not care or did not try. The timing mattered, and so did how shut down I felt.",
+      "stage": "prior_plan_review_orientation"
+    },
+    {
+      "controller_key": "recovery_meeting_plan_review",
+      "doctor": "How did the direct-from-work meeting option fit the actual workday?",
+      "exchange_id": "v4_e10",
+      "patient": "I looked up the time on one workday, but my shift ran late. The meeting had already begun by the time I could leave. Going straight there was not really workable, so I went home. I did not try to make myself leave again later. It was disappointing, but the timing simply did not line up. Arranging it also felt like a lot, especially after the late shift. I was still worried it might feel like rehabilitation again or that I would be pushed to talk.",
+      "stage": "recovery_meeting_plan_review"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "recovery_meeting_plan_review_followup_1",
+      "stage": "recovery_meeting_plan_review",
+      "doctor": "How did the home part compare?",
+      "patient": "Since I never went, I have no idea whether it would have given me contact, direction, or made the evening less lonely."
+    },
+    {
+      "controller_key": "call_plan_review",
+      "doctor": "The call was partly carried out, but only after you had retrieved the tobacco and had a cigarette in your hand. Please walk me through what you did and what you noticed.",
+      "exchange_id": "v4_e12",
+      "patient": "One evening the urge got strong. I had already opened the drawer, taken out the pack and lighter, and picked up a cigarette. Then I remembered I could call. I set the cigarette down and phoned the recovery person from where I was. There was no answer, so I left one message. I did not call again, and I did not sit around waiting for a reply. Making the call felt like one more job, and not knowing whether the person would answer left me feeling exposed. I did not notice the urge change because of the call, and nobody contacted me during that stretch.",
+      "stage": "call_plan_review"
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "call_plan_review_followup_1",
+      "stage": "call_plan_review",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "I cannot separate the call from time passing or from the fact that I eventually smoked. I did not walk, make food, keep calling, or add any extra steps."
+    },
+    {
+      "controller_key": "tobacco_access_plan_review",
+      "doctor": "What happened with safely getting rid of the old pack and lighter?",
+      "exchange_id": "v4_e14",
+      "patient": "I got them out of the coat, but they only went into a drawer. I did not throw them out. At least I was not seeing them every time I looked at the coat, but I still knew exactly where they were. When the urge hit, I went to the drawer and took them out. Throwing them away was not physically hard. I just kept putting it off because it felt like one more unfinished job.",
+      "stage": "tobacco_access_plan_review"
+    },
+    {
+      "controller_key": "depression_follow_up_review",
+      "doctor": "What happened with the possibility of contacting a rehabilitation or mental-health clinician about the depression?",
+      "exchange_id": "v4_e15",
+      "patient": "I did not contact anyone. After I smoked, I thought about it, but setting up one more conversation felt like another task. I was not even sure who I was supposed to call. I had not promised to arrange it. And no, I still cannot honestly say the depression is better.",
+      "stage": "depression_follow_up_review"
+    },
+    {
+      "controller_key": "lapse_episode_reconstruction",
+      "doctor": "I want to understand the smoking episode in sequence rather than explain it as a lack of effort. Please tell me the story from the start of that evening through the next morning.",
+      "exchange_id": "v4_e16",
+      "patient": "It was Thursday after a late shift. I came home by myself and thought I should eat, but I lay down first. Then I stayed in bed for hours. I ignored a couple of messages, and there was nothing planned for the rest of the night. I felt heavy, flat, restless, empty, and stuck. I remembered the cigarettes in the drawer, got the pack out, and held a cigarette and the lighter. Smoking seemed like a quick break and something familiar I could do. Nobody offered me a cigarette. I set it down while I made the call, but no one answered.",
+      "stage": "lapse_episode_reconstruction"
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "lapse_episode_reconstruction_followup_1",
+      "stage": "lapse_episode_reconstruction",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "I still felt trapped in the same place, so I smoked it. Later that night, I had a second one. The next morning, I smoked one before work. Then I stopped again."
+    },
+    {
+      "controller_key": "lapse_effects_and_warning_signs",
+      "doctor": "What did you notice before and after you smoked?",
+      "exchange_id": "v4_e18",
+      "patient": "For a few minutes, it was a pause. I had something familiar to pay attention to, and maybe the restless edge eased a little. But I was still depressed and alone, and I still had no idea what came next. The empty feeling stayed. The evening was still unstructured. Looking back, the signs were the late trip home, lying down before eating, staying there for hours, not answering messages, feeling stuck, and then heading for the drawer. During the earlier close call, talking to someone seemed better than sitting there alone.",
+      "stage": "lapse_effects_and_warning_signs"
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "lapse_effects_and_warning_signs_followup_1",
+      "stage": "lapse_effects_and_warning_signs",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "This time nobody answered, so the call did not give me that pause. I eventually got up, ate, and went to work the following morning. That got me back into ordinary life, but I cannot say it changed the urge when it was happening."
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "Three cigarettes over roughly one day followed by stopping again is a brief lapse, not an established return to your former daily smoking pattern. It still matters because smoking can reopen a familiar pathway, but it does not erase the more than seven weeks without nicotine that came before it. How does that description fit your experience?",
+      "exchange_id": "v4_e20",
+      "patient": "It mostly fits. I did not go all the way back to smoking every day, but it felt as though I could have been heading there. I do not want calling it brief to make it sound harmless. And four days without cigarettes does not mean everything is suddenly okay.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "concrete_mental_health_sequence",
+      "doctor": "What was the ordinary chain of events from leaving work until you began smoking?",
+      "exchange_id": "v4_e21",
+      "patient": "Work had given the day some shape, and then the late shift ended. When I got home, there was nothing next. I told myself I would eat, but I lay down instead. The longer I stayed there, the harder getting up seemed. I stopped replying to people and felt even more alone. Depression made all that empty time heavier. After a while, a cigarette looked like the only small thing I could do and the only quick break available. I cannot tell whether feeling depressed put me in bed or whether being there for hours made the depression worse.",
+      "stage": "concrete_mental_health_sequence"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "What seems to be creating the strongest pressure to smoke now?",
+      "exchange_id": "v4_e22",
+      "patient": "Mostly it is coming home alone with nothing to move toward. Depression makes normal time feel blank, and the evening becomes something I have to endure. Having cigarettes within reach made it easy to escape for a few minutes, but just having access does not explain everything. I still do not know if there is one big reason underneath it all.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "depression_course_withdrawal_and_support",
+      "doctor": "How have things been since you stopped smoking again?",
+      "exchange_id": "v4_e23",
+      "patient": "My mood has not clearly lifted. If anything, I feel more discouraged because I smoked. I am still waking early, my focus is poor, and my appetite is low, though I keep eating. Starting anything is hard, but I still work part-time and usually finish necessary tasks once I begin. I have not used cannabis or anything else. I remain safe, and smoking did not bring on suicidal thoughts or a plan. I cannot untangle the restlessness and poor focus from depression and all the empty time.",
+      "stage": "depression_course_withdrawal_and_support"
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "depression_course_withdrawal_and_support_followup_1",
+      "stage": "depression_course_withdrawal_and_support",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "The restlessness is strongest with evening urges, but I was already low and having trouble starting things near the end of rehabilitation. Smoking changed the feeling for a few minutes. It did not make the depression better. I do not know how much nicotine withdrawal is affecting my concentration. I also have no idea how available the recovery person really is."
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "depression_course_withdrawal_and_support_followup_2",
+      "stage": "depression_course_withdrawal_and_support",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "Other than that call and message, there was no contact during or after the smoking. I was alone at home, and the pack and lighter are still in the drawer."
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "My current understanding is that you had remained free of cigarettes and other nicotine for more than seven weeks, then smoked three cigarettes over about a day and stopped again approximately four days ago. The post-work transition, isolation, unstructured time, low initiation, depression, and tobacco access all appear relevant, while no single deeper cause has been established. What should I change in that summary?",
+      "exchange_id": "v4_e26",
+      "patient": "Most of it sounds right. What happened scared me more than the word brief might suggest, even though I did not return to daily smoking. Coming home after work and getting into bed were big parts of it. When nobody answered, the call just felt like another obligation. The meeting never really had a chance because the timing was off. Putting the pack in the drawer did not stop me from reaching it. I also agree that the depression has to be looked at separately. I still do not know whether there is one deeper reason.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "exchange_id": "v4_e27",
+      "controller_key": "tentative_formulation_followup_1",
+      "stage": "tentative_formulation",
+      "doctor": "What happened with smoking after that?",
+      "patient": "Four days without smoking does not mean I am suddenly well, and I still feel safe."
+    },
+    {
+      "controller_key": "planning_orientation",
+      "doctor": "There are two distinct parts of the sequence. The broader problem is the empty, isolated transition after work, when depression and difficulty initiating activity leave the evening without structure. The immediate smoking pathway begins when you approach the drawer, retrieve the pack, and have a cigarette available as a quick break. A plan at the drawer could only interrupt access; it would not treat the depression or prove that the urge would lessen. Depression assessment will remain separate, and I am not making a diagnosis, medication decision, or recommendation for a nicotine product today.",
+      "exchange_id": "v4_e28",
+      "patient": "That distinction makes sense. I just do not want any plan used to claim my depression should improve or that I am guaranteed not to smoke.",
+      "stage": "planning_orientation"
+    },
+    {
+      "controller_key": "initial_options_and_patient_objection",
+      "doctor": "The direct-from-work meeting cue has not led to a start across two consecutive reviews, and the late shift made it unusable this time. For smoking, my recommendation is one access boundary matched to what happened Thursday: safely discard the pack and lighter when you are able, with no deadline, and until then leave the drawer closed for ten to twenty minutes during one strong evening urge before retrieving tobacco. You would not need to call anyone, walk, eat, complete a kitchen task, track the urge, follow a daily schedule, or move if getting up felt too difficult. How does this recommendation feel to you?",
+      "exchange_id": "v4_e29",
+      "patient": "It still feels like more than one unfinished thing. I do not want the meeting or a depression call slipping back in as jobs for me. I do not even know whom I would call about the depression. I also do not want a timer on the drawer or anything that turns into a rule about getting up, moving, eating, or throwing the pack away by a certain date.",
+      "stage": "initial_options_and_patient_objection"
+    },
+    {
+      "exchange_id": "v4_e30",
+      "controller_key": "initial_options_and_patient_objection_followup_1",
+      "stage": "initial_options_and_patient_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not want to have to prove I can get through an urge."
+    },
+    {
+      "controller_key": "material_revision_after_objection",
+      "doctor": "I hear that even a small access sequence becomes another burden when starting is already difficult, so I am narrowing the recommendation. The direct-from-work meeting is dropped as a poor fit, and no depression contact is being assigned. The remaining access option is simple: you may safely discard the pack and lighter whenever you have the energy. If a strong urge occurs before then, you may leave the drawer closed and allow the urge to run its course without retrieving the tobacco. How does that plan sound to you?",
+      "exchange_id": "v4_e31",
+      "patient": "That feels more manageable. I do not want a meeting or depression appointment assigned, and I do not want the evening organized for me. I can keep the possibility of throwing the pack away open.",
+      "stage": "material_revision_after_objection"
+    },
+    {
+      "exchange_id": "v4_e32",
+      "controller_key": "material_revision_after_objection_followup_1",
+      "stage": "material_revision_after_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not know whether it will change the urge."
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Does this capture your limit: disposal remains available without a deadline, and during a strong evening urge you may choose not to open the drawer, without committing to either action or to a particular smoking outcome?",
+      "exchange_id": "v4_e33",
+      "patient": "Yes. I might throw out the pack and lighter when I have enough energy. If an urge gets strong, I might decide not to take them out. I can try the agreed step, but I may still smoke. I may not use it every time.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "Today we are not adding a rehabilitation schedule or asking you to prove recovery. If a strong evening urge occurs first, you may choose to leave the drawer closed and allow the urge to pass without retrieving tobacco. At the next visit, we will separately review the actual opportunity, cue, access, burden, your experience, and whether smoking occurred. If wanting the pressure to stop changes into wanting to die, thoughts of self-harm, a plan, or feeling unable to stay safe, use urgent crisis or emergency support immediately. Otherwise, you may go home without completing any task from this visit.",
+  "patient_close": "I understand. I can try it without predicting the outcome. I can leave open the possibility of throwing away the pack and lighter, and I can decide what I am willing to do if a strong urge comes. Four days without smoking does not mean everything is fixed. I still feel safe going home."
+}

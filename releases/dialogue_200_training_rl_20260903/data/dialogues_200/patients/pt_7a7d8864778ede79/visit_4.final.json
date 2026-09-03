@@ -1,0 +1,178 @@
+{
+  "patient_id": "pt_7a7d8864778ede79",
+  "profile_id": "pt_7a7d8864778ede79",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "assessment_opening_and_current_smoking",
+      "doctor": "Tell me how this week has gone overall, including what has happened with smoking since our last visit.",
+      "exchange_id": "v4_e01",
+      "patient": "The week has been mixed. I went a little while without smoking, but on a few evenings I had cigarettes after work. Those times involved one or a few cigarettes, not the eight to ten I once smoked or the twelve I sometimes had on a very stressful day. I have not returned to smoking that much. The last cigarette was yesterday evening, and I have had none so far today.",
+      "stage": "assessment_opening_and_current_smoking"
+    },
+    {
+      "controller_key": "current_nicotine_status",
+      "doctor": "Describe the usual timing and amount on smoking days, along with any nicotine use apart from cigarettes.",
+      "exchange_id": "v4_e02",
+      "patient": "It usually happened after work or later at night. I cannot give an exact number for each day, but I was having one to a few cigarettes rather than going all the way back to my old level. Cigarettes have been my only source of nicotine; I have not used nicotine gum, patches, lozenges, or anything else with nicotine.",
+      "stage": "current_nicotine_status"
+    },
+    {
+      "controller_key": "withdrawal_sleep_and_functioning",
+      "doctor": "Please describe the urges and the changes you have noticed in sleep, focus, appetite, irritability, energy, and daily effort.",
+      "exchange_id": "v4_e03",
+      "patient": "The urges rise and fall instead of staying steady. They hit hardest after work when I open the laptop and cannot figure out what to tackle first. I feel jumpy and wound tight, especially across my shoulders. I have also been tired and short-tempered. I often wake around two or three in the morning and stay awake for some time. My thinking feels slower, so I read the same things repeatedly. I eat more snacks at night, and even normal chores feel harder than usual.",
+      "stage": "withdrawal_sleep_and_functioning"
+    },
+    {
+      "controller_key": "mood_safety_and_physical_review",
+      "doctor": "The interrupted sleep and added effort sound exhausting, so please update me on your responsibilities, mood, safety, and any chest, breathing, or other physical symptoms.",
+      "exchange_id": "v4_e04",
+      "patient": "I am continuing to work and take care of the basics, although everything takes longer and costs me more effort. I have felt tense, tired, discouraged, and a little down, but I do not feel hopeless. My mood has not changed suddenly. I feel safe at home, and I have not thought about hurting myself or anybody else. Sometimes my chest tightens when I am tense or wanting a cigarette, but the feeling goes away and does not stay. I have not had continuing chest pain, continuing shortness of breath, or any other new physical problem.",
+      "stage": "mood_safety_and_physical_review"
+    },
+    {
+      "controller_key": "cannabis_and_symptom_uncertainty",
+      "doctor": "The brief nature of the tightness is helpful information, although we have not covered your full medical history or ruled out other causes, so please tell me about cannabis use since stopping and how clearly you can connect the sleep, mood, and concentration changes to either change.",
+      "exchange_id": "v4_e05",
+      "patient": "I have not used cannabis at all since stopping. I still cannot tell which change is causing which problem. The trouble sleeping began around the time I quit cannabis, while wanting cigarettes and feeling irritable may also be making it worse.",
+      "stage": "cannabis_and_symptom_uncertainty"
+    },
+    {
+      "controller_key": "active_work_plan_review_and_appraisal",
+      "doctor": "Walk me through any genuine chance you had to use the supervisor-priority plan, including what you did and how practical it felt.",
+      "exchange_id": "v4_e06",
+      "patient": "One day I could not decide where to start, but I did not think of messaging my supervisor until late, when they were probably no longer online. I never sent the question. I did not make a separate task list or set up a plan for the evening either. Instead, I picked the task that was right in front of me and worked on it for a short time, though I do not know whether that really counted as the backup step. On a different stressful day, one deadline was clearly the most urgent, so there was nothing I needed to ask.",
+      "stage": "active_work_plan_review_and_appraisal"
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "active_work_plan_review_and_appraisal_followup_1",
+      "stage": "active_work_plan_review_and_appraisal",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "Sending the supervisor a question would not feel like much trouble if it were still work hours and I honestly did not know which task came first. I skipped it because I thought of it too late, not because I was unwilling. Doing one obvious thing felt less like extra homework than building a whole plan. It got me started briefly, but the effect did not last into the evening, and I cannot say that it changed whether I smoked."
+    },
+    {
+      "controller_key": "active_lapse_checkpoint_review_and_appraisal",
+      "doctor": "You found a way to begin briefly without creating a full evening schedule, although it did not alter the later course, so tell me what happened when you tried to view a cigarette as a lapse and notice the next cigarette or pack-buying decision.",
+      "exchange_id": "v4_e08",
+      "patient": "After one cigarette, I remembered that it did not have to mean I had ruined everything. I did not purchase a pack that evening. When the next choice came up, however, I was already exhausted and worked up, and I ended up smoking later. I did not reach out for help or work through a whole set of steps. I may not have thought of the next choice soon enough for it to make a difference. Seeing the first cigarette as one slip helped a bit because I did not immediately decide the entire effort was over, but it did not keep me from having the later cigarette.",
+      "stage": "active_lapse_checkpoint_review_and_appraisal"
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "active_lapse_checkpoint_review_and_appraisal_followup_1",
+      "stage": "active_lapse_checkpoint_review_and_appraisal",
+      "doctor": "What did you notice during the evening?",
+      "patient": "Trying to follow several steps would be too much when I am already worn out, and the moment was not right. The idea changed how I talked to myself about the first cigarette, but it did not change the rest of the evening."
+    },
+    {
+      "controller_key": "historical_plan_review",
+      "doctor": "Looking back, what did you learn from changing the after-meal transition, storing the cigarettes and lighter elsewhere, taking a private break at home, and having the option to contact your sister or partner, none of which is currently required?",
+      "exchange_id": "v4_e10",
+      "patient": "Putting the cigarettes and lighter somewhere else was easy enough and stopped the first mindless reach, but I still knew their location and went to get a cigarette when the urge became stronger. Changing what I did after a meal worked once and gave me a definite pause, yet I smoked later, so it did not seem to change the evening overall. A shower got me through one urge, although stopping for a break can feel like I am dodging work when I am already behind.",
+      "stage": "historical_plan_review"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "historical_plan_review_followup_1",
+      "stage": "historical_plan_review",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I do not want calls arranged in advance, people checking on me, or anyone else feeling responsible for whether I smoke."
+    },
+    {
+      "controller_key": "recent_episode_opening",
+      "doctor": "Take me through the setting and the first moments leading up to your most recent cigarette.",
+      "exchange_id": "v4_e12",
+      "patient": "I was at home after work by myself because my partner had a late shift. When I opened the laptop, there was a new work message about something that was already overdue. Several jobs were unfinished, and I had no idea which one to begin. I read the message over and over without doing anything. By then I was worn out, annoyed, and boxed in.",
+      "stage": "recent_episode_opening"
+    },
+    {
+      "controller_key": "recent_episode_body_emotion_and_meaning",
+      "doctor": "Being alone and tired with several unfinished tasks gave you no clear starting point, so describe what you felt just before getting the cigarette and what you expected it to provide.",
+      "exchange_id": "v4_e13",
+      "patient": "My shoulders had tightened, and there was tension across my chest. I felt as if everything was my responsibility even though I could not make myself begin. For a few minutes, I wanted to leave the whole problem behind. I cannot say whether the tight feeling or the urge to get away started first. Having a cigarette felt like permission to stop carrying everything for ten minutes. It gave me a definite pause and a reason to walk away from the work.",
+      "stage": "recent_episode_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "recent_episode_action_and_effect",
+      "doctor": "Describe how you obtained the cigarette and what changed, as well as what did not change, once you smoked it.",
+      "exchange_id": "v4_e14",
+      "patient": "The cigarettes and lighter were not next to the computer, but I knew exactly where I had put them and chose to go get one. No one gave it to me, and I had not consumed alcohol or used cannabis. My shoulders relaxed somewhat, and stepping outside helped me breathe and clear my head for a few minutes. The cigarette may have taken off some of the physical edge, but I was not completely calm. The work message, the deadline, everything unfinished, being alone, and not knowing where to begin were still waiting for me. None of the work had gone away.",
+      "stage": "recent_episode_action_and_effect"
+    },
+    {
+      "controller_key": "early_warning_signs_and_prior_coping",
+      "doctor": "Looking back from the earliest warning sign through the moment you smoked, tell me what you noticed and whether you used anything that had helped during a previous period without smoking.",
+      "exchange_id": "v4_e15",
+      "patient": "Not sleeping well had already set me up for a rough evening. I had put off answering the message, kept reading it again, and had started seeing a cigarette as the most obvious way to take a break. I did not shower or message my sister because I felt too far behind. On an earlier occasion, going outside and having some water helped for a short while. Messaging my sister also helped once, but I do not want her to feel in charge of whether I smoke.",
+      "stage": "early_warning_signs_and_prior_coping"
+    },
+    {
+      "controller_key": "other_contexts_and_unresolved_feasibility",
+      "doctor": "Update me on whether strong urges have appeared in other settings, including social or alcohol-related situations and any possible private smoke-free break at work.",
+      "exchange_id": "v4_e16",
+      "patient": "The worst urges still come after work when I am sitting with the laptop and cannot see a clear first step. There has not been a recent occasion involving smoking socially or around alcohol, so I do not know yet how that would go. I also have not checked whether work has a private place where I could take a break without smoking or whether I would even be allowed to do so. Right now, I do not know whether it would work there.",
+      "stage": "other_contexts_and_unresolved_feasibility"
+    },
+    {
+      "controller_key": "readiness_and_reasons",
+      "doctor": "Tell me what continues to pull you toward quitting and what leaves you doubtful about remaining free of cigarettes.",
+      "exchange_id": "v4_e17",
+      "patient": "I hate feeling tied to cigarettes. I would like to breathe better and spend less money. I still want to quit, but after a pressured workday or during a lonely, draining evening, a cigarette can seem like the quickest way to get away for a moment. When things line up badly, I doubt that I can keep going without smoking.",
+      "stage": "readiness_and_reasons"
+    },
+    {
+      "controller_key": "historical_nicotine_review",
+      "doctor": "For the medication history, please describe everything you have previously used to help with nicotine or quitting, the effects you noticed, and whether anything new has begun since our last visit.",
+      "exchange_id": "v4_e18",
+      "patient": "I wore a nicotine patch for about three days, but my skin became itchy and my dreams were extremely vivid. I used nicotine gum on two occasions, did not like how it tasted, and was unsure whether I was chewing it the right way. I have never tried lozenges or any prescription medicine for quitting. I have not started anything new.",
+      "stage": "historical_nicotine_review"
+    },
+    {
+      "controller_key": "formulation_and_patient_correction",
+      "doctor": "My understanding is that this is a partial recovery rather than a full return to your previous smoking level. A cigarette chiefly permits you to step away from responsibility and choices for a few minutes. It may soften some bodily tension, but it leaves the deadline, unfinished work, loneliness, and uncertainty untouched. Viewing the first cigarette as a lapse somewhat changed its meaning for you, but it did not consistently alter the next smoking choice. What would you change in that summary?",
+      "exchange_id": "v4_e19",
+      "patient": "You have most of it right. The late timing and being unable to choose a starting point are a big part of it, but being alone matters just as much as the work pressure. A cigarette does not settle me completely; it mostly lets me feel allowed to walk away. Asking my supervisor can work if it is early enough and I truly cannot decide what comes first, but not after I am already wound up or the hour is too late. The ideas we tried were not pointless, but they only suited certain moments and did not clearly change the whole problem.",
+      "stage": "formulation_and_patient_correction"
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "formulation_and_patient_correction_followup_1",
+      "stage": "formulation_and_patient_correction",
+      "doctor": "What did you notice afterward or the next day?",
+      "patient": "I still cannot tell how much of my poor sleep and slow thinking is connected to nicotine and how much is from quitting cannabis."
+    },
+    {
+      "controller_key": "upstream_strategy_explanation_and_offer",
+      "doctor": "Your correction is important: smoking permits an exit without fully calming you. During one genuine work-hours situation in the coming week, if two tasks are competing and you truly cannot determine which comes first, send one brief question through your normal work channel. If the hour is already too late or you are too worn out to ask, take one visible next action without writing a list or making an evening catch-up schedule, then leave the remaining uncertainty until the next work period. How does that plan sound to you?",
+      "exchange_id": "v4_e21",
+      "patient": "I can see the point because asking has helped when I caught the problem at the right time. I do not want it turned into a regular habit or something I am expected to do every time work gets difficult.",
+      "stage": "upstream_strategy_explanation_and_offer"
+    },
+    {
+      "controller_key": "proximal_cue_chain_offer_and_objection",
+      "doctor": "I will preserve that limited use of the work question. For the later smoking sequence, I would consider acting sooner, before the cigarette is in your hand. On one or two occasions when the exact situation occurs at home after work, the first sign would be repeatedly reading a message while beginning to move toward a cigarette. When it ended, you would return to the laptop only by choice and complete one visible work action without any expectation of finishing the evening's work.",
+      "exchange_id": "v4_e22",
+      "patient": "I do not want a new timed break at home or one more item to hold in my head when I am already exhausted. Listening to something could start feeling like a task that I have to perform properly. I also do not want to hide the cigarettes somewhere new again or promise that I will stop myself before the first one. Once I am wound up, I might not catch the warning soon enough.",
+      "stage": "proximal_cue_chain_offer_and_objection"
+    },
+    {
+      "controller_key": "material_revision_after_objection",
+      "doctor": "Your objection identifies the problem clearly: when you are exhausted, a timed activity may add pressure rather than create relief. At the next decision about a cigarette or buying a pack, simply recognize that moment as the next possible opening for change. This remains private and requires no supporter, observation by others, supplies, timer, movement or disposal of cigarettes, or daily repetition. It is neither a promise nor a pass-fail condition. How does that plan sound to you?",
+      "exchange_id": "v4_e23",
+      "patient": "I can remember that if it comes to me. I am willing to notice the next choice and tell you honestly what followed. I still cannot promise that I will stop after one cigarette, decide against buying a pack, or remember this every time. I am also okay with asking my supervisor once if a real question about which job comes first comes up early enough. I do not want either idea used to decide whether I passed or failed.",
+      "stage": "material_revision_after_objection"
+    },
+    {
+      "controller_key": "doctor_confirmation_and_boundaries",
+      "doctor": "We agree on two tightly limited active elements: one early question to your supervisor during one genuine instance of unclear work priority, and an optional opportunity to notice the next cigarette or pack-purchase decision after smoking. A workplace break remains unresolved because neither privacy nor permission has been confirmed. One lapse does not cancel the days when you did not smoke, although the smoking still deserves serious attention.",
+      "exchange_id": "v4_e24",
+      "patient": "Yes, that is what I need. Both pieces must stay small and specific, and whatever happens should not be judged as passing or failing.",
+      "stage": "doctor_confirmation_and_boundaries"
+    }
+  ],
+  "doctor_close": "Let us follow up in about one week. We will review separately whether a truly unclear work priority arose, whether you contacted your supervisor or took one visible next action, and what followed. We will also discuss any periods without smoking, any cigarettes smoked or packs bought, whether the optional next-decision point came to mind, and whether an earlier opening to interrupt the course became apparent. These two narrow steps are not a test of perfect quitting.",
+  "patient_close": "That seems fair to me. I can return and say what really happened without having to make it sound like a success."
+}

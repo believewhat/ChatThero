@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_2e6e95cf0a2912c9",
+  "profile_id": "pt_2e6e95cf0a2912c9",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_followup",
+      "stage": "opening_followup",
+      "doctor": "Tell me how smoking has gone since our last meeting and what happened with the small private steps we planned.",
+      "patient": "My smoking is about the same. I used the work steps twice, but the second time I only got through some of them. I took the water break once. None of it clearly reduced my smoking. Some parts helped, but doing them still took effort."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Please bring me up to date on your current smoking, including your most recent cigarette and whether you have intentionally tried to stop.",
+      "patient": "I smoked this morning before I came in. It is still around eight or ten cigarettes most days, with maybe twelve on a very hard workday. I do not keep an exact count. I have not gone a full day without smoking or made a deliberate attempt to quit."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "historical_smoking_timing",
+      "stage": "historical_smoking_timing",
+      "doctor": "How long after waking do you generally wait before having your first cigarette?",
+      "patient": "It is usually about forty-five minutes. On some weekends, I wait longer."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "work_plan_opportunity_review",
+      "stage": "work_plan_opportunity_review",
+      "doctor": "Walk me through each time the work situation came up and what you actually did.",
+      "patient": "It happened twice. On Tuesday, I kept rereading a client email and looking at the clock. I stopped opening the message over and over, marked it as something for today, and spent about fifteen minutes drafting part of my response. Then I returned to the rest of my work. On Thursday, something similar happened just before a meeting. I did not have fifteen minutes, so I sorted the email, realized I was waiting for information, and took it off my active screen. I stopped there."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "work_plan_target_effects",
+      "stage": "work_plan_target_effects",
+      "doctor": "What did you notice in the work problem and the urge to smoke during those two episodes?",
+      "patient": "Tuesday was clearer. I knew what to do next, and I quit watching the clock for a while. I still wanted a cigarette afterward, though, and I smoked later. On Thursday, noticing that I needed information helped me stop staring at the email. The urge did not leave, and I smoked later that afternoon."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "work_plan_burden_and_appraisal",
+      "stage": "work_plan_burden_and_appraisal",
+      "doctor": "How well did the work exercise fit into your day?",
+      "patient": "It was manageable, but I had to push myself to pause when I already felt behind. The fifteen minutes worked on Tuesday. If I had to do that every time, it would become one more job. Nothing seriously bad happened. It helped with the email, but I still wanted to smoke."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "work_plan_empathy",
+      "stage": "work_plan_empathy",
+      "doctor": "You adapted the exercise to the time available before Thursday's meeting. You began the step, although the situation did not allow you to carry it through.",
+      "patient": "That sounds fair. I did what I had time to do on Thursday. There was no room for the longer part."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "immediate_urge_plan_opportunity_review",
+      "stage": "immediate_urge_plan_opportunity_review",
+      "doctor": "Describe the occasion when you used the pack and water-break plan.",
+      "patient": "I picked one work period on Wednesday. The closed pack went into my bag instead of my jacket. When I noticed myself checking the time and reaching toward it, I walked for water and stayed away from the smoking area for about five minutes. When I came back, I stopped and chose what to do instead of immediately lighting one."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "immediate_urge_plan_outcome",
+      "stage": "immediate_urge_plan_outcome",
+      "doctor": "What happened to the urge and to your smoking after that walk?",
+      "patient": "Walking gave me an actual break from the screen, and the craving eased while I was moving. It came back at my desk, just not quite as strongly. I chose to smoke one cigarette. I did not do the same thing on another day. I learned something from trying it once, but I was not convinced that the pull had really changed."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "immediate_urge_plan_burden",
+      "stage": "immediate_urge_plan_burden",
+      "doctor": "How tolerable were the pack change and the five-minute walk?",
+      "patient": "The bag was fine, although remembering it was a little annoying. The walk did not make me feel trapped. I could handle it once in a chosen situation, but I would not do it for every cigarette or keep a record of them all."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "optional_cannabis_component",
+      "stage": "optional_cannabis_component",
+      "doctor": "What happened with the optional delay on the night when a cigarette followed cannabis?",
+      "patient": "I did not use it. It happened one evening, but I did not want to create a special nighttime routine. I kept everything the way it normally is and smoked afterward."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "plan_appraisal",
+      "stage": "plan_appraisal",
+      "doctor": "When you compare the three pieces, what was useful and what remained unchanged?",
+      "patient": "Stopping the rereading made the email easier to understand. The walk gave me a brief pause and took the edge off for a little while. I still smoked, and the craving kept coming back. I never used the cannabis delay."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "How did you make sense of the cigarettes you smoked after using the work or water steps?",
+      "patient": "I took it to mean that the steps had not changed much for me. I had never stopped smoking, so it did not feel like I had gone back to something."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "ordinary_language_clarification",
+      "stage": "ordinary_language_clarification",
+      "doctor": "That distinction is important. A lapse generally means smoking after a period of abstinence, while relapse refers to returning to regular smoking after stopping. Because you were still smoking and only inserted a pause into the usual pattern, these episodes were neither lapses nor a failed quit attempt. They indicate that the urge remained active after the steps.",
+      "patient": "Yes, that matches how it felt to me."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "current_withdrawal_review",
+      "stage": "current_withdrawal_review",
+      "doctor": "What happens for you when a couple of hours pass without a cigarette?",
+      "patient": "At around two hours, the craving starts bothering me again. I feel restless, my shoulders tense up, and I get snappy with people. I do not have panic. My sleep and appetite seem unchanged, and I have not noticed any major trouble concentrating."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "Tell me how the irritability has affected your daily functioning and safety.",
+      "patient": "I am still getting my work done and handling things at home. I snapped at my partner once and felt bad later, but I did not lose control. I have not thought about hurting myself or anyone else, and I am able to keep myself safe."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "historical_medication_check",
+      "stage": "historical_medication_check",
+      "doctor": "For the historical record, have you used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion since our last visit? We did not establish a medication or nicotine-replacement plan.",
+      "patient": "No. I have not used any of them since the last visit, and I have never used them in the past. There are no benefits, effects, or side effects to describe."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "concrete_recent_craving_chain",
+      "stage": "concrete_recent_craving_chain",
+      "doctor": "Please walk me through a recent urge that ended with smoking, starting with what was happening beforehand and continuing through the cigarette.",
+      "patient": "Late Saturday morning, I was home drinking coffee. Work was not involved, and nothing stressful was going on. My previous cigarette had been about two and a half hours earlier. I began tapping my foot, felt restless, and noticed my shoulders tightening. I was also slightly irritable, but there was no obvious reason. I basically thought, \"I need a cigarette so this will settle down.\" The pack was sitting on the counter. No one offered me one, and I had not been drinking alcohol. I lit a cigarette and smoked it outside."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "recent_chain_effects",
+      "stage": "recent_chain_effects",
+      "doctor": "What changed immediately after that cigarette, and what was still the same?",
+      "patient": "The nagging eased, and I could sit still again. I also got a short break. The chores were still waiting, though, and the cigarette did not make the day especially better. The same sort of craving returned later."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "recent_chain_warning_signs_and_coping",
+      "stage": "recent_chain_warning_signs_and_coping",
+      "doctor": "What did you first notice, and what ordinary behavior helped at any point?",
+      "patient": "I was moving around in my seat, looking at the time, and glancing at the pack on the counter. Getting water crossed my mind, but I smoked before waiting to see whether it would help. Later, I became busy washing dishes, and the craving faded for a while. Being occupied sometimes does that, but I usually smoke too quickly to find out."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "causal_uncertainty",
+      "stage": "causal_uncertainty",
+      "doctor": "How did that Saturday urge differ from the work-related episodes?",
+      "patient": "It seemed to come by itself. I was not escaping a particular problem. I cannot tell whether it was withdrawal or habit, but the restlessness and the timing after a couple of hours were familiar."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "other_interval_changes",
+      "stage": "other_interval_changes",
+      "doctor": "What other meaningful changes have you noticed since our previous meeting?",
+      "patient": "I have not seen a new pattern with alcohol or my usual routines. I have not paid enough attention to travel or social situations to say anything definite, and I do not want to start documenting everything. My health and day-to-day functioning seem unchanged."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "readiness_and_patient_appraisal",
+      "stage": "readiness_and_patient_appraisal",
+      "doctor": "Where does this experience leave you now in thinking about stopping smoking?",
+      "patient": "I still want more control. I hate arranging parts of my day around cigarettes. At the same time, I am hesitant. I can pause sometimes or get a work task unstuck, but that does not make me believe I could handle the cravings for an entire day. I am not ready to say that I am quitting."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "provisional_formulation",
+      "stage": "provisional_formulation",
+      "doctor": "I’d like to keep the next test focused and easy to remember. At the agreed cue, step away for the brief walk only if it is private, permitted, and easy to do. If the situation does not allow it, leave the step for that occasion. At our next conversation, we’ll review how well it fit and what happened afterward. Does that feel simple enough to test once or twice?",
+      "patient": "The difficulty is leaving for a walk, not the goal of the plan. In the situations where the urge actually happens, a step that only fits easy moments will not help enough."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "initial_planning_proposal",
+      "stage": "initial_planning_proposal",
+      "doctor": "I’d like to keep the next test focused and easy to remember. Use your normal work list to choose one doable action when the task starts to feel blocked. If the setting gets in the way, skip the plan that time instead of adding pressure. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Does that feel simple enough to test once or twice?",
+      "patient": "The work part sounds like a repackaged version of what I already did."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "material_revision",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. You’ve identified too many moving parts. Let’s keep only the most workable step. When work starts looping, choose one visible next task in your usual system and begin there. If it cannot be done safely in that moment, use no substitute and move on. We’ll use the next visit to decide whether this helped, added work, or needs replacing. How does that sound for the next week?",
+      "patient": "I could try choosing one visible next task in one work situation. If it feels like another duty, I will leave it that time rather than force it."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "shared_decision_keep_selected_plan",
+      "stage": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding another work task as the main plan, so I am leaving taking a walk out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "patient": "When I cannot leave what I am doing, I need an option that is still available."
+    },
+    {
+      "exchange_id": "v2_e28",
+      "controller_key": "review_plan",
+      "stage": "review_plan",
+      "doctor": "I’d like to keep the next test focused and easy to remember. Use your normal work list to choose one doable action when the task starts to feel blocked. If the situation does not allow it, leave the step for that occasion. At the next visit, we’ll look at whether the step fit the situation and what followed. Would that be realistic to try before we meet again?",
+      "patient": "That version makes sense to me—starting one concrete task without reorganizing everything. I would like to keep the plan at that size."
+    }
+  ],
+  "doctor_close": "We can stop at this point. Try the agreed step when the cue comes up. We’ll review the actual situation rather than judge the result.",
+  "patient_close": "I understand the plan. I’ll keep it to the small work action. I’ll tell you whether it felt natural or burdensome."
+}

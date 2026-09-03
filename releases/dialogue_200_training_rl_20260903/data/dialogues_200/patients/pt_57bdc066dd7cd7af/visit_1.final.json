@@ -1,0 +1,248 @@
+{
+  "patient_id": "pt_57bdc066dd7cd7af",
+  "profile_id": "pt_57bdc066dd7cd7af",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would you like us to work on today?",
+      "exchange_id": "v1_e01",
+      "patient": "I want to quit Dokha for good. I am still using it, though, and I need to understand why I keep returning to it.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_status_and_pattern",
+      "doctor": "Tell me about the most recent use and your usual pattern during the day.",
+      "exchange_id": "v1_e02",
+      "patient": "I last used at about eight-thirty this morning, before work. Most days it is three or four times. If I am being social, it can reach five, so the pattern varies.",
+      "stage": "current_status_and_pattern"
+    },
+    {
+      "controller_key": "dependence_timing",
+      "doctor": "How long are you usually awake before the first use?",
+      "exchange_id": "v1_e03",
+      "patient": "Usually only twenty or thirty minutes. It can be later if I am rushing, but it gets into my head soon after I wake up.",
+      "stage": "dependence_timing"
+    },
+    {
+      "controller_key": "other_tobacco_and_nicotine",
+      "doctor": "Besides Dokha, have you used any tobacco or nicotine products?",
+      "exchange_id": "v1_e04",
+      "patient": "No. Dokha is the only tobacco product I use, and I do not smoke cigarettes.",
+      "stage": "other_tobacco_and_nicotine"
+    },
+    {
+      "controller_key": "craving_and_delay_experience",
+      "doctor": "What is it like when you wait longer than usual before using?",
+      "exchange_id": "v1_e05",
+      "patient": "I get edgy and start wanting it. It is manageable, but my mind keeps going back to when I can use next. The feeling comes in waves, mostly late in the morning and after food. Using quiets it down for a while, and then it returns.",
+      "stage": "craving_and_delay_experience"
+    },
+    {
+      "controller_key": "withdrawal_mood_and_functioning",
+      "doctor": "What changes in you when you delay, and how much does it interfere with daily life?",
+      "exchange_id": "v1_e06",
+      "patient": "I become impatient and a little restless. I have to reread things because concentrating is harder while I wait. My sleep is generally fine while I am using, and I have not noticed an appetite change. Sometimes I feel tense, but it does not feel like severe anxiety or depression. I still handle work and things at home. I am just more likely to snap at people.",
+      "stage": "withdrawal_mood_and_functioning"
+    },
+    {
+      "controller_key": "daily_impact",
+      "doctor": "Where do you notice the greatest effect on your day?",
+      "exchange_id": "v1_e07",
+      "patient": "Mostly during breaks at work. I go outside with coworkers, and I use then. Home is easier, although my partner can tell when I am being short-tempered.",
+      "stage": "daily_impact"
+    },
+    {
+      "controller_key": "reason_for_quitting",
+      "doctor": "What is making this the right time to quit?",
+      "exchange_id": "v1_e08",
+      "patient": "I do not want a work break or the people around me deciding what I do. I worry about what will happen if this keeps going. Mostly, I want my choices to feel like mine again.",
+      "stage": "reason_for_quitting"
+    },
+    {
+      "controller_key": "prior_attempts",
+      "doctor": "What previous efforts have you made to stop?",
+      "exchange_id": "v1_e09",
+      "patient": "There was one proper attempt when I went about nine days without it. Before that, I stopped a couple of times, but only for a day or two.",
+      "stage": "prior_attempts"
+    },
+    {
+      "controller_key": "prior_abstinence_experience",
+      "doctor": "Going nine days required persistence. How did you experience that time?",
+      "exchange_id": "v1_e10",
+      "patient": "Those first few days were rough. I wanted Dokha badly and was irritable, and I slept poorly for maybe two nights. It eased after that. Still, being around people who were using kept bringing it back to mind.",
+      "stage": "prior_abstinence_experience"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What helped you continue during those nine days?",
+      "exchange_id": "v1_e11",
+      "patient": "Walking after meals helped. So did ordinary chewing gum and staying away from the smoking break for a bit. Sometimes I texted my brother when I wanted to use. That was useful on my own, but not so much when I was standing with everyone.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "prior_lapse_setting_and_experience",
+      "doctor": "Please walk me through the evening when the nine-day attempt ended, starting with what was happening before you used.",
+      "exchange_id": "v1_e12",
+      "patient": "It was after work on the ninth day, at a gathering with friends. There was no big incident. I was tired, most people were using, and I felt restless and slightly left out of the conversation. I wanted to share the break they were having. I honestly cannot tell whether the craving was strong or whether I mainly wanted to be part of things.",
+      "stage": "prior_lapse_setting_and_experience"
+    },
+    {
+      "controller_key": "prior_lapse_thought_and_access",
+      "doctor": "How did you come to accept the Dokha in that moment?",
+      "exchange_id": "v1_e13",
+      "patient": "I remember thinking, \"One will not make a difference.\" It seemed as though using would help me join in, and it did not feel like some major choice. A friend had prepared it and offered it directly. I had brought none of my own, but there it was. We had not been drinking alcohol; we were only sitting around talking.",
+      "stage": "prior_lapse_thought_and_access"
+    },
+    {
+      "controller_key": "prior_lapse_immediate_effect",
+      "doctor": "What did you notice immediately after accepting it?",
+      "exchange_id": "v1_e14",
+      "patient": "For a few minutes, I felt calmer and less separate from everyone. Talking seemed easier. I was still exhausted, though, and the work pressure was waiting for me the following day. It made that one moment easier without fixing anything.",
+      "stage": "prior_lapse_immediate_effect"
+    },
+    {
+      "controller_key": "prior_lapse_escalation",
+      "doctor": "What happened between that one use and your return to the previous routine?",
+      "exchange_id": "v1_e15",
+      "patient": "I used again before work the next morning. My Dokha and midwakh were still easy to get to. Then I thought I had already ruined the streak, so being strict seemed pointless. Within three or four days, I was using as usual again.",
+      "stage": "prior_lapse_escalation"
+    },
+    {
+      "controller_key": "warning_signs",
+      "doctor": "Looking back now, what signs suggested that the use might not stop with that evening?",
+      "exchange_id": "v1_e16",
+      "patient": "I still carried the tobacco and the equipment. People were messaging me to go out, and I kept telling myself it could be just one. I also quit texting my brother once I had used.",
+      "stage": "warning_signs"
+    },
+    {
+      "controller_key": "lapse_and_relapse_education",
+      "doctor": "Using once did not cancel the nine days you had completed. We can describe that first use as a lapse or slip. A relapse is the broader return toward the old regular pattern. The lapse was important, but the next-morning use and the continued use afterward were what reestablished the routine.",
+      "exchange_id": "v1_e17",
+      "patient": "I see the difference. At the time, I took the first use to mean I had blown everything, so I just kept going.",
+      "stage": "lapse_and_relapse_education"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "Have you ever used nicotine replacement or prescription quit-smoking medication during an attempt?",
+      "exchange_id": "v1_e18",
+      "patient": "No. The gum I chewed was ordinary gum. I have never tried a nicotine patch, nicotine gum, lozenges, varenicline, or bupropion. I did not want medication, so there were no medication effects or side effects.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "current_episode_reconstruction",
+      "doctor": "Now take me through your use this morning from the beginning of the break.",
+      "exchange_id": "v1_e19",
+      "patient": "I had been dealing with messages and was ready to get away from my desk. During the break, a coworker came over with Dokha and offered it. I said yes, and the whole thing happened quickly.",
+      "stage": "current_episode_reconstruction"
+    },
+    {
+      "controller_key": "current_episode_pressure_and_effect",
+      "doctor": "Describe what you wanted from that break and what using actually changed.",
+      "exchange_id": "v1_e20",
+      "patient": "I mostly wanted to avoid the weirdness of refusing. Going out with them made me feel included. Work had me tense, but it was not some major crisis. The Dokha settled me down, removed the urge for a little while, and made me feel part of the group. The messages and unfinished work were exactly where I had left them.",
+      "stage": "current_episode_pressure_and_effect"
+    },
+    {
+      "controller_key": "social_access_context",
+      "doctor": "How does Dokha usually become available in the situations where declining is difficult?",
+      "exchange_id": "v1_e21",
+      "patient": "Usually through coworkers or friends. Somebody tends to have it, and saying no can feel as if I am making a statement. My partner does not use, which makes being at home simpler.",
+      "stage": "social_access_context"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Given how disappointed and embarrassed you have felt, have you had any thoughts of harming yourself or any concern that you could not remain safe?",
+      "exchange_id": "v1_e22",
+      "patient": "No. I am disappointed in myself, but I feel safe. I have not thought about hurting myself.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "assessment_check",
+      "doctor": "What important part of your use or previous efforts have we not covered?",
+      "exchange_id": "v1_e23",
+      "patient": "Maybe the difference between being alone and being with people. On my own, there is a real physical pull. With friends, I am often trying not to make things uncomfortable. Sometimes I cannot tell where one ends and the other begins.",
+      "stage": "assessment_check"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "Let me organize what I have heard. Waiting brings craving waves, irritability, mild restlessness, and reduced concentration, but you are still functioning at work and home. Using chewing tobacco briefly increased calm and social ease, but it did not resolve fatigue or work stress. I think both nicotine craving and social cues are involved, while stress may be less central than it first appears. What needs correcting in that summary?",
+      "exchange_id": "v1_e24",
+      "patient": "Most of it fits. I would put not wanting things to feel awkward, and wanting to share the break, ahead of work stress. When nobody else is around, it feels more like craving and habit. That is the main correction.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "That correction is important. My current understanding has two linked pathways. In social settings, an offer, the wish to belong, and discomfort with refusing carry the most weight. When you are alone, particularly late in the morning and after meals, the physical craving and familiar routine appear more prominent. The earlier lapse progressed because the Dokha and midwakh remained available and because one use came to mean that the quit was over. What would you change in that summary?",
+      "exchange_id": "v1_e25",
+      "patient": "Yes, that separation helps. I just do not want the part with other people reduced to stress, because that is not how it feels.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "behavioral_options_introduced",
+      "doctor": "I agree. I recommend one coordinated behavioral plan with different responses for the two settings we identified. The social part will interrupt the offer-and-accept moment while preserving as much of the break as you want. The private part will address craving and easy access when you are alone. It will not require medication or a nicotine product. I will make the steps specific, and you can tell me where they do not suit you.",
+      "exchange_id": "v1_e26",
+      "patient": "The part with people is where I usually get stuck. I still need something simple for the physical pull too.",
+      "stage": "behavioral_options_introduced"
+    },
+    {
+      "controller_key": "initial_social_plan",
+      "doctor": "For the social part, my first recommendation is to speak privately before the first high-risk break with one coworker you regularly see, or with the host of a gathering. You could still join the break or conversation, but you would stand away from the place where it is being prepared or used whenever possible. We would review the result after one week and adjust it during the first two weeks if necessary. How does that recommendation sit with you?",
+      "exchange_id": "v1_e27",
+      "patient": "I do not like the idea of telling people at work that I am quitting. They might start watching me. Moving away could make me stand out even more, and sometimes I cannot leave that area during a work break.",
+      "stage": "initial_social_plan"
+    },
+    {
+      "controller_key": "social_plan_material_revision",
+      "doctor": "Those are significant fit problems, so I am removing the advance announcement and any dependence on a coworker or host. The revised recommendation stays private. For the first high-risk work break, use a quieter or neutral place when one is available, without explaining why. Leaving the Dokha-centered part of a break or gathering is a reasonable boundary, not a failure. What is your reaction to this revision?",
+      "exchange_id": "v1_e28",
+      "patient": "That suits me better. I would rather quietly take the first break somewhere else than announce anything. If someone offers, I can try the short answer. I cannot promise that I will feel okay staying there afterward.",
+      "stage": "social_plan_material_revision"
+    },
+    {
+      "controller_key": "social_plan_scope_and_review",
+      "doctor": "You are not being asked to make that promise. During the first seven days, use the plan for the first work break and for any relevant social gathering. We will review whether the first tested break occurred without accepting Dokha, whether you completed at least one break without it, whether repeated offers became less frequent, and whether you retained some social contact without added monitoring, conflict, or isolation. How does that plan sound to you?",
+      "exchange_id": "v1_e29",
+      "patient": "I can work with that. I am willing to test the first break, provided I can still leave if it gets too uncomfortable.",
+      "stage": "social_plan_scope_and_review"
+    },
+    {
+      "controller_key": "alone_craving_plan",
+      "doctor": "For craving when you are alone, I recommend using the response that already helped during your nine-day effort. When the first late-morning wave or an after-meal wave begins, treat it as a temporary physical urge rather than a command. At times when walking is not possible, leave the usual use location and chew ordinary gum for about ten minutes. Then return to the next normal task even if some craving remains. How workable does that sound?",
+      "exchange_id": "v1_e30",
+      "patient": "Walking is realistic when I am alone. At work, I cannot always get away, so I would need the gum option. I also do not want to spend the day tracking every urge.",
+      "stage": "alone_craving_plan"
+    },
+    {
+      "controller_key": "alone_craving_plan_boundaries",
+      "doctor": "Then ordinary gum combined with leaving the usual use spot will be the work fallback, and there will be no detailed diary. For seven days, use one response for the first late-morning craving wave and after each meal. If the response is unavailable when the craving occurs, walking is physically unsuitable, easy access continues to make use automatic, or the plan begins to feel like a perfectionistic duty, we will revise the timing, access arrangement, walking context, or fallback rather than add more demands. How does that plan sound to you?",
+      "exchange_id": "v1_e31",
+      "patient": "That is more realistic. I can chew ordinary gum when walking is not possible, and I am relieved that I do not have to keep a full diary.",
+      "stage": "alone_craving_plan_boundaries"
+    },
+    {
+      "controller_key": "lapse_recovery_plan",
+      "doctor": "We also need a recovery step in case one use occurs. It would not be harmless, but it would not prove that the entire effort was over. We would call it one lapse. Stop after that use, do not obtain or carry the next supply, and move any remaining Dokha and the midwakh out of immediate reach where safe. You may text your brother because that helped when you were alone before, but it remains optional. How does that plan sound to you?",
+      "exchange_id": "v1_e32",
+      "patient": "I am willing to try it for one week. I can begin with changing the first work break and walking after meals. I am not sure I will handle every situation.",
+      "stage": "lapse_recovery_plan"
+    },
+    {
+      "controller_key": "limited_acceptance_and_review",
+      "doctor": "You do not need to guarantee every situation. Your commitment is limited to changing the setting of the first work break without announcing your quit, giving one brief refusal if offered Dokha, reducing immediate access where safe, and using either the walk or the ordinary-gum-and-location response for selected physical craving waves. At review, I will evaluate the social-break result separately from the alone-craving result. What stands out to you about what happened?",
+      "exchange_id": "v1_e33",
+      "patient": "That feels fair. I can give it a try without deciding that one hard break has ruined the entire week.",
+      "stage": "limited_acceptance_and_review"
+    },
+    {
+      "controller_key": "poor_fit_and_recovery_boundaries",
+      "doctor": "Exactly. If a lapse happens, the brief review will cover only the setting, any offer, the immediate effect, and the next point of access. It should not become exhausting record-keeping or self-attack. I will pay attention if access remains easy, you obtain the next supply, the plan is dropped, or the lapse is concealed or used as permission to continue. Those outcomes would tell us to simplify or revise the recovery steps, not to assign blame. Whenever part of the plan fits poorly, we will change its timing, setting, support, or fallback rather than treat the problem as a personal failure.",
+      "exchange_id": "v1_e34",
+      "patient": "I understand. I will try this limited plan, but I am not saying that I can manage every craving or feel comfortable in every group.",
+      "stage": "poor_fit_and_recovery_boundaries"
+    }
+  ],
+  "doctor_close": "For the first week, the plan is to change the setting of the first high-risk work break without making a public announcement, use the brief boundary if someone offers Dokha, reduce immediate access to the Dokha and midwakh where it is safe, and respond to physical craving with the after-meal walk or the ordinary-gum-and-location fallback. If one use occurs, stop with that use and resume the plan later that same day rather than waiting for a new week or a fresh quit date. We will meet again in about a week and review the social-break outcome separately from what happened with cravings when you were alone.",
+  "patient_close": "That seems reasonable. I can try it for a week without promising that every group will feel comfortable or that I will manage every situation."
+}

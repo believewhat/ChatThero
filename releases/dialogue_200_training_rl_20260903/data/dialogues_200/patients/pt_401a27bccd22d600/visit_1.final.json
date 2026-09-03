@@ -1,0 +1,318 @@
+{
+  "patient_id": "pt_401a27bccd22d600",
+  "profile_id": "pt_401a27bccd22d600",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would be useful for us to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "I vape now. I want to see if I can stop myself during one urge without keeping track of everything.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "why_now",
+      "doctor": "You want to look closely at one moment, not turn the entire day into a record. What would make this visit worthwhile?",
+      "exchange_id": "v1_e02",
+      "patient": "Just go through one recent time and help me try something small. No counting the whole day.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "Before we go further, where do things stand with vaping right now?",
+      "exchange_id": "v1_e03",
+      "patient": "I'm still vaping.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_amount",
+      "doctor": "What have you noticed about how often you vape on structured days compared with days off?",
+      "exchange_id": "v1_e04",
+      "patient": "Honestly, I don't know. I haven't counted either one, and those days don't seem to go the same way.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "sustain_help",
+      "doctor": "The amount is unclear, though the two kinds of days feel different. What keeps vaping appealing to you?",
+      "exchange_id": "v1_e05",
+      "patient": "Mostly, it's right there and I'm used to reaching for it. I don't want to pretend it has some deeper benefit when I really don't know.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "sustain_story",
+      "doctor": "Tell me about an ordinary moment when that easy, familiar reach happens.",
+      "exchange_id": "v1_e06",
+      "patient": "On a loose day, I might be sitting at the table doing my usual leisure thing. Grabbing it fits in without stopping anything. Whether that's the reason—I can't say.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "most_reluctant",
+      "doctor": "What are you most unwilling to take on as part of changing this?",
+      "exchange_id": "v1_e07",
+      "patient": "Counting every time. Or setting some huge rule for the entire day. I don't want either of those.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_cost",
+      "doctor": "What concerns you about changing even a single vaping moment?",
+      "exchange_id": "v1_e08",
+      "patient": "It could make the day harder than it already feels. My energy is low, and I'm not convinced yet that extra effort would pay off.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "future",
+      "doctor": "That added effort matters, especially with low energy. What would you hope to get from one small attempt?",
+      "exchange_id": "v1_e09",
+      "patient": "I'd like one urge to pass without vaping. And maybe learn something, but not make a project out of my day.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "double_reflection",
+      "doctor": "The ease of reaching for it is something you value, and you also want one opportunity to interrupt that reach.",
+      "exchange_id": "v1_e10",
+      "patient": "Yeah. I don't hate how easy it is. I just want to see if I can catch myself once.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "clarify_contradiction",
+      "doctor": "How are 'easy' and a clear opportunity to interrupt it different for you?",
+      "exchange_id": "v1_e11",
+      "patient": "Easy only means I can grab it without thinking. It doesn't mean I know it helps. A clear chance would be at the table—my hand starts going for it, and I move my body once instead.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "history_current_cue_start",
+      "doctor": "When did that table-and-reaching pattern begin to stand out to you?",
+      "exchange_id": "v1_e12",
+      "patient": "I started noticing it after I got this device recently. I couldn't give you an exact date.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "history_current_cue_change",
+      "doctor": "What has become more noticeable since then?",
+      "exchange_id": "v1_e13",
+      "patient": "It stands out more when I'm sitting around doing something for leisure, especially on days with less structure. That's just what I've seen. I don't know why.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "current_pattern",
+      "doctor": "So the pattern became noticeable after you recently got the device. It stands out during seated leisure and more on loosely structured days, though that does not establish the reason you vape. Have I got that right?",
+      "exchange_id": "v1_e14",
+      "patient": "Mostly. I do vape in some of those sitting-down moments. I still don't know how often overall, and my structured days look different from my days off.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_1",
+      "doctor": "Walk me through one structured-day occasion when you notice your hand reaching.",
+      "exchange_id": "v1_e15",
+      "patient": "Those days start earlier and run more by the clock. Later, I may sit at the table for leisure and catch my hand moving toward the device. I couldn't tell you the exact time or what the urge means.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_2",
+      "doctor": "Describe another recent occasion that you remember well.",
+      "exchange_id": "v1_e16",
+      "patient": "It was a day off. The timing was loose, meals weren't set, and I was at the table doing something for leisure. I felt the urge and vaped. I don't know if the loose schedule had anything to do with it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "select_event",
+      "doctor": "I'd like to examine that more recent day-off episode while keeping the structured-day example separate. How does that sound?",
+      "exchange_id": "v1_e17",
+      "patient": "That's fine. The day-off table one is easier because I remember what happened in order.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_before",
+      "doctor": "What was going on immediately before the urge showed up?",
+      "exchange_id": "v1_e18",
+      "patient": "I was sitting at the table with my usual leisure activity. The device was close by. I don't remember the time.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_1",
+      "doctor": "What was the first thing you became aware of?",
+      "exchange_id": "v1_e19",
+      "patient": "The urge, then my hand heading toward the device. I don't really know what was behind it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_2",
+      "doctor": "What happened next?",
+      "exchange_id": "v1_e20",
+      "patient": "I grabbed it and vaped. I didn't keep track of how much.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_effect",
+      "doctor": "What, if anything, seemed different after you vaped?",
+      "exchange_id": "v1_e21",
+      "patient": "Nothing I can clearly point to. I can't separate the urge itself from what I thought vaping might do.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "The order is clear: you noticed the urge, your hand moved, you picked up the device, and you vaped. What vaping did for you in that moment remains uncertain.",
+      "exchange_id": "v1_e22",
+      "patient": "Right. I remember my actions. I don't know what I was getting from it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_after",
+      "doctor": "What did you do once you had vaped?",
+      "exchange_id": "v1_e23",
+      "patient": "I went back to what I'd been doing. I didn't check the clock or count anything.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "recent_skip",
+      "doctor": "Tell me about a recent urge that passed without you vaping.",
+      "exchange_id": "v1_e24",
+      "patient": "There was another one recently. I stood up, did a short gentle stretch, and then the urge was gone. Maybe the stretch mattered, maybe not. I can't be sure.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "In the day-off table episode, the device was nearby, you noticed the urge and the reach, and you vaped before any plan existed. That was a baseline episode, not a failed attempt at a strategy. You could not identify a clear change afterward and returned to your leisure activity. Separately, in a setting we have not established, you stood up, stretched briefly, and did not vape as the urge ended. The movement may have interrupted the sequence, but one episode cannot tell us that it caused the urge to pass. The exact timing, amount used, and reason for vaping are still unknown. What needs correcting?",
+      "exchange_id": "v1_e25",
+      "patient": "No, that's about all I know. I vaped at the table, and the other time the urge went away after I stretched. The time, amount, and reason—I don't have those.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "patient_elaboration",
+      "doctor": "We can work from those observations without assigning a cause that the evidence does not support.",
+      "exchange_id": "v1_e26",
+      "patient": "Good. I want to see what happens if I move before I grab it. I don't need to explain the whole thing.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "How willing are you to try that during one seated occasion?",
+      "exchange_id": "v1_e27",
+      "patient": "Once, yes. As long as it doesn't become something I'm supposed to do for every urge.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What is your rough idea for that one occasion?",
+      "exchange_id": "v1_e28",
+      "patient": "Maybe I could scoot or sit differently when my hand starts going for the device. Then I'd choose what to do.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "What limit would keep that manageable?",
+      "exchange_id": "v1_e29",
+      "patient": "One shift, that's it. Not a routine with several steps. I move once and then decide.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "scope_preference",
+      "doctor": "What scope feels acceptable to you?",
+      "exchange_id": "v1_e30",
+      "patient": "One sitting-down moment. I don't want this covering the whole day or making me count.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "What outcome matters in that selected moment?",
+      "exchange_id": "v1_e31",
+      "patient": "Making it through the urge without vaping. I'd also see what happened after I moved.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "May I give you a specific recommendation based on the episode you described?",
+      "exchange_id": "v1_e32",
+      "patient": "Sure, if it stays simple and only applies to that one moment.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "I recommend using one change of seated position at the start of the reach. The reaching movement is something you can observe even though the urge's cause is unknown, and changing position is already available to you without adding a long routine. After shifting once, you remain free to vape or not. This can show what happened when the immediate sequence was altered, but it will not prove why you wanted to vape. What is your reaction?",
+      "exchange_id": "v1_e33",
+      "patient": "That sounds reasonable. When I catch the reach, I move once and then decide. I can do that without claiming I know why the urge came.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_concern_1",
+      "doctor": "What could make the starting point hard to recognize?",
+      "exchange_id": "v1_e34",
+      "patient": "Just saying 'when I have an urge' is too fuzzy. I need something obvious that doesn't require me to figure out what I'm feeling.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_revision_1",
+      "doctor": "Then the cue should be the movement you can see: while you are seated at the table, the moment your hand begins going toward the device, change position once. You do not need to identify or name a feeling. How does that version fit?",
+      "exchange_id": "v1_e35",
+      "patient": "Using my hand makes more sense. Still, I might realize what's happening too late. And if I'm low on energy, even moving in the chair could feel like work.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "shared_decision_keep_selected_plan",
+      "doctor": "We already have body-focused exercises as the main plan, so I am leaving using a timed pause out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "exchange_id": "v1_e36",
+      "patient": "On the days when work takes everything I have, I need something I can begin without organizing the whole problem.",
+      "stage": "shared_decision_keep_selected_plan"
+    },
+    {
+      "controller_key": "medium_revision_2",
+      "doctor": "We'll leave the timer out. The only action is one position change when you notice the reach, followed by your choice right then.",
+      "exchange_id": "v1_e37",
+      "patient": "Yes, no timer. I can move once and choose from there.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_concern_3",
+      "doctor": "I also do not want to replace a full-day count with a daily vaping log. What would reviewing this begin to feel like if it became too much?",
+      "exchange_id": "v1_e38",
+      "patient": "If I had to log vaping every day, the whole day would get wrapped up in it. Then I'd lose the point of looking at this one time.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_revision_3",
+      "doctor": "Then no daily log will be part of the plan. For one selected episode, the review question will be whether you got through that urge without vaping.",
+      "exchange_id": "v1_e39",
+      "patient": "Okay. One time, one question afterward. I don't have to record the rest of the day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Walk me through the exact version you would carry out.",
+      "exchange_id": "v1_e40",
+      "patient": "I'll be sitting at the table. When my hand starts toward the device, I'll change how I'm sitting once, then choose. I'll notice whether I got past the urge without vaping or vaped anyway.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to prevent that first movement?",
+      "exchange_id": "v1_e41",
+      "patient": "I may not catch it until the device is already in my hand. Or I may be too low on energy to bother shifting.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you notice only after picking up the device, or lack the energy to move, then the position shift simply did not start in that episode; it does not erase the whole effort. What would you be willing to bring back from that situation?",
+      "exchange_id": "v1_e42",
+      "patient": "I could just tell you what happened later. I don't want to add a timer or start logging every day because I missed it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Say the sequence once in your own words, beginning with the cue.",
+      "exchange_id": "v1_e43",
+      "patient": "I'm at the table, my hand begins going for the device, I shift in my seat once, and then I see if I can keep going without vaping.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "State the version you are choosing for us to review.",
+      "exchange_id": "v1_e44",
+      "patient": "I'll use one seated moment on a day off—not every urge. What matters is whether I make it through that urge without vaping.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You've chosen one small experiment during a seated moment on a day off. When you see your hand begin moving toward the device, you'll change your seated position once and then make your usual choice. Because we do not yet know what drives the urge, this changes only the immediate sequence without assuming a cause. There is no timer, daily log, or rule for the rest of the day. We'll review whether you got through the selected urge without vaping and what you noticed.",
+  "patient_close": "I'll give it a try during one day-off table moment. I might not catch my hand soon enough, but I'm willing to try once."
+}

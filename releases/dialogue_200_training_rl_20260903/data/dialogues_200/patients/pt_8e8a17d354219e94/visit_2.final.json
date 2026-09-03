@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_8e8a17d354219e94",
+  "profile_id": "pt_8e8a17d354219e94",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_interval_review",
+      "doctor": "Catch me up on what has happened with regular cigarettes, vaping, and difficult workdays since our last visit.",
+      "exchange_id": "v2_e01",
+      "patient": "I have not started smoking cigarettes regularly again. I did smoke one cigarette on a bad late workday a few weeks ago, although I do not remember the date. I stopped after about half, and it did not lead back to daily cigarettes. I still vape most days, and those work situations can make me want a quick way out.",
+      "stage": "opening_interval_review"
+    },
+    {
+      "controller_key": "current_vaping_pattern",
+      "doctor": "What has your vaping pattern looked like recently?",
+      "exchange_id": "v2_e02",
+      "patient": "Most days, it is three or four brief sessions. A really rough workday can push it to five or six.",
+      "stage": "current_vaping_pattern"
+    },
+    {
+      "controller_key": "withdrawal_symptoms",
+      "doctor": "What happens when you go longer than usual without vaping?",
+      "exchange_id": "v2_e03",
+      "patient": "It stays on my mind more, mainly in the afternoon, and I can get somewhat irritable. I do not feel shaky or ill. I am sleeping fine, and my focus is mostly all right. My appetite is about the same. I sometimes snack under work stress, but that is not new.",
+      "stage": "withdrawal_symptoms"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How have you been functioning and feeling about your safety during high-pressure days?",
+      "exchange_id": "v2_e04",
+      "patient": "I am getting my work done and handling the rest of the day. Late in the day, I can be distracted and annoyed, but I am still functioning. I feel safe. I have not thought about hurting myself or anybody else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "medication_and_nicotine_aid_review",
+      "doctor": "Have you made any changes involving a nicotine aid or cessation medication since our last appointment?",
+      "exchange_id": "v2_e05",
+      "patient": "No, I have not started or retried anything. My whole experience with nicotine gum is still two pieces on separate occasions. I disliked the taste and did not notice much from it, although that was barely a trial. I have never used a nicotine patch or lozenge, and I have never taken varenicline or bupropion.",
+      "stage": "medication_and_nicotine_aid_review"
+    },
+    {
+      "controller_key": "immediate_cue_opportunities",
+      "doctor": "Tell me about the times nicotine suddenly became easy to reach.",
+      "exchange_id": "v2_e06",
+      "patient": "It happened in two different ways. One day, I was alone at my desk, reading the same email again, and I noticed my hand going toward the vape. On another late day, I went outside and a coworker offered me a cigarette.",
+      "stage": "immediate_cue_opportunities"
+    },
+    {
+      "controller_key": "desk_cue_steps_and_effect",
+      "doctor": "What did you do after you caught yourself reaching at the desk?",
+      "exchange_id": "v2_e07",
+      "patient": "The vape was zipped inside my work bag. Once I noticed what I was doing, I got up and spent a few minutes away from the screen. I vaped after the break, but I made a choice instead of grabbing it without thinking. Getting away from the desk broke up that automatic motion.",
+      "stage": "desk_cue_steps_and_effect"
+    },
+    {
+      "controller_key": "social_offer_steps_and_effect",
+      "doctor": "What happened when your coworker offered you the cigarette?",
+      "exchange_id": "v2_e08",
+      "patient": "I took it. Everything happened quickly, and saying no felt awkward because I did not want to explain myself. I smoked around half of it. I did not step away first or take a separate break.",
+      "stage": "social_offer_steps_and_effect"
+    },
+    {
+      "controller_key": "immediate_cue_appraisal",
+      "doctor": "At the desk, you completed the bag-and-break sequence and interrupted the automatic reach, even though you later chose to vape. During the sudden offer, the social response never got started before you accepted the cigarette. How did those two situations feel in practice?",
+      "exchange_id": "v2_e09",
+      "patient": "The bag was easy enough at my desk, and leaving the screen helped. The offer was different. I hardly had time to think, and even a simple refusal felt uncomfortable. So the desk part was useful, but it did not help me once someone was already holding out a cigarette.",
+      "stage": "immediate_cue_appraisal"
+    },
+    {
+      "controller_key": "work_pressure_opportunities",
+      "doctor": "When did you first notice the work pressure building on those days?",
+      "exchange_id": "v2_e10",
+      "patient": "I saw it starting on both days. On the desk day, I used my task list. On the other day, I was already badly behind and had missed lunch, so I kept going until I went outside without using those work steps.",
+      "stage": "work_pressure_opportunities"
+    },
+    {
+      "controller_key": "work_pressure_steps_and_effects",
+      "doctor": "Walk me through how you used the task list and what you noticed afterward.",
+      "exchange_id": "v2_e11",
+      "patient": "I wrote down one thing to do next and one thing that could wait. I spent about fifteen minutes on the next item, then got away from the screen for a short break. The project did not feel like one giant unfinished mess anymore. There was still plenty left, but I was not as stuck, and reaching for the vape was less automatic.",
+      "stage": "work_pressure_steps_and_effects"
+    },
+    {
+      "controller_key": "work_pressure_nonuse_and_burden",
+      "doctor": "What stopped you from using the work steps on the second day?",
+      "exchange_id": "v2_e12",
+      "patient": "I could have used them, but I did not. I was tired and hungry, and writing anything down sounded like one more job. The deadline seemed real, so I just kept working instead of choosing a next step. I need the plan to stay simple and flexible.",
+      "stage": "work_pressure_nonuse_and_burden"
+    },
+    {
+      "controller_key": "work_pressure_appraisal",
+      "doctor": "The work sequence helped when you began it early, but it was not started once hunger and overload were already high. What is your overall view of its fit?",
+      "exchange_id": "v2_e13",
+      "patient": "Early in the buildup, it was helpful and did not make anything worse. If I wait until I am exhausted and hungry, it starts to feel like paperwork. I do not want it turning into an extra chore at the worst point of the day.",
+      "stage": "work_pressure_appraisal"
+    },
+    {
+      "controller_key": "lapse_recovery_use",
+      "doctor": "After you had smoked part of the cigarette, what did you do next?",
+      "exchange_id": "v2_e14",
+      "patient": "I put it out after about half and did not take another cigarette. I did not buy a pack. Then I ate, went for a walk, and texted my friend. I did not stop to figure out the first warning sign right away, but I went back over it later that same day.",
+      "stage": "lapse_recovery_use"
+    },
+    {
+      "controller_key": "lapse_recovery_effect",
+      "doctor": "You used most of the recovery plan, with the cue review delayed until later that day. You also reached the main recovery result by preventing one cigarette from becoming continued or regular smoking. What happened through the rest of the evening?",
+      "exchange_id": "v2_e15",
+      "patient": "I did not smoke another cigarette, and afterward I went back to not smoking them regularly. I did vape later that night. The food, walk, and text helped me avoid buying a pack or smoking all evening. They helped after the cigarette, but they did not stop that first one, and the work problem has not disappeared.",
+      "stage": "lapse_recovery_effect"
+    },
+    {
+      "controller_key": "recent_lapse_sequence",
+      "doctor": "Take me back to the earliest change you remember before you went outside that day.",
+      "exchange_id": "v2_e16",
+      "patient": "I was working late by myself with a project that was not finished. I had missed lunch and kept rereading an email about the delay. I felt boxed in at my desk and had already been thinking that I needed to get away. At the time, I did not see that thought as a warning.",
+      "stage": "recent_lapse_sequence"
+    },
+    {
+      "controller_key": "recent_lapse_body_emotion_and_meaning",
+      "doctor": "What was going on for you as the need to leave the desk grew?",
+      "exchange_id": "v2_e17",
+      "patient": "My shoulders felt tight, and I was wound up and overloaded, though I was not panicking. I wanted five minutes away from the desk. I was not thinking about becoming a regular smoker again. I just wanted to feel allowed to stop and go somewhere else.",
+      "stage": "recent_lapse_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "recent_lapse_access_and_action",
+      "doctor": "How did the cigarette enter the situation, and what else was happening around you?",
+      "exchange_id": "v2_e18",
+      "patient": "A coworker came outside and offered it to me. I paused, then took it and smoked about half. Alcohol, a party, and cannabis were not part of that day.",
+      "stage": "recent_lapse_access_and_action"
+    },
+    {
+      "controller_key": "recent_lapse_immediate_effect_and_limits",
+      "doctor": "What changed during those few minutes, and what remained unchanged when they were over?",
+      "exchange_id": "v2_e19",
+      "patient": "Stopping work and standing outside took the tension down a little for a few minutes. I would not say the cigarette itself calmed me. The project was still late, I was still hungry, and the email had not gone anywhere. Mostly, it let me feel that I could pause. It did nothing for the actual work or the missed food.",
+      "stage": "recent_lapse_immediate_effect_and_limits"
+    },
+    {
+      "controller_key": "lapse_classification",
+      "doctor": "I’d describe this as a lapse rather than a relapse. One cigarette occurred, but regular cigarette smoking did not resume. Does that distinction match what happened?",
+      "exchange_id": "v2_e20",
+      "patient": "Yes, that matches. I do not want to shrug it off, because the same kind of day could catch me again. Still, I did not return to smoking cigarettes every day.",
+      "stage": "lapse_classification"
+    },
+    {
+      "controller_key": "underlying_pressure_and_uncertainty",
+      "doctor": "What feels most certain about the pressure that built that day, and what remains hard to sort out?",
+      "exchange_id": "v2_e21",
+      "patient": "I know I was hungry, alone with unfinished work, stuck, and desperate for a break. A cigarette became available, and my vape is usually easy to reach too. There is some craving, but it does not feel overwhelming. I cannot tell what matters most from day to day. It could be the craving, the routine, the hunger, being alone, or simply having nicotine nearby. I may be blending together parts of several stressful days.",
+      "stage": "underlying_pressure_and_uncertainty"
+    },
+    {
+      "controller_key": "prior_plan_appraisal_off_table_ack",
+      "doctor": "You have already been clear that the option involving adding another work task does not fit, so I am taking it off the table. What does the next step need to be like instead?",
+      "exchange_id": "v2_e22",
+      "patient": "During the hardest work moments, the next option needs fewer moving parts.",
+      "stage": "shared_decision_after_prior_rejection"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "There are still things we do not know, so we can keep the next review focused. We’ll look at whether the plan came up, what you tried, what happened with smoking, and what got in the way. What needs correcting in that summary?",
+      "exchange_id": "v2_e23",
+      "patient": "Most of it fits. I did manage the closed-bag idea once, and I do not want that overlooked. What caught me was the fast cigarette offer after the work pressure had already become intense. I still cannot say whether hunger or craving mattered more. Also, I do not see the vape as the entire problem.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "We have ruled out adding another work task. Rather than keep offering new steps, what does a workable plan need to protect?",
+      "exchange_id": "v2_e24",
+      "patient": "After seeing which ideas did not fit, the plan needs to be easy to revise if it does not fit.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "work_plan_targets_and_limits",
+      "doctor": "A smaller plan fits what you described better. At the first stuck point, open the work tool you already use and start one clearly defined action. If the step is not practical or safe, skip it rather than force it. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Would that be realistic to try before we meet again?",
+      "exchange_id": "v2_e25",
+      "patient": "I need that limit. It was useful when I caught things early, but I do not want a coping step that adds more work or keeps me there later.",
+      "stage": "work_plan_targets_and_limits"
+    },
+    {
+      "controller_key": "bounded_trial_and_review",
+      "doctor": "Based on what you described, let’s keep the plan simple. When the group starts smoking, use the simple boundary you chose and move to a non-smoking spot. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Could you see yourself trying that when the cue comes up?",
+      "exchange_id": "v2_e26",
+      "patient": "That is simple enough for me to try. I can try the simple response when an offer actually comes up. I am willing to test the step without making quitting or cutting down the goal.",
+      "stage": "bounded_trial_and_review"
+    }
+  ],
+  "doctor_close": "This is a good point to stop. Take only the small action we agreed on. Next time, tell me what fit and what did not.",
+  "patient_close": "That is clear. I can work with the limited step around an offer as a small test. At the next visit, we can decide whether it needs changing."
+}

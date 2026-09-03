@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_e0b253828bbd8b98",
+  "profile_id": "pt_e0b253828bbd8b98",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_and_interval_update",
+      "stage": "opening_and_interval_update",
+      "doctor": "Tell me how nicotine use and the break plan have gone since we last met.",
+      "patient": "Honestly, I barely did the break plan. I am still vaping and using pouches, and there has not been any obvious drop. Once or twice I caught the automatic thought sooner, but I usually went along with it anyway."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_nicotine_use",
+      "stage": "current_nicotine_use",
+      "doctor": "Please describe your current cigarette status and your usual vaping and pouch use at work and at home.",
+      "patient": "I still have not smoked a cigarette. I vape on and off for most of the day, including at home, and I usually have one or two pouches while I am working. I have not kept close enough track to know whether I am vaping less or how much I use in a day."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "nicotine_timing_and_withdrawal",
+      "stage": "nicotine_timing_and_withdrawal",
+      "doctor": "Walk me through the time from waking until your first nicotine use, including what you notice if you wait.",
+      "patient": "I usually use nicotine within about ten minutes. If I hold off, the craving gets my attention, and I become restless and a little short-tempered. I can still focus, although nicotine stays on my mind more. My sleep and appetite have not changed much."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How have your usual functioning, mood, personal safety, and driving been affected since the last visit?",
+      "patient": "I am still working and doing my normal activities."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "functioning_and_safety_followup_1",
+      "stage": "functioning_and_safety",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "There has been no severe mood change, no point when I could not function, and no concern about hurting myself."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "functioning_and_safety_followup_2",
+      "stage": "functioning_and_safety",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I have not had a near miss while driving. I do not think I handled the vape while driving, but I was not paying close enough attention to be completely sure."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "prior_plan_review_social_break",
+      "stage": "prior_plan_review_social_break",
+      "doctor": "The social-break plan involved one break per shift for five workdays, staying with the usual group, and storing your own vape and pouches safely when practical, without announcing anything or involving coworkers. What actually happened when those break opportunities came up?",
+      "patient": "There were plenty of chances. Coworkers went outside on several shifts, and I caught myself looking for the break. I never picked one break to do differently, though. I kept my nicotine with me, went out with everyone, and used it like usual. I stayed quiet about the plan and did not ask anyone for help, but that was not because I was doing the rest of it."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "prior_plan_review_social_burden",
+      "stage": "prior_plan_review_social_burden",
+      "doctor": "What got in the way when you considered leaving your nicotine behind for one of those breaks?",
+      "patient": "It felt like one more thing to arrange during a busy shift. I was not always sure where I could store it safely or whether the place was permitted, and I did not want to spend the break checking whether I was doing everything right. Everyone still had nicotine out, so the social part felt tied to using. Since I always brought mine, I never had a break without nicotine, and I cannot tell whether the idea would have changed my use."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "empathy_and_fit",
+      "stage": "empathy_and_fit",
+      "doctor": "This is the second review in a row in which the selected-break cue and storage arrangement never got started. That points to hard to use. The plan turned an ordinary social break into a task involving storage and monitoring, so I am dropping that cue rather than assigning it again.",
+      "patient": "That makes sense to me. I was open to considering it, but it already made the break feel less normal before I had done anything."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "prior_plan_review_handoff",
+      "stage": "prior_plan_review_handoff",
+      "doctor": "The handoff plan was meant to interrupt the moment when a coworker offered a vape or you thought a few hits would not matter, while leaving you free to remain in the conversation or return to work. What happened when that situation arose?",
+      "patient": "I noticed myself thinking that taking it would make talking easier, but I accepted it anyway. I took a few hits. I did not give the brief response, wait, or go back inside."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "prior_plan_review_handoff_outcome",
+      "stage": "prior_plan_review_handoff_outcome",
+      "doctor": "Tell me what you noticed during that use and afterward.",
+      "patient": "For a little while, I felt less restless and conversation came more easily. The workday and the conversation itself had not really changed, and the urge came back later. Since I never tried the response or any delay, I have no idea whether either one would have helped. I did not buy another disposable afterward, but I already had nicotine, so I cannot connect that to the plan."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "specific_empathy_after_handoff",
+      "stage": "specific_empathy_after_handoff",
+      "doctor": "You became aware of the handoff slightly earlier, but the interruption was not used, so we still do not know whether it helped. It would also be inaccurate to credit the plan for avoiding a purchase when nicotine was already available and the reason is uncertain.",
+      "patient": "That matches my view. I saw it coming a little sooner, but I still took the vape. I cannot tell from that whether the idea would help."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "recent_episode_context",
+      "stage": "recent_episode_context",
+      "doctor": "Please take me through that afternoon break from the beginning.",
+      "patient": "I joined them because I wanted to be included. I was tired, and standing there with nothing in my hand felt awkward. The coworker already had the vape out and moved it toward me."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "body_emotion_and_meaning",
+      "stage": "body_emotion_and_meaning",
+      "doctor": "What did being there without nicotine feel like and mean to you in that moment?",
+      "patient": "I felt restless and too aware of myself. It was like I was near the group but not fully in it. I wanted the break to seem normal, without anyone wondering why I was not using."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "access_and_use_sequence",
+      "stage": "access_and_use_sequence",
+      "doctor": "Describe the few seconds between seeing the vape and handing it back.",
+      "patient": "The coworker put it right in front of me, and I also had my own vape with me, so nicotine was easy to get either way. I told myself it was only a few hits and took it before I really stopped to think. After a few hits, I handed it back."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "immediate_effect_and_warning_signs",
+      "stage": "immediate_effect_and_warning_signs",
+      "doctor": "As you look back over the sequence, what stood out before and after you used it?",
+      "patient": "Afterward, the restless feeling eased a little, and I was less awkward for a few minutes. I was still dependent on nicotine, the rest of the workday was still there, and the urge returned later. I also hated that I had taken it so automatically. Earlier on, I had been checking whether everyone was going outside and telling myself the break would be easier with nicotine. Then I felt strange standing there without using."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "prior_coping_comparison",
+      "stage": "prior_coping_comparison",
+      "doctor": "What was different from the earlier period when you were able to remain nicotine-free?",
+      "patient": "Back then, I was away from the friends I usually used nicotine with, and I was not carrying any. I could reach out to my sister when an urge came up. This time I had nicotine on me, did not contact her, and did not bring regular chewing gum."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "I want to keep the terms precise. Not starting a behavioral step is not itself a lapse. A lapse refers to isolated use after abstinence, while relapse refers to a return to a regular pattern after stopping. Because your vaping continued and combustible cigarettes did not return, these few hits do not represent a cigarette relapse. Does that description fit your experience?",
+      "patient": "Yes. I had not stopped using nicotine before that happened. To me, it was the same automatic habit carrying on."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "underlying_pressure_and_reasons",
+      "stage": "underlying_pressure_and_reasons",
+      "doctor": "How does what you wanted from that break connect with your reasons for changing your nicotine use?",
+      "patient": "I wanted to stay connected and have the conversation feel easy. Mostly, I did not want to be the odd person standing there. Nicotine helped for a few minutes, but being part of the group mattered more. I still want change because I hate depending on nicotine, I spend too much on it, and I do not want to end up smoking cigarettes again."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "changes_and_patient_appraisal",
+      "stage": "changes_and_patient_appraisal",
+      "doctor": "What, if anything, feels clearly different in your use or in how you handle these social moments?",
+      "patient": "Nothing feels clearly different. Maybe I notice the thought a little earlier, but most of the time I still do what I usually do. I am actually less sure that I can be at those breaks without nicotine and still feel included. That small difference does not feel like much to me yet."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "medication_and_nicotine_product_history",
+      "stage": "medication_and_nicotine_product_history",
+      "doctor": "For the history, please update me on any cessation medication or nicotine-replacement use since the last visit and remind me what happened with the products you used previously.",
+      "patient": "I have not used anything new. In the past, I wore a nicotine patch for about six days. It made my skin itch and caused strange dreams, and I could not tell whether it was helping. I tried nicotine gum once or twice, but I disliked the taste. I have never used nicotine lozenges, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "assessment_summary_check",
+      "stage": "assessment_summary_check",
+      "doctor": "Here is my summary. You still have not returned to cigarettes, but you vape during much of the day, including at home, and generally use one or two pouches at work. Delaying nicotine brings cravings, restlessness, and some irritability, while concentration remains possible and sleep and appetite have not changed much. What needs correcting in that summary?",
+      "patient": "That covers it. I mainly wanted to feel connected to the group. Both ideas sounded simpler in the office than they felt at work. I noticed the offer sooner, but I still used nicotine, and I do not know whether I will keep noticing it that early."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "tentative_plain_language_formulation",
+      "stage": "tentative_plain_language_formulation",
+      "doctor": "I’d like to keep the next test focused and easy to remember. Keep the nicotine product out of arm’s reach when the situation allows it. If the setting gets in the way, skip the plan that time instead of adding pressure. At the next visit, we’ll look at whether the step fit the situation and what followed. Would that be realistic to try before we meet again?",
+      "patient": "I would rather move away from that step. If I notice the urge late, I need something that still fits the actual moment."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "mechanism_clarification",
+      "stage": "mechanism_clarification",
+      "doctor": "I see an earlier social pressure and a later automatic handoff. The social pressure begins when you anticipate the break and want to belong. The immediate point comes when the vape enters your space and the thought that a few hits will not matter leads directly to reaching. Does separating the pattern in that way make sense to you?",
+      "patient": "Yes. Wanting to fit in starts before anyone offers me anything, and then the actual handoff happens very fast. Those older circumstances probably made things easier, but I do not know whether they would work for me now."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "planning_options_offered",
+      "stage": "planning_options_offered",
+      "doctor": "A smaller plan fits what you described better. At the social cue, respond briefly to the offer and put some distance between you and the smoking group. If the situation does not allow it, leave the step for that occasion. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Would that be realistic to try before we meet again?",
+      "patient": "The workable piece is using one short response and moving away from the smoking area. That feels clearer than several steps at once."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "shared_decision_keep_selected_plan",
+      "stage": "shared_decision_keep_selected_plan",
+      "doctor": "We already have using a social refusal step as the main plan, so I am leaving adding another work task out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "patient": "At the moment the work pressure and urge meet, the step should use what I already do instead of adding a new system."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "agreed_plan_and_boundaries",
+      "stage": "agreed_plan_and_boundaries",
+      "doctor": "Based on what you described, let’s keep the plan simple. When a cigarette is offered, give the short answer you chose and shift to a nearby place where people are not smoking. When the step would create a problem, do not force it; simply notice that it did not fit. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Would that be realistic to try before we meet again?",
+      "patient": "I prefer using one short response and moving away from the smoking area to adding more steps. I would like to keep the plan at that size."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "remaining_uncertainties",
+      "stage": "remaining_uncertainties",
+      "doctor": "We can leave the broader questions open and concentrate on what happens this week. We’ll look at whether the plan came up, what you tried, what happened with smoking, and what got in the way. Does that feel like a reasonable way to review it?",
+      "patient": "Yes, we did not pin down any of those details today."
+    }
+  ],
+  "doctor_close": "Let’s finish with that. Try the agreed step when the cue comes up. We’ll use the next visit to see what was workable.",
+  "patient_close": "I understand the plan. I can take the one social step into the week without adding anything else. At the next visit, we can decide whether it needs changing."
+}

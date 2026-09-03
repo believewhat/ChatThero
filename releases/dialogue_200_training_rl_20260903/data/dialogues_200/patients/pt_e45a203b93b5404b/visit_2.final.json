@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_e45a203b93b5404b",
+  "profile_id": "pt_e45a203b93b5404b",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. What has happened with smoking and the leaving-home idea since we last met?",
+      "exchange_id": "v2_e01",
+      "patient": "I still haven't smoked. One time heading out is pretty clear; the other is fuzzy.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "Tell me about the departure you remember best.",
+      "exchange_id": "v2_e02",
+      "patient": "The one with the puzzle still on the table. I can talk through most of that.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "What was going on just before you got ready for the errand?",
+      "exchange_id": "v2_e03",
+      "patient": "I'd been at the small table. Then I started collecting the things I needed to go out.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "Walk me through what came next.",
+      "exchange_id": "v2_e04",
+      "patient": "I felt kind of chilly or unsettled and a cigarette crossed my mind. The puzzle idea? I completely forgot it and headed for the door.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "What did you do as you reached the leaving part?",
+      "exchange_id": "v2_e05",
+      "patient": "Put my shoes on, went outside, and ran the errand. I didn't turn back to smoke.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "How do you make sense of getting through that trip without using the puzzle idea?",
+      "exchange_id": "v2_e06",
+      "patient": "Mostly, I just went out and didn't smoke. I can't tell what the puzzle or that odd feeling had to do with anything.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "You did think about a cigarette, but you did not smoke while leaving or during the errand—is that accurate?",
+      "exchange_id": "v2_e07",
+      "patient": "Yes. The thought was definitely there. Once I kept going out, though, I got through it without a cigarette.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "You noticed the thought, carried on through the doorway, and completed the errand smoke-free. This was success at the smoking outcome without initiation of the planned puzzle action, so that action cannot explain the result.",
+      "exchange_id": "v2_e08",
+      "patient": "Right. I went where I needed to go and didn't smoke. That's the part I care about.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "What did you notice about the cigarette thought once you were away from home?",
+      "exchange_id": "v2_e09",
+      "patient": "It faded while I was out. Maybe going out helped, maybe it would've faded anyway. I really don't know.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "What was it like for you after the errand?",
+      "exchange_id": "v2_e10",
+      "patient": "A relief. I'd gone ahead with it. I wasn't any closer to knowing why the thought went away, though.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "That first departure met the goal even though the puzzle action never began, which leaves its effect unknown. What can you recall about the less clear departure?",
+      "exchange_id": "v2_e11",
+      "patient": "Just bits. I forgot about the puzzle again, picked up what I needed, and left. No cigarette.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "What stands out about the unsettled feeling or the cigarette thought that second time?",
+      "exchange_id": "v2_e12",
+      "patient": "I was unsettled, I think. Mostly I remember getting my things and going. It got easier while I was out, and I didn't smoke.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "In your experience, how did continuing with the ordinary leaving steps affect that moment?",
+      "exchange_id": "v2_e13",
+      "patient": "It stopped me from hanging around trying to figure the feeling out. I kept moving toward the errand. That's about all I can say.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "You repeated the smoke-free departure without the planned action. How manageable was your usual way of leaving?",
+      "exchange_id": "v2_e14",
+      "patient": "Pretty manageable. I forgot the puzzle thing before it even came up. I just don't want leaving to turn into another job.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Across both departures, the prior plan was not started, yet you gathered your belongings, put on your shoes, left, and stayed smoke-free through the errands. That makes ordinary leaving the supported main response. The puzzle action remains untested, and we cannot tell whether movement, time, or another factor eased the urge.",
+      "exchange_id": "v2_e15",
+      "patient": "Yes, that's how it seemed. Going out the normal way was enough. Why the urge eased—I still couldn't tell you.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "You want to protect the progress you have made, and you also do not want every unsettled departure turned into a procedure. What would feel acceptable the next time this comes up?",
+      "exchange_id": "v2_e16",
+      "patient": "Something very small, if anything. I want to keep not smoking, but I don't want that puzzle to become homework.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "My recommendation is to keep ordinary leaving as your main approach and retain the puzzle action only as a one-time optional backup. This fits because you stayed smoke-free twice without starting it, so there is no reason to make it necessary. At one upcoming short errand, if the puzzle is already out, you happen to notice it before your shoes are on, you are not rushed, and you want one simple action, put only the loose pieces into their container, place it in the nearby storage spot, put on your shoes, and leave. Otherwise, simply continue out. The goal remains completing the departure and errand without smoking. What is your reaction?",
+      "exchange_id": "v2_e17",
+      "patient": "That seems okay. That is outside the plan I am willing to try.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "The backup applies once, only when that exact situation naturally comes up. How clear and manageable does that feel?",
+      "exchange_id": "v2_e18",
+      "patient": "Clear enough. If the puzzle's already sitting there and I'm not in a hurry, maybe I do the little step. Otherwise I go.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "You may be so focused on leaving that the backup never occurs to you, even with the puzzle in view. How well does that capture what happened before?",
+      "exchange_id": "v2_e19",
+      "patient": "Very well. When I'm trying to get out, I can forget the whole idea.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "Then remembering it is not a requirement. If you notice it in time and want to use it, put away the loose pieces and keep going; if not, continue your normal departure. How does that fit with what matters most to you?",
+      "exchange_id": "v2_e20",
+      "patient": "It fits. I care about getting through the trip without smoking. The puzzle is just there if useful.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "I would avoid adding any prompt, because a reminder could turn an optional backup into a larger routine. How would it be to leave the plan without a new cue?",
+      "exchange_id": "v2_e21",
+      "patient": "Better. I don't need something else reminding me or making the leaving routine bigger.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "The backup should also stay out of the way when you are rushed or already wearing your shoes. What would happen if you tried to use it then?",
+      "exchange_id": "v2_e22",
+      "patient": "It would slow me down and annoy me. If I'm rushed or my shoes are on, I wouldn't want to do it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "That narrows it appropriately: use the action only when the puzzle is already out, you notice it before your shoes go on, and you have time. In all other departures, skip it and keep moving.",
+      "exchange_id": "v2_e23",
+      "patient": "That sounds realistic. I can use it when it falls into place, without making the whole departure a project.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_concern_1",
+      "doctor": "What concern comes up if you imagine yourself checking whether you remembered the optional action?",
+      "exchange_id": "v2_e24",
+      "patient": "I don't want that. I'd start wondering if I'd done it right, and then I'm back to managing a routine.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_revision_1",
+      "doctor": "Then I would set a firm boundary around the backup: it ends when the loose materials are in the container and the container is stored. No sorting, further cleanup, reminder, checking, or record-keeping. How does that revised limit land with you?",
+      "exchange_id": "v2_e25",
+      "patient": "Much better. Put the loose stuff away and stop there. Nothing else to keep track of.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "When you are rushed or already have your shoes on, the appropriate choice is to skip the backup without treating that as a failure. How does that match your limits?",
+      "exchange_id": "v2_e26",
+      "patient": "It matches. In those moments I'll probably leave it alone and head out. I don't want to feel bad about that.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "Your fallback is therefore the same ordinary sequence that already worked: leave the puzzle where it is, gather your belongings, put on your shoes if needed, and go. Not using the backup is not a setback.",
+      "exchange_id": "v2_e27",
+      "patient": "Good. Then I can just keep the departure moving and not turn the missed step into an issue.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine the one fitting occasion: the puzzle is out, you notice it before putting on your shoes, and you have time. You place only the loose pieces in the container, store it nearby, put on your shoes, and leave. What is that like to picture?",
+      "exchange_id": "v2_e28",
+      "patient": "Simple enough. Put the pieces in, shoes on, go. And if it slips my mind, I just go anyway.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "We will judge the experiment first by whether you complete the departure and errand without smoking. The urge does not need to vanish, and this action will not prove why it changed. If the backup feels burdensome, we will drop it. How does that standard feel?",
+      "exchange_id": "v2_e29",
+      "patient": "Fair. I mainly want to get through without a cigarette. If the puzzle starts feeling like a chore, I don't want to keep it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Here is my full recommendation: at one upcoming short-errand departure, use the puzzle backup only if the materials are already out, you notice them before putting on your shoes, you want one clear action, and you are not rushed. Put only the loose materials in their container, place it in the nearby storage spot, put on your shoes, and leave. If the situation does not fit or you forget, leave normally; that is not a setback. There will be no sorting, extra cleanup, reminder, checking, or tracking. Success means staying smoke-free through the departure and errand, whether or not the urge changes. What would you correct?",
+      "exchange_id": "v2_e30",
+      "patient": "Nothing. The puzzle part is optional. Going out without smoking is still the main thing.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We will keep your ordinary departure as the primary approach. On one fitting occasion only, you may use the brief puzzle backup before your shoes are on, provided the puzzle is already out, you are not rushed, and you want the action. If it does not fit or never comes to mind, you simply leave. No reminder, sorting, added cleanup, checking, or tracking will be attached. The endpoint remains a smoke-free departure and short errand, not a particular change in the urge.",
+      "exchange_id": "v2_e31",
+      "patient": "Works for me. Normal leaving comes first. The puzzle can be a small extra if it fits, and I still just want to get through without smoking.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You remained smoke-free through both recent errands without making the optional puzzle action into a duty or something to monitor. At our next visit, we will look at what you actually did, whether any smoking occurred, and whether the approach was easy enough to repeat.",
+  "patient_close": "I'm glad I made it through those errands without smoking. I still don't really know why the urge faded."
+}

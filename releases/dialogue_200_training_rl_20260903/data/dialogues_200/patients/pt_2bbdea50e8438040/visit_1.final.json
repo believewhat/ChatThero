@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_2bbdea50e8438040",
+  "profile_id": "pt_2bbdea50e8438040",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "I am glad you came in today. What would you most like help with?",
+      "exchange_id": "v1_e01",
+      "patient": "I want to focus on smoking. I only have a cigarette once in a while, but I vape every day, so I know I am still using nicotine.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_nicotine_use",
+      "doctor": "Please describe your recent smoking pattern and what usually happens on a day when you smoke.",
+      "exchange_id": "v1_e02",
+      "patient": "My last cigarette was a few days ago. I usually smoke one or two in a week, although some weeks I do not smoke any. On a smoking day, I usually have one and sometimes two. I do not smoke when I first wake up. It is more likely in the afternoon, about three or four hours into my day, after I have already vaped.",
+      "stage": "current_nicotine_use"
+    },
+    {
+      "controller_key": "vaping_and_other_nicotine_use",
+      "doctor": "Please tell me how vaping fits into an ordinary day for you.",
+      "exchange_id": "v1_e03",
+      "patient": "I usually start with my morning coffee, within about an hour of waking up. I take a few puffs during breaks and again at night. I have never counted the amount, but it happens every day, and that is the full picture of what I use.",
+      "stage": "vaping_and_other_nicotine_use"
+    },
+    {
+      "controller_key": "quit_history_and_withdrawal",
+      "doctor": "Tell me what you experienced during earlier times when you stopped smoking or smoked less.",
+      "exchange_id": "v1_e04",
+      "patient": "I have stopped several times, and the longest stretch was probably three or four months. Smoking came back when work became stressful. The urges are not constant; they are stronger when I am stressed or someone nearby is smoking. I can get short-tempered, but I cannot always tell whether that comes from nicotine or my job. I have not felt unusually restless or depressed.",
+      "stage": "quit_history_and_withdrawal"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite_and_functioning",
+      "doctor": "How does going without cigarettes affect your everyday functioning?",
+      "exchange_id": "v1_e05",
+      "patient": "I sleep about the same, my appetite has not changed, and I can concentrate well enough to finish my work. I still handle my other responsibilities. What bothers me is using a cigarette as an excuse to get away when work feels like too much. I do not want smoking to be the way I get permission to leave.",
+      "stage": "sleep_concentration_appetite_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have you recently had any thoughts of harming yourself or anyone else?",
+      "exchange_id": "v1_e06",
+      "patient": "No, I have not had thoughts of hurting myself or anyone else. I get tense and irritable, but I feel safe.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "prior_cessation_aids",
+      "doctor": "When you have gotten through an urge without smoking, what have you done?",
+      "exchange_id": "v1_e07",
+      "patient": "The biggest help was not keeping cigarettes at home. Sometimes I took a short walk, waited about ten minutes, or texted my sister, although I did not remember to do those things every time.",
+      "stage": "prior_cessation_aids"
+    },
+    {
+      "controller_key": "prior_cessation_aid_details",
+      "doctor": "How easy was it to use those steps when an urge came up?",
+      "exchange_id": "v1_e08",
+      "patient": "Keeping a pack out of the house was fairly easy. Walking sometimes helped, but I could not always leave work, especially during a call. Texting my sister could help too, but I do not want to rely on contacting her whenever I feel an urge.",
+      "stage": "prior_cessation_aid_details"
+    },
+    {
+      "controller_key": "prior_cessation_aid_appraisal",
+      "doctor": "What usually happens once you are already irritated and close to coworkers who smoke?",
+      "exchange_id": "v1_e09",
+      "patient": "By then, I am usually telling myself that one cigarette will not matter. If someone offers me one, I can accept it before I really stop to think about what might happen next.",
+      "stage": "prior_cessation_aid_appraisal"
+    },
+    {
+      "controller_key": "recent_episode_context",
+      "doctor": "Please take me back to what was happening immediately before your most recent cigarette.",
+      "exchange_id": "v1_e10",
+      "patient": "It was at work last Thursday. I got an email saying that a deadline had been moved earlier, and I was already buried in work. I felt as though I could not catch up.",
+      "stage": "recent_episode_context"
+    },
+    {
+      "controller_key": "episode_body_emotion_and_meaning",
+      "doctor": "What did you experience in the minutes before you smoked?",
+      "exchange_id": "v1_e11",
+      "patient": "My jaw was tight, and I felt fidgety and annoyed. I wanted to get away from my desk for a few minutes. It was not a huge emotional breakdown; I was wound up and thinking, \"I need five minutes when nobody needs anything from me.\" I thought a cigarette might calm me, but mostly it gave me a reason to go outside.",
+      "stage": "episode_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "episode_access_and_immediate_effect",
+      "doctor": "Tell me how you got the cigarette and what you noticed right after smoking it.",
+      "exchange_id": "v1_e12",
+      "patient": "A coworker offered me one while we were outside, and I said yes almost immediately. I did not pause and decide to start smoking regularly again. I felt calmer for a few minutes, mostly because I had stopped working and was outdoors, and then I returned to my desk.",
+      "stage": "episode_access_and_immediate_effect"
+    },
+    {
+      "controller_key": "episode_consequences_and_escalation",
+      "doctor": "What happened after that cigarette over the next few days?",
+      "exchange_id": "v1_e13",
+      "patient": "The earlier deadline and all the work were still there, so the cigarette did not solve anything. I felt disappointed afterward, although I was not surprised. I did not immediately smoke a whole pack. The next day, after another stressful call, I bought a pack on the way home because I thought I might want a cigarette. I smoked one on the balcony and threw the rest away a couple of days later.",
+      "stage": "episode_consequences_and_escalation"
+    },
+    {
+      "controller_key": "warning_signs_and_existing_coping",
+      "doctor": "As you look back, how did the situation build toward smoking?",
+      "exchange_id": "v1_e14",
+      "patient": "I kept checking the time and felt trapped at my desk. I was thinking, \"One is not going to matter.\" Walking toward the people who smoke was part of it too. I treated the cigarette like a small exception instead of seeing it as a return to smoking. In the past, a short walk, waiting ten minutes, texting my sister, or keeping cigarettes out of the house has helped. The problem is that I forget those things once I am already irritated.",
+      "stage": "warning_signs_and_existing_coping"
+    },
+    {
+      "controller_key": "underlying_pressure_and_patient_meaning",
+      "doctor": "What are you trying to escape when the urge to leave and smoke begins?",
+      "exchange_id": "v1_e15",
+      "patient": "I am mostly trying to get away from too much work and too many interruptions. There are always unfinished tasks, and I want a few minutes when the next problem is not mine to handle. Vaping also fills small gaps in my day. I am not usually judging myself as a person or unable to do my job. The workload makes me feel boxed in, and I want a quick way out.",
+      "stage": "underlying_pressure_and_patient_meaning"
+    },
+    {
+      "controller_key": "trigger_contexts",
+      "doctor": "Where else, if anywhere, does this smoking pattern occur?",
+      "exchange_id": "v1_e16",
+      "patient": "Work is where it happens most clearly, especially when coworkers are smoking and it is easy to accept one. I do not smoke while driving, and alcohol usually is not involved. At home, I generally vape instead of having a cigarette.",
+      "stage": "trigger_contexts"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "Because your goal was to stop smoking, this brief return is better described as a lapse than a return to regular daily smoking. It still matters because buying a pack can pull you toward the old pattern, but it does not erase the three or four months when you did not smoke or mean that you are already smoking every day.",
+      "exchange_id": "v1_e17",
+      "patient": "That difference makes sense to me. After one cigarette, I tend to think I have ruined everything even though I have not gone back to smoking every day. Buying the pack worried me more than the first cigarette did.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "goal_and_boundary_clarification",
+      "doctor": "What goal is most important for me to keep at the center of our work?",
+      "exchange_id": "v1_e18",
+      "patient": "I want cigarettes out of my life. I still vape every day, so I know I am not free of nicotine, but smoking is what keeps coming back when stress gets bad. I also do not want this to become a judgment about what kind of person I am.",
+      "stage": "goal_and_boundary_clarification"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My understanding is that you receive nicotine every day through vaping, although the nicotine strength and your total daily amount remain unknown. We remain uncertain about how much relief comes from nicotine rather than leaving work, how much irritability comes from nicotine rather than job stress, whether the same sequence occurs beyond work, whether the early steps will be available during a stronger urge, and whether the intermittent smoking will increase, decrease, or stay the same. What should I correct or emphasize more strongly?",
+      "exchange_id": "v1_e19",
+      "patient": "The importance of getting a real break should stand out. Being away from the work may matter as much as the nicotine, or even more. The rest is right. I do not smoke often, but stress and an easy offer can lead to my buying a pack if I am not paying attention.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "I see two connected targets that need separate responses. One is the work overload that creates the trapped feeling, and the other is the short path from an early warning sign or offer to smoking. I will suggest one response for each, and we can change any part that adds too much burden or does not fit your day.",
+      "exchange_id": "v1_e20",
+      "patient": "That works for me as long as stopping smoking stays separate from dealing with my daily vaping.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "initial_upstream_option_and_objection",
+      "doctor": "For work overload, my first recommendation is to use a structured priority step when a deadline moves, an urgent interruption arrives, or jaw tightness and clock-checking begin while several tasks are open. Clearer priorities might not remove the urge. I would revise or stop this plan if it became extra administration, failed to produce a real priority, increased pressure, or started only after the urge had taken over. How well would this fit your workplace?",
+      "exchange_id": "v1_e21",
+      "patient": "The basic idea makes sense, but two extra planning periods could turn into more work. Even sending the messages could feel like one more task. The person who changed the deadline might just put more pressure on me, and I am not going to explain the smoking at work.",
+      "stage": "initial_upstream_option_and_objection"
+    },
+    {
+      "controller_key": "initial_proximal_option_and_objection",
+      "doctor": "For the immediate smoking risk, my first recommendation is to create distance as soon as you notice jaw tightness, clock-checking, the thought that one cigarette will not matter, movement toward the smoking area, or an offer. In this first version, you would text your sister if the urge stayed strong before you accepted or bought a cigarette. Daily vaping would remain outside the plan, and I cannot promise that every urge would disappear within ten minutes. What concern stands out most to you?",
+      "exchange_id": "v1_e22",
+      "patient": "It sounds too complicated. I cannot text my sister for every urge, and sometimes I am stuck at my desk because I am on a call. I also do not want vaping brought into this right now.",
+      "stage": "initial_proximal_option_and_objection"
+    },
+    {
+      "controller_key": "objection_acknowledgement_and_revision",
+      "doctor": "Your concern is reasonable. A plan for overload should not add meetings, paperwork, repeated messages, or a required text to your sister. You also should not have to disclose smoking at work, and daily vaping will not become a second target. I am removing the separate planning periods and the routine text to your sister. The work step will happen only when the existing deadline message arrives, and the smoking step will begin with the first body or clock cue before you reach coworkers who smoke.",
+      "exchange_id": "v1_e23",
+      "patient": "That sounds much more realistic. I do not want a new planning routine, and I do not want to involve my sister every time.",
+      "stage": "objection_acknowledgement_and_revision"
+    },
+    {
+      "controller_key": "revised_upstream_plan",
+      "doctor": "The narrower work plan applies only when a deadline changes or a new urgent demand arrives, not whenever you notice a small urge. When the existing message about the change appears, pause before going toward the smoking area. We will change the plan if the message creates conflict, feels like extra work, does not lessen the boxed-in feeling, or cannot affect the real source of pressure. How does this narrower version fit?",
+      "exchange_id": "v1_e24",
+      "patient": "This version feels more realistic. I can use the deadline message that already exists instead of setting up a whole new planning routine.",
+      "stage": "revised_upstream_plan"
+    },
+    {
+      "controller_key": "revised_proximal_plan",
+      "doctor": "The revised smoking plan starts with the first jaw tightening, repeated clock-checking, or realization that you are heading toward coworkers who smoke. Next, take the short walk that has helped before or another permitted ten-minute break away from smokers, and then return directly to the next defined work task instead of considering whether to buy a pack. Contacting your sister is optional backup only if the urge is still strong after the delay. How workable does this version seem?",
+      "exchange_id": "v1_e25",
+      "patient": "I like that texting my sister is optional. If I notice my jaw tightening, I can probably take the walk. I just cannot promise that I will catch the warning sign early every time.",
+      "stage": "revised_proximal_plan"
+    },
+    {
+      "controller_key": "bounded_trial_acceptance",
+      "doctor": "I recommend trying these revised steps for the next two weeks while leaving daily vaping outside the active goal. The work step will be limited to changed deadlines or new urgent demands, and the smoking step will start with the earliest cue you notice. Because you have not begun yet, there is no result to judge. Are you willing to try this version for two weeks?",
+      "exchange_id": "v1_e26",
+      "patient": "Yes, I can try it for two weeks. I need texting my sister to remain optional, and I may miss the early sign sometimes, but I am willing to try the rest.",
+      "stage": "bounded_trial_acceptance"
+    },
+    {
+      "controller_key": "trial_status_and_review_plan",
+      "doctor": "That is enough to begin a useful trial. You are agreeing to try the steps, not promising a result, and we cannot know whether they help until you use them. We will also note every time either plan was unavailable, burdensome, or ineffective. If one part helps and another does not, we will keep the useful part and change the cue, timing, setting, support, replacement, or fallback instead of calling the whole effort a failure. How does that plan sound to you?",
+      "exchange_id": "v1_e27",
+      "patient": "I can handle giving that a try. I am glad daily vaping and one cigarette are not being treated as though they explain the whole situation.",
+      "stage": "trial_status_and_review_plan"
+    }
+  ],
+  "doctor_close": "In summary, your smoking remains occasional rather than daily, while daily vaping is outside this two-week plan. Work overload or an interruption often comes first, followed by jaw tightness, repeated clock-checking, feeling trapped, and moving toward coworkers who smoke or accepting an offer. We will use the next two weeks to learn which cue you actually notice and revise any part that does not fit. We will meet sooner if smoking starts becoming daily or if a safety concern arises.",
+  "patient_close": "This feels manageable enough to try, and I appreciate that daily vaping and one cigarette are not being made into the whole story."
+}

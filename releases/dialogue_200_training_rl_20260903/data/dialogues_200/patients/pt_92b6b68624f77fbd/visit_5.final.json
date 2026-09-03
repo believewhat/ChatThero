@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_92b6b68624f77fbd",
+  "profile_id": "pt_92b6b68624f77fbd",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Tell me how smoking has gone since we last met, including anything you noticed around the end of a work call.",
+      "exchange_id": "v5_e01",
+      "patient": "Pretty much the same. I smoke about 10 to 12 cigarettes on workdays and around 8 on quieter weekends. The first one is usually 30 to 45 minutes after I wake up, though stress can make it sooner. I was not trying to quit or cut back. There was one work moment where I noticed my hand going toward the drawer, but I only did part of what we had talked about. It did not really change when or how much I smoked.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "controller_key": "work_transition_opportunity",
+      "doctor": "Walk me through that moment from the end of the call.",
+      "exchange_id": "v5_e02",
+      "patient": "The call finished, and there was no other call starting right away. I already had a short message open. That made it feel fairly natural.",
+      "stage": "work_transition_opportunity"
+    },
+    {
+      "controller_key": "observation_boundaries",
+      "doctor": "How did you handle the rest of the plan and the other call endings?",
+      "exchange_id": "v5_e03",
+      "patient": "I kept it simple. No extra task, timer, clock-watching, counting, notes, moving the pack, or bringing anybody else into it. The other calls were rushed or did not end at a clear stopping point, so I left those alone.",
+      "stage": "observation_boundaries"
+    },
+    {
+      "controller_key": "observation_appraisal",
+      "doctor": "You used the moment that fit without forcing the others. What did you get from noticing the reach?",
+      "exchange_id": "v5_e04",
+      "patient": "A little awareness, I guess. I saw the routine more clearly for a second. But that was one short, obvious situation, and I am still doubtful it changes much. When things were tight or messy, it stopped being useful.",
+      "stage": "observation_appraisal"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "I would call that partial use in one workable setting, not a completed test. The rushed and unclear moments were not opportunities you needed to recreate, and they do not count as refusal or failure. Does that fit what happened?",
+      "exchange_id": "v5_e05",
+      "patient": "Yes. There just was not room in those other moments. The one that fit helped me see the habit, but I still smoked the same.",
+      "stage": "plan_classification"
+    },
+    {
+      "controller_key": "optional_clinic_review",
+      "doctor": "What happened with the optional review we had left open?",
+      "exchange_id": "v5_e06",
+      "patient": "Nothing separate. I did not prepare anything, write, record, or sit down to go over it. The work episode crossed my mind briefly, but I left it there. Doing more on my own would still feel like homework.",
+      "stage": "optional_clinic_review"
+    },
+    {
+      "controller_key": "optional_review_appraisal",
+      "doctor": "Because that review was optional, not starting it was not a failure to use the plan. What concern does that option raise for you now?",
+      "exchange_id": "v5_e07",
+      "patient": "Mostly that it could turn into one more obligation. Or a quit conversation that is being called something else. My smoking did not change because I left it alone.",
+      "stage": "optional_review_appraisal"
+    },
+    {
+      "controller_key": "concrete_episode",
+      "doctor": "At the call ending you described, what was going on for you and what did the cigarette represent?",
+      "exchange_id": "v5_e08",
+      "patient": "It felt like I had reached the break between pieces of work. I was a bit tired, restless, and tight through my shoulders, but not panicked or especially upset. The cigarette meant, okay, that section is done and now I get a real break. It was also just the usual next thing.",
+      "stage": "concrete_episode"
+    },
+    {
+      "controller_key": "access_and_social_context",
+      "doctor": "Describe how the cigarette was available in that moment.",
+      "exchange_id": "v5_e09",
+      "patient": "The pack was right there in the desk drawer, so getting one was easy. Nobody offered or encouraged me. I did not have to ask anyone.",
+      "stage": "access_and_social_context"
+    },
+    {
+      "controller_key": "immediate_and_unchanged_effects",
+      "doctor": "Once you smoked, what did you notice afterward?",
+      "exchange_id": "v5_e10",
+      "patient": "I got the definite pause I wanted, and the restless feeling eased some. It was not a big change in my mood. The work was still there, the next task was waiting, and I was still tired. Any lift is short, and sometimes there is barely one at all.",
+      "stage": "immediate_and_unchanged_effects"
+    },
+    {
+      "controller_key": "underlying_pressure_and_uncertainty",
+      "doctor": "What is your sense of what was driving that particular cigarette?",
+      "exchange_id": "v5_e11",
+      "patient": "Mostly the call ending and wanting a clear break. The urge and the fidgety feeling probably added something. Being tired can matter too. But I do not think there had to be some deeper thing going on. Sometimes the call ends and smoking is simply what comes next. I cannot really separate withdrawal from the routine.",
+      "stage": "underlying_pressure_and_uncertainty"
+    },
+    {
+      "controller_key": "craving_and_functioning",
+      "doctor": "What has delaying smoking been like lately, including its effect on everyday functioning?",
+      "exchange_id": "v5_e12",
+      "patient": "The urge is the clearest part, usually around a 5 or 6 out of 10. I get restless, and I can be short with my partner. Focusing gets a little harder too; sometimes I reread the same thing. A stronger stretch can last about 10 minutes. It may pass if I wait, though usually I smoke instead. Sleep and appetite are mostly normal. I am still doing my job and taking care of things, and home is basically stable.",
+      "stage": "craving_and_functioning"
+    },
+    {
+      "controller_key": "safety_and_physical_health",
+      "doctor": "Have any new health or safety concerns come up since our last visit?",
+      "exchange_id": "v5_e13",
+      "patient": "No.",
+      "stage": "safety_and_physical_health"
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "safety_and_physical_health_followup_1",
+      "stage": "safety_and_physical_health",
+      "doctor": "What do you want us to leave out?",
+      "patient": "No major mood change, and no thoughts about hurting myself or anyone else. I have not had chest discomfort or unusual trouble breathing."
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "safety_and_physical_health_followup_2",
+      "stage": "safety_and_physical_health",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I have not noticed a real change in my cough, although I do not keep close track of it. Nothing else new is worrying me physically."
+    },
+    {
+      "controller_key": "current_context",
+      "doctor": "What has changed, if anything, in your day-to-day setting since we last met?",
+      "exchange_id": "v5_e16",
+      "patient": "Not much. Work is busy, but not in a new way, and things at home are steady. No coworker has offered me a cigarette lately. I still do not know if an offer during a long, tense shift would hit differently.",
+      "stage": "current_context"
+    },
+    {
+      "controller_key": "nicotine_product_and_medication_history",
+      "doctor": "Have you tried any new approach to changing your smoking since the last visit?",
+      "exchange_id": "v5_e17",
+      "patient": "No. I have not started or used anything new.",
+      "stage": "nicotine_product_and_medication_history"
+    },
+    {
+      "controller_key": "lapse_and_relapse_clarification",
+      "doctor": "Does that useful distinction still make sense?",
+      "exchange_id": "v5_e18",
+      "patient": "It does. This week I was just smoking at my usual level. The older five-week stretch was different, but that is not what was happening now.",
+      "stage": "lapse_and_relapse_clarification"
+    },
+    {
+      "controller_key": "concerns_and_readiness",
+      "doctor": "Where are you now with what bothers you about smoking and whether you want to change it?",
+      "exchange_id": "v5_e19",
+      "patient": "The lack of control still bothers me, along with the cost and the smell. But I am not ready to promise quitting or cutting down. It needs to stay my decision. Catching the routine once does not mean I have decided to quit.",
+      "stage": "concerns_and_readiness"
+    },
+    {
+      "controller_key": "patient_correction",
+      "doctor": "Before I summarize, what do you most want me not to get wrong?",
+      "exchange_id": "v5_e20",
+      "patient": "It only fit that one clear situation, and even then it did not change my smoking. I left the other moments alone because they were rushed or unclear, not because I was trying to be difficult. The pack being close, the routine, and getting a real break are big parts of it. Urges, restlessness, tiredness, or maybe an offer can matter, but not every time. And",
+      "stage": "patient_correction"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "My current understanding is a learned transition routine rather than evidence of a hidden emotional cause. A call ends, the boundary between tasks becomes noticeable, your hand moves toward the easily reached pack, and smoking marks a familiar break before the next task. A future offer might add social pressure, but no one offered you a cigarette this week. None of this supports turning the visit into a quit or reduction plan. What would you change in that summary?",
+      "exchange_id": "v5_e21",
+      "patient": "Yes, that sounds like my week. Having the cigarettes close and knowing I get a proper break matter a lot. Sometimes I am restless or really want one, but sometimes I just reach because that is what I do then. I noticed it once and still smoked as usual. I need it to stay okay that I am not choosing to quit now.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "prior_plan_history",
+      "doctor": "I also want to preserve the history of what did not fit. We are not bringing back pack relocation, selected workdays, a five-minute smoke-free break, required waiting or skipping, clock-watching, timers, counting, logs, writing, recordings, apps, created opportunities, coworker involvement, rehearsed refusals, independent reflection, or a future quit plan hidden inside this work. Earlier non-use and partial use reflected burden, tight timing, or unclear endpoints rather than resistance. Is that consistent with your limits?",
+      "exchange_id": "v5_e22",
+      "patient": "Yes. I do not want any of that returned as a requirement. If a real opening is not there, I am not going to create one or make one up later.",
+      "stage": "prior_plan_history"
+    },
+    {
+      "controller_key": "initial_planning_options_and_objection",
+      "doctor": "Given what we have learned, my recommendation is to stop using the work-call transition as an assigned plan cue. It has increased awareness briefly, but it has not changed smoking, and under time pressure it turns into clock-watching and another work demand. We would briefly consider what smoking gave you and what it left unchanged, then stop or leave the issue unresolved if that was your preference. How does that recommendation land with you?",
+      "exchange_id": "v5_e23",
+      "patient": "Dropping the work exercise sounds better. I am still wary of the clinic part, though. We already had that conversation, and I do not want the same thing repeated as a hidden push to quit. I also do not want to promise that I will notice, remember, or report anything.",
+      "stage": "initial_planning_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision_upstream",
+      "doctor": "That concern narrows it further. I will not schedule another motivational review or ask you to revisit the same material. A clinic discussion will happen only if you bring up a specific episode or tell me that a question has become useful. There will be no preparation, preset frequency, or automatic review of reasons to quit. If the conversation becomes repetitive, persuasive, pressuring, or a search for a deeper cause that the episode does not support, we will stop or change the subject.",
+      "exchange_id": "v5_e24",
+      "patient": "That is more comfortable. If something actually matters to me, I can bring it up. I do not want anything scheduled, repeated, or prepared, and I do not want pressure to reach a decision.",
+      "stage": "material_revision_upstream"
+    },
+    {
+      "controller_key": "material_revision_proximal",
+      "doctor": "The structured work-transition cue is therefore dropped as a poor fit. There is no planned observation, selected day, item to finish, cigarette to hold in the drawer, or episode to remember and report. If the end of a call and the movement toward the drawer happen to catch your attention on their own, that can simply be something you noticed. You may smoke immediately and continue ordinary work. If nothing stands out, the timing is tight, or awareness starts to feel like a rule, there is nothing extra to do.",
+      "exchange_id": "v5_e25",
+      "patient": "Yes, that fits. I do not want an assignment at work. Something might catch my attention and I might mention it. I want to keep the plan private and under my control.",
+      "stage": "material_revision_proximal"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Then the agreement is limited to keeping the door open, not to quitting or reducing. Spontaneous awareness is allowed but never required, and you may discuss a real episode only if you decide it would be useful. Ordinary, missed, rushed, or unclear episodes require no make-up and will not be treated as failures. There is no required delay, skipped cigarette, noticing, reporting, counting, recording, outside observer, coworker role, or scheduled motivational conversation. Does that preserve your boundaries?",
+      "exchange_id": "v5_e26",
+      "patient": "Yes. I can live with that. If there is something real worth talking about, I may bring it up in my own words. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "Today we clarified the pattern without requiring a deeper explanation or a decision to quit. In the one suitable work transition, you noticed the automatic reach and finished an existing message before smoking, but there was no reduction, abstinence, meaningful delay, craving improvement, concentration improvement, lapse, or relapse outcome. Over roughly the next week, you do not need to create, seek, remember, report, or make up any episode. You do not need to choose quitting today.",
+  "patient_close": "Okay. Nothing has to be set up or made up. If a real episode happens and I think it is worth discussing, I can bring it up. I am still not committing to quit."
+}

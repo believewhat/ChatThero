@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_18b35836a371716e",
+  "profile_id": "pt_18b35836a371716e",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "It is good to see you again. Tell me what happened with your smoking and the limited plan since we last met.",
+      "exchange_id": "v4_e01",
+      "patient": "I am still smoking every day, and the number has barely changed. I used some pieces when the timing made sense, but work often moved too fast. I also found that an open place does not automatically feel like a proper break, especially when I am sitting there by myself.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Please walk me through your current smoking pattern, including when you last smoked and whether any day was completely smoke-free.",
+      "exchange_id": "v4_e02",
+      "patient": "Most days, I smoke around nine or ten cigarettes. On a really rough workday, it can be eleven. I have not gone a whole day without smoking. The last one was about an hour ago, and I usually have my first cigarette within half an hour of waking up.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_functioning",
+      "doctor": "What do you notice in your body and daily life when several hours pass without a cigarette?",
+      "exchange_id": "v4_e03",
+      "patient": "By three or four hours, the craving gets pretty strong. I feel restless, snappy, and wound up. I still get through work and keep up with home and my relationships, but sometimes I have to read something again because smoking is on my mind. Sleep is mostly fine. I am not much hungrier, although I snack on breaks. Smoking still ends up deciding when I take a break and what I do with it.",
+      "stage": "withdrawal_functioning"
+    },
+    {
+      "controller_key": "emotional_safety",
+      "doctor": "How have you been doing emotionally and physically, including whether you feel safe or have had any thoughts of harming yourself or suicide?",
+      "exchange_id": "v4_e04",
+      "patient": "I am frustrated and disappointed, but I do feel safe. I have not thought about hurting or killing myself. I would not call what I am feeling depression. I also have not had any new urgent health problem that seems tied to these smoking moments.",
+      "stage": "emotional_safety"
+    },
+    {
+      "controller_key": "current_nicotine_and_medication_history",
+      "doctor": "Since we last met, have you used any cessation medication, nicotine replacement, or tobacco or nicotine product besides cigarettes?",
+      "exchange_id": "v4_e05",
+      "patient": "No. Cigarettes were the only tobacco product I used. I did not vape or use cigars, chewing tobacco, nicotine pouches, nicotine gum, or a patch. I also did not take bupropion, varenicline, or any other medicine for quitting.",
+      "stage": "current_nicotine_and_medication_history"
+    },
+    {
+      "controller_key": "historical_cessation_aids",
+      "doctor": "I am reviewing your history rather than recommending a treatment today. Please tell me what you previously used when trying to stop smoking and how each experience went.",
+      "exchange_id": "v4_e06",
+      "patient": "The quit that really lasted was about six years. I had one other attempt that only went a few days. I took varenicline during the long quit, and the cravings became quieter. I had nausea and vivid dreams at first, but they were not why I stopped. I stopped after I had been smoke-free for a long time. I wore a nicotine patch for about a week, but it made my skin itch, and I could not tell if it helped.",
+      "stage": "historical_cessation_aids"
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "historical_cessation_aids_clarification_1",
+      "stage": "historical_cessation_aids_clarification_1",
+      "doctor": "Which part of that result can you not confidently explain?",
+      "patient": "I have never taken bupropion or used a nicotine lozenge. I tried nicotine gum a few times, hated the taste, and was not sure I was chewing it correctly, so I barely gave it a chance. Regular gum, walking after dinner, taking a short walk at work, and telling my partner about a hard day have sometimes helped too."
+    },
+    {
+      "controller_key": "work_break_plan_review_social_environment_and_work_break_v6",
+      "doctor": "Let us review the work-break piece on its own. What opportunities actually arose, and what did you do when the familiar courtyard was or was not usable?",
+      "exchange_id": "v4_e08",
+      "patient": "A few breaks might have worked, but the timing was off a lot. One day the courtyard was open, and another employee was already there. I stayed for my whole break, and we talked a little. That was the closest it felt to a normal break. Another day it was empty, and I left it alone because being there by myself felt isolating.",
+      "stage": "work_break_plan_review_social_environment_and_work_break_v6"
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "work_break_plan_review_social_environment_and_work_break_v6_clarification_1",
+      "stage": "work_break_plan_review_social_environment_and_work_break_v6_clarification_1",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "A work task swallowed one break, and another time the smoking group was already on the way out before I got myself together. I did not ask my supervisor for anything, hunt for a different place each day, announce my plan, recruit anyone, or ask somebody to watch me."
+    },
+    {
+      "controller_key": "work_break_plan_effects",
+      "doctor": "That amounts to one completed, reasonably connected non-smoking break, one appropriate non-initiation when the courtyard felt isolating, and other missed opportunities caused by work and timing. You stayed within the agreed limits rather than refusing the plan. What did you notice about the burden and the effect of the break you took?",
+      "exchange_id": "v4_e10",
+      "patient": "It was not much work because I did not have to explain myself or ask for another arrangement. The hard part was getting the place and timing to line up. I got a pause in the courtyard, and having someone there made it better, but it still was not as natural as going out with the smoking group.",
+      "stage": "work_break_plan_effects"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "work_break_plan_effects_detail_1",
+      "stage": "work_break_plan_effects_detail_1",
+      "doctor": "Was there any effect on safety or your ability to manage ordinary responsibilities?",
+      "patient": "When the place was empty, I just thought about what I was missing. I did not smoke during the break when I stayed there, but I smoked later, and my usual number did not change. Being alone made me feel more separate and irritated. Nothing unsafe happened, though, and there was no big conflict."
+    },
+    {
+      "controller_key": "early_cue_plan_review",
+      "doctor": "Now I want to examine the early-cue piece separately. Tell me what you noticed before cigarette offers and what you were actually able to do.",
+      "exchange_id": "v4_e12",
+      "patient": "My shoulders tightened, I got restless, and I saw people starting to collect near the exit. Once, I did not take the cigarette and stepped away for a moment when it was safe. I never took the full walk. Another time, everyone was already moving when the cigarette was offered. I felt rushed and took it before the stepping-away idea came to me. I had regular gum nearby and used it on a different occasion, but not during that fast one. I did not use a worksheet, write down cravings, bring my partner into it, or try to turn down every cigarette everywhere.",
+      "stage": "early_cue_plan_review"
+    },
+    {
+      "controller_key": "early_cue_plan_effects",
+      "doctor": "Keeping your hands off the cigarette and stepping away once was partial execution. Using gum at a different time and not beginning the walk means the full sequence was not completed, so we cannot conclude that the sequence itself worked or did not work. What effects did you notice from the pieces you used?",
+      "exchange_id": "v4_e13",
+      "patient": "Stepping away put some space between me and the offer. At the same time, I felt like the break and the group were going on without me. The regular gum took the edge off once, but it did not give me the pause I wanted. I cannot say much about the walk because I never got one started.",
+      "stage": "early_cue_plan_effects"
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "early_cue_plan_effects_clarification_1",
+      "stage": "early_cue_plan_effects_clarification_1",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "A lot of the time, I noticed what was happening only after work had become urgent or people were already heading out. After one cigarette, I managed not to buy a pack for the rest of that day. That kept me from going straight to the store, but it did not stop the first cigarette or change how much I smoked overall. I used what I could without trying to remember the whole routine."
+    },
+    {
+      "controller_key": "integrated_bounded_test_review",
+      "doctor": "Across the combined plan, there was no single episode in which a connected break, the early response, and the same-day no-pack boundary were all available together. Please tell me how those separate pieces unfolded across the week.",
+      "exchange_id": "v4_e15",
+      "patient": "They never all lined up on the same day. I had one break that was fairly usable, although it still did not give me the same connection as the smoking group. I stepped away briefly once, and another rushed moment got past me. After one cigarette, I skipped buying a pack that day. I still smoked every day, and the total stayed around the same. There was never a day when the break felt fully connected and I also had time to do everything else.",
+      "stage": "integrated_bounded_test_review"
+    },
+    {
+      "controller_key": "integrated_bounded_test_appraisal",
+      "doctor": "Clinically, this was a low-burden but incomplete combined attempt: one recovery boundary was completed, the early response was partly carried out, and the break component depended on conditions that were often absent. What circumstances made the plan practically impossible at times?",
+      "exchange_id": "v4_e16",
+      "patient": "Work could change in a minute. Sometimes there was no break, and sometimes the group was already leaving. An empty courtyard felt awkward and lonely, not restful. Not buying a pack helped me once. Stepping away gave me a little distance, but then I was apart from everyone. I still had the cravings and the work stress, and I kept smoking about the same amount. On some days, there simply was not a usable opening.",
+      "stage": "integrated_bounded_test_appraisal"
+    },
+    {
+      "controller_key": "recent_episode_reconstruction",
+      "doctor": "Please take me through one recent smoking episode from the first sign through what happened after the cigarette.",
+      "exchange_id": "v4_e17",
+      "patient": "We were short-staffed that day, and the schedule had shifted around. I had not smoked for about four hours. My shoulders were tight, I was tired, and I got irritated when another task landed on me. Then I looked at the exit and saw several coworkers getting ready to go outside. I thought that if I did not go right then, I would lose my only real break and be left behind.",
+      "stage": "recent_episode_reconstruction"
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "recent_episode_reconstruction_clarification_1",
+      "stage": "recent_episode_reconstruction_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "Someone offered me a cigarette while everybody was already moving. The regular gum was close by, but I did not reach for it because the whole thing happened so fast. I took the cigarette and smoked with them. For a few minutes, I felt calmer and more like part of the group. The work was still waiting afterward, and I was still tired. I moved away when I had the chance, and I did not buy a pack that day."
+    },
+    {
+      "controller_key": "warning_signs_and_coping",
+      "doctor": "Looking back at that episode, what do you now recognize as the earliest warning, and could anything that helped in the past realistically fit at that point?",
+      "exchange_id": "v4_e19",
+      "patient": "The first sign was my shoulders tightening, followed by checking the exit to see if people were gathering. Walking has helped me before, and regular gum can soften the craving a little. There was not enough time for an actual walk that day.",
+      "stage": "warning_signs_and_coping"
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "warning_signs_and_coping_detail_1",
+      "stage": "warning_signs_and_coping_detail_1",
+      "doctor": "What role did the other people or the setting play?",
+      "patient": "The gum was available, but grabbing it would not have given me a real break while everyone else was leaving. I could move away afterward, but the offer and the worry about missing out had already gotten ahead of me. Talking to my partner can help after a bad day, but I did not feel like I needed to do that that evening."
+    },
+    {
+      "controller_key": "lapse_relapse_meaning",
+      "doctor": "I want to organize the language clearly. During abstinence, one cigarette or a brief return can be described as a lapse, while a return to regular smoking is a relapse. Because you are now smoking daily, these recent cigarettes belong to an ongoing pattern rather than being isolated lapses. Even within that pattern, one cigarette does not determine the next cigarette or require a pack purchase. A recovery boundary addresses what follows the cigarette without pretending the cigarette did not happen. How does that distinction sit with you?",
+      "exchange_id": "v4_e21",
+      "patient": "I understand it. One cigarette does not wipe out the six years when I did not smoke. I am smoking every day now, so this is more than a one-time slip. Still, having one cigarette does not mean I have to buy a pack or immediately have another. The no-pack limit makes sense to me for stopping that next step.",
+      "stage": "lapse_relapse_meaning"
+    },
+    {
+      "controller_key": "substance_and_context_review",
+      "doctor": "Tell me about any substance use around that work episode and whether a comparable after-work social situation occurred during this interval.",
+      "exchange_id": "v4_e22",
+      "patient": "I had not been drinking, and no other substance was involved in that work episode. Nothing similar happened after work or in a social drinking situation this time. I do not remember cannabis being involved in any of these work moments. I have not kept track of my broader current cannabis use, though, so I cannot really speak to what is happening outside work.",
+      "stage": "substance_and_context_review"
+    },
+    {
+      "controller_key": "underlying_function_and_meaning",
+      "doctor": "Before we plan further, what were you hoping the cigarette would give you in that particular moment?",
+      "exchange_id": "v4_e23",
+      "patient": "I wanted a few minutes where I could stop, settle myself, and be around the people I work with. The craving and tension were part of it, but missing the break and being left out mattered just as much, maybe more. Smoking gave me a quick pause and a way to join in. I do not think there is some hidden reason. I was tired, keyed up, and did not want to be off by myself.",
+      "stage": "underlying_function_and_meaning"
+    },
+    {
+      "controller_key": "current_goal",
+      "doctor": "Given what happened this week, where does your goal of stopping smoking stand now, especially beyond the work setting?",
+      "exchange_id": "v4_e24",
+      "patient": "I still want to get away from depending on cigarettes. I am disappointed that I am smoking about the same amount, but I have not dropped the goal. I see more clearly that dealing with craving alone will not be enough. I need a break that actually feels like a break, with normal contact with coworkers. I still have no idea whether the same pattern applies after work, when drinking, or in every social situation.",
+      "stage": "current_goal"
+    },
+    {
+      "controller_key": "tentative_shared_formulation",
+      "doctor": "My tentative formulation is that several pressures converge. Nicotine pressure becomes more noticeable after three or four hours and includes craving, restlessness, and irritability. Fatigue, short staffing, schedule changes, added tasks, and rushed or missed breaks increase the strain. Tight shoulders and looking toward the exit are early signs, but the meaning of seeing the group is especially important: leaving with them may feel like the only available route to both a genuine pause and ordinary inclusion. A direct offer then makes a cigarette immediately accessible. Smoking appears to settle you briefly and help you join the group, while the workload and fatigue remain afterward. This interval included one completed connected courtyard break, one appropriate non-initiation when the courtyard was isolating, a partly executed step-away response, a rushed episode in which the response was not started, and one completed same-day no-pack boundary. Daily smoking remained about the same, so none of those isolated outcomes establishes that the broader mechanisms changed. The required gum, walk, and fast step-away sequence has repeatedly missed the available window, while the no-pack boundary has been manageable once. We still cannot separate the relative effects of nicotine pressure, fatigue, work tension, missed breaks, immediate access, location, and social inclusion. We also do not know whether a connected non-smoking break can occur reliably at work or how alcohol and broader cannabis use affect situations outside work. Partner involvement remains optional, and I am not adding an unsupported explanation involving depression, trauma, self-worth, or alcohol. What would you change in that understanding?",
+      "exchange_id": "v4_e25",
+      "patient": "I would move the timing and being with people even closer to the middle. I was not sitting there deciding not to bother. Work got ahead of me, and being alone in the courtyard did not feel like taking a break. Not buying a pack helped that one day, but it did not stop the cigarette or the smoking I did later. I still want to quit. I just do not take this week as the answer for every situation.",
+      "stage": "tentative_shared_formulation"
+    },
+    {
+      "controller_key": "planning_options_and_objection",
+      "doctor": "Based on what you described, I recommend one bounded workplace plan rather than asking you to repeat the old routine. The fast offer will no longer trigger a required gum, walking, or step-away sequence. That cue has repeatedly arrived too late for the routine to start, so I am retiring it as a poor fit and changing the triggers. The first trigger will be a naturally occurring, already permitted work break before the smoking group has fully left. During the next five feasible workdays, you may use at most one such opportunity, and only if ordinary connection is already present and the setting genuinely feels usable. You would take your full usual break there without smoking, explaining a quit attempt, recruiting anyone, or asking someone to monitor you. If the setting is empty, unavailable, awkward, unsafe, or isolating, you would not force it or search for a substitute. The second conditional trigger will be the end of a cigarette, before any move toward buying a pack. If a cigarette occurs, the recommendation is to move away from immediate access when it is safe, continue toward the destination you were already going to, and not buy another pack for the rest of that day. This is a recovery boundary, not an expectation that you will smoke and not a substitute for the connected-break problem. It does not require daily action, refusal of every offer, a quit date, partner involvement, public disclosure, tracking, medication, nicotine replacement, or coverage of after-work drinking and every social setting. This fits the episode because isolation made the courtyard unacceptable, the fast routine repeatedly missed its window, and the no-pack limit was the one piece you could use without added conflict or strain. What concerns come up for you with this recommendation?",
+      "exchange_id": "v4_e26",
+      "patient": "I understand why those parts are different. I still do not want the break to depend on somebody else happening to be in the courtyard. If I am there alone, it will not feel real. I also do not want another routine to remember while everything is moving. The part after a cigarette sounds practical, but I do not want it to sound like we are assuming I will smoke. I cannot promise either part every day, and I am not saying I will turn down every offer.",
+      "stage": "planning_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Those limits make sense. No one else's presence will be arranged or turned into a responsibility; it will simply determine whether one naturally occurring break is worth using. There will be no assignment to sit alone in the courtyard, and no qualifying break may arise during the next five feasible workdays. The fast gum, walking, and step-away routine remains retired. We will retain only the same-day no-pack boundary and moving away from immediate access when safely possible if a cigarette occurs in this bounded work context. That boundary is a safety net, not a prediction, and it is not required for every cigarette or every setting. The plan does not require a smoke-free week. Is this narrower version acceptable to you?",
+      "exchange_id": "v4_e27",
+      "patient": "Yes, I can live with that amount. If a connected break comes up on its own, I can try it once. I will not make myself sit in the courtyard alone. If I smoke, I can try not to buy a pack that day and move away when it is safe. I am not promising to do this every day, in every place, or for every cigarette, and I am not promising a smoke-free week.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "I will document this as a revised, limited plan without claiming an outcome yet. You continue to smoke about nine or ten cigarettes a day, sometimes eleven on a difficult workday, and you have not recalled a smoke-free day during this interval. No cessation medication, nicotine gum, patch, vaping product, or other nicotine product is being recommended or added; your previous medication and nicotine-aid experiences remain historical information. During the next five feasible workdays, we will review whether one naturally occurring, genuinely connected non-smoking break happened and whether the same-day no-pack boundary was usable after a cigarette. If no connected break appears, that reflects the workplace conditions rather than a failure on your part. We will consider the first cigarette and the later pack decision separately. After-work drinking, wider social situations, broader cannabis use, and partner involvement remain unresolved because they were not tested. You still want to stop depending on cigarettes, but you do not need to set a quit date, promise a smoke-free week, refuse every offer, or make a universal commitment today. We will meet again in one week.",
+  "patient_close": "That feels limited enough for me. I will use one connected break if it comes up naturally, but I will not force myself to be alone in the courtyard. If a cigarette happens, I can try to avoid buying a pack that day and move away when I safely can. I am still not promising a smoke-free week or saying I can do this with every cigarette and in every setting."
+}

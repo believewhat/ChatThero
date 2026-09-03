@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_2f4f1c4b458af506",
+  "profile_id": "pt_2f4f1c4b458af506",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "smoking_status_access_and_untested_settings",
+      "doctor": "Tell me what has happened with smoking, nicotine, and access to cigarettes since our last visit.",
+      "exchange_id": "v5_e01",
+      "patient": "I am still smoke-free. I did not smoke, vape, buy cigarettes, accept one, or use any nicotine. Nobody directly offered me a cigarette. I do not keep cigarettes at home, but I still see coworkers' packs at work. I have not run into any major travel, drinking, or social situation involving smoking, so I still do not know much about those settings.",
+      "stage": "smoking_status_access_and_untested_settings"
+    },
+    {
+      "controller_key": "cravings_and_withdrawal",
+      "doctor": "How have the cravings and the rest of your adjustment been lately?",
+      "exchange_id": "v5_e02",
+      "patient": "There are still several strong urges on most days, plus smaller ones between them. The worst ones are around seven or eight out of ten and last a few minutes. They are not clearly happening less often. I am not as restless as I was at first, but the urges frustrate me. I have not felt severely depressed or unusually anxious. Sleep is mostly fine. I still reread things sometimes, and I snack more than I used to.",
+      "stage": "cravings_and_withdrawal"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How are you managing your usual responsibilities, and how safe have you felt?",
+      "exchange_id": "v5_e03",
+      "patient": "I am working and keeping up with my normal activities. Cravings make meetings tougher, but I stay in them and have not missed work. My functioning has not dropped in a major way. I have not had a severe mood change, thoughts of hurting myself, or any sense that I was unsafe.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "prior_plan_opportunities_and_actions",
+      "doctor": "Walk me through the times when the work plan had a chance to come up and what you did in those moments.",
+      "exchange_id": "v5_e04",
+      "patient": "I had coffee at work every day, and there were several difficult calls. Some came late, when I was already tired. I saw a coworker's pack more than once, but no one offered me a cigarette. There were meetings with no break available, along with a few regular breaks after calls. If I caught the thought early enough, I stayed where I was instead of heading toward the smoking area. I did not buy or take cigarettes. More than once, I waited for an allowed break, spent about five minutes in the closest non-smoking place without working, and then went back.",
+      "stage": "prior_plan_opportunities_and_actions"
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "prior_plan_opportunities_and_actions_followup_1",
+      "stage": "prior_plan_opportunities_and_actions",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "In meetings, I remained involved and waited. A few times the urge had already been there for a while, or I simply carried on working. I still did not go for a cigarette."
+    },
+    {
+      "controller_key": "prior_plan_opportunity_burden_and_effect",
+      "doctor": "What affected whether you could remember the response, and what did you notice when you used it?",
+      "exchange_id": "v5_e06",
+      "patient": "Sometimes a real break was available, but not in meetings and not whenever work was busy. This was easier than having a fixed route because I did not need to set anything up or remember one particular place. It still took effort. I had to stay put first and remember the break later. When I was tired or wound up, the smoking thought could be going for a while before I noticed. I never forced a break or did anything unsafe. Staying at my desk kept me from heading toward the smoking area, and the later break actually felt like time away.",
+      "stage": "prior_plan_opportunity_burden_and_effect"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "prior_plan_opportunity_burden_and_effect_followup_1",
+      "stage": "prior_plan_opportunity_burden_and_effect",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "The urge eased some, but it did not vanish, and cravings are still a problem overall. I could go back and work, although the same demand was waiting for me. Nothing caused dizziness, panic, physical discomfort, or serious distress."
+    },
+    {
+      "controller_key": "prior_optional_work_step",
+      "doctor": "What happened with the optional work step when a difficult call left something unfinished?",
+      "exchange_id": "v5_e08",
+      "patient": "I did it once. A short gap opened up after a rough call, so I used the work system I already had and wrote down one next step. That made the next action a little clearer and moved things forward a bit. It did not fix the whole problem or take away the pressure. It was manageable because the gap was already there, but it was not a big change. At other times I was too busy or there was no opening, so I left it alone. I did not make extra time just to do it.",
+      "stage": "prior_optional_work_step"
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "prior_optional_work_step_followup_1",
+      "stage": "prior_optional_work_step",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "If there is no room for it, or it would pile more work onto an overloaded moment, I do not think skipping it means I was not trying."
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "prior_optional_work_step_followup_2",
+      "stage": "prior_optional_work_step",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I can tolerate it when it fits naturally, but I do not want it becoming an assignment."
+    },
+    {
+      "controller_key": "overall_prior_plan_appraisal",
+      "doctor": "You used the immediate response when the cue and a real break lined up, and you used the optional step once when a natural gap appeared. How did the plan fit into your week overall?",
+      "exchange_id": "v5_e11",
+      "patient": "It was more realistic than the older plans. If I noticed what was happening and an actual break came up, staying put and leaving later for a few minutes was something I could do. The little work note also fit once because the opening was already there. None of it was effortless. Work is still the main problem, and the cravings have not clearly changed. I am glad I did not smoke, but the plan did not fix the urges or the pressure.",
+      "stage": "overall_prior_plan_appraisal"
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "overall_prior_plan_appraisal_followup_1",
+      "stage": "overall_prior_plan_appraisal",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "If I notice late or have no chance to do a step, I do not want that called resistance, unwillingness, laziness, or some flaw in me."
+    },
+    {
+      "controller_key": "historical_plan_context",
+      "doctor": "Which parts of the plan history, if any, did you bring back during this interval?",
+      "exchange_id": "v5_e13",
+      "patient": "I stuck with the simplified plan. I did not bring back the daily exercises, fixed route, partner texts, detailed tracking, or the older routines with several steps. The earlier short response is still something I remember, but I was not restarting that old plan.",
+      "stage": "historical_plan_context"
+    },
+    {
+      "controller_key": "prior_plan_history",
+      "doctor": "I will keep the versions separate. The first work-pressure and cue-redesign proposal was considered but never started. The third was partially carried out; one early use of the short response helped a little, but the plan was difficult to retrieve and did not clearly reduce cravings. Does that preserve the history accurately?",
+      "exchange_id": "v5_e14",
+      "patient": "Yes. That matches what happened. It keeps the unused parts in the history without blaming me for them.",
+      "stage": "prior_plan_history"
+    },
+    {
+      "controller_key": "recent_craving_chain",
+      "doctor": "Please tell me the story of one recent craving from its beginning.",
+      "exchange_id": "v5_e15",
+      "patient": "It was near the end of the workday, right after a difficult call. An unfinished demand was sitting there, and I felt stuck with it. I could see a coworker's cigarette pack, which made smoking easy to picture. No one offered me one, and I had no cigarettes with me. My jaw and shoulders tightened. I felt restless, wound up, and trapped by the work. Mostly, I wanted a few minutes when I did not have to think about the call. I thought, \"I need out of here,\" followed by, \"I could just have one.\" A cigarette looked like a quick break.",
+      "stage": "recent_craving_chain"
+    },
+    {
+      "exchange_id": "v5_e16",
+      "controller_key": "recent_craving_chain_followup_1",
+      "stage": "recent_craving_chain",
+      "doctor": "What happened next?",
+      "patient": "It was not about my worth or the kind of person I am."
+    },
+    {
+      "controller_key": "recent_craving_action_outcome_and_warning_signs",
+      "doctor": "Continue from there through what you did, what followed, and what you now recognize as the early warning signs.",
+      "exchange_id": "v5_e17",
+      "patient": "I remained at my desk instead of heading toward the smoking area. Once I was allowed a break, I went to the closest non-smoking place and spent about five minutes there without working. After a few minutes, the urge settled down some, and I still had not smoked. When I returned, the unfinished task and the pressure were waiting. The difficult call, the late hour, tiredness, the delayed break, my tight jaw and shoulders, and that wound-up feeling all showed up early.",
+      "stage": "recent_craving_action_outcome_and_warning_signs"
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "recent_craving_action_outcome_and_warning_signs_followup_1",
+      "stage": "recent_craving_action_outcome_and_warning_signs",
+      "doctor": "What was happening physically at that point?",
+      "patient": "Walking around the block helped in an earlier quit, and texting my partner helped with a strong urge before. I just do not want either one required every time."
+    },
+    {
+      "controller_key": "underlying_pressure_and_sequence_uncertainty",
+      "doctor": "What seems to be underneath your wish to get away from the situation?",
+      "exchange_id": "v5_e19",
+      "patient": "Mostly, it is a bad call, work left hanging, exhaustion, and feeling as though I cannot step away for even a minute. I want some distance from the pressure and from having the problem in my head. I still cannot tell whether the stress, the tension in my body, or the craving starts first. I do not think there is a deeper issue behind it. I want a pause from a difficult work situation.",
+      "stage": "underlying_pressure_and_sequence_uncertainty"
+    },
+    {
+      "controller_key": "lapse_and_relapse_clarification",
+      "doctor": "Because you did not smoke, this interval included neither a lapse nor a relapse. A lapse would mean a smoking episode, and relapse would mean returning to regular smoking. Cravings, smoking thoughts, and seeing a pack do not meet either definition. Does that distinction match your experience?",
+      "exchange_id": "v5_e20",
+      "patient": "Yes. The urges were rough, but I did not smoke, buy cigarettes, or accept one. I am still smoke-free.",
+      "stage": "lapse_and_relapse_clarification"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "Please update me on cessation medication or nicotine product use since our last visit and confirm your past experience with the patch, nicotine gum, varenicline, and bupropion.",
+      "exchange_id": "v5_e21",
+      "patient": "I have not used any cessation medicine, nicotine replacement, or other nicotine product since the last appointment. Years ago, I wore a nicotine patch for about four days. The skin underneath became itchy, and I had vivid dreams. I also tried one piece of nicotine gum. It burned my mouth and tasted very unpleasant. I have never taken varenicline or bupropion. All of that is old history, not something I am using now.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "quit_reasons_and_protective_factors",
+      "doctor": "What keeps staying smoke-free important to you?",
+      "exchange_id": "v5_e22",
+      "patient": "I was tired of arranging my whole day around cigarettes. Since stopping, I feel better physically, and I do not want to lose that. I am also still doing my job and my normal activities. I want to keep going, even though the cravings get on my nerves.",
+      "stage": "quit_reasons_and_protective_factors"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is that you remain smoke-free while having several strong urges on most days, sometimes around seven or eight out of ten, without a clear overall reduction. When you notice the cue and a permitted break exists, staying in place and later taking a genuine non-smoking pause can interrupt movement toward cigarettes. The optional work note clarified the next action slightly on one occasion, but its usefulness in other situations remains uncertain and it should not be used to measure effort. What needs correcting or greater emphasis?",
+      "exchange_id": "v5_e23",
+      "patient": "Most of that fits. The stay-put part and a real break can work for me if I catch the urge and a break is actually available. They have not made the cravings disappear. The work note was all right once because there happened to be time, but I have no idea how often it would help. The big thing is that I still did not smoke. I also need late noticing or a missing opportunity to stay separate from any judgment about me.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "behavioral_options_and_objection",
+      "doctor": "Based on this interval, I recommend retaining the work-cue response that you could actually use rather than returning to the fixed-route plan or the older body routine. When a smoking thought or movement toward the smoking area begins, you would remain in the safe setting, avoid accepting or buying cigarettes, and wait for the next permitted break. Neither is expected to eliminate cravings, solve all work pressure, or guarantee abstinence. How does this recommendation land with you?",
+      "exchange_id": "v5_e24",
+      "patient": "The work part still bothers me. When I need a break, more work feels backward, and I do not want to earn the break by sorting something out first. I do not want a new system or anyone at work managing me, either. I am also glad you are not bringing back the body routine because that had too many pieces. I may not catch the urge early.",
+      "stage": "behavioral_options_and_objection"
+    },
+    {
+      "exchange_id": "v5_e25",
+      "controller_key": "behavioral_options_and_objection_followup_1",
+      "stage": "behavioral_options_and_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not want two full plans or one more assignment. What helped was staying where I was and taking a real break when I could."
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Your objection changes the recommendation. The break will remain a genuine break and will never depend on completing a work task first. The main response is this: when a cigarette thought, movement toward the smoking area, or visible coworker's pack becomes noticeable, remain in the current safe setting and do not accept or buy cigarettes. The work step will be smaller, later, separate from the break, and entirely optional. What is your reaction to this narrower version?",
+      "exchange_id": "v5_e26",
+      "patient": "That is more manageable. I still cannot tell whether the little work note will be useful or just feel like extra work. I can keep it separate and optional. I can also try staying where I am and using the nearest real break. I need it understood that missing the work note, having no break, carrying on with work, or noticing late does not say anything bad about me.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "limited_acceptance_and_status",
+      "doctor": "Are you willing to test this limited version for one week and return with one remembered work example, without any expectation of perfect use?",
+      "exchange_id": "v5_e27",
+      "patient": "Yes, I can try it for a week and bring back one example. I might forget, notice after the urge is already strong, or have no allowed break. I may not use the optional work note at all. I do not know whether it will change the urge. Please do not turn any of that into saying I am unwilling, resistant, lazy, or not trying.",
+      "stage": "limited_acceptance_and_status"
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "Agreed. This revised version is only limitedly accepted and has not been tested since today's changes, so we cannot attribute your current abstinence to it. We do not yet know whether the immediate response will remain retrievable with stronger or later-recognized urges, whether a permitted break will reliably exist or feel meaningful, or whether the single optional note can clarify work without adding burden. Is that an accurate account of what we still do not know?",
+      "exchange_id": "v5_e28",
+      "patient": "Yes. All of that is still open. I also understand that the revised plan starts after this visit, so we do not know yet how it will go.",
+      "stage": "remaining_uncertainties"
+    }
+  ],
+  "doctor_close": "I will document that you remain smoke-free, with no cigarette smoked, purchased, offered directly, or accepted and no other nicotine use. We will review smoking status and cigarette access, whether you noticed the cue before moving toward smoking, whether staying in place was retrievable, whether a permitted break existed, and whether the pause felt like a genuine interruption rather than another burden. An unavailable or unsafe break, an unhelpful pause, continued retrieval difficulty, interference with work, or increased pressure, avoidance, conflict, or monitoring would indicate poor fit.",
+  "patient_close": "Okay. I will try the limited plan for the week and bring back one example. I understand that forgetting it, noticing late, having no break, continuing to work, or leaving the optional note unused will not be treated as a judgment about me."
+}

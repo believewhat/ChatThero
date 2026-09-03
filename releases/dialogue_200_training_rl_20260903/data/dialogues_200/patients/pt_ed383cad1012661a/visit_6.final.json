@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_ed383cad1012661a",
+  "profile_id": "pt_ed383cad1012661a",
+  "difficulty": "hard",
+  "visit_id": 6,
+  "pairs": [
+    {
+      "controller_key": "open_follow_up",
+      "doctor": "Tell me what has happened with your smoking and the plans since our last visit.",
+      "exchange_id": "v6_e01",
+      "patient": "I am still smoking every day. The work idea came up once, maybe twice, but the situations were not straightforward. I opened the saved support page once too.",
+      "stage": "open_follow_up"
+    },
+    {
+      "controller_key": "current_smoking",
+      "doctor": "Please describe your current smoking pattern, including the amount and when the first cigarette usually happens.",
+      "exchange_id": "v6_e02",
+      "patient": "Most days are around 12 cigarettes. A really bad workday can be 15 or 16, although I am not counting every single one. I usually smoke the first one within 15 to 30 minutes of waking. There has not been a smoke-free stretch.",
+      "stage": "current_smoking"
+    },
+    {
+      "controller_key": "goal_and_readiness",
+      "doctor": "Where would you eventually like to get, and what are you prepared to consider at this point?",
+      "exchange_id": "v6_e03",
+      "patient": "I would like to be done with nicotine someday. Getting down from about 20 cigarettes a day matters to me, and I am proud of that. I am not ready for a quit date or a promise that I will stop completely. I can consider something small, but I cannot promise that my cigarette number will drop.",
+      "stage": "goal_and_readiness"
+    },
+    {
+      "controller_key": "access_plan_review",
+      "doctor": "What happened when you returned to the saved support listing?",
+      "exchange_id": "v6_e04",
+      "patient": "I opened it after work one time. It still called the support free, but then there was a registration form and a phone call. I shut the page without filling anything in or calling.",
+      "stage": "access_plan_review"
+    },
+    {
+      "controller_key": "access_plan_opportunity_and_steps",
+      "doctor": "What opportunity, if any, did you have to check the listing through an existing clinic channel?",
+      "exchange_id": "v6_e05",
+      "patient": "There was no clinic route I could actually use. All I did was reopen the saved page. I did not look through more programs, spend money, sort out transport, book another appointment, enroll, or contact the service. I never reached the support itself.",
+      "stage": "access_plan_opportunity_and_steps"
+    },
+    {
+      "controller_key": "access_plan_burden_and_appraisal",
+      "doctor": "What got in the way once you saw what the listing required?",
+      "exchange_id": "v6_e06",
+      "patient": "After work, the form and call felt like taking on a second job. I still had no idea whether calls would work with my schedule, whether there was enough privacy, whether travel would bring extra costs, or whether one contact would lead to an appointment and more follow-up. I cared about finding out, but I could not take all of that on alone. Nothing about my smoking changed, and I never got far enough to use the service.",
+      "stage": "access_plan_burden_and_appraisal"
+    },
+    {
+      "controller_key": "access_plan_interpretation",
+      "doctor": "You completed the only limited check that was available to you and encountered a substantial administrative barrier. Because contact with the service never began, this was an occasion when the plan was not started because of an unclear and burdensome access route, not evidence that the support was ineffective and not avoidance.",
+      "exchange_id": "v6_e07",
+      "patient": "That fits. I do not want the form and the call sent back with me as homework.",
+      "stage": "access_plan_interpretation"
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "Walk me through the first major work-pressure situation from the week.",
+      "exchange_id": "v6_e08",
+      "patient": "My shoulders were already high, and I caught myself checking the clock. My manager added a task while I was in the middle of something else. I noticed what was happening pretty late, although there really were two jobs competing for attention.",
+      "stage": "work_plan_review"
+    },
+    {
+      "controller_key": "work_plan_exact_steps",
+      "doctor": "What did you do after you recognized the situation?",
+      "exchange_id": "v6_e09",
+      "patient": "It was normal and safe to ask about priorities there, so I asked which task needed to come first. I said nothing about smoking or this plan. Once I got an answer, I knew what to do next and felt a bit less stuck. The pack stayed closed in the bag beside me, and that did not wind me up. I did not take a special break or use a timer, breathing exercise, written step, or anything extra. I handled the priority and then went outside and smoked anyway.",
+      "stage": "work_plan_exact_steps"
+    },
+    {
+      "controller_key": "work_plan_second_opportunity",
+      "doctor": "Tell me about the next significant work-pressure episode.",
+      "exchange_id": "v6_e10",
+      "patient": "A new email arrived while I was already dealing with something urgent. There were not two genuine priorities to sort out, so asking a question would not have done anything. I added no step and went straight for a cigarette. A coworker asked if I was coming outside. It made leaving easy, but I did not feel pushed.",
+      "stage": "work_plan_second_opportunity"
+    },
+    {
+      "controller_key": "work_plan_outcome_and_appraisal",
+      "doctor": "The first episode included a completed use of the priority question: it clarified the immediate task and reduced some of the stuck feeling, but you still smoked afterward. That suggests the question helped the work confusion without showing an effect on smoking. In the second episode, there was no genuine priority decision to clarify, so the procedure was not applicable; that was an absent opportunity rather than a failure to use the plan. Across the week, there was no clear change in your overall cigarette number. How did the plan feel from your side?",
+      "exchange_id": "v6_e11",
+      "patient": "Knowing which job came first did help for a few minutes. It just did not replace going outside. The cigarette was still the real break and the way to get away from the screen. I was still behind, the extra work was still there, and I often noticed everything too late. Sometimes there simply was no safe place to put the idea.",
+      "stage": "work_plan_outcome_and_appraisal"
+    },
+    {
+      "exchange_id": "v6_e12",
+      "controller_key": "work_plan_outcome_and_appraisal_followup_1",
+      "stage": "work_plan_outcome_and_appraisal",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not want to be blamed for smoking afterward or for not doing something when there was no opening."
+    },
+    {
+      "controller_key": "recent_smoking_chain",
+      "doctor": "Please take me through one recent work cigarette from the moment the pressure started until after you smoked.",
+      "exchange_id": "v6_e13",
+      "patient": "I was by myself at the desk when an unexpected message from my manager came in, followed by another task. My jaw tightened, my shoulders lifted, and I kept looking at the clock. I felt overloaded, irritated, and boxed in. I was thinking that I could not take one more thing and needed five minutes away. It was not some statement about my worth or who I am. The cigarettes were in the closed bag nearby, so there was no searching. Then my coworker invited me out, which made the exit easy. I took a cigarette, went outside, and smoked it.",
+      "stage": "recent_smoking_chain"
+    },
+    {
+      "controller_key": "smoking_function",
+      "doctor": "What changed immediately after you started smoking, and what remained waiting for you?",
+      "exchange_id": "v6_e14",
+      "patient": "The first few puffs took down some of that wound-up feeling, and I could think a little more clearly for a short time. It gave me nicotine, distance from the screen, and a different setting. For a few minutes, I did not feel quite so trapped. It did not make the whole situation calm. The email, the added task, the backlog, and the rest of the work were still there. If another email arrived, reaching for another cigarette became easier.",
+      "stage": "smoking_function"
+    },
+    {
+      "controller_key": "previous_coping",
+      "doctor": "What ordinary behavior has ever made even a small difference before a work cigarette?",
+      "exchange_id": "v6_e15",
+      "patient": "Sometimes I wait, and the urge comes down on its own. Once I finished an email before smoking, but I was not trying to follow the work plan. On a different occasion, a walk of about ten minutes without cigarettes eased the urge somewhat. I did not do that in the main work situation because leaving could put me even farther behind. I also made tea once when things were not at their worst, and I could not tell whether it mattered. I do not want any of those turned into rules for every craving.",
+      "stage": "previous_coping"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What do you notice in your body, mood, and concentration when smoking is delayed?",
+      "exchange_id": "v6_e16",
+      "patient": "I get more edgy and can be short with people. There is a restless feeling, like I need to stand up or do something. Falling asleep takes longer, although I am still sleeping. I can concentrate well enough most of the time, but I reread things when I badly want a cigarette. I snack more during the afternoon, and delaying makes me want something in my mouth. I honestly cannot separate the nicotine part from the work-stress part.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have any concerns arisen about your safety or your ability to manage your usual responsibilities?",
+      "exchange_id": "v6_e17",
+      "patient": "I am still doing my job, handling ordinary responsibilities and daily activities, and driving safely. I have been restless and snappy, but I have not lost control. There have been no panic attacks, severe agitation, unsafe driving, thoughts of harming myself, or thoughts of harming anyone else.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "historical_aid_review",
+      "doctor": "Which part of this has been the hardest to tolerate while you continue getting through the day?",
+      "exchange_id": "v6_e18",
+      "patient": "The restlessness and being short with people bother me most. I am still functioning, but I do not want a smoking plan that adds more pressure while work is already like this.",
+      "stage": "historical_aid_review"
+    },
+    {
+      "controller_key": "lapse_context",
+      "doctor": "Because you have continued smoking daily without first stopping, these are individual smoking episodes rather than a lapse or relapse. The useful task is to understand what led into each episode. Does that description fit?",
+      "exchange_id": "v6_e19",
+      "patient": "Yes, because I never stopped and then started again. I am still a daily smoker. Looking at what was going on each time makes more sense to me.",
+      "stage": "lapse_context"
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "In your own words, what is driving the urge to smoke during these work moments?",
+      "exchange_id": "v6_e20",
+      "patient": "There is just too much work right then. I am caught between demands and want an easy way to step away for a few minutes. Smoking gives me a reason to leave the screen and be somewhere else. I do not see a hidden meaning about me in it, and I do not want one added.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "formulation_correction",
+      "doctor": "My current understanding is that two patterns overlap. The priority question was completed in one suitable episode and clarified the work, but it did not prevent smoking, so it should remain a work tool rather than be treated as an effective smoking plan. The support service was never initiated because the form, call, privacy, schedule, transport, indirect cost, and possible follow-up remain unresolved. What needs correcting?",
+      "exchange_id": "v6_e21",
+      "patient": "Most of that sounds right. The cigarette does not truly calm me down; it just makes me less stuck for a little while. Asking about priority helped me handle the job, but I would not say it helped with smoking. The late timing and lack of a real opening matter. I also do not want anyone saying I avoided the support or did not try hard enough at work.",
+      "stage": "formulation_correction"
+    },
+    {
+      "controller_key": "planning_transition_and_access_plan",
+      "doctor": "For the access problem, my recommendation is to keep all administrative responsibility with the clinic because the barrier occurred before the service could begin. Using the saved listing, we would clarify the actual fee, registration and contact requirements, privacy, scheduling, transport and indirect costs, and whether an appointment or continuing follow-up is required. How does that recommendation sit with you?",
+      "exchange_id": "v6_e22",
+      "patient": "I can live with it if the clinic keeps the check and only uses a channel that already exists. I am not taking home forms, calls, purchases, travel arrangements, extra appointments, enrollment, or pressure for more contact. If the clinic has no usable route, I want the question left open.",
+      "stage": "planning_transition_and_access_plan"
+    },
+    {
+      "controller_key": "initial_work_plan_and_objection",
+      "doctor": "For work, the evidence points away from using priority clarification as the smoking plan. The earlier natural-transition cue has also produced no usable opening in two consecutive reviews, so I am dropping water, hand-washing, the printer, or similar movement as the trigger; that cue is a poor fit. At the first major pressure episode of the workday, if the urge to leave or your coworker's invitation appears, finish the immediate response already in progress before moving toward the smoking area, and then decide whether to smoke. What difficulty do you see with that recommendation?",
+      "exchange_id": "v6_e23",
+      "patient": "Finishing the response can turn into an endless thing when messages keep arriving. I cannot promise to keep myself at the desk while everything piles up. I also will not explain myself to my coworker. There would have to be a real stopping point, and I would not want some new movement invented just to delay me.",
+      "stage": "initial_work_plan_and_objection"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "That concern changes the design. Those earlier designs were replaced because they were burdensome, the cue came late, urgent work and backlog removed the opening, and they did not address the break and exit that smoking provides. The revised target is the automatic turn toward going outside. Asking which task comes first can still be used when it is a normal and safe work practice, but it will not count as the smoking plan. What is your reaction to this revision?",
+      "exchange_id": "v6_e24",
+      "patient": "That is narrower. I could try it only when I catch the first big episode soon enough and the thing I am doing actually reaches a normal stopping place. I will not make up a reason to move or explain the plan to my coworker. I also do not want the priority question credited with changing my smoking. If there is no genuine opening, I need to be allowed to add nothing.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Then the trigger is no longer an hoped-for trip to the printer, water, or another location. It is noticing the automatic move toward the smoking area during the first significant work-pressure episode, including when a coworker's invitation makes that exit easy. The boundary is the natural stopping point in the response already underway. An ordinary movement matters only if work already requires it, and otherwise nothing is added. What part of that are you willing to take on?",
+      "exchange_id": "v6_e25",
+      "patient": "I can agree to that limited version. I will try to notice the first major work episode and avoid heading outside automatically until the immediate response reaches a real stopping point. I still need to learn whether it helps in the moment. I am only trying the step itself, without a smoking or tracking target.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "agreement",
+      "doctor": "We have a seven-day test of fit and timing, not a promise that it will succeed. Any listing check remains the clinic's responsibility if an existing channel becomes available, and the form and phone call will not be returned to you. For the work plan, we will separately review whether an opportunity occurred, how much of the procedure was used, how burdensome it felt, and whether smoking was delayed or still happened.",
+      "exchange_id": "v6_e26",
+      "patient": "That feels reasonable. I can try the small version without turning it into a bigger commitment.",
+      "stage": "agreement"
+    }
+  ],
+  "doctor_close": "We will stop here and review what actually occurred in the work setting in about seven days. Please contact the clinic sooner if any safety concern or work consequence arises.",
+  "patient_close": "Okay. I am comfortable leaving it there with those limits."
+}

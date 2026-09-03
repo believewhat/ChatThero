@@ -1,0 +1,241 @@
+{
+  "patient_id": "pt_849a1cf56d99aac8",
+  "profile_id": "pt_849a1cf56d99aac8",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Tell me how things have gone since our last visit, including any smoking, vaping, other nicotine use, and the evening changes you agreed to try.",
+      "patient": "I have not smoked, vaped, or used any nicotine. I got the disposable out of the drawer and disposed of it. I also changed my after-dinner setup on all three nights. It helped a little, but it still took some effort."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "You remain nicotine-free, and your last nicotine use was about four weeks ago, although you still do not recall the exact day. What urges or close moments have occurred?",
+      "patient": "I had a couple of urges, but I did not take a puff. One of them started almost automatically. They do not come every night. When one does show up, it is usually the only one, and it lasts around five or ten minutes. They are weaker than the urge I had that Saturday, although they can still take me by surprise."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "withdrawal_functioning_and_safety",
+      "stage": "withdrawal_functioning_and_safety",
+      "doctor": "How have you been feeling and functioning since our last visit, including any safety concerns?",
+      "patient": "The irritability is pretty much gone. I still feel slightly restless when an urge hits, but I am sleeping and concentrating normally. I may be snacking a bit more, though it is nothing major. I have not had lasting anxiety or felt low. Work and chores are going as usual, and my patience at home feels normal again. I have not felt unsafe or thought about harming myself."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "medication_and_nicotine_history",
+      "stage": "medication_and_nicotine_history",
+      "doctor": "Since the previous visit, have you begun using any nicotine-replacement product or medication intended to help you quit?",
+      "patient": "No, I have not started any of those."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "prior_plan_review_access",
+      "stage": "prior_plan_review_access",
+      "doctor": "Let us begin with the disposable. Please describe when you removed it and what you noticed afterward.",
+      "patient": "I handled it the same day as the appointment. I moved it from the junk drawer to the items I take for proper battery or electronics disposal, and it is no longer in my house. That part was easy and did not feel like much trouble. I cannot open the drawer and find it now. A few times, I still started reaching toward the old spot out of habit, but nothing was there, and I did not use nicotine."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "prior_plan_review_access",
+      "stage": "prior_plan_review_access",
+      "doctor": "Looking back, what difference did removing it make for you?",
+      "patient": "It helped because the actual temptation was gone. The urge itself could still come up, though."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "prior_plan_review_upstream",
+      "stage": "prior_plan_review_upstream",
+      "doctor": "Across the three planned evenings, what did you end up doing after dinner?",
+      "patient": "The chance came up on each of the three nights, and I changed the setup every time. Instead of heading directly to the couch, I sat at the table. I began a program I had chosen or some other normal activity there, and I kept my phone with me like we agreed. I did not time myself or write anything down. Once that first part was over, I went on with the rest of my evening as usual."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "prior_plan_review_upstream",
+      "stage": "prior_plan_review_upstream",
+      "doctor": "How closely did what you did match the limited version of the plan?",
+      "patient": "I did the important parts each night. I kept it informal, and I did not try to force the evening to be more entertaining than it really was."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "prior_plan_review_upstream",
+      "stage": "prior_plan_review_upstream",
+      "doctor": "What was different about the old evening pattern, and what remained unchanged?",
+      "patient": "It disrupted the usual order of things. I did not drop onto the couch and immediately start reaching toward the place where the vape used to be. Still, it did not prevent every urge. On one night, I was sitting at the table and still felt that blank pause where I wanted something to reach for."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "prior_plan_review_upstream",
+      "stage": "prior_plan_review_upstream",
+      "doctor": "You completed the three-evening trial as planned. It appears to have interrupted the automatic routine without resolving the difficult pause itself. How well did it fit into your real evenings?",
+      "patient": "It was manageable, but it felt a little unnatural. One night, I really wanted to go straight to the couch, and the whole table idea annoyed me. Three nights were still doable and felt much less like homework than seven would have. I am glad I tried it because it slowed the automatic part down. It did not cure the boredom or stop every urge, but it gave me a moment before I fell into the old routine."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "Turning to the immediate response, when did you notice your hand moving toward your pocket or the former vaping spot?",
+      "patient": "There was one time at home when it was very obvious. I noticed a smaller version of it on another occasion."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "Please take me through the more obvious episode from the beginning.",
+      "patient": "I think it happened on Wednesday, but I am not certain. Dinner was over, and I was at the table with my phone, trying to choose something to watch. That space before anything started felt empty, and my hand began moving toward my pocket. I caught it. I did not go near the drawer or search for a vape. Instead, I went into another room and took a shower. I did not set a timer or say any special words to myself. I just got moving before the urge built up."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "concrete_episode_reconstruction",
+      "stage": "concrete_episode_reconstruction",
+      "doctor": "In that moment, what did you notice in yourself, and what did vaping seem likely to provide?",
+      "patient": "I was a little restless and impatient, but I was not panicked or especially upset. Mostly, I did not know what to do with that pause. Vaping seemed like a familiar action that would make the shift into the evening feel normal. Maybe the nicotine would have eased something too, but mainly I wanted an object and an action."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "concrete_episode_reconstruction",
+      "stage": "concrete_episode_reconstruction",
+      "doctor": "Tell me what was happening around you during that episode.",
+      "patient": "I was by myself. Nobody had offered me anything, and I had not been drinking alcohol. Since the old disposable was already gone, there was no vape waiting in the drawer."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "What did you notice after you moved to another room and took the shower?",
+      "patient": "After about ten minutes, the urge had faded, and I had not used nicotine. The shower kept me from acting on it, but I was still bored afterward. It also broke into the evening a bit. That empty feeling was still there."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "Please describe what happened during the smaller episode.",
+      "patient": "I noticed myself beginning to reach, so I stopped my hand. I stayed where I was and did not open or search for anything. The feeling passed, and I did not need to shower."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "prior_plan_review_proximal",
+      "stage": "prior_plan_review_proximal",
+      "doctor": "Based on those two occasions, how workable is the response for you?",
+      "patient": "It works if I notice my hand early enough. A shower is somewhat inconvenient, although it is not a serious burden. It seems more useful for stopping me in the moment than for helping with the empty part of the evening."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "prior_plan_review_proximal_work",
+      "stage": "prior_plan_review_proximal_work",
+      "doctor": "What happened with nicotine urges at work this week?",
+      "patient": "I did not have one at work. There was a busy, stressful day, but I stayed focused on whatever task came next and never thought about smoking or vaping. I did not try to manufacture a stressful situation."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "prior_plan_review_proximal_work",
+      "stage": "prior_plan_review_proximal_work",
+      "doctor": "That means the work response had no natural opportunity to be used. It was not a step you neglected or failed to carry out.",
+      "patient": "Yes, and I still cannot say what would happen on a truly stressful workday."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "lapse_relapse_review",
+      "stage": "lapse_relapse_review",
+      "doctor": "Clinically, this interval included urges but no puff, lapse, or relapse. One use or a brief return would be a lapse, while resuming the former regular pattern would be a relapse. How are you making sense of that distinction now?",
+      "patient": "I did not use anything or return to my old routine. Part of me still fears that one puff would put me back at the beginning, but I understand that it would not wipe out all this nicotine-free time."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "warning_signs_and_helpful_responses",
+      "stage": "warning_signs_and_helpful_responses",
+      "doctor": "Please describe how these urges begin and what has helped you get through them.",
+      "patient": "My hand can start moving before I have even called it a craving. Picking up my phone and spending too long deciding what to watch can also be part of the lead-up. Going to another room or taking a shower helps. Sometimes gum helps too. Water still does not seem useful."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "In your own words, what seems to be driving the pressure when it appears?",
+      "patient": "It is mainly that gap after dinner and my old habit of filling it automatically. I may not realize I am bored before my hand is already moving. Vaping would give me something familiar to do while the evening gets started, but I would still be sitting there trying to decide what came next."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "reason_review",
+      "stage": "reason_review",
+      "doctor": "How does what happened this week connect with your reason for stopping and with the concerns you had about free time and work stress?",
+      "patient": "The automatic behavior is still the biggest reason I wanted to quit. The home episode does fit with not having anything lined up. Work stress still worries me, but so far I have not actually had an urge because of it."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "My current formulation is that you remain nicotine-free and are having mild, brief urges without significant ongoing withdrawal, impaired functioning, or a safety concern. The clearest pathway is still the after-dinner transition: you use your phone while deciding what comes next, and your hand can then move automatically toward the place where vaping once fit. The main pressure appears to be the open, undecided pause and the pull of a familiar routine. Nicotine relief may contribute, but the episodes do not suggest a major emotional crisis. Removing the disposable successfully reduced access. The completed table trial disrupted the routine but did not remove the pause, while responding to the hand movement prevented nicotine use but sometimes interrupted your evening. Work stress remains uncertain because no work urge arose naturally. What would you change in that account?",
+      "patient": "I would put the waiting and trying to decide first. I do not always notice boredom before anything else. Sitting somewhere different did slow me down, and the shower stopped me from following through, but I can still miss having that familiar action. We also still do not know what a very stressful day at work would do."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "uncertainty_review",
+      "stage": "uncertainty_review",
+      "doctor": "We also lack real-life information about social offers, alcohol-related situations, travel, other environmental cues, and how you would respond if an actual lapse occurred.",
+      "patient": "Yes, none of those things came up this week."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "treatment_planning_transition",
+      "stage": "treatment_planning_transition",
+      "doctor": "The access problem has been resolved, while the completed home trial was helpful but only partly effective. I do not recommend adding medication, nicotine replacement, tracking, or an intentionally stressful work test. My recommendation is one limited behavioral plan with two distinct moments: shorten the undecided period after dinner, then interrupt the hand movement if it still begins. The purpose is to reduce opportunities for automatic use, not to promise that urges will disappear.",
+      "patient": "That makes sense. One part is for the waiting after dinner, and the other is for when my hand has already started moving. I know neither one guarantees that I will not want nicotine."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "options_offered",
+      "stage": "options_offered",
+      "doctor": "For the after-dinner part, I recommend a five-evening trial during the coming week. Before finishing dinner, choose one ordinary program or activity that is already available. Then begin it promptly at the table or another place besides the couch, with your phone still available but without a long stretch of deciding or scrolling. After ten to fifteen minutes, or at a natural stopping point, continue the evening normally. If you have not chosen anything, begin the first acceptable option already available. You may use another non-couch location if the table becomes irritating. There is no new hobby, phone removal, timer, diary, tracking, catch-up, or restart after a missed evening. We would revise this if it felt like homework, increased urges, led you to avoid your evening, or failed to shorten the waiting period. What is your reaction?",
+      "patient": "I am not convinced that choosing something earlier will change whether I use nicotine. My hand can move before I feel like I have made any decision, and last time the table mainly gave me a pause. I do not want another chore, and I still do not want a timer, tracking, or rules that take my phone away."
+    },
+    {
+      "exchange_id": "v2_e28",
+      "controller_key": "options_offered",
+      "stage": "options_offered",
+      "doctor": "For the immediate part, I recommend using the first movement toward your pocket or the old vaping spot as the signal to stop before searching for nicotine. Stand up, spend about five minutes putting away a few nearby items, and then return to the evening once the urge has shifted. You do not need a timer or to wait until you feel calm. At home, changing rooms or showering remain fallbacks rather than requirements. At work, use this only if an urge develops naturally and it is safe: move away from the immediate cue and return to the next normal task, or stay with the current safe task until the urge changes if you cannot leave. We will not create a stressful work test or add medication or a nicotine product. How manageable does this part seem?",
+      "patient": "At home, I could probably do a small physical job or take a shower when I notice the reach. I am not ready to promise what I would do at work."
+    },
+    {
+      "exchange_id": "v2_e29",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "Your concern is consistent with the results so far. The table trial interrupted the old sequence but did not remove the empty pause, so choosing earlier should not be treated as protection against nicotine use. I recommend keeping it only as a five-evening attempt to shorten the open-ended deciding period, with no recording. For the hand movement, the nearby physical task will be the first response so that a shower does not have to disrupt the evening every time. Anything at work will remain conditional on a natural and safe opportunity.",
+      "patient": "That feels more reasonable. I am still unsure about work, though."
+    },
+    {
+      "exchange_id": "v2_e30",
+      "controller_key": "revised_root_plan",
+      "stage": "revised_root_plan",
+      "doctor": "The revised after-dinner component is to choose your own ordinary program or activity before dinner ends, begin it promptly at the table or another non-couch location, and avoid a prolonged period of deciding or scrolling. After the first short segment or a natural stopping point, you can spend the rest of the evening normally. The goals are continued nicotine abstinence, a shorter waiting period, and less automatic reaching. The goal is not to make the evening exciting or eliminate every urge. Missing an evening requires no restart, catch-up, or added practice. At review, we will consider the real opportunities, whether the decision gap changed, and whether five evenings remained acceptable. How does that version sit with you?",
+      "patient": "I can do five evenings if I choose the program myself and do not have to keep records. I am willing to try it, but I am not saying it will stop the urges."
+    },
+    {
+      "exchange_id": "v2_e31",
+      "controller_key": "revised_proximal_plan",
+      "stage": "revised_proximal_plan",
+      "doctor": "The revised early-reach component applies whenever the cue occurs naturally during the next week. Stop your hand before searching for nicotine, do the brief nearby physical task, and then try to return to your evening. Changing rooms or taking a shower can still be used at home if needed. If a cue occurs naturally at work and moving is safe, step away from the immediate smoking cue and resume the next ordinary task. If leaving is not possible, remain with the safe task already in front of you until the urge shifts. Home opportunities, work opportunities, and periods with no opportunity will be reviewed separately. We would change this component if you noticed the cue too late, the task was unavailable or upsetting, or the interruption did not help you return to your evening. What do you think of those limits?",
+      "patient": "If I catch my hand moving at home, I can try the small task and use a shower if I need it. I still cannot predict what I will do at work. If an urge comes up there on its own and it is safe, I can try the work response."
+    },
+    {
+      "exchange_id": "v2_e32",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "I hear that as limited agreement rather than a promise that either component will succeed. The home change will examine the decision gap, and the early-reach response will address the immediate movement toward use. A week with no natural work urge will not count against the plan. We will revise any part that becomes burdensome, intensifies urges, or fails to do its intended job.",
+      "patient": "Yes, I am willing to try both parts with those boundaries."
+    },
+    {
+      "exchange_id": "v2_e33",
+      "controller_key": "review_plan",
+      "stage": "review_plan",
+      "doctor": "At the next visit, we will review the actual after-dinner opportunities, any change in the waiting period, and whether the home component remained tolerable. Separately, we will examine whether you noticed the hand movement soon enough, whether the brief task interrupted it, and whether you could return to the evening. Any naturally occurring work, social, alcohol-related, travel, or environmental cue will be distinguished from a situation in which no opportunity arose. If a lapse occurs, we will identify the earliest point that could have been changed and discuss what followed.",
+      "patient": "Okay, I understand what we will review."
+    }
+  ],
+  "doctor_close": "You are leaving this visit nicotine-free, with two small parts aimed at different moments rather than a promise that your urges have been solved. One part shortens the open-ended period after dinner, and the other interrupts the first hand movement if it occurs. You do not need to produce a stressful workday, record anything, give up your phone, find a new hobby, or force the evening to be entertaining. If a lapse occurs, we will respond that same day without treating it as the loss of all your progress. We will review what actually occurred and retain, revise, or retire each part according to how well it fit.",
+  "patient_close": "Okay, I will try the plan within those limits."
+}

@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_ec9ef54e1331a3da",
+  "profile_id": "pt_ec9ef54e1331a3da",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening_and_reason_for_visit",
+      "doctor": "I am glad you came in. What brought smoking onto your mind today?",
+      "exchange_id": "v1_e01",
+      "patient": "I smoke cigarettes, and I thought I should at least bring it up. I am not ready to say I want to quit. Work has been rough, so I have been smoking more. My partner sees it and says something about it. I know smoking is not good for me, but honestly, it does not feel like my biggest problem.",
+      "stage": "opening_and_reason_for_visit"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Please walk me through your smoking on a usual day.",
+      "exchange_id": "v1_e02",
+      "patient": "I smoke every day, usually about twenty cigarettes. I might smoke fifteen on a better day, but a really bad workday can be twenty-five. I usually have the first one after making coffee, within thirty minutes of waking up. Cigarettes are the only tobacco or nicotine I use.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "recent_change_and_between_cigarette_experience",
+      "doctor": "How has that pattern changed recently, including what you notice when more time passes between cigarettes?",
+      "exchange_id": "v1_e03",
+      "patient": "A month ago, I was closer to fifteen a day. Now it is around twenty because the deadlines have piled up. If two or three hours pass, I start wanting one. I get short with people and feel edgy or restless. It is noticeable, but it is nothing like a panic attack.",
+      "stage": "recent_change_and_between_cigarette_experience"
+    },
+    {
+      "controller_key": "sleep_mood_functioning_and_safety",
+      "doctor": "How have you been doing more generally, including your mood, daily functioning, and safety?",
+      "exchange_id": "v1_e04",
+      "patient": "My sleep has been bad for quite a while, and I cannot clearly tie it to going without cigarettes. I can concentrate unless work gets especially stressful, and I am eating about the same. Mostly I feel stressed, and sometimes I get low, but there has not been a big change in my mood. I do not have thoughts about hurting myself, and I feel safe. I am still taking care of myself, working, and doing chores. The smoking breaks can slow me down or put tasks off, but I have not missed work.",
+      "stage": "sleep_mood_functioning_and_safety"
+    },
+    {
+      "controller_key": "recent_pressure_related_cigarette",
+      "doctor": "Tell me about a recent cigarette that felt connected to pressure rather than simple routine.",
+      "exchange_id": "v1_e05",
+      "patient": "Yesterday at about four-thirty, I was by myself at my desk with a project that was not finished. My manager asked me for an update, and I knew I was behind. I had skipped lunch too. My jaw felt tight, and I was restless and irritated. I remember thinking, \"I need five minutes because I cannot deal with this right now.\" The cigarettes were already in my bag, so I went outside and smoked one. My breathing settled, and my head felt less jammed for maybe five minutes. Then I went back inside, and the project and the stress were both still waiting.",
+      "stage": "recent_pressure_related_cigarette"
+    },
+    {
+      "controller_key": "recent_episode_warning_signs_and_helpful_coping",
+      "doctor": "You were hungry, behind, and being asked for an update, and smoking created a brief exit. What tends to help when you notice that same build-up?",
+      "exchange_id": "v1_e06",
+      "patient": "I usually start staring at the clock, reading the same thing again, and wanting to get away from the desk. Skipping lunch makes it worse. A walk around the block can help sometimes, and so can ordinary chewing gum. Yesterday, I did not do either one.",
+      "stage": "recent_episode_warning_signs_and_helpful_coping"
+    },
+    {
+      "controller_key": "prior_quit_attempt",
+      "doctor": "What has happened when you have previously tried to stop or make a substantial reduction?",
+      "exchange_id": "v1_e07",
+      "patient": "About two years ago, I went six days without smoking. I was fed up with planning everything around cigarettes, and I was coughing. Chewing gum helped, as did walking after meals and staying away from the group that smoked at work. Once work became busy, those things were much harder to keep doing.",
+      "stage": "prior_quit_attempt"
+    },
+    {
+      "controller_key": "prior_lapse_and_return_to_regular_smoking",
+      "doctor": "Please take me through the first cigarette after those six days and what followed.",
+      "exchange_id": "v1_e08",
+      "patient": "I had worked late, slept badly, and felt worn out and tense the next day. A coworker offered me a cigarette in the parking area. At the time, I thought it would calm me down. It gave me a few minutes alone and softened the tension a little, but I was still exhausted, and nothing about the work problem had changed. The next morning, I bought a pack. I kept thinking I had blown the whole thing, so being careful seemed pointless. By the second day, I was smoking my usual amount again.",
+      "stage": "prior_lapse_and_return_to_regular_smoking"
+    },
+    {
+      "controller_key": "prior_lapse_warning_signs",
+      "doctor": "That was a difficult stretch, and the belief that everything was already lost appears to have shaped what came next. What did you notice around that first cigarette?",
+      "exchange_id": "v1_e09",
+      "patient": "Before I took it, I was telling myself that one cigarette would not make a difference. I was also finding excuses to go outside with my coworker. After I smoked it, I kept saying to myself that the whole attempt was finished.",
+      "stage": "prior_lapse_warning_signs"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "During those six days, how did the ordinary coping actions fit into your routine?",
+      "exchange_id": "v1_e10",
+      "patient": "I chewed regular gum, walked after meals, and avoided the smoking group at work. Those things did help. They were just much easier to do before work became hectic.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "prior_patch_experience_and_boundary",
+      "doctor": "What became impractical about those actions once the workload increased?",
+      "exchange_id": "v1_e11",
+      "patient": "The walks were hard to keep up when I felt buried in work. Gum was easier and sometimes useful, but the pressure still took over, and I went back to smoking.",
+      "stage": "prior_patch_experience_and_boundary"
+    },
+    {
+      "controller_key": "smoking_function_and_other_cues",
+      "doctor": "Apart from easing the urge, what does a cigarette seem to provide for you?",
+      "exchange_id": "v1_e12",
+      "patient": "It gives me permission to stop for a few minutes and get away from whatever is in front of me. At work, that part matters a lot. With coffee or after eating, I sometimes reach for one almost automatically. It is not always because I feel anxious.",
+      "stage": "smoking_function_and_other_cues"
+    },
+    {
+      "controller_key": "readiness_and_patient_boundaries",
+      "doctor": "Given that you are not choosing to quit now, what limits would any useful next step need to respect?",
+      "exchange_id": "v1_e13",
+      "patient": "It would have to be small. I do not want a whole program, daily tracking, hidden cigarettes, or my partner watching me. I might look at one or two situations. For now I am only trying the small step, and I may still smoke.",
+      "stage": "readiness_and_patient_boundaries"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "My current understanding is that there are several layers. Smoking also provides a quick and familiar break from work pressure, fatigue, missed meals, being alone with an unfinished task, and feeling trapped. Coffee and meals sound more automatic. During the earlier attempt, the offered cigarette was a lapse, while the conclusion that the effort was ruined helped the lapse become a return to regular smoking. What needs correcting in that understanding?",
+      "exchange_id": "v1_e14",
+      "patient": "That is mostly accurate. I would not call all of it anxiety. A lot of the time, I am simply stressed or overloaded. Coffee is usually more of a routine. The cigarette feels like a break. After the one in the parking area, I told myself I had wrecked everything, and then I went right back to my old smoking.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "preserved_uncertainties",
+      "doctor": "We still cannot tell how much any particular cigarette is driven by physical urge, automatic routine, or the need for a genuine pause. We also do not know whether a pause followed by one clear work step would reduce the trapped feeling, or whether interrupting the after-meal reach would be tolerable. Does that describe what remains uncertain?",
+      "exchange_id": "v1_e15",
+      "patient": "Yes, because it is not the same every time. At work, I often want to get away. With coffee or after food, I can be doing it before I have really thought about it. I do not know what would happen if I paused and then went back to the task.",
+      "stage": "preserved_uncertainties"
+    },
+    {
+      "controller_key": "treatment_options_introduction",
+      "doctor": "Based on what you have described, I recommend one limited experiment that preserves a real break while interrupting the automatic move toward a cigarette. It would have a work version for feeling trapped and a meal version for habitual reaching. It would not require quitting, and the results would tell us whether this approach fits you. Are you willing to hear the specific design?",
+      "exchange_id": "v1_e16",
+      "patient": "I can listen to it. I just do not want it turned into a quit plan or a lot of tracking.",
+      "stage": "treatment_options_introduction"
+    },
+    {
+      "controller_key": "initial_work_pressure_option",
+      "doctor": "The initial work version would be used on two difficult workdays per week for two weeks. At the beginning of each selected day, you would spend ten minutes listing the immediate demands and defining what your manager actually needed in the update. You would then return for fifteen minutes and complete one defined part of the update. If missing information prevented progress, you would identify the clarification needed for a later conversation with your manager. How does that plan sound to you?",
+      "exchange_id": "v1_e17",
+      "patient": "That gets closer to what is actually going on. Still, it sounds as if I would be adding more work to a day that is already too full.",
+      "stage": "initial_work_pressure_option"
+    },
+    {
+      "controller_key": "initial_after_meal_option",
+      "doctor": "The initial meal version would use the same idea of preserving a pause. At selected meals during those two weeks, you would put the cigarettes out of sight before eating. Your partner could confirm that the setup was in place. When the meal ended and you noticed the usual reach, you would take a five-minute walk before deciding whether to smoke. Smoking afterward would remain your choice. How does that version strike you?",
+      "exchange_id": "v1_e18",
+      "patient": "I do not like the part about moving the cigarettes or having my partner check on me. A walk after a meal can be fine, but I do not want the meal turned into a supervised exercise.",
+      "stage": "initial_after_meal_option"
+    },
+    {
+      "controller_key": "patient_objection",
+      "doctor": "What else about the proposed experiment feels unworkable or crosses a boundary?",
+      "exchange_id": "v1_e19",
+      "patient": "The work version makes my job sound like another project. I do not want to write two lines every time, and sometimes I truly cannot leave the desk.",
+      "stage": "patient_objection"
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "patient_objection_followup_1",
+      "stage": "patient_objection",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am not hiding my cigarettes, and I do not want my partner checking whether I followed instructions."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "patient_objection_followup_2",
+      "stage": "patient_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "If this is really quitting dressed up as something else, then I am not doing it."
+    },
+    {
+      "controller_key": "objection_acknowledgment",
+      "doctor": "Those are meaningful objections rather than simple resistance. The first design adds administration when you already feel overloaded, assumes that leaving the desk is always possible, and introduces outside control over your cigarettes. I can also see how it might resemble an unspoken demand to quit. I am going to remove those elements.",
+      "exchange_id": "v1_e22",
+      "patient": "Good. I could maybe do something brief, but I am not signing up for a new program.",
+      "stage": "objection_acknowledgment"
+    },
+    {
+      "controller_key": "revised_work_pressure_plan",
+      "doctor": "Here is the revised work recommendation. You would contact your manager only if you independently needed a specific clarification. If you cannot leave the desk, take the five-minute pause there and use the same ten-minute return. Next, use this once on each of no more than two difficult workdays over the next two weeks. The aim is to see whether a genuine pause and a defined return reduce the trapped feeling, not to train you secretly for abstinence. How does this narrower version feel?",
+      "exchange_id": "v1_e23",
+      "patient": "It feels much less like an extra assignment. I could probably try it if I catch myself reading the same thing over and over.",
+      "stage": "revised_work_pressure_plan"
+    },
+    {
+      "controller_key": "revised_after_meal_plan",
+      "doctor": "The meal version will also be narrowed. You will not hide or relocate the cigarettes, and your partner will have no role. At no more than two meals that you choose during the next two weeks, notice the usual reach when the meal ends and take a five-minute walk as the actual break. After the walk, you remain free to smoke. There is no record to complete, and if the walk is impractical, we will treat the setup as a poor fit rather than a failure. What is your reaction to that revision?",
+      "exchange_id": "v1_e24",
+      "patient": "That is better. I can take a short walk after a couple of meals without making a big thing out of it. I still want the choice to smoke afterward.",
+      "stage": "revised_after_meal_plan"
+    },
+    {
+      "controller_key": "bounded_experiment_and_poor_fit_signs",
+      "doctor": "Your choice afterward remains intact. These are limited experiments, not tests of obedience. If one is not started, we will distinguish between missing the cue, encountering an impossible setting, and finding that the proposed pause did not meet the need for a real break. We will revise or drop a poor-fitting element rather than increase pressure. We will also watch for the plans making meals tense or ritualized, increasing later smoking, being remembered too late, leaving the work step vague, adding stress, or beginning to feel like concealed abstinence training or partner supervision.",
+      "exchange_id": "v1_e25",
+      "patient": "I need that to stay true. If I do not manage one of the tries, or if I smoke afterward, I do not want that used to make everything stricter.",
+      "stage": "bounded_experiment_and_poor_fit_signs"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "With those limits in place, what are you willing to try before we meet again?",
+      "exchange_id": "v1_e26",
+      "patient": "I can try the work pause when I catch the rereading, but only on a couple of difficult days. I can also try the short walk after a couple of meals. I can try it without predicting the outcome.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "accepted_plan_status_and_outcomes_pending",
+      "doctor": "That limited agreement is sufficient. No outcome can be claimed before you test the plan. At the two-week review, we will consider whether you remembered the work plan at the selected cue, whether the pause created some distance from the desk, whether one defined step helped you resume the project, and whether the unmet need appeared to involve a break, clarification, food, fatigue, or something else. We will also assess whether the cues and fallbacks were practical in the real settings. How does that plan sound to you?",
+      "exchange_id": "v1_e27",
+      "patient": "I am comfortable with that. I can tell you what happened without keeping a daily log or having my partner watch me.",
+      "stage": "accepted_plan_status_and_outcomes_pending"
+    },
+    {
+      "controller_key": "future_lapse_boundary_deferred",
+      "doctor": "There is one distinction that may matter if you choose a reduction or smoke-free attempt in the future, although it is not part of today's plan. A lapse is one cigarette or a brief return, while relapse means moving back toward the earlier regular pattern. If one cigarette occurred during a future attempt, it would not prove that the effort was over. A useful same-day response would be to avoid automatically buying a pack, notice what opened the door, and return to the next step you had already chosen. We would review the episode without blame. You do not need to adopt that plan now.",
+      "exchange_id": "v1_e28",
+      "patient": "I understand why that could matter later. I am not starting a quit or reduction attempt now.",
+      "stage": "future_lapse_boundary_deferred"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "We will meet again in two weeks and review only the few work and meal situations you chose, without a daily record or outside monitoring. Does that summary match your understanding?",
+      "exchange_id": "v1_e29",
+      "patient": "Yes, it does. I will try the brief pauses and see what actually happens, but I am keeping the decision about smoking.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "We will keep the review focused on whether the brief pauses fit your real situations, with no assumption that you have agreed to quit.",
+  "patient_close": "That sounds manageable. I can try it without acting as though I am ready to quit."
+}

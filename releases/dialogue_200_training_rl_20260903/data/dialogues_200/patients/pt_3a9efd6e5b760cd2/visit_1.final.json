@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_3a9efd6e5b760cd2",
+  "profile_id": "pt_3a9efd6e5b760cd2",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would make this conversation useful for you today?",
+      "exchange_id": "v1_e01",
+      "patient": "I need to talk about smoking. I keep telling myself I ought to quit, but I do not want a lecture or some costly plan pushed on me.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking",
+      "doctor": "We can stay practical, and you will remain in charge of any decision. Tell me what your smoking has looked like recently.",
+      "exchange_id": "v1_e02",
+      "patient": "I am still smoking, and I have not seriously tried to quit lately. I had my last cigarette about an hour before this appointment. Most days it is five or six, but a bad workday can push it to seven.",
+      "stage": "current_smoking"
+    },
+    {
+      "controller_key": "timing_and_other_nicotine",
+      "doctor": "Describe when your first cigarette usually happens and whether cigarettes are the only tobacco product you use.",
+      "exchange_id": "v1_e03",
+      "patient": "On workdays, I usually wait thirty to forty-five minutes after waking up. On weekends it may be an hour or longer. Cigarettes are the only tobacco product I use, and I do not vape.",
+      "stage": "timing_and_other_nicotine"
+    },
+    {
+      "controller_key": "smoking_history",
+      "doctor": "When did smoking first enter your life?",
+      "exchange_id": "v1_e04",
+      "patient": "I was around twelve. At first, I smoked once in a while with older kids. By high school, it had turned into a regular thing.",
+      "stage": "smoking_history"
+    },
+    {
+      "controller_key": "craving_and_withdrawal",
+      "doctor": "When you wait longer than usual for a cigarette, what changes do you notice physically or mentally?",
+      "exchange_id": "v1_e05",
+      "patient": "The main thing is the urge. If I keep putting it off, I get restless and more likely to snap. It is distracting, but not unbearable. I sleep normally, and my appetite is about the same. I can still concentrate, although I sometimes have to read something twice because I am thinking about smoking. I get tense too, but usually there is some other stress happening at the same time.",
+      "stage": "craving_and_withdrawal"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "Tell me how this affects your daily functioning and whether it has ever come with a severe mood change or thoughts of harming yourself or anyone else.",
+      "exchange_id": "v1_e06",
+      "patient": "I keep working and handling what I need to handle. I have never missed work over it. Sometimes I step away from people because I do not want to bite their heads off, and the cost is starting to hurt. I feel stressed and irritable, but I have not felt unsafe or thought about hurting myself or anybody else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "prior_quit_attempt_and_aids",
+      "doctor": "Tell me about an earlier time when you managed to go without smoking for a while.",
+      "exchange_id": "v1_e07",
+      "patient": "On one earlier try, I went three weeks without a cigarette. That was the longest stretch that felt significant to me.",
+      "stage": "prior_quit_attempt_and_aids"
+    },
+    {
+      "controller_key": "reason_for_visit",
+      "doctor": "Why does smoking feel important enough to discuss at this point?",
+      "exchange_id": "v1_e08",
+      "patient": "It is using money that I need elsewhere. I am also tired of arranging parts of my day around when I can smoke. Still, I have not picked a quit date.",
+      "stage": "reason_for_visit"
+    },
+    {
+      "controller_key": "prior_quit_context",
+      "doctor": "You had completed three smoke-free weeks. What was going on when that stretch came to an end?",
+      "exchange_id": "v1_e09",
+      "patient": "Work had been rough for a couple of weeks. I was staying late and getting less sleep, and then my car needed an expensive repair. There was no single disaster. It was more like the problems kept stacking up.",
+      "stage": "prior_quit_context"
+    },
+    {
+      "controller_key": "prior_lapse_access",
+      "doctor": "Walk me through how the first cigarette after those three weeks became available.",
+      "exchange_id": "v1_e10",
+      "patient": "I was outside my workplace late in the evening. A coworker offered me one from a pack. I had not bought cigarettes myself, but I agreed almost immediately.",
+      "stage": "prior_lapse_access"
+    },
+    {
+      "controller_key": "prior_lapse_experience",
+      "doctor": "What was happening inside you in the moment before you accepted it?",
+      "exchange_id": "v1_e11",
+      "patient": "I was exhausted but still wound tight. I think I was clenching my jaw. Mostly I was thinking, \"I need five minutes because I cannot handle one more thing.\"",
+      "stage": "prior_lapse_experience"
+    },
+    {
+      "controller_key": "prior_lapse_effect",
+      "doctor": "After you smoked, what was different?",
+      "exchange_id": "v1_e12",
+      "patient": "I loosened up a little for a few minutes, and smoking gave me a reason to stop working. The work and the car bill were waiting afterward, of course. Later, I wanted another cigarette.",
+      "stage": "prior_lapse_effect"
+    },
+    {
+      "controller_key": "relapse_escalation_and_warning_signs",
+      "doctor": "Walk me through what followed that first cigarette, including the warning signs you can recognize now.",
+      "exchange_id": "v1_e13",
+      "patient": "I did not get a pack that night. The next morning, though, I stopped at a store on my way to work and bought one. I smoked two cigarettes that day. Within a week, I was back to five or six most days. Staying late and skipping dinner were signs. So was checking my bank balance again and again and telling myself one cigarette would not count. The store being right along my route made buying a pack very easy.",
+      "stage": "relapse_escalation_and_warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What helped you get through urges during those three weeks?",
+      "exchange_id": "v1_e14",
+      "patient": "Sometimes I texted my sister, and that helped. Walking around the block worked on some days. Keeping occupied could get me past an urge, but it did not do much when I was completely worn out.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "lapse_and_relapse_education",
+      "doctor": "I would describe that first cigarette as a lapse, or a slip, rather than the loss of all your progress. The return to five or six cigarettes on most days over the next week was the relapse toward your previous pattern. That sequence matters, but it does not cancel the three weeks you completed. How does that way of understanding it sit with you?",
+      "exchange_id": "v1_e15",
+      "patient": "At the time, I took the first cigarette to mean I had ruined everything. After that, trying to stop again seemed pointless. What you are saying makes sense, even though I was still ashamed of it.",
+      "stage": "lapse_and_relapse_education"
+    },
+    {
+      "controller_key": "recent_episode_context",
+      "doctor": "That shame sounds especially painful after three weeks of effort. Tell me what happened immediately before one recent cigarette.",
+      "exchange_id": "v1_e16",
+      "patient": "Yesterday afternoon, I was home looking at my banking app. Seeing the rent beside the car costs got me worked up. I had been putting off looking at the numbers.",
+      "stage": "recent_episode_context"
+    },
+    {
+      "controller_key": "recent_episode_meaning",
+      "doctor": "What did you want the cigarette to give you in that moment?",
+      "exchange_id": "v1_e17",
+      "patient": "Honestly, I wanted to get away from the problem for five minutes. I wanted a reason to stop thinking about it. I was not judging myself as a person or anything like that. I just felt cornered by the numbers and needed a break.",
+      "stage": "recent_episode_meaning"
+    },
+    {
+      "controller_key": "recent_episode_action_and_effect",
+      "doctor": "What happened from the moment you felt cornered until after you smoked?",
+      "exchange_id": "v1_e18",
+      "patient": "My jaw tightened, and I started pacing. The pack was in the kitchen, so I took a cigarette and smoked beside the window. I felt a little less tense for a few minutes. Then I went right back to checking the app, and nothing about the money had changed.",
+      "stage": "recent_episode_action_and_effect"
+    },
+    {
+      "controller_key": "current_cues",
+      "doctor": "What situations tend to bring on an urge now?",
+      "exchange_id": "v1_e19",
+      "patient": "Coffee does it pretty regularly. Working late does too. I am actually more likely to smoke when I am alone with a problem than when I am around people. I barely drink, and no one has been pushing cigarettes on me recently.",
+      "stage": "current_cues"
+    },
+    {
+      "controller_key": "readiness_and_ambivalence",
+      "doctor": "What draws you toward stopping, and what holds you back?",
+      "exchange_id": "v1_e20",
+      "patient": "The money matters, and I do not like feeling tied to cigarettes. On the other hand, smoking gives me a quick excuse to take a break. I do not want quitting to become an expensive project or another person controlling me.",
+      "stage": "readiness_and_ambivalence"
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "readiness_and_ambivalence_followup_1",
+      "stage": "readiness_and_ambivalence",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am thinking about it, but I am not ready to make a promise."
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "In both episodes, smoking was followed by a brief drop in tension and a pause from the problem, while the work and money pressures remained. We cannot tell how much of the brief relief came from the cigarette itself and how much came from stepping away. It does suggest that the need for a permitted break is an important part of the sequence. Does that fit what you experienced?",
+      "exchange_id": "v1_e22",
+      "patient": "Yes, pretty much. The cigarette does not fix the problem. It lets me walk away for a few minutes without feeling like I should still be dealing with it.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "planning_transition",
+      "doctor": "That distinction matters. The cigarette appears to provide permission to stop more than a lasting solution. Because you are not choosing a quit date, abstinence is not a requirement for doing useful work here. There are two separate points to address: the pressure created by work or finances, and the short sequence in which coffee, an offered cigarette, a nearby pack, or an easy store stop leads toward smoking and sometimes buying a pack. Those points require separate plans rather than one generic distraction.",
+      "exchange_id": "v1_e23",
+      "patient": "I understand why you are separating them. For now I am only trying the small step, and I may still smoke.",
+      "stage": "planning_transition"
+    },
+    {
+      "controller_key": "initial_upstream_option",
+      "doctor": "For the financial pressure, my initial recommendation is a ten-minute practical review twice a week using a simple worksheet. The purpose would be to identify one immediate task and then stop, rather than repeatedly reopening the banking app while feeling trapped. How does that recommendation strike you?",
+      "exchange_id": "v1_e24",
+      "patient": "Twice a week already sounds like homework, especially when money is the thing I am avoiding. I can hear the rest before I decide, but that part feels heavy.",
+      "stage": "initial_upstream_option"
+    },
+    {
+      "controller_key": "initial_proximal_option",
+      "doctor": "For the cue-to-smoking sequence, I recommend one planned trial during a high-risk episode over the same two weeks. After the timer, you would return to the next ordinary activity and then make a deliberate smoking decision. We would revise the plan if the break felt like punishment, the timer or card was unavailable, it drew unwanted attention at work, you bought a pack automatically afterward, or the pause became another way to avoid the problem. How would this fit into your actual day?",
+      "exchange_id": "v1_e25",
+      "patient": "The money review would feel like one more assignment when I am already stressed about money. A worksheet twice a week would probably make me avoid it more. At work, I cannot always disappear for ten minutes or pull out a card when I am exhausted. I do not want to explain a smoking plan to my coworker either. I might try a smaller version at home. That is outside the plan I am willing to try.",
+      "stage": "initial_proximal_option"
+    },
+    {
+      "controller_key": "responsive_revision",
+      "doctor": "Your objections point to unnecessary burden rather than unwillingness. I recommend narrowing this to a two-week, home-based trial. For one home episode involving coffee or the banking app, move the pack before the cue and take a genuine five-minute break before deciding whether to smoke. This fits your recent episode because the pack was close, you wanted permission to stop, and the cigarette did not change the financial problem. What is your reaction to this smaller version?",
+      "exchange_id": "v1_e26",
+      "patient": "That sounds more manageable. I could move the pack first and try the five-minute pause at home. One short money check each week is probably possible too. I just do not want it growing into a bigger project or being treated like I promised to quit.",
+      "stage": "responsive_revision"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Then we will keep those limits explicit. This is a two-week trial of one weekly practical review and a brief home pause before a smoking decision, not a quit commitment. If you smoke anyway, I will not count the whole effort as a failure. We will examine what happened beforehand, whether the pause gave you a real break, whether the pack's location affected what happened next, and whether smoking increased afterward. Does that match what you are willing to try?",
+      "exchange_id": "v1_e27",
+      "patient": "Yes. I can do one short review a week and try the pause at home. If I smoke, I can tell you how it went. I can try the agreed step, but I may still smoke.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "close",
+      "doctor": "Before you go, I will write the plan plainly. When you try the home plan, move the pack before coffee or before opening the banking app, then take a real five-minute pause before making a smoking decision. At our two-week review, we will look separately at daily functioning, how the pause fit, changes in access, smoking episodes, and any lapse or escalation sequence. We will replace parts that fit poorly rather than ask you to force yourself through a burdensome plan.",
+      "exchange_id": "v1_e28",
+      "patient": "All right. I can try this for two weeks without feeling as if I have signed up for something costly or permanent.",
+      "stage": "close"
+    }
+  ],
+  "doctor_close": "Before you go, I will write the plan plainly. When you try the home plan, move the pack before coffee or before opening the banking app, then take a real five-minute pause before making a smoking decision. At our two-week review, we will look separately at daily functioning, how the pause fit, changes in access, smoking episodes, and any lapse or escalation sequence. We will replace parts that fit poorly rather than ask you to force yourself through a burdensome plan.",
+  "patient_close": "All right. I can try this for two weeks without feeling as if I have signed up for something costly or permanent."
+}

@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_d1f43aa470a3372e",
+  "profile_id": "pt_d1f43aa470a3372e",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_followup",
+      "stage": "opening_followup",
+      "doctor": "Tell me how the two planned mornings went and what you have noticed about your smoking since our last visit.",
+      "patient": "I did it on both mornings. It helped some, but I am still smoking, and I kept wondering whether that little bit of help was worth the effort."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Please describe your smoking on an ordinary day now, including how the pattern changes when work is especially difficult.",
+      "patient": "Most days, it is still around 14 or 15 cigarettes, and it can be more when work goes badly. I usually have the first one within twenty minutes of getting up. I waited longer on those two mornings, but I smoked afterward both times."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "other_nicotine_and_withdrawal",
+      "stage": "other_nicotine_and_withdrawal",
+      "doctor": "What has happened with your nicotine use and with putting off a cigarette since we last met?",
+      "patient": "I have not used any nicotine product besides cigarettes. If I wait, the craving gets pretty strong. I feel restless and irritable, and then my mind keeps going back to when I can smoke."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "sleep_concentration_appetite_functioning",
+      "stage": "sleep_concentration_appetite_functioning",
+      "doctor": "How have you been doing physically and in your day-to-day life?",
+      "patient": "My sleep is still poor. I am a bit scattered and sometimes need to read the same thing again, but I am working and handling the basic things I need to do. My appetite has not changed much, although I might be snacking more."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "When you have felt overwhelmed, have you had any thoughts of harming yourself or felt that you were in immediate danger?",
+      "patient": "No. I have been overwhelmed sometimes, but I have not thought about hurting myself, made a plan, or felt that there was an immediate safety problem."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "active_plan_opportunities",
+      "stage": "active_plan_opportunities",
+      "doctor": "I want to review the morning plan based on what actually occurred, without treating it as a test. Were there two mornings at home when you had coffee and were able to use it?",
+      "patient": "Yes, there were two mornings at home when I could do it."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "active_plan_first_trial",
+      "stage": "active_plan_first_trial",
+      "doctor": "Please take me through the first morning from the time you had coffee until you made your decision about smoking.",
+      "patient": "I put the cigarettes in a closed bag away from where I drank my coffee. Once I finished the coffee, I walked outside for about ten minutes. After the walk, I chose to smoke."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "active_plan_second_trial",
+      "stage": "active_plan_second_trial",
+      "doctor": "How did the second morning unfold?",
+      "patient": "I moved the pack away from the coffee again, but I did not go walking. I showered instead and waited until I was done before deciding. Then I had a cigarette."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "active_plan_burden_and_feasibility",
+      "stage": "active_plan_burden_and_feasibility",
+      "doctor": "How manageable did the sequence feel when you were actually doing it?",
+      "patient": "It made sense, and it was not terrible. Still, remembering it and moving the pack took some effort. I was tired on the second morning and nearly did not bother. It did not feel punishing or make me ashamed, but I would not want to go through it every morning."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "active_plan_target_effects",
+      "stage": "active_plan_target_effects",
+      "doctor": "You carried out both mornings even though the second one nearly felt like too much. What effect did the walk, shower, and delay have on the kind of break you were seeking?",
+      "patient": "The walk did feel like an actual break, and the shower calmed me down a little. Smoking was not quite as automatic because something came before it. The urge did not go away, though."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "active_plan_outcome_and_appraisal",
+      "stage": "active_plan_outcome_and_appraisal",
+      "doctor": "What difference, if any, did those mornings make to your smoking later in the day?",
+      "patient": "They did not change how many cigarettes I smoked, and the afternoon was no different. It was helpful to notice that another kind of break can do a little for me, but doing the steps still felt like work."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "specific_empathy",
+      "stage": "specific_empathy",
+      "doctor": "Both planned trials were completed. They created a small break and made the immediate cigarette slightly less automatic, but they did not reduce your overall smoking, and the effort was significant enough that a daily version would not fit. We do not need to exaggerate the benefit or turn this into a larger assignment.",
+      "patient": "That is how I see it. I did the two mornings, but that does not mean I am ready to quit."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "paused_plan_review",
+      "stage": "paused_plan_review",
+      "doctor": "The structured work exercise had been paused because it felt like extra labor when you were already overloaded. Did you use any part of it on your own?",
+      "patient": "No, I did not do the exercise or start another log. I understood that it was not something I was supposed to complete."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "clarifying_nonuse",
+      "stage": "clarifying_nonuse",
+      "doctor": "Correct. Its nonuse was not a missed assignment because we had already paused it. Outside the morning plan, what changed naturally in the way you handled work pressure or took breaks?",
+      "patient": "Not much changed. Sometimes I get up and leave the computer for a bit, but the rough afternoons are still rough."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "recent_episode_setting_and_cue",
+      "stage": "recent_episode_setting_and_cue",
+      "doctor": "Think of one recent afternoon cigarette and tell me what was happening immediately beforehand.",
+      "patient": "A few days ago, I had just come off a difficult work call. I sat back down, looked at my messages, and then went outside for a cigarette."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "recent_episode_body_emotion_and_meaning",
+      "stage": "recent_episode_body_emotion_and_meaning",
+      "doctor": "What was the experience like for you in the moments before you went outside?",
+      "patient": "I was worn out and tense, and my thoughts felt loud and crowded. My chest was tight. Mainly, I wanted ten minutes when no one was asking me for anything. I was not judging myself as a person."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "recent_episode_access_and_action",
+      "stage": "recent_episode_access_and_action",
+      "doctor": "How did having the cigarettes available affect what happened next?",
+      "patient": "They were right there in my bag, so I did not have to buy them or get them from anyone. I just took them outside and smoked without thinking about the decision for very long."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "recent_episode_immediate_effect",
+      "stage": "recent_episode_immediate_effect",
+      "doctor": "After the cigarette, what changed and what remained unresolved?",
+      "patient": "I was a little calmer, and I had ten minutes away from the screen. The messages were still waiting, and nothing from the call had been fixed. The tension came back too."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "Looking back at that episode, what seemed to be driving you most strongly toward the cigarette?",
+      "patient": "Being tired and wanting a proper break were probably the main things. I wanted nicotine too. Anxiety might have been mixed in, but I cannot really separate it, and part of it was simply what I usually do in the afternoon."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "change_and_medication_history_check",
+      "stage": "change_and_medication_history_check",
+      "doctor": "I have in your history that you used nicotine gum briefly, stopped after nausea and jitteriness, and were unsure whether it helped. Since our last visit, what has changed, if anything, in your health or use of medicines or nicotine products?",
+      "patient": "I have not started any new medicine or nicotine product. My sleep and anxiety are about the same. I still cannot tell how much of the anxiety comes from waiting to smoke and how much comes from exhaustion and work."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "patient_appraisal_and_boundary",
+      "stage": "patient_appraisal_and_boundary",
+      "doctor": "What do you most want me to understand correctly about your experience since the last visit?",
+      "patient": "I could tolerate the morning thing because it was small and optional, but it was not easy. Walking or showering gave me a bit of the break I wanted. I am still smoking, though. For now I am only trying the small step, and I may still smoke. I also do not want every cigarette explained by anxiety or by how I feel about myself."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "My current understanding is that you continue to smoke about 14 or 15 cigarettes most days, with more on some difficult workdays, and the first cigarette usually occurs within twenty minutes of waking. Moving the pack and using a walk or shower provided a little genuine distance and made the next cigarette slightly less automatic, but the urge remained, you smoked after both trials, and your total smoking did not change. What needs to be corrected in that understanding?",
+      "patient": "Most of that fits. I would keep tiredness and needing a break at the top. In the morning, it only felt a little less automatic, not dramatically different. It helped a bit, but my smoking stayed the same, and I do not want it turned into a bigger theory or a bigger project."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "planning_options_and_initial_proposal",
+      "stage": "planning_options_and_initial_proposal",
+      "doctor": "Given what you described, I recommend closing the morning sequence rather than making it a daily routine. I also do not recommend reviving the structured work exercise, because adding a task after an overloaded call does not fit your experience. The next recommendation would focus only on the immediate need for a protected break after a difficult call. Whenever that specific situation occurs during the next week, before reopening your messages, you would leave the pack closed in its usual safe place and step away from the screen for up to ten minutes. What is your reaction to that recommendation?",
+      "patient": "I still do not want the work exercise, so leaving that out is good. The break idea starts to sound like a test if I am meant to do it after every difficult call. I also do not want a rule about where the pack has to stay or a bunch of steps to remember. I might consider doing something once, but not as a new routine."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "material_revision_after_objection",
+      "stage": "material_revision_after_objection",
+      "doctor": "The work exercise is retired because it felt like added work. The only proposed trial is after one future difficult call: before reopening messages, take one genuine break away from the screen, using a safe walk if practical or an ordinary safe break if not. Then decide freely whether to smoke. There is no pack move, record, quit date, or requirement to repeat this after every call. If no suitable call or break occurs, there is nothing to make up. How does that sound?",
+      "patient": "That feels more reasonable. I do not want the work task, but I can think about taking one break after a hard call. I need to keep the choice about smoking, and I do not want to record anything."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Is one optional post-call trial acceptable without it becoming a promise to continue or quit?",
+      "patient": "Yes, I can try it once if a difficult call gives me the chance. I am not saying that I will stop smoking or keep using it afterward."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "At the next visit, we can review what actually happened, including if the situation never came up or you chose not to use the plan, and then decide whether any further treatment fits what you want. This limited trial is not a promise to quit. How does that fit for you?",
+      "patient": "All right. If the situation comes up, I can try it once. I appreciate that you are not treating that as a promise that I will quit."
+    }
+  ],
+  "doctor_close": "We will finish without setting a quit date or building a large program. The morning experiment is closed because it provided only a small benefit, required effort, and did not change your overall smoking. It will not become a daily routine. The structured work-pressure exercise is retired as an assignment because it has been a poor fit and felt like more work. Since you are not beginning a quit or reduction attempt, the lapse information remains future education rather than an active plan. The only current step is one optional break after a difficult call, if that opportunity occurs. You may smoke afterward, and there is no counting, diary, pack-storage rule, or promise to repeat it. At the next visit, we can review what actually happened, including if the situation never came up or you chose not to use the plan, and then decide whether any further treatment fits what you want. We can also address any new concerns about safety, health, sleep, anxiety, or daily functioning.",
+  "patient_close": "All right. If the situation comes up, I can try it once. I appreciate that you are not treating that as a promise that I will quit."
+}

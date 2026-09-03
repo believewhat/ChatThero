@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_9f4715b97d55ac64",
+  "profile_id": "pt_9f4715b97d55ac64",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It is good to meet you. What feels most important to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "Smoking has been on my mind. I am not saying I want to quit, but lately it has been getting to me.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "presenting_concern",
+      "doctor": "What have you been noticing about your smoking?",
+      "exchange_id": "v1_e02",
+      "patient": "I barely think before I do it. Stress sets it off, and then I look back and feel like I smoked through the evening instead of getting anything done.",
+      "stage": "presenting_concern"
+    },
+    {
+      "controller_key": "current_smoking_pattern",
+      "doctor": "Please describe your usual smoking day, including how much you smoke and when the first cigarette tends to happen.",
+      "exchange_id": "v1_e03",
+      "patient": "I still smoke every day. It is usually about ten cigarettes, although a rough day at work can push it to twelve. The first one is normally thirty or forty minutes after I wake up. On weekends, I wait longer.",
+      "stage": "current_smoking_pattern"
+    },
+    {
+      "controller_key": "other_nicotine",
+      "doctor": "What tobacco or nicotine products do you currently use?",
+      "exchange_id": "v1_e04",
+      "patient": "No. Cigarettes are the only tobacco or nicotine product I use.",
+      "stage": "other_nicotine"
+    },
+    {
+      "controller_key": "craving_and_delayed_smoking",
+      "doctor": "What is it like for you when a cigarette is delayed beyond the usual time?",
+      "exchange_id": "v1_e05",
+      "patient": "The urge gets strong, and my mind keeps going to when I can smoke. I get tight and short-tempered. Restless might fit, but I am not completely sure.",
+      "stage": "craving_and_delayed_smoking"
+    },
+    {
+      "controller_key": "sleep_concentration_and_appetite",
+      "doctor": "How have you been doing recently with sleep, concentration, and appetite?",
+      "exchange_id": "v1_e06",
+      "patient": "Sleep is not very good. I get around six hours, but that has been true for a while, so I cannot tell whether cigarettes have anything to do with it. When I feel low, I keep reading the same things and work takes longer. My appetite has not really changed.",
+      "stage": "sleep_concentration_and_appetite"
+    },
+    {
+      "controller_key": "functioning_mood_and_safety",
+      "doctor": "Please tell me how you have been functioning, whether your mood or anxiety has shifted recently, and whether you have had any thoughts of hurting yourself or not wanting to live.",
+      "exchange_id": "v1_e07",
+      "patient": "I am keeping up with work and the basic chores, though I move slowly and procrastinate. Some days I feel more anxious and down, but there has not been a big recent shift. I have not thought about harming myself, and I have not wished I were dead.",
+      "stage": "functioning_mood_and_safety"
+    },
+    {
+      "controller_key": "prior_quit_attempts_and_aids",
+      "doctor": "Tell me about any past efforts to stop smoking and any quit-smoking medicines or nicotine replacement you have used.",
+      "exchange_id": "v1_e08",
+      "patient": "I have never really planned a quit attempt. Once or twice on a weekend I went half a day without smoking, but quitting was not the point. I have never used a nicotine patch, nicotine gum, or a lozenge, and I have never taken varenicline or bupropion. I have been reluctant to start a tablet when I do not know much about it.",
+      "stage": "prior_quit_attempts_and_aids"
+    },
+    {
+      "controller_key": "recent_episode",
+      "doctor": "Please take me through a recent occasion when smoking went beyond what you had intended.",
+      "exchange_id": "v1_e09",
+      "patient": "It happened after work on Tuesday. I ended up smoking more than I meant to.",
+      "stage": "recent_episode"
+    },
+    {
+      "controller_key": "episode_setting_and_trigger",
+      "doctor": "What was happening immediately before you reached for the first cigarette?",
+      "exchange_id": "v1_e10",
+      "patient": "I was standing in my kitchen at home. I had just opened a work email saying that a project had to be done again.",
+      "stage": "episode_setting_and_trigger"
+    },
+    {
+      "controller_key": "episode_internal_response",
+      "doctor": "What did you experience when you read that message?",
+      "exchange_id": "v1_e11",
+      "patient": "My shoulders tightened up. I was wound up, tired, and pretty discouraged. The thought in my head was, \"I cannot deal with this tonight.\"",
+      "stage": "episode_internal_response"
+    },
+    {
+      "controller_key": "episode_access_and_context",
+      "doctor": "What else was going on around you as you reached for the cigarettes?",
+      "exchange_id": "v1_e12",
+      "patient": "The pack was sitting right there on the counter, so I grabbed it. I was by myself, and nobody had offered me a cigarette. I had one beer, although I am not sure it made any difference.",
+      "stage": "episode_access_and_context"
+    },
+    {
+      "controller_key": "episode_action_and_immediate_effect",
+      "doctor": "What happened after you picked up the pack?",
+      "exchange_id": "v1_e13",
+      "patient": "I lit a cigarette and went outside. I settled down for a few minutes. Mostly, it felt like I finally had a break.",
+      "stage": "episode_action_and_immediate_effect"
+    },
+    {
+      "controller_key": "episode_continuation",
+      "doctor": "How did the rest of that evening unfold?",
+      "exchange_id": "v1_e14",
+      "patient": "The project was still waiting, and I still felt discouraged. I went inside, avoided the work, and smoked two more cigarettes. I did not finish the pack, but I smoked again after dinner. By the next morning, I was back to my normal routine.",
+      "stage": "episode_continuation"
+    },
+    {
+      "controller_key": "early_warning_signs",
+      "doctor": "When you look back, what was happening before you lit that first cigarette?",
+      "exchange_id": "v1_e15",
+      "patient": "I kept going over the email and pacing into the kitchen. At some point the pack was already in my hand, even though I had not really chosen to smoke yet.",
+      "stage": "early_warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What have you done on other difficult evenings that has helped things go a little better?",
+      "exchange_id": "v1_e16",
+      "patient": "Sometimes I take a quick walk or get in the shower. I have also texted my brother before. That night, I did none of it.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "patient_meaning",
+      "doctor": "What did smoking give you at that point in the evening?",
+      "exchange_id": "v1_e17",
+      "patient": "It gave me a place to stop for a minute and something simple to pay attention to. I was not judging myself or making it mean something about who I am. I just felt overloaded, and there was nobody else there.",
+      "stage": "patient_meaning"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "How are you weighing the reasons to change against the reasons to keep smoking?",
+      "exchange_id": "v1_e18",
+      "patient": "The cost bothers me, and so do the health effects. Still, I worry that without cigarettes I would be even more irritable. When my mood is bad, smoking is the one break I can count on.",
+      "stage": "ambivalence"
+    },
+    {
+      "controller_key": "tentative_summary_and_correction",
+      "doctor": "Here is how I am putting this together so far. You usually smoke about ten cigarettes a day, with as many as twelve on harder workdays, and you generally smoke your first one within forty minutes of waking. Waiting longer brings a strong urge, tension, and irritability. On Tuesday, a demanding work message arrived while you were tired, discouraged, keyed up, and alone, and the pack was easy to reach. The first cigarette briefly calmed you and created a pause, but the work problem and discouragement stayed in place. You then smoked more while putting off the project. Because smoking also happens as part of your usual routine, stress cannot account for every cigarette. Your sleep and concentration difficulties matter, but we cannot yet say whether nicotine, mood, stress, or something else is contributing to them. You have not made an intentional quit attempt, used nicotine replacement, or taken prescription quit-smoking tablets. You have concerns about smoking, while also fearing that changing it could leave you more irritable or low. What have I missed or misunderstood?",
+      "exchange_id": "v1_e19",
+      "patient": "Most of that fits. I do not think the beer played much of a role. Also, I sometimes light up before I am stressed, so overload is not the whole story. But when I am alone and feeling bad, I really do want that break.",
+      "stage": "tentative_summary_and_correction"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "That correction is helpful, and I will not treat this conversation as a commitment to quit. I hear two connected processes. Some cigarettes begin almost automatically because the pack is close and your hand gets there before a deliberate decision. Other cigarettes are tied more closely to pressure, fatigue, discouragement, and being alone, when a dependable pause feels especially valuable. Smoking briefly shifts your feelings and gives your attention somewhere to go, but it does not resolve the work demand or the low mood, so further smoking can occur while the problem is being avoided. This does not establish a particular mood disorder, and it does not show that smoking caused your sleep or concentration problems. We still do not know how your mood and anxiety change over time, whether alcohol reliably affects your urge to smoke, what a longer intentional delay would be like, whether your brother would be available or whether you would want his involvement, or whether there are medical or smoking-related health concerns we have not covered. My recommendation would be to begin with preparation rather than a quit date: make an evening cigarette less automatic and see whether a different pause, paired with one contained response to the work demand, is useful. You would remain free to smoke afterward.",
+      "exchange_id": "v1_e20",
+      "patient": "That seems reasonable. Before I make any decision about quitting, I want to know whether something else can feel like an actual break.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_options",
+      "doctor": "I recommend one coordinated seven-day experiment aimed at the pattern you described. When a genuinely difficult work message leads to rereading, pacing, or the thought that you cannot deal with it that night, you would write down exactly what the message requires, separate what is clear from what needs clarification, choose one concrete next action or question, and spend no more than fifteen minutes addressing it before stopping. You would make a brief note afterward about any change in the urge to smoke. This would apply only to genuinely difficult messages during the week, not to ordinary workdays, and you would not create a problem just to practice. You could use the email itself, your current calendar or notes page, or scrap paper. The purpose would be to reduce rereading and identify one real next step, not to measure your productivity, worth, or willpower. If you were too tired or tense to do the full sequence, you would record one next work action and schedule it for the next work period. This part would be a poor fit if it extended work into the evening, became something you had to do perfectly, failed to clarify a next step, or increased discouragement or avoidance. Before the higher-risk evening period, you would also place the cigarette pack in a closed location away from the kitchen counter and avoid carrying it from room to room. At the first reach after work, you would step away before lighting and take a ten-minute shower. When the after-dinner routine begins, you would take a ten-minute walk before deciding whether to smoke. If either activity were impractical, you would leave the kitchen or other access point and spend five minutes moving in another ordinary place. Safety would come first, so this should never distract you while driving or put you in an unsafe situation. Your brother could be involved if you wanted, but the experiment would not depend on him. Smoking after the pause would not erase what we learned. We would review whether you noticed the urge sooner, delayed smoking, experienced the cigarette differently, or smoked fewer additional cigarettes. We would reconsider this plan if moving the pack sharply increased frustration, the break felt punishing or merely postponed smoking, the sequence was impractical or unsafe, or you still noticed the cigarette only after lighting it. We would examine the work message, after-work period, and after-dinner period separately. How does this recommendation strike you?",
+      "exchange_id": "v1_e21",
+      "patient": "I understand the idea, but the notes and a fifteen-minute work exercise whenever this happens sound like extra administration. I do not want to bring work home and spend the night fixing it.",
+      "stage": "initial_options"
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "initial_options_clarification_1",
+      "stage": "initial_options_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I am not promising that I will not smoke. My brother might not answer, so I do not want to rely on him. And honestly, a shower or walk could just put off the cigarette while the work is still sitting there."
+    },
+    {
+      "controller_key": "response_to_objection_and_revision",
+      "doctor": "Those limits make sense. A plan that adds evening work, requires daily tracking, or depends on an unavailable person would work against what you need. I recommend revising the experiment so the work response stays within work time and the home response has only one purpose: creating a genuine pause before an intentional smoking decision. When a difficult email or project change leads to rereading, pacing, or feeling unable to face it, you would identify the exact requested change, distinguish what is known from what requires clarification, select one first action, and draft one clarification question if necessary. During the next suitable work period, you would use one twelve-minute block to begin or schedule that action, then stop and return the rest to the normal work process. You would use no more than one twelve-minute block per workday for that message. If the email arrived after hours, your only evening task would be to capture one next work action and close the email. If the next work period were too busy, you could place the action in your existing calendar for the next realistic opportunity. There would be no evening project-solving requirement, no daily record, and no suggestion that one work step should eliminate smoking or low mood. If your mood or concentration worsened more broadly, we would assess that separately rather than adding more planning. We would change the work step if it still invaded personal time, did not produce a clear action, increased anxiety or perfectionism, or involved an organizational problem that you could not solve alone. At home, the pack would remain in a closed place away from the kitchen counter and would not travel from room to room. For seven days, you would use the pause only at the first relevant cue in either setting, not before every cigarette. At the first reach after work, you would step away for a ten-minute shower. At the start of the after-dinner routine, you would take a ten-minute walk if it were practical and safe. You could then decide whether to smoke, with no requirement to abstain. If neither activity were possible, you would leave the access point and spend five minutes moving to another ordinary place before deciding. While driving, you would keep your hands and attention on driving and pull over only if the urge interfered with safety. You would not need to discard your cigarettes, contact your brother, or carry out the sequence perfectly. If you smoked afterward, we would review whether you noticed the cue, experienced a real pause, delayed or reduced smoking, made the decision more consciously, or avoided additional cigarettes. We would revise the home step if moving the pack caused more agitation than choice, the break felt punishing or useless, the activity was unavailable or unsafe, or you remained unaware of the cigarette until it was already lit. Does this revised version feel workable?",
+      "exchange_id": "v1_e23",
+      "patient": "Yes, that sounds more manageable. The work piece stays at work, and there is no diary to keep. I can put the pack somewhere other than the counter and try the shower or the walk before one of those cigarettes.",
+      "stage": "response_to_objection_and_revision"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "We have a specific, limited agreement for one week. After a difficult message, you will use one twelve-minute problem-solving block during the next appropriate work period, or simply record one next action and close the email if it arrives after hours. At home, you will keep the pack off the kitchen counter and try a ten-minute shower after work or a ten-minute walk after dinner before deciding whether to smoke, with the independent five-minute fallback when the main break is not practical. You are not agreeing to quit, set a quit date, remain abstinent, keep a daily smoking record, use the sequence before every cigarette, involve your brother, or assume the alternatives will help. Have I stated your agreement accurately?",
+      "exchange_id": "v1_e24",
+      "patient": "Yes, that is what I am willing to try for a week. I still have not decided about quitting, and I do not want smoking afterward to be treated as if I messed everything up.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "agreement_and_review",
+      "doctor": "That is a reasonable boundary. If you smoke after the pause, I will not classify it as a failure. Nothing has been tested yet, so the coming week is for practice and information rather than proving willpower. When we meet in about two weeks, we will review the work setting, the after-work routine, and the after-dinner routine separately. We will examine whether the work step identified a useful next action without pulling the project into your evening, whether moving the pack made the cue more noticeable, whether the shower or walk provided a genuine break, whether smoking became delayed, reduced, or more deliberate, and whether the plan added burden, agitation, or avoidance. What happened will guide whether we retain, modify, replace, or leave any part undecided.",
+      "exchange_id": "v1_e25",
+      "patient": "That is fine with me.",
+      "stage": "agreement_and_review"
+    }
+  ],
+  "doctor_close": "We will begin with the one-week experiment we agreed on, while the decision about quitting remains entirely yours. If your mood changes sharply, you cannot manage your usual responsibilities, or you develop thoughts of harming yourself or not wanting to live, please contact a trusted person or an appropriate service promptly rather than waiting for our next appointment. Otherwise, I will see you in about two weeks. Does that timing work for you?",
+  "patient_close": "Yes, two weeks works. I am glad I do not have to make a decision about quitting today."
+}

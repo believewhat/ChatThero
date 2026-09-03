@@ -1,0 +1,276 @@
+{
+  "patient_id": "pt_c793e4bb89077e4e",
+  "profile_id": "pt_c793e4bb89077e4e",
+  "difficulty": "easy",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It is good to see you. Where would you like us to begin today?",
+      "exchange_id": "v1_e01",
+      "patient": "I want to focus on not smoking. Overall, I have done all right, but one urge this week really unsettled me.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_and_other_substance_status",
+      "doctor": "Tell me when you last smoked and whether you have used any tobacco or nicotine since then.",
+      "exchange_id": "v1_e02",
+      "patient": "It has been about nine months since my last cigarette, and I have not smoked at all. I have not used nicotine in any other form either. I smoked weed in the past, but I do not use it now.",
+      "stage": "current_smoking_and_other_substance_status"
+    },
+    {
+      "controller_key": "prior_smoking_pattern_and_dependence_markers",
+      "doctor": "Before you quit, how did smoking usually fit into your day from the time you woke up?",
+      "exchange_id": "v1_e03",
+      "patient": "Most days, I smoked around ten cigarettes, although some days it was more. Back when I used weed, I went between weed and cigarettes throughout the day and into the night. Usually, I waited until after coffee for my first cigarette, so perhaps thirty minutes to an hour after waking. On worse days, I smoked within the first half hour.",
+      "stage": "prior_smoking_pattern_and_dependence_markers"
+    },
+    {
+      "controller_key": "withdrawal_and_current_cravings",
+      "doctor": "What was the period just after quitting like, and what do you experience now when an urge comes?",
+      "exchange_id": "v1_e04",
+      "patient": "The first few days were rough. I felt on edge, and the cravings were strong. Now they are brief and not daily. I think I had two this week, both around a five out of ten. They go away, but I definitely notice them.",
+      "stage": "withdrawal_and_current_cravings"
+    },
+    {
+      "controller_key": "withdrawal_sleep_concentration_appetite_and_mood",
+      "doctor": "How have you been feeling physically and emotionally since you stopped smoking?",
+      "exchange_id": "v1_e05",
+      "patient": "During the first week, I was restless and easy to irritate. I slept poorly for several nights, and then that improved. My focus is fine now, although I eat a few more snacks. The anxiety and low mood were already present before I quit, so I would not put all of that down to stopping cigarettes.",
+      "stage": "withdrawal_sleep_concentration_appetite_and_mood"
+    },
+    {
+      "controller_key": "ordinary_functioning",
+      "doctor": "How are things going in your usual daily life?",
+      "exchange_id": "v1_e06",
+      "patient": "I am getting by pretty normally. I am working and taking care of things at home. An urge may throw off my concentration for ten minutes or so, but it has not kept me from doing what I need to do.",
+      "stage": "ordinary_functioning"
+    },
+    {
+      "controller_key": "proportionate_safety",
+      "doctor": "When your anxiety or mood worsens, have you had thoughts of hurting yourself or felt unable to stay safe?",
+      "exchange_id": "v1_e07",
+      "patient": "No, I have not thought about hurting myself. Sometimes I pull away from people and want everything shut out. Even then, I can keep myself safe, and I know I can phone my sister.",
+      "stage": "proportionate_safety"
+    },
+    {
+      "controller_key": "prior_quit_attempts",
+      "doctor": "Before this time, tell me about your serious attempts to quit and what tended to lead you back to smoking.",
+      "exchange_id": "v1_e08",
+      "patient": "There were probably three or four real attempts. Four months was the longest I managed. Things would be going okay, and then my mental health would get bad and I would begin smoking again.",
+      "stage": "prior_quit_attempts"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "You returned to quitting several times despite those difficult periods. Which smoking-cessation aids did you use during those attempts?",
+      "exchange_id": "v1_e09",
+      "patient": "Once, I tried a nicotine patch, and I used nicotine gum now and then. I also took varenicline. I have never used bupropion.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "prior_nicotine_replacement_details",
+      "doctor": "How consistently were you able to use the patch and gum, and what did you notice with them?",
+      "exchange_id": "v1_e10",
+      "patient": "I only kept the patch on for about four days. It bothered my skin, and on some days I forgot about it. I used the gum only occasionally, so I cannot really tell how well it might have worked with regular use. At least I did not notice a major problem from the gum.",
+      "stage": "prior_nicotine_replacement_details"
+    },
+    {
+      "controller_key": "prior_varenicline_details",
+      "doctor": "Please describe your experience with varenicline, including how long you stayed on it.",
+      "exchange_id": "v1_e11",
+      "patient": "I took it for roughly two months during one quit attempt. The urges did not feel as sharp, and I found it easier to leave them alone. My dreams were vivid, but I did not have any serious side effects. I stopped taking it once I felt steady.",
+      "stage": "prior_varenicline_details"
+    },
+    {
+      "controller_key": "empathy_after_quit_history",
+      "doctor": "Your experiences with those aids differed. The patch and gum were not used consistently enough to tell us much about benefit, while varenicline appeared to soften the urges without causing a major adverse effect.",
+      "exchange_id": "v1_e12",
+      "patient": "Yes, varenicline seemed to be the helpful one.",
+      "stage": "empathy_after_quit_history"
+    },
+    {
+      "controller_key": "prior_relapse_reconstruction_opening",
+      "doctor": "You have noticed that mental-health strain often preceded a return to smoking. Would you walk me through one earlier attempt, beginning with what surrounded the first cigarette?",
+      "exchange_id": "v1_e13",
+      "patient": "Sure. I had gone about four months without smoking. I cannot place the exact date, but mentally I had been having a hard few days.",
+      "stage": "prior_relapse_reconstruction_opening"
+    },
+    {
+      "controller_key": "prior_relapse_context",
+      "doctor": "What had been going on before that first cigarette?",
+      "exchange_id": "v1_e14",
+      "patient": "I had barely slept for several nights, and my anxiety was up. After a stressful phone call, I was alone and could not stand sitting there, so I went outside.",
+      "stage": "prior_relapse_context"
+    },
+    {
+      "controller_key": "prior_relapse_body_emotion_and_meaning",
+      "doctor": "As you went outside, what were you feeling and telling yourself?",
+      "exchange_id": "v1_e15",
+      "patient": "My chest was tight, and I felt restless and down. Mostly, I just wanted that evening to end. I remember thinking that I needed something to help me get through it. I was not making some judgment about who I was.",
+      "stage": "prior_relapse_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "prior_relapse_access_and_action",
+      "doctor": "Walk me through how the cigarette became available, including whether alcohol played any part.",
+      "exchange_id": "v1_e16",
+      "patient": "A neighbor was outside smoking and held one out to me. I had not been drinking that night. I took it almost automatically, before I had properly considered it.",
+      "stage": "prior_relapse_access_and_action"
+    },
+    {
+      "controller_key": "prior_relapse_immediate_effect_and_nonchange",
+      "doctor": "After you smoked, what was different and what remained with you?",
+      "exchange_id": "v1_e17",
+      "patient": "For a few minutes, it felt like a pause, and I slowed down a bit. Then the anxiety returned. Nothing about the actual situation had changed, and I still could not get to sleep.",
+      "stage": "prior_relapse_immediate_effect_and_nonchange"
+    },
+    {
+      "controller_key": "prior_relapse_escalation",
+      "doctor": "How did that single cigarette eventually lead back to your previous smoking pattern?",
+      "exchange_id": "v1_e18",
+      "patient": "I did not have another cigarette that night. The following day, though, I bought a pack because I told myself I had already ruined everything. I smoked four or five cigarettes that day. By the end of the week, I was back to smoking regularly.",
+      "stage": "prior_relapse_escalation"
+    },
+    {
+      "controller_key": "empathy_after_relapse",
+      "doctor": "That sequence sounds both alarming and disheartening. The cigarette eased things for only a few minutes, yet the next day you were buying a pack.",
+      "exchange_id": "v1_e19",
+      "patient": "Yes. The way it unfolded is what frightened me.",
+      "stage": "empathy_after_relapse"
+    },
+    {
+      "controller_key": "prior_warning_signs_and_helpful_coping",
+      "doctor": "Looking back, describe the warning signs and anything that supported you during later attempts.",
+      "exchange_id": "v1_e20",
+      "patient": "Several bad nights of sleep were a warning. I was also spending time alone and thinking about cigarettes more often. I had begun telling myself that one cigarette was harmless, and I was not reaching out to anybody. On later attempts, varenicline helped. Calling my sister, walking, and keeping cigarettes out of my home helped too. I honestly cannot separate out which of those made the biggest difference.",
+      "stage": "prior_warning_signs_and_helpful_coping"
+    },
+    {
+      "controller_key": "recent_urge_chain",
+      "doctor": "Now, please take me through the urge from this week, starting with what happened beforehand.",
+      "exchange_id": "v1_e21",
+      "patient": "I had slept badly, and then a work email arrived that I did not want to face. I was home, and my mood was already low. My body felt buzzy, my chest tightened, and I wanted the whole evening to stop.",
+      "stage": "recent_urge_chain"
+    },
+    {
+      "controller_key": "recent_urge_access_action_and_effect",
+      "doctor": "What happened once a cigarette became available?",
+      "exchange_id": "v1_e22",
+      "patient": "A friend was smoking outside the building and offered me one. I said no, stepped away, and called my sister. I did not smoke. After about ten minutes, the urge eased. The email was still waiting, and I still felt low, but the conversation meant I was not sitting alone with it.",
+      "stage": "recent_urge_access_action_and_effect"
+    },
+    {
+      "controller_key": "empathy_after_recent_effort",
+      "doctor": "This time, you noticed a familiar sequence before taking the cigarette and changed what happened next. Leaving the area and calling your sister did not remove the work problem or low mood, but smoking did not occur and the urge passed.",
+      "exchange_id": "v1_e23",
+      "patient": "Yes. It did not last the whole time, but it still scared me. It felt as if the old pattern might start up again, especially because I was already telling myself that one cigarette would not count.",
+      "stage": "empathy_after_recent_effort"
+    },
+    {
+      "controller_key": "underlying_current_pressure",
+      "doctor": "In your own words, what seems to drive the wish to smoke during those moments?",
+      "exchange_id": "v1_e24",
+      "patient": "When I am alone and the anxiety and low mood have piled up, I want something that switches everything off quickly. Cigarettes gave me a break, but they never fixed anything. I am not sure whether I first get anxious and then feel alone, or whether being alone starts it.",
+      "stage": "underlying_current_pressure"
+    },
+    {
+      "controller_key": "current_pattern_and_safety_check",
+      "doctor": "Tell me about the frequency and impact of evenings like that, including whether your ability to stay safe has changed.",
+      "exchange_id": "v1_e25",
+      "patient": "They happen perhaps once every few weeks. They have not interfered enough to keep me from working, and recently I have not reached a point where I could not keep myself safe.",
+      "stage": "current_pattern_and_safety_check"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "Smoking one cigarette after quitting is usually described as a lapse or slip, while relapse means progressing back toward the old regular pattern. One cigarette is important because it can open that path, but it does not cancel the smoke-free time that came before it. In your earlier attempt, the lapse was the first cigarette; buying a pack the next day and resuming regular smoking was the relapse. This week, there was no lapse because you did not smoke.",
+      "exchange_id": "v1_e26",
+      "patient": "I see the difference. Back then, I acted as if the first cigarette meant the entire quit was finished.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "My tentative understanding is that your current risk is not mainly a constant physical need for nicotine. It rises when poor sleep, anxiety or low mood, isolation, and an unwanted problem converge. Smoking offered a brief exit without changing the underlying situation. An offer or easy access then made the first cigarette possible, and the return to regular smoking developed over the following days. What would you correct in that picture?",
+      "exchange_id": "v1_e27",
+      "patient": "Most of it fits. I would include feeling stuck with something I do not want to handle. Being alone matters, but it is not the whole thing. Smoking was not just about calming down; it also gave me a reason to step away. So yes, this feels more accurate than calling it only withdrawal.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "treatment_options_intro",
+      "doctor": "That addition is important. This does not look like a failure of willpower or ongoing withdrawal alone. The evidence points to two distinct parts of the problem: reducing the trapped feeling created by unfinished work, and breaking the sequence from an offer or bargaining thought to a cigarette and then a pack. I recommend a small, separate response for each target because one exercise is unlikely to do both jobs.",
+      "exchange_id": "v1_e28",
+      "patient": "I follow why you are separating them.",
+      "stage": "treatment_options_intro"
+    },
+    {
+      "controller_key": "upstream_option_structured_problem_solving",
+      "doctor": "For the work pressure, I recommend one limited ten-minute decision only when an email or unfinished task produces that trapped feeling. If the issue requires another person or normal working hours, note who is needed or when you will return to it instead of trying to resolve everything while distressed. If you are too distressed to sort out the work issue, stop for the night and shift to the immediate smoking-risk plan. How does that recommendation strike you?",
+      "exchange_id": "v1_e29",
+      "patient": "I can see what you are trying to do with it.",
+      "stage": "upstream_option_structured_problem_solving"
+    },
+    {
+      "controller_key": "proximal_option_habit_chain_redesign",
+      "doctor": "For the immediate smoking risk, I recommend acting at the first offer, exposure to someone smoking, or thought that one cigarette would not matter, particularly after poor sleep, low mood, or time alone. If the urge remains strong or isolation is making it worse, call your sister. This is only for relevant moments, and your sister is a source of support rather than someone assigned to watch you. What concerns do you have about using these two plans?",
+      "exchange_id": "v1_e30",
+      "patient": "The work part could easily make the email feel like an assignment. If I have to keep writing things down, I will probably give up on it. I also do not want to phone my sister whenever an urge appears. She helps me, but doing that every time might leave me feeling watched.",
+      "stage": "proximal_option_habit_chain_redesign"
+    },
+    {
+      "controller_key": "empathy_and_material_revision",
+      "doctor": "Those concerns make sense. Required records and calls could add pressure on the very evenings when you already feel overloaded, and your sister should not carry responsibility for whether you smoke. Next, use the email itself or one ordinary note only when the specific trapped feeling occurs, and end the process after one ten-minute decision. Contact her only when the urge stays strong or being alone is the main difficulty; if she is unavailable, remain away from smoking and take the walk. How does that plan sound to you?",
+      "exchange_id": "v1_e31",
+      "patient": "Okay. That removes the pieces that felt like they might turn into more duties.",
+      "stage": "empathy_and_material_revision"
+    },
+    {
+      "controller_key": "revised_upstream_chain",
+      "doctor": "The revised work sequence is one unwanted email and trapped feeling, followed by a single ten-minute boundary, one appropriate next action or a clear deferral, and then an end to work for that evening. Do not continue checking the message or replaying it afterward. Stop using the exercise if it increases rumination, becomes a perfectionistic chore, or serves to avoid a genuine work responsibility rather than clarify it. Bring that experience back so we can revise the plan instead of adding more structure.",
+      "exchange_id": "v1_e32",
+      "patient": "So I make one decision on the evening when it happens. I do not have to keep a daily log.",
+      "stage": "revised_upstream_chain"
+    },
+    {
+      "controller_key": "revised_proximal_chain",
+      "doctor": "Correct. For an immediate urge, notice the offer or bargaining thought, give a short refusal, leave the smoking setting, and continue to a smoke-free place. Walk when it is useful, and call your sister only if the urge remains strong or isolation is the bigger problem. Do not move away in a way that would place you in danger. If you remember the plan only after accepting a cigarette, or if you later buy a pack, we will examine where the sequence became difficult rather than respond by demanding more effort.",
+      "exchange_id": "v1_e33",
+      "patient": "The call is available when I need support, but it is not something I have to do for every urge or pass like a test.",
+      "stage": "revised_proximal_chain"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Exactly. Let us practice one situation. You are outside, someone offers you a cigarette, and the thought that one would not matter comes up. What would you do first?",
+      "exchange_id": "v1_e34",
+      "patient": "First, I would say no and leave instead of staying there to discuss it. I would go somewhere people were not smoking. If the urge kept bothering me, I could call my sister. If she did not pick up, I would take a walk.",
+      "stage": "rehearsal"
+    },
+    {
+      "controller_key": "rehearsal_safety_boundary",
+      "doctor": "Good. The key steps are leaving the smoking cue and not buying a pack afterward; the phone call is optional support. While driving, do not use the phone, search for anything, or make an unsafe stop. Keep your attention on the road, and pull over only in a safe place if the urge begins to interfere with driving.",
+      "exchange_id": "v1_e35",
+      "patient": "I understand.",
+      "stage": "rehearsal_safety_boundary"
+    },
+    {
+      "controller_key": "limited_patient_acceptance",
+      "doctor": "Would you be willing to try this reduced version when one of those evenings next occurs, without needing to promise that it will be easy or work perfectly?",
+      "exchange_id": "v1_e36",
+      "patient": "Yes, I can give the shorter version a try. If a work email sets me off, I am willing to use the ten-minute cutoff. If somebody offers me a cigarette, I can step away. I want to keep the plan private and under my control.",
+      "stage": "limited_patient_acceptance"
+    },
+    {
+      "controller_key": "response_to_limited_acceptance",
+      "doctor": "That is sufficient for an initial behavioral trial. We are not looking for flawless memory, forced confidence, or a guaranteed result. At review, I will distinguish whether each step was not started, began too late, was partly used, helped, failed to help, or created extra burden. If something is unavailable or makes the situation worse, we will change its timing, setting, support, replacement, or fallback instead of simply urging you to work harder.",
+      "exchange_id": "v1_e37",
+      "patient": "That sounds easier to live with.",
+      "stage": "response_to_limited_acceptance"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "You have remained free of cigarettes for about nine months, and this week's urge ended without smoking. Use a walk as needed, and contact your sister only if the urge remains strong or isolation is the central difficulty. We will also review whether walking or contacting your sister was helpful, burdensome, or unavailable, and whether any cigarette was smoked or pack was purchased.",
+      "exchange_id": "v1_e38",
+      "patient": "This seems manageable enough for me to try. I still expect to have some hard evenings, but I am relieved that neither my sister nor a worksheet has to carry the whole plan. I will tell you what actually happened, even if I forgot a step or something was not useful.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "You continue to be abstinent from cigarettes. The agreed plan is a limited two-part behavioral trial, with a firm same-day recovery boundary if one cigarette is ever smoked: stop there, do not buy a pack, and review what led up to it without treating the quit as lost. Please report what occurred even when a step was forgotten, unavailable, difficult to tolerate, or unhelpful, so the plan can be changed rather than answered with pressure to make a greater effort.",
+  "patient_close": "This seems manageable enough for me to try. I still expect to have some hard evenings, but I am relieved that neither my sister nor a worksheet has to carry the whole plan. I will tell you what actually happened, even if I forgot a step or something was not useful."
+}

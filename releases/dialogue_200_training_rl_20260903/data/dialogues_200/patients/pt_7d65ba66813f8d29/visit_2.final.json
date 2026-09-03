@@ -1,0 +1,234 @@
+{
+  "patient_id": "pt_7d65ba66813f8d29",
+  "profile_id": "pt_7d65ba66813f8d29",
+  "difficulty": "easy",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Tell me how the week went with smoking, cravings, and the plans we discussed.",
+      "patient": "It went fairly well, but there was one night when I smoked a cigarette. The work idea helped once, though I did not manage it every time. I also did the evening exercise a few times, and I cannot tell whether it helped. I am low on energy today, so I would prefer straightforward questions."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "We can make this brief and specific. Please tell me when you smoked, what happened afterward, and whether you used or bought any tobacco, nicotine product, or quit-smoking medicine.",
+      "patient": "I smoked one cigarette on Saturday night, and I have not smoked since then. I did not buy a pack the following morning. I have not used any other tobacco or nicotine, including nicotine patches, nicotine gum, lozenges, or quit-smoking medication."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "current_craving_withdrawal_and_functioning",
+      "stage": "current_craving_withdrawal_and_functioning",
+      "doctor": "How have the cravings, physical restlessness, and the rest of your daily functioning changed since our last visit?",
+      "patient": "The cravings still come and go in waves, mostly with coffee or after work, but they are not there as constantly as they were at the beginning. The restless feeling is milder now and often starts before the craving gets strongest. The craving is still the hardest part. I have been a bit impatient with people, although nothing severe."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "current_craving_withdrawal_and_functioning_detail_1",
+      "stage": "current_craving_withdrawal_and_functioning_detail_1",
+      "doctor": "What conclusion would be premature from that experience?",
+      "patient": "I still take longer to fall asleep, and my focus is sometimes off. I may be eating more snacks, but I am not sure. I am keeping up with work, meals, the house, and my normal activities. Strong urges just make everything feel harder."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "safety_and_other_substance_change",
+      "stage": "safety_and_other_substance_change",
+      "doctor": "I also want to check how you have been doing with safety and with staying off weed.",
+      "patient": "I have not felt out of control, had a severe change in my mood, struggled to function safely, or thought about hurting myself or anyone else. I am frustrated, but I do not feel unsafe. I am still not using weed. I cannot sort out whether the sleep and focus problems are from stopping smoking, stopping weed, or some mix of both."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "reasons_and_ambivalence",
+      "stage": "reasons_and_ambivalence",
+      "doctor": "What keeps you interested in continuing this quit, and what do you still miss about smoking?",
+      "patient": "I want to be done with cigarettes and with having to buy packs. I hate the smell, and I do not want smoking deciding when I take breaks or how I arrange my day. Still, I miss being able to step away quickly. For a few minutes, smoking quieted the urge and gave me something to do."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "prior_plan_review_work",
+      "stage": "prior_plan_review_work",
+      "doctor": "Take me through what happened at work when the coffee, smoke, or coworker cues showed up and how you responded.",
+      "patient": "Those cues came up on three shifts. During the regular shift, I had picked the back stairwell. I went there early, chewed regular gum, waited around ten minutes, and returned to my desk. The other shifts were busier, and I could not get a proper break. I chewed gum while I kept working, but the urge hung around longer. I did not smoke, and I did not buy a cigarette."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "prior_plan_review_work_appraisal",
+      "stage": "prior_plan_review_work_appraisal",
+      "doctor": "On the ordinary shift, you completed the main sequence and got a real pause without smoking. On the busy shifts, you used only the parts available while continuing to work, so the part meant to create an interruption could not happen. How did the plan feel from your side?",
+      "patient": "It helped on the normal shift. When work got busy, though, I was still working through the whole thing, so it did not feel like a break. The plan was not confusing, and it was not a major hassle. I just could not count on it when I was busy, so it did not cover the whole problem."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "prior_plan_review_evening_practice",
+      "stage": "prior_plan_review_evening_practice",
+      "doctor": "Tell me how often you used the evening practice during the seven evenings and what you were able to complete.",
+      "patient": "I used it on three evenings. One time I stayed with it for about four minutes. Twice I quit after roughly one or two minutes because I was tired. On the other nights, I forgot about it or simply did not want one more thing to do."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "prior_plan_review_evening_effects",
+      "stage": "prior_plan_review_evening_effects",
+      "doctor": "What did you notice while doing the practice and later that evening?",
+      "patient": "I paid attention to where I felt tight, relaxed my shoulders and jaw, and walked slowly. I did not always get through every step. I could not see a definite change in the cravings. One time I felt slightly calmer afterward, but I do not know whether the exercise caused that. My sleep seemed the same, and the rest of the evening was not noticeably easier."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "prior_plan_review_evening_appraisal",
+      "stage": "prior_plan_review_evening_appraisal",
+      "doctor": "It sounds as though the practice was partly completed and sometimes felt like an extra demand when you were already tired. What made it uncomfortable or difficult, and what is your overall reaction to it?",
+      "patient": "It never made me dizzy or panicky, and I did not have any strange physical discomfort. The problem was more that it felt like another obligation, especially when I believed I needed to finish all four minutes. I am still unsure whether it did anything. Maybe I did not use it enough to find out, but it did not make me want to keep doing it either."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "conditional_lapse_plan_opportunity",
+      "stage": "conditional_lapse_plan_opportunity",
+      "doctor": "Tell me about the social setting that came before Saturday's cigarette and whether the advance part of the plan entered your mind.",
+      "patient": "Saturday followed a long, exhausting day at work. I went over to a friend's home and drank a couple of beers. Several people were outside smoking. I had not made a private decision beforehand about what I would do if somebody offered me a cigarette."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "recent_lapse_chain",
+      "stage": "recent_lapse_chain",
+      "doctor": "Walk me through the moment when the cigarette became available, including what you noticed and what you wanted at the time.",
+      "patient": "I was standing outside with everyone. I could smell the smoke and watched someone light up. I felt worn out and wound tight, with that restless feeling in my chest. Mostly, I wanted a break from the day. Someone held out a cigarette, and I took it pretty quickly. I remember thinking that one would not matter and that it would buy me five minutes to switch off. The cigarettes were right beside me, so there was no effort involved in getting one."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "recent_lapse_effect",
+      "stage": "recent_lapse_effect",
+      "doctor": "What changed after you smoked it, both in the first few minutes and later on?",
+      "patient": "For a little while, I was less tense and had something to occupy me. The craving went quieter for a few minutes. I was still exhausted afterward, though. The stress from work and the actual problem had not gone anywhere, and the cigarette did not improve the evening for more than a short time."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "lapse_recovery",
+      "stage": "lapse_recovery",
+      "doctor": "What did you do after finishing that cigarette?",
+      "patient": "I did not have a second one. I went back inside instead. The next morning, I did not buy a pack, and I kept going with the quit that day. I only worked out the earlier warning points later. I had stayed outside with the smokers, taken the cigarette when it was offered, and told myself one would make no difference."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "Clinically, I would call the single cigarette a lapse rather than a return to your former smoking pattern. You stopped at one despite continued access, went indoors, did not buy a pack the next morning, and continued the quit. Those recovery actions matter, although they do not guarantee what will happen in another situation. How does that distinction land with you?",
+      "patient": "It makes more sense than the way I saw my earlier quit. This time, I smoked one cigarette, but I did not start smoking regularly again. Skipping the pack the next morning was a big part of that. I am disappointed it happened, but I do not feel as if everything before it was wiped out."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "concrete_underlying_pressure",
+      "stage": "concrete_underlying_pressure",
+      "doctor": "Before I organize what this means, describe the pressure from the inside in your own words.",
+      "patient": "It is mostly a physical pull to smoke, with this restless, impatient feeling. I want the discomfort to settle down, and I want to step away for a few minutes with something to do. Then I get irritated with myself for wanting it. I suppose I could be missing something, but it does not feel like a crisis or like it says anything deep about my worth."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "new_or_changed_factors_and_aid_history",
+      "stage": "new_or_changed_factors_and_aid_history",
+      "doctor": "Since the last visit, what has changed in your routine, health, substance use, social exposure, access to cigarettes, or use of nicotine patches, nicotine gum, lozenges, varenicline, or bupropion?",
+      "patient": "The main difference was being in that social situation on Saturday. I am still off weed. Cigarettes remain easy to buy near work, and they are around when people smoke together. I have not noticed any other major health change. I have never used nicotine patches, nicotine gum, lozenges, varenicline, or bupropion, so I have had no benefit or side effect from any of them. I have only used regular gum, waiting, walking, and the plans we discussed."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "assessment_summary",
+      "stage": "assessment_summary",
+      "doctor": "My summary is that you smoked one cigarette on Saturday night and are now abstinent, with no pack purchase and no use of another tobacco or nicotine product. Craving remains the dominant symptom, particularly with coffee, smoke, transitions at work, and social smoking. The restlessness has eased somewhat, while mild irritability, delayed sleep, reduced concentration, and possibly increased snacking continue without preventing you from managing work, meals, your home, or usual activities. At work, the complete private-break sequence was usable and helpful during one ordinary shift. During two busy shifts, you partially carried it out by using gum and continuing to work, but the central pause could not occur and the urge lasted longer. You still did not smoke or buy a cigarette. The evening practice was partially completed on three evenings and not started on four; it produced no clear change, may have briefly reduced tension once, and became burdensome when you were tired. The advance social plan was not started before Saturday's opportunity. After the cigarette, however, you carried out the main recovery steps by stopping at one, going inside, avoiding a next-day pack, and continuing the quit. The episode developed in the setting of fatigue, work stress, alcohol, social smoking, easy access, and the thought that one cigarette would not matter. What needs correcting in that summary?",
+      "patient": "That is accurate. I would only stress that the work idea was helpful when I could actually step away. It was the busy shifts that took the break out of it. With the evening exercise, I did not use it enough to be certain about anything, but the few times I tried it did not make an obvious difference. The cigarette gave me a short breather, and then I was left with the same tiredness and stress."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "formulation",
+      "stage": "formulation",
+      "doctor": "My working formulation has two connected elements. Stopping smoking is associated with waves of bodily craving and restlessness, while smoking has also become a learned way to create a brief interruption and provide an activity. Coffee, cigarette smoke, work transitions, fatigue, and other people smoking can bring both elements forward. Saturday added alcohol, an immediate offer, easy access, and no advance response, making acceptance happen quickly. The cigarette briefly reduced the craving and wound-up feeling, but it did not address your fatigue or the work stress underneath it. The work plan affected the cue sequence when a genuine pause was available, but it did not touch the workplace barrier that removed the pause on busy shifts. The evening practice has only limited exposure, so we cannot conclude that the mechanism itself is ineffective; we can conclude that the assigned version was burdensome and has not shown a useful effect for you. The recovery sequence was followed by the cigarette remaining isolated and no pack purchase, but one episode cannot establish causation or guarantee the same result later. I do not hear signs that self-worth or identity is the central mechanism. We also remain unable to separate the effects of stopping tobacco from the effects of stopping weed on sleep, appetite, concentration, mood, and related symptoms. How closely does this match your experience?",
+      "patient": "It is close. The physical urge and wanting a few minutes away are what I notice most. Saturday had a lot piled together, and having a cigarette right there made it easy to act without thinking much. I do not see it as proof that there is something wrong with me. I also cannot tell which changes come from stopping weed and which come from stopping smoking."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "planning_rationale_and_evening_decision",
+      "stage": "planning_rationale_and_evening_decision",
+      "doctor": "My recommendation is one context-matched plan with separate work and social branches. At work, the change should protect an actual private pause instead of relying on gum while you continue working. In a relevant social setting, the change should happen before you join the smoking group and before an offer is made. I recommend pausing the evening body practice rather than keeping it as an assigned task. You started it three times, completed it once, stopped early twice, and did not start it on four evenings. That is partial execution with uncertain effect and meaningful burden, not evidence that you lacked effort and not proof that the practice could never help. It simply has not justified remaining in your current plan.",
+      "patient": "I am comfortable leaving the evening exercise out for now. I hardly used it, so I cannot say much about whether it works in general. I just know that it felt like another chore and did not seem useful enough for me to keep forcing it."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "work_pause_problem_solving",
+      "stage": "work_pause_problem_solving",
+      "doctor": "For the work branch, quietly identify a permitted neutral place and the next genuine break before each shift. At the first sign of the usual cue, move away from the smoking route before the craving peaks. When work allows it, take a private smoke-free pause lasting about three to five minutes. Regular gum is optional during the pause. Then return to the next manageable task even if the craving has only partly eased. This preserves coffee, keeps coworkers out of the plan, and aims to restore the interruption that was missing on busy shifts rather than demanding that every urge disappear. What is your reaction?",
+      "patient": "I like it better if the break is genuinely part of it. That is what I needed on those busy days and could not get."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "work_plan_fallback_and_boundaries",
+      "stage": "work_plan_fallback_and_boundaries",
+      "doctor": "If the chosen place or pause is unavailable during a busy shift, do not force it and do not count chewing gum while working for ten minutes as completion of the full plan. Stay away from the smoking area, use regular gum if you wish, finish the next manageable task, and take the first genuine permitted pause later in the shift. If no neutral place or real pause exists, I will classify that as a workplace barrier and revise the plan rather than ask you to push harder. Use this branch only when an actual work cue occurs during the next seven days. There will be no manufactured practice breaks, worksheets, or daily records. We will rely on what you remember. We will reconsider it if the route is unavailable, the pause draws attention, interferes with work, fails to feel like an interruption, becomes rigid, or repeatedly leaves you seeking a cigarette.",
+      "patient": "I can use it when the next real work cue comes up, especially on a busy shift. Choosing a place and knowing when my next allowed break is seems manageable. I do not want to keep a log or turn it into homework. If work does not allow the break, I do not want that taken to mean I did not make an effort."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "initial_social_option_and_objection",
+      "stage": "initial_social_option_and_objection",
+      "doctor": "For the social branch, my first thought is to respond once people begin heading out to smoke: give a short refusal if offered a cigarette, step away from the smoking area, and occupy yourself with an ordinary activity indoors. How workable would that be after a tiring day and a couple of beers?",
+      "patient": "That is where I get doubtful. After a long day and some drinks, I may not remember several steps. I do not want to announce anything, abandon my friend, or spend the evening watching and managing every smoking moment. I also will not agree to daily practice, written tracking, giving up alcohol, or staying away from friends."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "social_plan_material_revision",
+      "stage": "social_plan_material_revision",
+      "doctor": "Those are genuine fit limits. The first version asks you to remember too much after you are already close to the offer, so I am revising the trigger rather than asking for more effort. Before you enter a relevant gathering, make one private decision not to accept or buy cigarettes during that visit. When people first begin going outside to smoke, remain indoors or return indoors before anyone offers you one whenever that is possible. Continue an ordinary indoor conversation or help with food if that is already happening, so you still have company and something to do. Nothing needs to be announced, and the plan requires no special item, app, supporter, monitoring, or disclosure.",
+      "patient": "That seems more realistic. It starts before I am outside in the middle of the smoking group. If that kind of gathering comes up, I could try staying indoors once. I cannot promise that it will make the night easy."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "social_plan_rehearsal",
+      "stage": "social_plan_rehearsal",
+      "doctor": "Using Saturday as the example, describe how you would apply the revised plan when you arrive tired after work, have a couple of beers, and notice people starting to go outside.",
+      "patient": "I would decide privately before walking in that I was not taking or buying cigarettes there. When people began heading outside, I would try to remain indoors or go back inside before I ended up standing with them. If it fit naturally, I could keep talking with someone indoors or help with the food."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "social_plan_offer_and_fallback",
+      "stage": "social_plan_offer_and_fallback",
+      "doctor": "If someone offers a cigarette while you are moving indoors, give one brief refusal and keep moving without explaining or debating. Remain outside the smoking group through the first high-risk period. If people bring the smoking situation indoors or no workable smoke-free area exists, move away from that area for the rest of the visit. Leaving the entire gathering remains your choice, not a requirement. This branch applies only during an actual social or alcohol-related smoking setting in the next seven days. It does not require avoiding friends or all alcohol. Does that stay within your limits?",
+      "patient": "Yes, those limits work for me. If the situation happens, I can try the short version of going indoors and briefly saying no. I am not agreeing to stop drinking, avoid my friends, leave the entire gathering, report to anyone, keep records, or guarantee that I will not smoke."
+    },
+    {
+      "exchange_id": "v2_e28",
+      "controller_key": "social_plan_fit_and_outcomes",
+      "stage": "social_plan_fit_and_outcomes",
+      "doctor": "The social branch is intended to reduce time in the smoking group and lower the chance that an offered cigarette becomes an automatic choice, while preserving company and a normal pause. We will revise it if there is no safe or usable indoor space, it attracts attention or conflict, the indoor activity feels forced, fatigue or alcohol makes it too difficult to remember, or you repeatedly remain with the smoking group when you wanted to move away. We will also examine any shame, secrecy, or pack purchase if another lapse occurs. If no relevant setting happens, the branch will remain untested, and we will discuss only whether it still seems feasible.",
+      "patient": "That is reasonable. I only want you to judge how it went if I actually have that kind of evening. If I remember only part of it or find it difficult, I want to talk about what got in the way instead of being told I was uncooperative."
+    },
+    {
+      "exchange_id": "v2_e29",
+      "controller_key": "same_day_lapse_recovery",
+      "stage": "same_day_lapse_recovery",
+      "doctor": "If a cigarette is smoked, the same-day recovery steps remain in place. Stop with that cigarette, leave the smoking area, avoid buying a pack the next morning, and continue the quit that day. Later, identify the earliest point when the sequence shifted. Clinically, another lapse would matter, but it would not by itself prove that the entire quit or your effort had failed.",
+      "patient": "I cannot promise there will never be another cigarette. If I do smoke one, I am willing to try to stop there, get away from the smoking area, and skip buying a pack the next day. Doing that this time made a real difference to me."
+    },
+    {
+      "exchange_id": "v2_e30",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Your agreement is appropriately limited. You will use the revised work branch only when a genuine work cue occurs, with special attention to obtaining the first permitted real pause during a busy shift. You will use the indoor social branch once only if the relevant setting occurs. You are not promising that all steps will be available, that cravings will vanish, or that a lapse is impossible. The evening practice is paused and will not be assigned.",
+      "patient": "Yes. I can try the work version when the next real cues happen and use the indoor idea if I end up in that social situation. I am not taking on daily exercises, written records, avoiding alcohol or friends, or a promise that I will be perfect. I also do not want the evening exercise on my list right now."
+    },
+    {
+      "exchange_id": "v2_e31",
+      "controller_key": "review_plan",
+      "stage": "review_plan",
+      "doctor": "We will meet again in about seven days and review smoking separately from cravings and restlessness. For work, we will examine whether a real pause became available during busy shifts and whether the plan stayed private, practical, and low burden. For social settings, we will establish whether a relevant gathering occurred, whether you could move indoors before an offer, and whether any cigarette remained isolated without a next-day pack. We will also review sleep, concentration, and the unresolved effects of stopping weed. Any nonuse, partial use, modest benefit, burden, or practical barrier will guide revision rather than be treated as poor motivation.",
+      "patient": "That suits me. I can tell you what I remember instead of writing it down. I will include the times when I managed only part of the plan or when it did not seem to help."
+    },
+    {
+      "exchange_id": "v2_e32",
+      "controller_key": "safety_boundaries",
+      "stage": "safety_boundaries",
+      "doctor": "We can meet sooner if your functioning or safety changes. Seek prompt help from a person or clinical service if you experience a severe mood change, feel out of control, cannot function safely, or have thoughts of harming yourself or someone else. We will continue to avoid assigning changes in sleep, appetite, concentration, mood, or other symptoms solely to smoking cessation because you stopped weed at the same time. As a general safety rule, do not use a phone or handle materials while driving; pull over safely first when necessary.",
+      "patient": "I understand. None of those safety concerns is happening now. I also agree that it is too soon to know whether stopping weed, stopping smoking, or both are behind the other changes."
+    }
+  ],
+  "doctor_close": "You are continuing an existing quit after one lapse rather than returning to the beginning. For the coming week, the recommendation has two context-specific branches: protect the first genuine private pause when a work cue occurs, and move indoors before an offer when a relevant social smoking situation arises. The evening body practice is paused because its partial use brought uncertain benefit and enough burden that it does not currently fit as required homework. We will review actual use, nonuse, barriers, and effects without expecting perfect performance. If another cigarette is smoked, the immediate response is to stop there, leave the smoking setting, avoid a next-day pack, and continue the quit that day.",
+  "patient_close": "That fits what I am willing to do. I will try to get a real break when work cues come up and stay indoors early if the social situation happens. I am treating both as things to try, not as promises that I will handle every moment perfectly."
+}

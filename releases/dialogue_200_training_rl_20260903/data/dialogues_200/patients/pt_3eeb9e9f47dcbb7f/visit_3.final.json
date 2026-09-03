@@ -1,0 +1,178 @@
+{
+  "patient_id": "pt_3eeb9e9f47dcbb7f",
+  "profile_id": "pt_3eeb9e9f47dcbb7f",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_and_interval",
+      "stage": "opening_and_interval",
+      "doctor": "Bring me up to date on what has happened since our last appointment.",
+      "patient": "I am still smoking. I did the daytime message thing once, and I changed rooms once during an evening episode. On another day, I told myself I would wait until later, but I smoked before the time I had in mind. I do not know what to call that."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Please describe your current smoking pattern, including your most recent use and any time without smoking since we met.",
+      "patient": "Most days, I still have about two hash joints with tobacco. On one stressful day, I had three. I have not smoked today, and the last one was around ten last night. There has not been any stretch without smoking since the last visit."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "withdrawal_craving_and_readiness",
+      "stage": "withdrawal_craving_and_readiness",
+      "doctor": "What has waiting to smoke felt like today?",
+      "patient": "The urge is there in the background, maybe four out of ten. I can hold off, but then smoking takes up more space in my head. If I wait longer, I get irritable, restless, and wound up. I do want to stop someday, but I am not ready to agree to no smoking now."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How have you been managing day to day, including your safety?",
+      "patient": "Sleep is still patchy, and I wake during the night sometimes. Paperwork is especially hard to concentrate on. My appetite is normal. I get basic things done, but I keep avoiding calls, bills, and forms. I feel safe, and I have not thought about harming myself."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "prior_medication_and_nicotine_history",
+      "stage": "prior_medication_and_nicotine_history",
+      "doctor": "I want to update the tobacco, nicotine-product, and medication history clearly, including what you have used since our last visit and what happened with past treatment.",
+      "patient": "Since then, I have not used separate cigarettes, roll-ups, a vape, nicotine products, or medication for smoking. The only tobacco I use is in the joints. In the past, I took varenicline fairly regularly for about six weeks. It took some of the edge off the urges and seemed to help, but it gave me vivid dreams. I stopped it after I started smoking again. I have never used bupropion or nicotine replacement, including patches, gum, or lozenges."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "daytime_plan_opportunity_and_steps",
+      "stage": "daytime_plan_opportunity_and_steps",
+      "doctor": "Take me through exactly what happened when you used the daytime message plan.",
+      "patient": "A message came late in the morning when I had enough time to deal with it. I read it again and started pacing, so I sat at the table with a sheet of paper, a pen, and the timer. I wrote one sentence about what it wanted from me. Then I decided to look for one piece of information and found a document. When the fifteen minutes ended, I stopped, wrote down the next step in one sentence, and left the table. I did not reply or agree to pay anything. Another message came late one evening when I was tired, but that was not a workable daytime moment."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "daytime_plan_opportunity_and_steps_followup_1",
+      "stage": "daytime_plan_opportunity_and_steps",
+      "doctor": "What else stood out to you?",
+      "patient": "I did not make another opportunity happen."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "daytime_plan_effects_and_appraisal",
+      "stage": "daytime_plan_effects_and_appraisal",
+      "doctor": "You completed the agreed daytime sequence once at a workable time, so now the important question is what effect it had and what burden it created. What did you notice?",
+      "patient": "I did less pacing, and I felt slightly less boxed in. I did not smoke during those fifteen minutes, although I smoked later. The actual problem had not gone away. Fifteen minutes was better than a longer session, but walking away with it unfinished still left me feeling behind. It was somewhat useful that morning. I would not want it turned into a routine I had to follow when the timing was bad."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "daytime_fallback_review",
+      "stage": "daytime_fallback_review",
+      "doctor": "That is a mixed result: the daytime use produced a practical step and less pacing, while the unfinished task still added pressure. It does not suggest that you failed to follow through. What happened with the late message?",
+      "patient": "I wrote down what it was asking me to do and then closed it. I did not set a timer. The next day was already full of other things, so I never went back to it. Even so, that felt more realistic than trying to tackle the whole thing late at night."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "evening_plan_opportunity",
+      "stage": "evening_plan_opportunity",
+      "doctor": "Please walk me through the evening episode from the first warning sign onward.",
+      "patient": "I opened an overdue-payment message one evening and read it twice. Then I paced, my chest felt tight, and my hand went toward the drawer. I shut the message and the drawer and went into another room. I put on something familiar to listen to for about ten minutes. I did not shower."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "evening_plan_effects_and_burden",
+      "stage": "evening_plan_effects_and_burden",
+      "doctor": "What changed after you moved rooms and listened to the audio?",
+      "patient": "For a little while, I was away from the message, and I did not go out to buy more. The urge was still there, though. I smoked one joint afterward and almost rolled a second one straight away. Listening to something was easier than taking a shower, and it did not feel controlling. Still, I do not think it changed my final decision very much. I did not do it again because I was already bothered by how automatic the whole thing felt."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "evening_plan_review",
+      "stage": "evening_plan_review",
+      "doctor": "The core room-change and audio steps were used, and they interrupted buying more, but they did not reliably alter the decision to smoke. How did the mismatch feel from your side?",
+      "patient": "I did not shower, phone my friend, write anything down, or throw anything away. I did change rooms and use the audio. Going into the other room kept me from heading out to buy more, so it did help with that. It just did not last long enough for me to stop wanting to smoke. I still ended up smoking, and another joint felt very close."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "recent_lapse_chain",
+      "stage": "recent_lapse_chain",
+      "doctor": "Tell me the whole sequence on the day you intended to wait until later before smoking.",
+      "patient": "That morning, I decided I would not smoke until about six that evening. It was only for that day. I was not trying to quit, and I had made no promise about the days after it. At around half past five, I was at home and opened an overdue-payment message. I read it over again, walked around, got irritated, and felt stuck. I remember thinking, \"I cannot deal with another demand.\" Everything for smoking was already in the drawer. Nobody offered me anything, and I had not had alcohol. I smoked one joint before six."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "recent_lapse_chain_followup_1",
+      "stage": "recent_lapse_chain",
+      "doctor": "What happened on the work side of it?",
+      "patient": "For about ten minutes, I felt calmer and more detached. The message was still waiting, and I still felt behind."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "warning_signs_and_coping",
+      "stage": "warning_signs_and_coping",
+      "doctor": "What did you notice first, and what did you do after smoking that joint?",
+      "patient": "First came the rereading and pacing. Then my chest tightened, I felt wound up, and I reached toward the drawer. After the joint, I nearly made another one immediately. I stayed in the other room and did not go out to buy more. That stopped the trip, but I still wanted another joint. I did not go for a walk or call my friend."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "lapse_versus_relapse",
+      "stage": "lapse_versus_relapse",
+      "doctor": "Because you had set a clear limit for that day, smoking before six was a lapse within that small, one-day attempt. It was not a commitment to quit, and crossing the limit once did not make the rest of the day hopeless. Relapse would refer to an old regular pattern becoming established again after a quit attempt or a defined reduction attempt. How does that distinction sit with you?",
+      "patient": "That sounds right. I crossed the line I had set for that day, but I had not decided to quit completely. Afterward, I went back to my usual amount rather than suddenly smoking much more every day."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "lapse_plan_review",
+      "stage": "lapse_plan_review",
+      "doctor": "The broader lapse-recovery plan stayed off the table because you had no ongoing quit or defined reduction plan to return to, although some of its steps may have occurred naturally. What did you actually do after smoking?",
+      "patient": "I did not immediately go and buy more, and I stayed away from the usual smoking place for a while. Looking back, I can see the early signs and that smoking gave me relief and distance from the message. There was no bigger plan for me to get back to, and I did not call my friend. I was not hiding what happened or waiting for Monday. I simply went back to smoking the way I normally do."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "underlying_pressure_and_meaning",
+      "stage": "underlying_pressure_and_meaning",
+      "doctor": "What were you hoping smoking would give you in that particular moment?",
+      "patient": "I wanted a break from making another decision and from feeling behind. That message felt like one more demand when I could not handle one. Smoking gave me a short spell when nothing was being asked of me, and I felt detached. I am not sure there was anything deeper going on that time."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "other_functions_of_smoking",
+      "stage": "other_functions_of_smoking",
+      "doctor": "How does smoking happen at times when that kind of pressure is not present?",
+      "patient": "Stress is not the whole story. Sometimes I have finished lunch, I am bored, or everything is sitting nearby, and my hand just goes there. Sometimes I smoke because I enjoy how it feels. The daytime message thing was about being stuck, but plenty of my smoking is habit or pleasure rather than trying to escape."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "new_factors_and_uncertainties",
+      "stage": "new_factors_and_uncertainties",
+      "doctor": "Looking back over the week, what do you understand better now, and what remains unclear?",
+      "patient": "I am catching the rereading, pacing, and reaching for the drawer earlier. The daytime thing was useful only because the timing happened to work. Changing rooms in the evening kept me from buying more, but it did not consistently affect whether I smoked. I cannot say that my overall amount has changed. I still have no idea how much tobacco is in each joint. I also cannot tell how much cannabis or other substance use matters, or how much smoking has to do with my sleep, concentration, debt, and work problems."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "safety_recheck_and_empathy",
+      "stage": "safety_recheck_and_empathy",
+      "doctor": "It makes sense that coming so close to another joint would leave you uneasy, even though you noticed the sequence and did not buy more. How are you doing now, including with your safety?",
+      "patient": "I am still uncomfortable with how automatic it was. I am safe, though, and I have not had any thoughts about harming myself."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "stage": "tentative_formulation_and_patient_correction",
+      "doctor": "On one day, you set a limit of waiting until about six, then smoked before that time during an episode involving a debt message. The evening room change and audio created a short break and prevented buying more, yet they did not reliably alter the smoking decision, and the pull toward a second joint returned quickly. What needs to be changed in that understanding?",
+      "patient": "Most of it fits. I want the six o'clock limit kept in proportion because it applied to that day only. It was not me deciding to quit. Going into the other room really did keep me from buying more, even though I smoked anyway. Also, habit and enjoying the effect matter a lot. It is not always about stress. Apart from that, I think you have it right."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "doctor_explains_initial_options",
+      "stage": "doctor_explains_initial_options",
+      "doctor": "You would read the message once, write one sentence describing what it requests, and choose one practical direction: draft a reply, find one piece of information, or identify the person to contact. You would take only that step for no more than fifteen minutes, then stop, write down the next step, and leave without trying to resolve the whole issue. What concerns come up when you hear this recommendation?",
+      "patient": "It still sounds like a system I am supposed to maintain and another thing I could get wrong. I do not want to be responsible for catching paperwork at exactly the right moment. Stopping while it is unfinished can leave me feeling even further behind. The evening part also sounds like being told what to do when I am already wound up. I might do something smaller, but not if I have to avoid smoking, promise I will not smoke, keep notes, call my friend, or repeat it just because I did it once."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "doctor_material_revision",
+      "stage": "doctor_material_revision",
+      "doctor": "You will not create an opportunity, keep a diary, repeat a step merely because it was scheduled, or treat this as a reduction attempt. I am also removing the shower as an instruction, and you will not move smoking materials ahead of time because doing so can increase your thoughts about smoking. If a message arrives late, when you are tired, or at another unusable time, you may write only the requested action and close it. How does this narrower recommendation feel to you?",
+      "patient": "I can agree to one daytime message and one evening change of setting with those limits. I cannot promise that I will not smoke afterward. I also will not manufacture a chance to do it, keep a record, or repeat either part if it starts feeling like another duty. I am still not ready to stop completely."
+    }
+  ],
+  "doctor_close": "During the next week, you may use the daytime route once if a genuinely workable message arrives, and you may use the evening change of setting once if that warning sequence occurs naturally.",
+  "patient_close": "That sounds manageable. I am not ready to stop completely, but I can try the daytime step once and take one evening break without treating either one as a promise to quit."
+}

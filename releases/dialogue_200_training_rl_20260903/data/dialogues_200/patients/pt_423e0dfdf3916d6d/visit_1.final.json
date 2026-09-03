@@ -1,0 +1,241 @@
+{
+  "patient_id": "pt_423e0dfdf3916d6d",
+  "profile_id": "pt_423e0dfdf3916d6d",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Since this is our first visit, what feels most important for us to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "I want to talk about smoking. I quit cigarettes at my one-year mark, but I smoked one recently. Now I am scared that I might be starting again.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "Tell me when that happened and whether you have smoked since then.",
+      "exchange_id": "v1_e02",
+      "patient": "It happened around three weeks ago. I have not smoked another cigarette since.",
+      "stage": "current_status"
+    },
+    {
+      "controller_key": "past_smoking_pattern",
+      "doctor": "What did your smoking routine look like before you stopped?",
+      "exchange_id": "v1_e03",
+      "patient": "I was smoking about a pack each day. The first cigarette was usually within twenty minutes of waking up. Coffee and really bad days at work made me smoke more.",
+      "stage": "past_smoking_pattern"
+    },
+    {
+      "controller_key": "other_nicotine_and_quit_history",
+      "doctor": "Tell me about any other tobacco or nicotine products you used and your earlier efforts to quit.",
+      "exchange_id": "v1_e04",
+      "patient": "Cigarettes were the only tobacco or nicotine product I used. I tried quitting several times. One time I made it about four months, but the other attempts lasted just a few weeks. This quit has lasted the longest.",
+      "stage": "other_nicotine_and_quit_history"
+    },
+    {
+      "controller_key": "withdrawal_and_current_craving",
+      "doctor": "What was stopping like at the beginning, and what are you still noticing now?",
+      "exchange_id": "v1_e05",
+      "patient": "Those first few days were pretty rough. The cravings were strong, and I felt restless and on edge. It is not constant anymore, but a strong urge still hits me sometimes, especially after work.",
+      "stage": "withdrawal_and_current_craving"
+    },
+    {
+      "controller_key": "withdrawal_symptoms_and_functioning",
+      "doctor": "How have the symptoms and urges affected your daily life from the start of the quit until now?",
+      "exchange_id": "v1_e06",
+      "patient": "At first, I snapped at my partner, slept poorly, had trouble concentrating, and ate more snacks. My sleep and focus are mostly normal now, and so is my appetite. I still get irritable when an urge comes. It usually lasts five or ten minutes and pulls my attention away, but I still work and do my usual activities.",
+      "stage": "withdrawal_symptoms_and_functioning"
+    },
+    {
+      "controller_key": "mood_and_safety",
+      "doctor": "How have your mood, functioning, and safety been since the recent cigarette, including any thoughts of harming yourself?",
+      "exchange_id": "v1_e07",
+      "patient": "I have been embarrassed and worried, but I have not felt depressed all day. I can still function, and I have not thought about hurting myself.",
+      "stage": "mood_and_safety"
+    },
+    {
+      "controller_key": "specific_empathy",
+      "doctor": "That cigarette frightened you even though you stopped again afterward. You want to take the risk seriously without letting one event wipe out everything you accomplished.",
+      "exchange_id": "v1_e08",
+      "patient": "Right. I do not want to brush it off, but I also do not want to act like everything is ruined.",
+      "stage": "specific_empathy"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "What quit-smoking medications or nicotine-replacement products have you tried?",
+      "exchange_id": "v1_e09",
+      "patient": "I tried nicotine gum once. I have never used a nicotine patch or lozenges, and I have not taken varenicline or bupropion.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "prior_gum_details",
+      "doctor": "Walk me through how you used the nicotine gum and what you noticed from it.",
+      "exchange_id": "v1_e10",
+      "patient": "I only used it for about three days. I chewed a piece here and there, so I was not very consistent. My jaw got sore, and I had hiccups. I really cannot say whether it helped.",
+      "stage": "prior_gum_details"
+    },
+    {
+      "controller_key": "previous_relapse_context",
+      "doctor": "What do you recall about returning to smoking after the earlier quit that lasted about four months?",
+      "exchange_id": "v1_e11",
+      "patient": "Work was going badly around then. I smoked one after a late shift, and a couple of days later I bought a pack. The rest is fuzzy.",
+      "stage": "previous_relapse_context"
+    },
+    {
+      "controller_key": "recent_episode_setting",
+      "doctor": "Please take me through where you were and what occurred just before the recent urge became intense.",
+      "exchange_id": "v1_e12",
+      "patient": "It was after a late shift on a Friday. A work call had gone badly, and I was sitting out in the parking lot.",
+      "stage": "recent_episode_setting"
+    },
+    {
+      "controller_key": "body_emotion_and_thought",
+      "doctor": "What were you experiencing in that moment?",
+      "exchange_id": "v1_e13",
+      "patient": "My body felt jittery, and I was clenching my jaw. I was angry too. The main thought was, \"I need a break.\" I was not stopping to think much beyond that.",
+      "stage": "body_emotion_and_thought"
+    },
+    {
+      "controller_key": "access_and_social_context",
+      "doctor": "How did you get access to the cigarette?",
+      "exchange_id": "v1_e14",
+      "patient": "A coworker nearby was smoking. He may have offered me one, but I honestly cannot remember whether he offered first or I asked him. I did not have cigarettes with me.",
+      "stage": "access_and_social_context"
+    },
+    {
+      "controller_key": "smoking_action_and_effect",
+      "doctor": "What happened after the cigarette was within reach?",
+      "exchange_id": "v1_e15",
+      "patient": "I accepted it and smoked all of it. For a few minutes, I felt calmer. More than anything, it gave me a pause and something to do.",
+      "stage": "smoking_action_and_effect"
+    },
+    {
+      "controller_key": "what_did_not_change",
+      "doctor": "What remained unchanged after you smoked it?",
+      "exchange_id": "v1_e16",
+      "patient": "Nothing about the work problem was fixed. I still had to handle it, and I stayed annoyed afterward.",
+      "stage": "what_did_not_change"
+    },
+    {
+      "controller_key": "warning_signs",
+      "doctor": "What happened after that evening that made you concerned smoking might continue?",
+      "exchange_id": "v1_e17",
+      "patient": "The next morning, I considered stopping for a pack while driving to work. I went right past the store and came close to pulling in, but I kept driving.",
+      "stage": "warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "You got through a very close call without buying the pack. What did you naturally do that helped interrupt the moment?",
+      "exchange_id": "v1_e18",
+      "patient": "I sent my sister a text, got out of the car, and walked around the block. Getting away from the area helped. She also reminded me that one cigarette did not have to decide what happened next.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "Clinically, one cigarette after a period without smoking is considered a lapse or slip. Relapse means returning toward the former regular pattern. This lapse matters because it could have led to more smoking, but it neither erases your year without cigarettes nor proves that regular smoking has resumed. How does that distinction sit with you?",
+      "exchange_id": "v1_e19",
+      "patient": "It helps. I had been acting as though I was already completely back to smoking. I still cannot treat it like nothing, though, because I nearly bought a pack the next morning.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "other_current_cues",
+      "doctor": "What other situations have recently brought cigarettes to mind or made smoking easier to act on?",
+      "exchange_id": "v1_e20",
+      "patient": "Coffee sometimes brings on the thought, but leaving work is the biggest trigger. I had not been drinking alcohol that night. It does not come up as much at home, and I do not keep cigarettes there.",
+      "stage": "other_current_cues"
+    },
+    {
+      "controller_key": "summary_and_patient_revision",
+      "doctor": "Here is how I understand it. You are not currently smoking, following one cigarette about three weeks ago and roughly a year without cigarettes before that. Early in the quit, you experienced substantial withdrawal symptoms. Now the urges are shorter and occasional, often with restlessness or irritability after a stressful late workday. On that Friday, a bad call left you tense and angry, and the nearby coworker made a cigarette immediately available. Smoking created a short pause without changing the work problem. The next morning, you almost bought a pack, but you left the setting and contacted your sister. Work stress was also present when an earlier quit ended, although we lack enough detail to say that the two episodes unfolded in the same way. What would you change or add to that summary?",
+      "exchange_id": "v1_e21",
+      "patient": "Most of it fits. Work is the main piece, but the urge was not the whole story. I was curious whether a cigarette would still feel like a break, and for a few minutes it did. I think leaving the area helped more than the text. I am still not sure what kept me out of the store, but I am relieved that I drove past it.",
+      "stage": "summary_and_patient_revision"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "I see this as a meaningful lapse, not evidence that regular smoking has already resumed and not something to dismiss. The bad call appears to have left you physically keyed up and angry, while the nearby cigarette offered a quick and believable way to pause. It briefly served that purpose but did not resolve the work problem or the annoyance. The memory of that pause, combined with passing the store, may have increased the risk the next morning. Your early experience fits withdrawal, whereas the current pattern sounds more like intermittent urges linked to specific cues. We still cannot determine the exact contribution of craving, anger, curiosity, wanting a break, and immediate social access, or know whether this will remain isolated.",
+      "exchange_id": "v1_e22",
+      "patient": "That fits my experience. I just do not want everything reduced to nicotine, because wanting that break mattered too.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "treatment_targets",
+      "doctor": "The recommendation needs to address two linked targets. One is helping you move through the keyed-up feeling and brief urge without smoking. The other is interrupting the path from a difficult work event to the parking lot, cigarette access, and the store. Treating only the craving would leave the need for a real break untouched.",
+      "exchange_id": "v1_e23",
+      "patient": "Yes. Changing what happens after work feels especially important to me.",
+      "stage": "treatment_targets"
+    },
+    {
+      "controller_key": "initial_root_plan",
+      "doctor": "My initial recommendation has two connected parts. The first is a brief rehearsal that makes a nonsmoking response easier to access when your body becomes tense. For two weeks, you would practice for five minutes twice each day, once before work and once after work at home. While standing safely or walking slowly, you would notice your jaw, shoulders, and jitteriness, intentionally loosen your jaw and shoulders, breathe steadily with a longer exhale, and stay aware of the room or area around you. After a difficult call, you would repeat it for five minutes before deciding what to do. If five minutes were unavailable, you could use the same steps while moving for a shorter period. You would never practice while driving and would first park or pull over safely if your attention were affected. The aim is to make a nonsmoking break easier to reach, not to prove that every urge or withdrawal feeling disappears. How does this first part sound to you?",
+      "exchange_id": "v1_e24",
+      "patient": "I can see how it might help, but twice every day sounds like homework. I would probably keep it up for a few days and then quit doing it.",
+      "stage": "initial_root_plan"
+    },
+    {
+      "controller_key": "initial_proximal_plan",
+      "doctor": "The second part changes the sequence around the high-risk moment. As soon as a difficult call ends, you would leave the smoking area before talking with the coworker and take a planned five-minute break in a permitted nonsmoking place. You would continue not carrying or buying cigarettes. If offered one, you would briefly decline and keep moving rather than remain there debating it. The next morning, you would take a route that bypasses the store. If the urge remained strong, you could text your sister for support, but she would not monitor you. If another cigarette occurred, the same-day response would be to stop there, avoid buying a pack, leave the setting, and examine what led up to it instead of choosing a later date to restart. We would use the results to judge whether this plan travels well across workdays and provides a genuine pause. How workable does that seem?",
+      "exchange_id": "v1_e25",
+      "patient": "Leaving the area makes sense because it helped last time. Still, I cannot promise that I will always be able to avoid that coworker. I also do not want my sister checking on me or expecting a report whenever I crave a cigarette.",
+      "stage": "initial_proximal_plan"
+    },
+    {
+      "controller_key": "objection_response",
+      "doctor": "Those concerns are practical and do not suggest any lack of commitment. You already expect twice-daily rehearsal to become a burden, fully avoiding the coworker may be unrealistic, and regular contact with your sister could feel like surveillance. Rather than insist on a plan that does not fit, I want to revise it around those limits.",
+      "exchange_id": "v1_e26",
+      "patient": "Yes, that is the problem. I can walk away, but I need the plan to work when things are messy too.",
+      "stage": "objection_response"
+    },
+    {
+      "controller_key": "revised_root_plan",
+      "doctor": "I recommend reducing the rehearsal to one five-minute practice before work on weekdays for the next two weeks, before coffee and work cues accumulate. It is preparation rather than a discipline test. While walking or standing safely, notice any tension in your jaw and shoulders or a jittery feeling without treating it as a command to smoke. Loosen those muscles, breathe steadily with a longer exhale, and remain aware of your surroundings. There will be no second formal practice at work. If the tension starts after a difficult call, use the familiar steps while walking toward a nonsmoking break location. When five minutes is not possible, keep moving toward the safest available nonsmoking place and loosen your jaw and shoulders during the transition. We will assess whether you could use it, not whether it eliminated the urge. How manageable is that version?",
+      "exchange_id": "v1_e27",
+      "patient": "Doing it once before work feels much more realistic. I think I could manage that.",
+      "stage": "revised_root_plan"
+    },
+    {
+      "controller_key": "revised_proximal_plan",
+      "doctor": "The immediate change should begin before you reach the parking lot. As a difficult call is ending, identify a permitted nonsmoking exit or break location as your next destination instead of drifting toward the coworker's smoking area. Move away from cigarette access and take a five-minute nonsmoking break so that you still get distance and a real pause. If the coworker is present, you do not need to avoid the person entirely, argue, or explain at length. You can leave the smoking area and continue toward the nonsmoking location. If your preferred spot is unavailable, use the safest nonsmoking place you can reach while continuing away from cigarettes. What is your reaction to that change?",
+      "exchange_id": "v1_e28",
+      "patient": "That feels better. I would still know where to go and what to do even when the coworker is around.",
+      "stage": "revised_proximal_plan"
+    },
+    {
+      "controller_key": "revised_backup_route_and_lapse_plan",
+      "doctor": "Your sister will remain optional backup only when leaving has not eased the situation or you feel close to buying cigarettes. You will not report routine urges, and she will not be assigned to monitor you. If the store comes to mind the next morning, remain on the alternate route. Do not attempt an exercise or take action while driving if your attention is affected; pull over safely first. If you smoke a cigarette, stop with that one, do not purchase a pack, leave the setting, and review what led up to it that same day rather than waiting for Monday or a new quit date. How does this backup plan fit your limits?",
+      "exchange_id": "v1_e29",
+      "patient": "This works better for me. It does not make my sister responsible. I can change the route and get away from the area without needing the whole situation to go exactly right.",
+      "stage": "revised_backup_route_and_lapse_plan"
+    },
+    {
+      "controller_key": "boundaries",
+      "doctor": "The boundaries are important. This plan does not introduce medication or any nicotine product. Your partner, coworker, and sister are not responsible for enforcing your abstinence. No step should be attempted while driving or require you to stop unsafely. If another lapse occurs, it will still be taken seriously, but we will treat it as a reason for immediate recovery and clinical review rather than proof that your entire quit has failed.",
+      "exchange_id": "v1_e30",
+      "patient": "I agree. I do not want anyone watching over me, and I do not want one cigarette to become my reason to give up.",
+      "stage": "boundaries"
+    },
+    {
+      "controller_key": "poor_fit_signs_and_review",
+      "doctor": "We will watch for signs that the revised plan needs further change. The pre-work rehearsal may be a poor fit if it becomes an unwanted obligation, raises your distress, cannot transfer to the work setting, fails to help you reach or remain in a nonsmoking break, or distracts from addressing the work problem itself. The exit component may need revision if the alternate route or break location is impractical, contact with the coworker creates pressure or conflict, the break does not feel genuine, your sister begins functioning as a monitor, or cigarettes repeatedly lead to a pack purchase or regular smoking despite the earlier exit and same-day response. If that occurs, we will change the timing, setting, or support instead of telling you to exert more effort.",
+      "exchange_id": "v1_e31",
+      "patient": "That seems fair to me.",
+      "stage": "poor_fit_signs_and_review"
+    },
+    {
+      "controller_key": "review_metrics",
+      "doctor": "In two weeks, we will review the actual events, including any cigarettes or pack purchases, how often strong urges occurred, where they happened, how long they lasted, whether the plan came to mind before smoking, and whether the nonsmoking break felt like a real pause. We will separately examine the effects of work stress, social access, curiosity, and craving rather than assuming one explanation. We should meet sooner if urges become frequent or disabling, or if there is a major change in your mood, functioning, or safety.",
+      "exchange_id": "v1_e32",
+      "patient": "Okay. It would help to look at those pieces separately instead of lumping them together.",
+      "stage": "review_metrics"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "You are agreeing to test the revised plan, not promising that every urge will vanish or every workday will be easy. For two weeks, the plan is one five-minute pre-work practice on weekdays, an earlier move to a permitted nonsmoking break after difficult calls, leaving rather than accepting a cigarette when possible, and using the route that avoids the store. Your sister remains optional, and you will not report each urge. Is that the limited commitment you are willing to make?",
+      "exchange_id": "v1_e33",
+      "patient": "Yes. I can give it two weeks. I am not very confident, and I may forget sometimes, but I am willing to try it. If I smoke one, I do not want to let that turn into buying a pack.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "You are leaving with a specific two-week trial, not an obligation to prove anything. We are protecting your quit while learning whether the earlier exit, a genuine nonsmoking break, and the brief pre-work rehearsal fit your real workdays. If another lapse occurs, respond that same day instead of treating it as the end. We will review what actually happens and revise anything that does not fit. You are currently abstinent, and the plan supports that status without minimizing the recent cigarette.",
+  "patient_close": "Okay. This feels workable enough to try. I will use the revised plan for two weeks and see how it goes."
+}

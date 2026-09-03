@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_3ad488b805734c34",
+  "profile_id": "pt_3ad488b805734c34",
+  "difficulty": "hard",
+  "visit_id": 6,
+  "pairs": [
+    {
+      "controller_key": "current_smoking_and_readiness",
+      "doctor": "I want to begin with your current smoking without assuming that you intend to quit. How has it been since our last visit?",
+      "exchange_id": "v6_e01",
+      "patient": "Not much has changed. I smoke every day, usually about 20 cigarettes, and sometimes more when a deadline day is especially bad. I usually have my first cigarette while making coffee, within about 10 minutes of waking up. I have not tried to quit, chosen a quit date, promised to stop, or purposely cut down. I am willing to keep noticing what happens if the limits are clear, but I am not ready to make a bigger change.",
+      "stage": "current_smoking_and_readiness"
+    },
+    {
+      "controller_key": "tobacco_and_cessation_aid_history",
+      "doctor": "I also need to confirm your past use of tobacco products and smoking-cessation aids. What is that history?",
+      "exchange_id": "v6_e02",
+      "patient": "Cigarettes are the only tobacco product I use. I do not use any other tobacco or nicotine product. I have never used a nicotine patch, nicotine gum, nicotine lozenges, varenicline, bupropion, or any other aid for quitting. None of those has helped me or caused side effects because I have never taken them. I once went about half a day without smoking when I was sick, but I had not decided to quit.",
+      "stage": "tobacco_and_cessation_aid_history"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What do you experience when your usual cigarette is delayed?",
+      "exchange_id": "v6_e03",
+      "patient": "I feel a clear craving, and I keep thinking about my next cigarette or when I can take a break. I become irritable and fidgety, and it is harder to concentrate. Sometimes I read the same email again because I did not take it in the first time. If an evening cigarette is delayed, I can feel wound up and need longer to fall asleep. My appetite hardly changes, although I may snack a little more. I still finish my work and take care of things at home, but I have less patience and more trouble moving between tasks. I feel safe.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "exchange_id": "v6_e04",
+      "controller_key": "withdrawal_and_functioning_followup_1",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "What did you notice from there?",
+      "patient": "I have not had a severe change in my mood or thoughts of hurting myself or anyone else."
+    },
+    {
+      "controller_key": "work_priority_plan_review",
+      "doctor": "The craving and restlessness appear to make an already difficult work situation harder to manage. What happened when you used the private work step during a genuine status request from your manager?",
+      "exchange_id": "v6_e05",
+      "patient": "Before I opened more tabs, I chose the status item that needed my attention right then. I put one question aside and stayed with the update until I reached the first reasonable stopping place. It took some effort, but doing it once was manageable. It stayed private and did not make me more agitated. The next thing I needed to do became a little clearer, and I felt less stuck for a short time. I cannot say that the trapped feeling changed much, and I smoked about the same amount overall. I chose to smoke later.",
+      "stage": "work_priority_plan_review"
+    },
+    {
+      "exchange_id": "v6_e06",
+      "controller_key": "work_priority_plan_review_followup_1",
+      "stage": "work_priority_plan_review",
+      "doctor": "What kind of support felt acceptable?",
+      "patient": "I do not want this to become daily planning, sorting through the whole backlog, bringing in a coworker, or explaining anything personal."
+    },
+    {
+      "controller_key": "meeting_observation_review",
+      "doctor": "The work step gave you a small amount of clarity while remaining private, but it did not change your broader smoking pattern. What happened with the optional meeting observation?",
+      "exchange_id": "v6_e07",
+      "patient": "There was no ordinary meeting that fit. I did not set one up, turn a meeting into an exercise, watch myself closely, move the pack, wait longer to smoke, write anything down, or involve a coworker. It caused no trouble because there was nothing for me to do. If a normal meeting happens to match up with pressure or an early urge, I can tell you afterward what I remember. I still do not want meetings turned into treatment sessions or a way of monitoring me.",
+      "stage": "meeting_observation_review"
+    },
+    {
+      "controller_key": "evening_plan_review",
+      "doctor": "What occurred when an evening cigarette was delayed for an ordinary reason?",
+      "exchange_id": "v6_e08",
+      "patient": "It happened once while I was finishing something routine, so I was already waiting without deciding to delay the cigarette. I put my feet flat, loosened my shoulders and hands over several slow rounds, and let my breathing become longer without forcing it. I did not time anything. My body felt a little less wound up for a short while, but I still wanted the cigarette and kept thinking about it. I returned to what I was doing and smoked later because I wanted to. I cannot tell whether it changed my sleep or how much I smoked overall.",
+      "stage": "evening_plan_review"
+    },
+    {
+      "exchange_id": "v6_e09",
+      "controller_key": "evening_plan_review_followup_1",
+      "stage": "evening_plan_review",
+      "doctor": "How workable did that part feel?",
+      "patient": "It was manageable, but it took effort. I would skip it if it began to feel like a chore, a rule that made me wait, something that upset me more, or something that kept me awake longer."
+    },
+    {
+      "controller_key": "morning_observation_review",
+      "doctor": "The evening sequence briefly reduced physical tension without taking away the craving, so it only remains reasonable if it is optional. What do you recall from the single morning when you finished your coffee somewhere different?",
+      "exchange_id": "v6_e10",
+      "patient": "I had a little extra time that morning, so I finished my coffee in another ordinary place. I did not make myself wait for a cigarette, move the pack, write anything down, or try to build a new routine. I smoked at about my usual time. The urge came quickly and felt physical, and reaching for a cigarette seemed almost automatic. Changing where I sat did not seem to matter. I was not watching the exact moment when I reached for the pack, so I cannot say what happened at that point. I would rather not do it again unless I later decide there is a reason.",
+      "stage": "morning_observation_review"
+    },
+    {
+      "controller_key": "retired_plan_review",
+      "doctor": "What became of the older plan involving pack movement, a timed pause, and a walk for water?",
+      "exchange_id": "v6_e11",
+      "patient": "I did not bring any of it back. Moving the pack had made me notice cigarettes more, and walking for water felt like avoiding the work decision instead of taking a useful break. I do not want to use any part of that old plan again.",
+      "stage": "retired_plan_review"
+    },
+    {
+      "controller_key": "other_contexts_and_substances",
+      "doctor": "Because the pack movement increased your attention to cigarettes and the water walk felt avoidant, I agree that the older plan should remain dropped. What is happening in the smoking situations that we still understand less clearly?",
+      "exchange_id": "v6_e12",
+      "patient": "My sleep is still uneven. On maybe a couple of nights each week, I have a couple of beers and use cannabis to help me sleep, and I usually smoke cigarettes around the same time. It does not happen every night. I honestly do not know whether the alcohol, cannabis, or cigarettes set the others off. I do not drive after drinking or using cannabis. I have not missed work because of it, and I still take care of things at home.",
+      "stage": "other_contexts_and_substances"
+    },
+    {
+      "exchange_id": "v6_e13",
+      "controller_key": "other_contexts_and_substances_followup_1",
+      "stage": "other_contexts_and_substances",
+      "doctor": "What happened with smoking after that?",
+      "patient": "We have not looked closely enough at smoking after meals, on weekends, while traveling, or around other people for me to explain those times."
+    },
+    {
+      "controller_key": "concrete_functional_analysis",
+      "doctor": "Please describe one recent cigarette from the start of the situation through what remained afterward.",
+      "exchange_id": "v6_e14",
+      "patient": "It was late in the afternoon, and I was sitting at my desk when my manager asked for another update. I opened the project and saw how far behind it was. Several things needed attention, but there was no clear order and no obvious place to begin or stop. I jumped between files and tabs, checked the clock, and opened and closed the same files. My shoulders tightened, and I felt hot, restless, and boxed in.",
+      "stage": "concrete_functional_analysis"
+    },
+    {
+      "exchange_id": "v6_e15",
+      "controller_key": "concrete_functional_analysis_followup_1",
+      "stage": "concrete_functional_analysis",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I remember thinking, \"I cannot deal with this right now.\" The pack was in my work bag beside the desk, so it was easy to reach. Nobody offered me a cigarette. I went to the bag, took the pack, went outside, and smoked quickly. For about five minutes, I did not have to look at the project. My shoulders dropped, and I felt less crowded by the work. When I returned, the manager's request, the backlog, the competing jobs, and the confusion were all still there. The cigarette had not made the work any clearer."
+    },
+    {
+      "exchange_id": "v6_e16",
+      "controller_key": "concrete_functional_analysis_followup_2",
+      "stage": "concrete_functional_analysis",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I smoked another cigarette within about an hour, but I do not know whether it came from the same situation or was simply part of my usual timing."
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My current understanding is tentative and has two separate parts. Second, the desk episode reveals a narrower work-related sequence. Your manager requested an update while you faced competing tasks with no clear beginning or stopping point. Smoking gave you about five minutes away and briefly reduced the boxed-in feeling, but it did not solve the work decision. How accurately does that reflect what you experienced?",
+      "exchange_id": "v6_e17",
+      "patient": "That sounds close as long as it stays tentative and only describes what actually happened. The morning pull feels physical and automatic, not like something I could simply notice and make disappear. The work description fits that one desk situation. I do not want it used to explain every cigarette, especially in the evening, with drinking or cannabis, after meals, on weekends, while traveling, or around other people. I also do not want it to suggest that I am weak, broken, or driven by one hidden reason.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "options_and_patient_objection",
+      "doctor": "I agree with those boundaries. The evening sequence is not full DBT, smoking-cessation treatment, or sleep treatment, and it does not promise less craving or abstinence. My recommendation is to avoid making either one a routine, preserve the work step for one genuine status request, and keep the evening sequence to one rehearsal here with no more than one optional use after a naturally occurring delay. How do those limits feel to you?",
+      "exchange_id": "v6_e18",
+      "patient": "Even with those limits, having both of them in the back of my mind sounds like a lot. The work step helped a little, but it could still turn into one more rule when I am already overloaded. The evening sequence could start feeling like I need permission before I smoke, and I do not want it making my sleep worse.",
+      "stage": "options_and_patient_objection"
+    },
+    {
+      "exchange_id": "v6_e19",
+      "controller_key": "options_and_patient_objection_followup_1",
+      "stage": "options_and_patient_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I will not be monitored or keep records, and I do not want a quit attempt slipped into this. I am willing to learn what happens. For now I am only trying the small step, and I may still smoke."
+    },
+    {
+      "controller_key": "revised_private_work_plan",
+      "doctor": "Your objection is reasonable because a work tool should not become another demand. There will be no new application, diary, special report, monitoring by a manager or coworker, or personal explanation. Drop the step if it repeatedly exceeds five minutes, adds pressure or fear of exposure, turns into avoidance or whole-backlog planning, feels like a daily duty, or does not clarify the immediate work. Is this version limited enough?",
+      "exchange_id": "v6_e20",
+      "patient": "I can try it once when the next real status request comes in. It must stay private and end with the immediate item and the first checkpoint. I want to leave tracking and reminders out. I want to keep the plan private and under my control. I may still smoke afterward. If it adds pressure, becomes a way of avoiding the work, or grows beyond those limits, I will stop.",
+      "stage": "revised_private_work_plan"
+    },
+    {
+      "controller_key": "revised_evening_plan",
+      "doctor": "I am also narrowing the evening option because the brief physical relief suggests it was tolerable, while the continuing urge shows that it should not be presented as a craving treatment. At home, use the sequence no more than once, only if an evening cigarette has already been delayed naturally and you happen to remember it. It does not promise less craving, improved sleep, reduced smoking, or abstinence. What is your response to this narrower option?",
+      "exchange_id": "v6_e21",
+      "patient": "I can go through it once here. I might use it one time at home if I am already waiting for an ordinary reason and happen to remember. I may not use it every time. I am only trying the step itself, without a smoking or tracking target. For now I am only trying the small step, and I may still smoke. If it feels like a chore, makes me feel watched, helps me avoid something, leaves me more agitated, or interferes with my sleep, I will skip it.",
+      "stage": "revised_evening_plan"
+    },
+    {
+      "controller_key": "review_scope_and_safety",
+      "doctor": "We will review this after the next relevant natural opportunity or at your next visit. If you use only part of a step, forget it, choose not to use it, find it confusing, or experience it as burdensome, I will treat that as information about whether it fits. Smoking afterward will not mean that a step failed, and a later cigarette will remain part of your usual rhythm unless a connection is clear. How are you doing right now?",
+      "exchange_id": "v6_e22",
+      "patient": "I feel safe right now. I have not had a severe mood change or thoughts about hurting myself or anyone else. I can still do my job and handle my responsibilities at home. We still do not know enough about the other times I smoke or about how sleep, alcohol, cannabis, and cigarettes affect one another.",
+      "stage": "review_scope_and_safety"
+    }
+  ],
+  "doctor_close": "We have not made this visit into a quit attempt. My current understanding remains limited to a strong physical and automatic pull toward smoking in the morning and one specific work sequence in which a cigarette provided about five minutes away from work that had no clear starting or stopping point. The private work step applies only to the next genuine status request from your manager. For now, we are only learning from small, private, clearly limited situations.",
+  "patient_close": "Those limits work for me. I can learn from those small situations. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target. I will decide whether I ever want to do anything bigger."
+}

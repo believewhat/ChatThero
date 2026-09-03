@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_3a3cafb2af256edf",
+  "profile_id": "pt_3a3cafb2af256edf",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_status",
+      "doctor": "Tell me how things have gone with smoking and urges since we last met.",
+      "exchange_id": "v5_e01",
+      "patient": "I have not had another cigarette since the earlier one. I did not buy a pack or use any tobacco or nicotine product. There were a couple of strong urges at work, and some evenings were rough, but I still did not smoke. I am not sure of the exact number of days.",
+      "stage": "opening_and_interval_status"
+    },
+    {
+      "controller_key": "current_state_and_risk",
+      "doctor": "What does that earlier cigarette mean to you now?",
+      "exchange_id": "v5_e02",
+      "patient": "It still feels like one slip, not like I went back to smoking regularly. Still, I worry that the next one could turn into buying a pack and ending up around a pack a day again. Not smoking right now does not make me think the danger has passed. I cannot promise that I will never smoke again.",
+      "stage": "current_state_and_risk"
+    },
+    {
+      "controller_key": "symptoms_functioning_and_safety",
+      "doctor": "Those continuing urges sound demanding. How have you been feeling and functioning overall?",
+      "exchange_id": "v5_e03",
+      "patient": "The urges still come and go in waves. The worst part is usually around five to ten minutes, but I have not counted them all day or tried to rate them. Coffee, dinner ending, and pressure at work can bring them on. I am more short-tempered, falling asleep takes a while, and I catch myself reading the same thing again when I am stuck. I am also eating more and feeling wound up. Work takes longer sometimes, especially when I cannot get started, but I am still doing my job and keeping things going at home.",
+      "stage": "symptoms_functioning_and_safety"
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "symptoms_functioning_and_safety_followup_1",
+      "stage": "symptoms_functioning_and_safety",
+      "doctor": "What happened next?",
+      "patient": "I have not thought about hurting myself, and I can keep myself safe. There has been no chest pain, fainting, breathing trouble, or anything else that seemed medically alarming."
+    },
+    {
+      "controller_key": "access_and_history",
+      "doctor": "Please update me on your access to cigarettes and any change in your history with cessation medicines or nicotine products.",
+      "exchange_id": "v5_e05",
+      "patient": "I still do not keep cigarettes at home. The shop nearby is easy to get to, and my coworker still carries cigarettes and offers one sometimes. The history has not changed. I have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion.",
+      "stage": "access_and_history"
+    },
+    {
+      "controller_key": "work_pathway_reconstruction",
+      "doctor": "Walk me through a recent difficult work period from the beginning.",
+      "exchange_id": "v5_e06",
+      "patient": "It was late in the workday, and the deadline changed again. I had an unfinished section in front of me, but I kept rereading the same message and looking at the time instead of starting. My shoulders got tight. I was tired, restless, irritated, just wound up. Mostly I wanted permission to stop staring at the project and get away from having to decide what came next. Then my coworker offered me a cigarette. I said I did not want one, although the plan was not in my mind when I said it. I stepped away for a little while and came back.",
+      "stage": "work_pathway_reconstruction"
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "work_pathway_reconstruction_followup_1",
+      "stage": "work_pathway_reconstruction",
+      "doctor": "What was happening physically at that point?",
+      "patient": "That took the edge off some, but the deadline and unfinished section were still waiting. The urge was still there too."
+    },
+    {
+      "controller_key": "work_v4_review",
+      "doctor": "Facing the same unfinished decision while tired and under a changed deadline sounds exhausting. Tell me how the fixed-start response played out in the work situations you remember.",
+      "exchange_id": "v5_e08",
+      "patient": "There was one time when it was safe to use it after a deadline changed. I quit rereading and started the unfinished section that was already on my screen. I stayed with it for about fifteen minutes. It got me moving and made the next step easier to see, but the craving did not go down. I have no idea whether it had anything to do with smoking. Afterward I went on with my work, and I did not stay late because of it. Another time, my coworker offered me a cigarette before the plan came to mind.",
+      "stage": "work_v4_review"
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "work_v4_review_followup_1",
+      "stage": "work_v4_review",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I turned it down, but I was not using the plan, and I cannot promise I would say no next time. When something urgent came up, I just kept working. There was also a time when I realized I had been stuck only after I had left my desk. I went back to the task instead of trying to redo the earlier steps."
+    },
+    {
+      "controller_key": "work_fit_review",
+      "doctor": "How usable did the work response feel in those situations?",
+      "exchange_id": "v5_e10",
+      "patient": "Starting what was already in front of me was easier than sorting through priorities. It did help that one time, so I would not say it was pointless. The help was pretty small, though, and only in that moment. I did not remember it reliably, and sometimes having to remember anything extra felt like one more job. I do not want it held against me when the offer comes first, I notice too late, the work is urgent, or the step simply does not make sense.",
+      "stage": "work_fit_review"
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "work_fit_review_followup_1",
+      "stage": "work_fit_review",
+      "doctor": "What did you notice about the urge itself?",
+      "patient": "So far it has not changed the physical craving, my smoking, my productivity in general, or what I might do with a future offer."
+    },
+    {
+      "controller_key": "evening_v4_review",
+      "doctor": "Tell me what happened with the dinner-ending sequence on the evenings you remember.",
+      "exchange_id": "v5_e12",
+      "patient": "Twice I noticed dinner ending before I sat down. Both times I went straight to the program I had planned to watch instead of heading toward the old smoking route first. I watched for about fifteen minutes. One evening felt a little less automatic. The other just felt like a regular evening that we were describing differently. Several times I did not remember until I was already settled, so I stayed where I was and did not restart anything. On one evening the program was not available, and I just carried on normally.",
+      "stage": "evening_v4_review"
+    },
+    {
+      "controller_key": "evening_fit_review",
+      "doctor": "When you used the evening sequence, what difference did you notice and what burden did it add?",
+      "exchange_id": "v5_e13",
+      "patient": "I cannot tell if it changed the urge or if I would have avoided smoking anyway. It was easy enough when I happened to catch dinner ending, but most of the time I remembered after I was settled. Maybe it broke up the automatic feeling once. I do not know whether that meant much.",
+      "stage": "evening_fit_review"
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "evening_fit_review_followup_1",
+      "stage": "evening_fit_review",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am not willing to add a walk, a shower, a restart, or some step to make up for missing it. I also do not want this becoming a nightly rule, a tracking chore, a quota, or a test."
+    },
+    {
+      "controller_key": "lapse_safety_net_review",
+      "doctor": "Did anything happen that brought the private lapse safety net into use?",
+      "exchange_id": "v5_e15",
+      "patient": "No. I did not smoke again or start buying a pack. I did not practice those steps or think through them on purpose. The fact that I did not buy a pack was not me following the backup idea. It can stay in the background in case I smoke again or start heading toward a pack, but I still might not remember it in the moment.",
+      "stage": "lapse_safety_net_review"
+    },
+    {
+      "controller_key": "ordinary_coping_and_support",
+      "doctor": "What ordinary coping or support mattered during this period?",
+      "exchange_id": "v5_e16",
+      "patient": "A shower settled me down once. On a different day, a short walk helped me feel less keyed up. Neither one became something I regularly did when I wanted a cigarette. I did not text my brother. My partner knew work had been stressful, but did not check whether I smoked. I want to keep it that way. I do not want my partner, brother, or coworker watching me or expecting reports. That is outside the plan I am willing to try.",
+      "stage": "ordinary_coping_and_support"
+    },
+    {
+      "controller_key": "causal_uncertainty",
+      "doctor": "What remains hard to sort out about the pressure you feel and the chance of smoking?",
+      "exchange_id": "v5_e17",
+      "patient": "I still cannot tell how much is my body wanting nicotine and how much is wanting a break, habit, bad sleep, or work stress. At work, escaping that unfinished decision for a few minutes seems like a big part of it. After dinner, it is more like I start moving through the old routine without thinking. I do not know if either plan helped me avoid smoking. Maybe having no cigarettes at home mattered, or maybe I just chose not to smoke.",
+      "stage": "causal_uncertainty"
+    },
+    {
+      "controller_key": "assessment_summary_and_correction",
+      "doctor": "Here is how I am organizing the evidence. At work, the fixed start was completed once in a safe situation and helped you begin the unfinished section, but it did not reduce the craving and cannot be credited with preventing smoking. In the other work situations, the response was not tried because the offer arrived first, the work was urgent, or you recognized the cue after the useful moment had passed. What should I change in that summary?",
+      "exchange_id": "v5_e18",
+      "patient": "That is mostly right. Starting the work in front of me helped once, but the timing was off too often for me to see a clear difference overall. The evening change might have helped for a few minutes one time, but I really do not know. Please do not say either plan is the reason I have not smoked. I also do not want the times I remembered late, could not use it, had urgent work, or got the offer first treated like I did something wrong. Wanting to escape the unfinished decision makes sense for work, and the after-dinner routine does feel automatic.",
+      "stage": "assessment_summary_and_correction"
+    },
+    {
+      "exchange_id": "v5_e19",
+      "controller_key": "assessment_summary_and_correction_followup_1",
+      "stage": "assessment_summary_and_correction",
+      "doctor": "What happened with smoking after that?",
+      "patient": "I still need it to be clear that the physical part and the risk of smoking again are unknown."
+    },
+    {
+      "controller_key": "remaining_uncertainties",
+      "doctor": "Several questions therefore remain open: the full-day frequency and severity of the cravings, whether the work cue will be noticed before an offer or overwhelming urge, whether the small starting benefit will occur again, whether the evening change truly interrupts the habit, and whether either response influenced your current smoking status. The lapse safety net has not been tested, and we have not yet assessed the rest of the medical history or other factors that could matter for future cessation planning. Does that accurately preserve what is still unknown?",
+      "exchange_id": "v5_e20",
+      "patient": "Yes. I might miss the early signs, accept an offer another time, or smoke again later. I do not want anyone taking what happened so far and turning it into a claim that the plans worked or that there is no longer a risk.",
+      "stage": "remaining_uncertainties"
+    },
+    {
+      "controller_key": "treatment_explanation_and_initial_options",
+      "doctor": "The evidence points to two separate situations rather than one complete explanation. At work, a changed deadline and unfinished decision can leave you stuck, while stepping away gives brief relief without resolving the work. These are aimed at starting work and interrupting an old transition, not at eliminating physical craving, guaranteeing that you will not smoke, or controlling how you respond to a coworker's offer. What concerns do you have about continuing on that narrow basis?",
+      "exchange_id": "v5_e21",
+      "patient": "I can see why you are separating them. I still doubt either one will matter when the craving is strong or my coworker is standing there with a cigarette. The work block might get me started, but that is different from keeping me from smoking. The evening part can feel like my usual night with a name attached. I do not want setup work, records, or a rule that depends on perfect timing. If the offer comes first or I remember dinner too late, I do not want to be blamed for missing it.",
+      "stage": "treatment_explanation_and_initial_options"
+    },
+    {
+      "controller_key": "material_revision",
+      "doctor": "Your examples show a completed work use that was modestly helpful for starting, along with several times when the response was unavailable or arrived too late. During safe, non-urgent work, the cue will be the first changed deadline or repeated rereading that you naturally notice. Then return to ordinary work without staying late because of the trial. If a cigarette offer arrives first, the work cue was unavailable. How does this revised work trial sit with you?",
+      "exchange_id": "v5_e22",
+      "patient": "I can live with that as a small trial. I will try it once or twice in the next two or three workdays if a safe, non-urgent moment actually comes up. I may not use it every time. I do not know whether it will change the urge. If the offer comes first, I remember late, the work is urgent, or the step cannot be used, I do not want that counted against me.",
+      "stage": "material_revision"
+    },
+    {
+      "controller_key": "evening_material_revision",
+      "doctor": "The evening sequence was completed twice and was manageable when noticed early, but it came to mind too late on several evenings and only once may have interrupted the automatic feeling. I recommend tying it to the concrete end of dinner, such as putting down your plate or utensils, and using it only when you notice before settling. If you notice late or the activity is unavailable, do nothing extra. What is your reaction to that narrower evening trial?",
+      "exchange_id": "v5_e23",
+      "patient": "I can try it on a few evenings when I notice dinner ending before I settle in. I am not doing it every night, and I am not saying it will change the urge or stop me from smoking.",
+      "stage": "evening_material_revision"
+    },
+    {
+      "exchange_id": "v5_e24",
+      "controller_key": "evening_material_revision_followup_1",
+      "stage": "evening_material_revision",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "If I remember too late, cannot use the activity, or just do not do it, I do not want that treated like I failed. Also, please do not say this is why I have not smoked unless I actually notice that it made a difference."
+    },
+    {
+      "controller_key": "lapse_plan_boundary",
+      "doctor": "The lapse response will remain separate from the active trials as a private and optional safety net. If you remember it and it is safe, stop rather than extending the episode, avoid a pack purchase when safely possible, return to not smoking at the next available point without waiting for a new quit date, and resume an ordinary activity if workable. There will be no rehearsal, immediate analysis, call, text, diary, report, supporter involvement, or monitoring. Is that the status you want it to have?",
+      "exchange_id": "v5_e25",
+      "patient": "Yes. It can stay as a short private thought for an emergency, with no practice and no report afterward.",
+      "stage": "lapse_plan_boundary"
+    },
+    {
+      "exchange_id": "v5_e26",
+      "controller_key": "lapse_plan_boundary_followup_1",
+      "stage": "lapse_plan_boundary",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I cannot promise that I would remember it or follow it. If I do not buy a pack, that still does not mean the idea caused it."
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "The recommendation is therefore limited to one or two safe work uses over the next two or three workdays, a few evening uses when dinner ending is noticed before you settle, and the private lapse safety net only if its trigger actually occurs. Are you willing to proceed only within those limits?",
+      "exchange_id": "v5_e27",
+      "patient": "Yes, but only within those limits. I can try the work step once or twice if the situation is safe, and I can try going straight into the evening activity a few times. I cannot predict what it will do to the urge. I want to keep the plan private and under my control. I will not be required to ask my coworker to stop offering cigarettes or to refuse every offer. I am also not restarting anything or making up a missed step.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "exchange_id": "v5_e28",
+      "controller_key": "limited_acceptance_followup_1",
+      "stage": "limited_acceptance",
+      "doctor": "What do you want us to leave out?",
+      "patient": "If I do only part of it, do not use it, remember late, have urgent work, cannot use the activity, or simply do not need it, I do not want that called a failure. The backup idea stays private, with no practice or reporting."
+    }
+  ],
+  "doctor_close": "We have not established that any of these responses prevents smoking, and you have not agreed to treat them as if they do. The work trial is limited to one or two safe opportunities during the next two or three workdays. At our next contact, we will review what actually happened, including non-use, late recognition, a cigarette offer arriving first, urgent work, an unavailable activity, burden, confusion, or no need for the response. No medication or nicotine product plan was made.",
+  "patient_close": "That matches what I agreed to. These are small trials with firm limits. I am not saying they caused me to avoid smoking or that they will stop the next cigarette. When we review this, I want the missed timing, times I did not use something, and the remaining unknowns discussed without making them into failures."
+}

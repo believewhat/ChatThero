@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_3ad488b805734c34",
+  "profile_id": "pt_3ad488b805734c34",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Tell me how your smoking and the work situations we discussed have been since the last visit.",
+      "exchange_id": "v4_e01",
+      "patient": "Not much has changed with my smoking. I still smoke about twenty cigarettes every day, and I sometimes smoke more when a deadline is especially bad. I usually have my first cigarette within ten minutes of waking while I am making coffee. Cigarettes are the only tobacco product I use, and I do not use any other tobacco or nicotine product. I have not tried to smoke less or chosen a quit date. The private work step came up once, and an ordinary meeting happened at the right time once.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "opening_and_current_smoking_followup_1",
+      "stage": "opening_and_current_smoking",
+      "doctor": "What happened next?",
+      "patient": "I stayed inside the limits we agreed on, and neither became something I did regularly."
+    },
+    {
+      "controller_key": "delayed_cigarette_experience",
+      "doctor": "Describe what it is like when you have to wait longer than you want for a cigarette.",
+      "exchange_id": "v4_e03",
+      "patient": "I want a cigarette right away and keep wondering when I can take the next break. I become irritable and restless, and concentrating is harder. I can read the same email several times without taking it in. If I have to wait in the evening, I feel wound up and need longer to fall asleep, although my sleep is already uneven. I may eat a few more snacks, but my appetite does not change much. The anxious feeling still seems to come more from pressure at work than from waiting for a cigarette alone.",
+      "stage": "delayed_cigarette_experience"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How are you managing day to day, including whether you feel safe?",
+      "exchange_id": "v4_e04",
+      "patient": "I am still doing my job and taking care of the basic things at home. I feel worn out on some days. I have less patience when I am waiting to smoke, and changing from one task to another is harder, but I am still functioning. I feel safe. My mood has not changed severely, and I have not had thoughts of hurting myself or anyone else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "cessation_aid_history",
+      "doctor": "Please tell me about any medication, nicotine replacement, or quit aid you have used at any point.",
+      "exchange_id": "v4_e05",
+      "patient": "I have never used a nicotine patch, nicotine gum, a nicotine lozenge, varenicline, bupropion, or any other quit aid. Because I have never tried them, I do not know whether they would help me or cause side effects. I once went about half a day without smoking because I was sick, but I was not trying to quit.",
+      "stage": "cessation_aid_history"
+    },
+    {
+      "controller_key": "work_priority_review",
+      "doctor": "Tell me how the private work step went when you had the chance to use it.",
+      "exchange_id": "v4_e06",
+      "patient": "My manager asked me for a status update while several things were competing for my attention. I was opening tab after tab and getting stuck. Before opening any more, I privately chose the main project update as the first thing to handle. I left one other question alone and worked on the update until I reached a natural stopping point. I did not organize the whole backlog, involve my manager or a coworker, or tell anyone anything personal. For a short time, I knew my next move more clearly and felt less stuck.",
+      "stage": "work_priority_review"
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "work_priority_review_followup_1",
+      "stage": "work_priority_review",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "It took some effort, but doing it once was manageable. I chose to smoke later, and my smoking overall did not seem any different."
+    },
+    {
+      "controller_key": "work_priority_scope",
+      "doctor": "What happened with the work step after you used it that one time?",
+      "exchange_id": "v4_e08",
+      "patient": "I did not get another clear status request like that. There were other busy times, but they were not the same situation, and I did not want to force the step into every stressful part of the day. I do not want it to turn into daily planning or a job of sorting through my entire backlog.",
+      "stage": "work_priority_scope"
+    },
+    {
+      "controller_key": "meeting_observation_review",
+      "doctor": "Tell me about the ordinary meeting that happened when the familiar afternoon pressure was starting.",
+      "exchange_id": "v4_e09",
+      "patient": "It was a regular team meeting late in the afternoon on a day when I was behind and could already feel the urge starting. I attended normally and stayed for the usual amount of time. I did not set a timer, write notes, intentionally put off smoking, move the pack, or keep checking myself. Nobody at the meeting knew it had any connection with my smoking.",
+      "stage": "meeting_observation_review"
+    },
+    {
+      "controller_key": "meeting_observation_effects",
+      "doctor": "What do you remember about the urge during the meeting and the smoking that followed it?",
+      "exchange_id": "v4_e10",
+      "patient": "The urge felt less pressing while I was in the meeting. The meeting had a clear beginning and end, and I was listening to the discussion. I was not watching myself closely, so I cannot say whether it really stopped me from reaching automatically. I smoked about fifteen or twenty minutes after the meeting. I did not take that as a failure or as proof that the meeting had been useless. I had another cigarette later, but I cannot tell whether the meeting had anything to do with it or whether that was simply my normal timing.",
+      "stage": "meeting_observation_effects"
+    },
+    {
+      "controller_key": "meeting_patient_appraisal",
+      "doctor": "How did the meeting experience feel to you at the time and afterward?",
+      "exchange_id": "v4_e11",
+      "patient": "It mostly felt like a normal meeting, and it helped a little while I was there. I did not feel pressured or unsafe. Remembering it afterward took a small amount of effort, but it was not a big problem. I still do not want meetings turned into smoking exercises where I have to watch myself.",
+      "stage": "meeting_patient_appraisal"
+    },
+    {
+      "controller_key": "historical_desk_plan_review",
+      "doctor": "Tell me what you learned from the earlier plan involving the pack and the short water walk.",
+      "exchange_id": "v4_e12",
+      "patient": "Moving the pack stopped my first reach for it, but it also made me think about cigarettes more. I never took the planned pause. I only walked for water for about a minute, and it felt as though I was avoiding the decision instead of getting a useful break. I do not want to move the pack again, use a timed pause, or follow a rule every time I want a cigarette. The plan simply did not work for me; I was not refusing to try.",
+      "stage": "historical_desk_plan_review"
+    },
+    {
+      "controller_key": "recent_work_episode",
+      "doctor": "The planned pause was never used, so its effect remains unknown, while moving the pack clearly felt unhelpful. Please describe the moments before the most recent work-related cigarette that stands out.",
+      "exchange_id": "v4_e13",
+      "patient": "My manager sent another request for an update. When I opened the project, I saw how far behind it was, and the tasks did not seem to have any clear order. Instead of starting, I jumped between files and tabs. I looked at the clock more than once. It felt as if there were nowhere to begin and no point where I could stop. My shoulders tightened, and I became hot and restless. I felt trapped and thought, \"I cannot deal with this right now.\"",
+      "stage": "recent_work_episode"
+    },
+    {
+      "controller_key": "smoking_function_and_aftermath",
+      "doctor": "You felt trapped by work without a clear starting point or stopping point. What did smoking change in that episode?",
+      "exchange_id": "v4_e14",
+      "patient": "The cigarette gave me a way out and about five minutes when I did not have to look at the project. The pack was in my work bag beside the desk, so it was easy to reach. Nobody gave me a cigarette or suggested one. I got it myself, went outside, and smoked quickly. My shoulders relaxed for a few minutes, and I felt less boxed in. I got the break I wanted, but my manager's request was still waiting, the backlog was unchanged, and I still did not know how to order the competing tasks. The cigarette did not make the work clearer.",
+      "stage": "smoking_function_and_aftermath"
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "smoking_function_and_aftermath_followup_1",
+      "stage": "smoking_function_and_aftermath",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I returned to my desk and smoked again within about an hour. I do not know whether the second cigarette came from the same episode or was just part of my usual pace."
+    },
+    {
+      "controller_key": "morning_chain_clarification",
+      "doctor": "For assessment only, describe what you know about the time between waking, making coffee, and smoking your first cigarette.",
+      "exchange_id": "v4_e16",
+      "patient": "I begin making coffee and usually smoke while I am doing it. Everything happens quickly, and it feels physical and automatic. I have not noticed the exact moment when I reach for the pack, and I do not know whether its location matters. I do not want morning homework that makes me wait for a cigarette or write anything down.",
+      "stage": "morning_chain_clarification"
+    },
+    {
+      "controller_key": "other_smoking_contexts",
+      "doctor": "How well does the work-related pattern match your morning smoking and your smoking at other times?",
+      "exchange_id": "v4_e17",
+      "patient": "I am not sure that it matches. The first cigarette in the morning feels much more physical and automatic. On a couple of nights each week, I may drink two beers and use cannabis to help me sleep, and cigarettes usually go along with that. It does not happen every night. I still cannot tell whether the alcohol, cannabis, or cigarettes lead to the others. The work explanation may apply only to some cigarettes.",
+      "stage": "other_smoking_contexts"
+    },
+    {
+      "controller_key": "uncertainties_and_scope",
+      "doctor": "The precise morning cue and the role of pack access remain unknown. We also cannot determine whether the later cigarettes after the work episode and the meeting resulted from those events or merely followed your normal rhythm. We have not examined post-meal, evening, weekend, travel, or social smoking closely enough, and we do not know the direction of the relationship among alcohol, cannabis, and cigarettes. Does that accurately state the limits of what we know?",
+      "exchange_id": "v4_e18",
+      "patient": "Yes. I do not want the explanation about work stretched to cover those other situations or every cigarette I smoke.",
+      "stage": "uncertainties_and_scope"
+    },
+    {
+      "controller_key": "patient_confirmed_formulation",
+      "doctor": "My current understanding is that two partly separate patterns are present. In the episode you described, smoking created a definite pause and brief relief but did not settle the request, backlog, or task choice. The private priority step was manageable once and briefly made one immediate task clearer, although it did not noticeably change your smoking overall. How well does it match your experience?",
+      "exchange_id": "v4_e19",
+      "patient": "It matches as long as the two parts stay separate. There is the physical, automatic side, and there are work situations when I want a way out. The private step helped with one request, not with work in general. The meeting gave me some structure for a little while, but I do not know what difference it made later. I want this kept to what I actually do and remember, without making me out to be weak or defective.",
+      "stage": "patient_confirmed_formulation"
+    },
+    {
+      "controller_key": "plain_language_terms",
+      "doctor": "When I use the term habit chain, I mean only a sequence that can be described, such as waking and making coffee before an automatic cigarette, or receiving a work request and moving repeatedly among files before smoking. The moments nearest the cigarette can include checking the clock, looking toward the work bag, and going to it. The earlier work difficulty is the unclear request or the competing tasks that come before those moments. These terms do not imply weakness or claim that every cigarette has the same cause.",
+      "exchange_id": "v4_e20",
+      "patient": "I understand it when you put it that way. It stays with things I can actually remember happening.",
+      "stage": "plain_language_terms"
+    },
+    {
+      "controller_key": "planning_direction",
+      "doctor": "You are not choosing a quit attempt, a quit date, an abstinence promise, or a required reduction. Your goal is still to learn about your smoking through small events that arise in ordinary life. I recommend keeping the private work step because it was manageable once and briefly clarified one open-ended request. The morning pattern appears different and remains uncertain, so a separate, tightly limited comparison could provide information without claiming that it will remove the physical pull. I will keep the two recommendations distinct, and you may refuse any part that feels imposed.",
+      "exchange_id": "v4_e21",
+      "patient": "That is close to what I want. I may be willing to do something small and private. I do not want to promise to quit, and I do not want a plan that spreads to every cigarette.",
+      "stage": "planning_direction"
+    },
+    {
+      "controller_key": "work_plan",
+      "doctor": "The work step will apply only to the next genuine status request from your manager. If even that is unworkable, stop instead of enlarging the task. We will change or stop it if it repeatedly lasts longer than five minutes, raises pressure or fear of exposure, becomes a way of avoiding work or sorting the backlog, starts to feel like a daily duty, or fails to clarify the immediate task. Does this remain within your limits?",
+      "exchange_id": "v4_e22",
+      "patient": "Yes. I can use it once when a real status request arrives. It must stay private and end with the immediate item and its first natural stopping point. That is outside the plan I am willing to try.",
+      "stage": "work_plan"
+    },
+    {
+      "controller_key": "initial_morning_proposal_and_objection",
+      "doctor": "My first morning proposal would use the same setup on three mornings within one week. You would make coffee normally, take it to a different ordinary place, finish the coffee before smoking, and remain there for about five minutes before returning to your usual routine. You would briefly record what happened to the urge and whether the first cigarette came later. The plan would involve no other person, purchased supplies, or movement of the pack. What is your reaction to this proposal?",
+      "exchange_id": "v4_e23",
+      "patient": "I can understand why the work step belongs with the open-ended work problem, and I am willing to keep that one. I do not want a second organized task first thing in the morning. Taking my coffee somewhere else and waiting until I finish it sounds like a rule to delay smoking with a different name. I will not do this on three mornings, write notes, move the pack, or watch myself that closely.",
+      "stage": "initial_morning_proposal_and_objection"
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "initial_morning_proposal_and_objection_followup_1",
+      "stage": "initial_morning_proposal_and_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not want my first cigarette turned into something I can fail."
+    },
+    {
+      "controller_key": "response_to_objection",
+      "doctor": "Your objection is clear. The proposal required repetition and included a delay even though you had already rejected both. I am withdrawing it rather than asking you to endure it. The three-morning schedule, the requirement to finish the coffee first, the five-minute wait, all written tracking, and any change in access to the pack are removed.",
+      "exchange_id": "v4_e25",
+      "patient": "That takes care of what bothered me. The most I might consider is something that happens naturally one time, without waiting, notes, moved belongings, or a special morning setup.",
+      "stage": "response_to_objection"
+    },
+    {
+      "controller_key": "revised_morning_plan",
+      "doctor": "The revised recommendation is much narrower. On one morning when you are not rushed, if a different ordinary place is already available and happens to be convenient, make coffee as usual and finish it there only if doing so feels natural. Do not rearrange anything or create a new routine. You may smoke at your normal time and in your normal way, without any required delay. How does this reduced version feel?",
+      "exchange_id": "v4_e26",
+      "patient": "I could let that happen once if it comes up naturally. I will not create the chance, and I will follow my normal morning routine if it feels awkward or inconvenient. I want to leave tracking and reminders out. For now I am only trying the small step, and I may still smoke.",
+      "stage": "revised_morning_plan"
+    },
+    {
+      "controller_key": "passive_meeting_plan",
+      "doctor": "The meeting component will remain passive. If a normal meeting happens to overlap again with the familiar afternoon pressure or an early urge, attend it as usual and later mention only what you happen to remember. Do not arrange a meeting, set a timer, write notes, closely watch yourself, delay smoking on purpose, move the pack, or tell a coworker. If no suitable meeting occurs, then there was no opportunity. The previous meeting reduced the urgency while it was underway, but its effect on later smoking is still uncertain.",
+      "exchange_id": "v4_e27",
+      "patient": "I am fine with simply mentioning it if a regular meeting happens at the right time. I do not want meetings turned into tasks for me to perform. I will still decide for myself whether to smoke afterward.",
+      "stage": "passive_meeting_plan"
+    },
+    {
+      "controller_key": "overall_limited_acceptance",
+      "doctor": "The final limits are as follows. The only active work step is one private priority choice at the next genuine status request. The morning comparison may happen once on a naturally suitable morning, and the meeting remains passive. We will not apply these plans to evening, alcohol-related, cannabis-related, post-meal, weekend, travel, social, or other smoking settings that remain uncertain. Have I stated your limits correctly?",
+      "exchange_id": "v4_e28",
+      "patient": "Yes. I can use the work step once if the right request comes in. I might finish my coffee somewhere different once if it happens on its own, but I will not force it. The meeting will stay in the background. I can try the agreed step, but I may still smoke. I am only trying the step itself, without a smoking or tracking target.",
+      "stage": "overall_limited_acceptance"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "We will review the plan at the next visit or after a relevant opportunity. For the optional morning comparison and the passive meeting, we will first determine whether a suitable situation occurred. If no suitable situation arose, we will record no opportunity. Partial use and smoking afterward will be described without calling them a lapse or a personal failure. If any part feels unhelpful, we will change or stop it instead of asking you to try harder. How does that review plan sound?",
+      "exchange_id": "v4_e29",
+      "patient": "That works for me. I want the review to focus on what I really had a chance to do and what actually happened, without blaming me if I do only part of it or smoke afterward.",
+      "stage": "review_plan"
+    }
+  ],
+  "doctor_close": "You continue to smoke about the same number of cigarettes each day, and you are not choosing a quit date. At review, we will distinguish among no opportunity, partial use, completed use, burden, and what happened afterward without labeling continued smoking as failure. If you feel unsafe, develop a severe mood change, have thoughts of harming yourself or someone else, or cannot function normally, seek prompt help from a human clinician instead of waiting for the next review.",
+  "patient_close": "Yes. That is where things stand, and those are the limits I agreed to."
+}

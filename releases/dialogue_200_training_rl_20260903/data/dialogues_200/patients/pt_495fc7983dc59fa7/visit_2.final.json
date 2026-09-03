@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_495fc7983dc59fa7",
+  "profile_id": "pt_495fc7983dc59fa7",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_and_interval",
+      "stage": "opening_and_interval",
+      "doctor": "Tell me what has happened with smoking and the five-workday plan since we last met.",
+      "patient": "I did not change much. The first three days were smoke-free, but then I started again, and I have smoked on most days since. I used the movement part once, maybe twice, and coffee was still smoke-free on most mornings. I never really got into the full after-work routine."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Describe your smoking over the past several days, including how much you have used and when you last smoked.",
+      "patient": "It has been most days, but I have not kept count of the cigarettes. The last one was yesterday evening after work. This feels bigger than one bad moment, although I have not told myself that I am completely back at the beginning."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "current_craving_and_withdrawal",
+      "stage": "current_craving_and_withdrawal",
+      "doctor": "What have you noticed when you have waited longer before smoking?",
+      "patient": "I am not craving one right now. When I try to wait, though, the physical urge comes back. It is not constant, but it can build quickly on some workdays. My shoulders get tight, my leg starts bouncing, and I become impatient and irritable."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "current_craving_and_withdrawal_clarification_1",
+      "stage": "current_craving_and_withdrawal_clarification_1",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "I have had a couple of rough nights, but they were not as bad as that first night before. I can still focus enough to work, although I slow down when the urge is strong. My appetite is about the same this time."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How have you been managing your responsibilities and your safety since smoking resumed?",
+      "patient": "I still go to work and take care of what I need to do. On harder days, I am slower and more distracted, but I am getting through them. I have felt frustrated, not severely depressed or out of control. I have not thought about hurting myself or anyone else, and nothing unsafe has happened while I was driving."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "new_changes_and_aid_history",
+      "stage": "new_changes_and_aid_history",
+      "doctor": "Please update me on any major changes and anything you have used to help you stop smoking since our last visit.",
+      "patient": "Work is still hectic, but I cannot point to any major new change in my routine, health, or mood. I have not used a patch, nicotine gum, a lozenge, varenicline, bupropion, or any other quit-smoking aid. There are no new effects or side effects because I did not start anything. I still do not want medication for this."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "review_upstream_plan_opportunity",
+      "stage": "review_upstream_plan_opportunity",
+      "doctor": "Take me through the work breaks that were available and what you actually did with the body practice.",
+      "patient": "I had a first break on two days. One was long and private enough, so I checked how tense or restless I felt for about a minute, walked, and loosened my shoulders and jaw. I started the breathing part, but the break was ending, so I stopped early. The other break was crowded and too short, and I skipped it. I did not try to make it up later or do it on a day off."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "review_upstream_plan_effect_and_burden",
+      "stage": "review_upstream_plan_effect_and_burden",
+      "doctor": "What did you notice after using the body steps, including how they fit into your day?",
+      "patient": "The walking and shoulder release loosened my shoulders a little for a few minutes. I could not tell that it changed the urge or kept me from smoking later. When time was short, finishing every piece started to feel like one more job, and I did not want to push myself through it. It really only fit during the usable work break. I got through most of it once, and I am not sure it did much overall."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "review_after_work_plan_opportunity",
+      "stage": "review_after_work_plan_opportunity",
+      "doctor": "What happened with the car-to-home plan when late or hectic workdays came up?",
+      "patient": "There were a few days like that. Once, I caught myself feeling tired and impatient, with tight shoulders, and I was checking the pack. I skipped the shop, drove home, went inside, showered, made tea, and stayed away from the car for around ten minutes."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "review_after_work_plan_opportunity_clarification_1",
+      "stage": "review_after_work_plan_opportunity_clarification_1",
+      "doctor": "How were you functioning, and did anything feel unsafe?",
+      "patient": "Another time, I was away from home and could not find anywhere safe and private, so I did not use the backup. Yesterday, I noticed the same warning signs but stayed in the car and smoked instead of going inside."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "review_after_work_plan_burden_and_lapse_step",
+      "stage": "review_after_work_plan_burden_and_lapse_step",
+      "doctor": "Please take me through what followed those after-work attempts and what you did once smoking occurred.",
+      "patient": "Going inside at home broke things up for a while, but I still smoked later, so I cannot say it prevented anything. After the first cigarette, I did not stop and return to the plan that same day. I smoked again later and slipped back into the usual pattern."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "review_after_work_plan_burden_and_lapse_step_clarification_1",
+      "stage": "review_after_work_plan_burden_and_lapse_step_clarification_1",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "I did not buy a pack every single time, but I was not deliberately avoiding a purchase either. I left the cigarettes where they were and did not throw them away. The whole routine, especially the shower, felt like too much after a rough day. I did not want it as a standing routine, and it only seemed practical once I was already home."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "review_frame",
+      "stage": "review_frame",
+      "doctor": "A long routine became another demand after an overloaded day, and there was no usable opportunity when you were away from home. Clinically, the body practice was partially completed once, while the second opportunity was not started because the setting did not allow it. You also used several home-transition steps without completing the plan consistently. Those are fit and execution differences, not evidence that you refused the entire effort.",
+      "patient": "Yes, that matches how it was. I was not rejecting everything. I just did not want one more task that could make me feel as if I had messed up. The plan stopped working for me when I was still in the car or away from home."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "review_coffee_plan",
+      "stage": "review_coffee_plan",
+      "doctor": "What happened with smoking around your morning coffee?",
+      "patient": "I drank coffee in the usual place on most mornings and did not smoke with it. I was not automatically reaching for a cigarette, so I did not add anything or move the cigarettes. That part was easy enough, but it did not change the after-work smoking. I had already managed coffee without smoking before this plan, so I would not give the plan credit for starting that."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "recent_smoking_chain_context",
+      "stage": "recent_smoking_chain_context",
+      "doctor": "Walk me through what was happening before your most recent cigarette, beginning with the earliest sign you noticed.",
+      "patient": "I had worked late, and the whole day had been hectic. I was tired and irritated. My shoulders were tight, and I felt restless and wound up. I had also been holding off smoking, so the physical urge was strong. I got impatient and wanted everything to leave me alone for a few minutes."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "recent_smoking_chain_meaning_and_access",
+      "stage": "recent_smoking_chain_meaning_and_access",
+      "doctor": "What made the cigarette appealing and available in that moment?",
+      "patient": "It looked like a few private minutes when nobody needed anything from me. Smoking also gave me something to do besides sitting there with the feeling and replaying work. My cigarettes were in the center console, within easy reach. Nobody gave me one, and I had not been drinking alcohol."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "recent_smoking_chain_action_and_effect",
+      "stage": "recent_smoking_chain_action_and_effect",
+      "doctor": "What happened from the moment you chose to smoke through the next decision about cigarettes?",
+      "patient": "I stayed in the car and smoked one. The edge came down for a few minutes, but I would not call it calming. Mostly, it kept me occupied and broke up the moment before I went inside. I was still tired, work was still on my mind, and the physical pull had not simply disappeared. Then I looked at the pack and considered stopping at a shop for another one."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "previously_helpful_coping_and_warnings",
+      "stage": "previously_helpful_coping_and_warnings",
+      "doctor": "What have you noticed about the moments when that sequence slows down and the moments when it keeps moving toward smoking?",
+      "patient": "Getting out of the car and going inside helps more than sitting there. Showering, making tea, and staying in motion have helped a little, but I cannot tell which piece matters. I know it is heading the wrong way when my shoulders tighten, I feel tired and impatient, I check the pack, and I start thinking about a shop. This time, I saw all of that and still did not use the steps before I smoked."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "One cigarette is clinically considered a lapse because it is a single episode and does not erase earlier smoke-free time. Smoking across several days, especially when it begins moving toward regular use and buying again, is a return toward the old pattern and may be described as relapse. How does your recent course fit with that distinction?",
+      "patient": "This has gone beyond one cigarette because I have smoked on several days. It is getting closer to how I used to smoke, but I have not decided to give up permanently. Once I treated the first cigarette as if I had ruined everything, continuing became much easier."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "concrete_underlying_pressure",
+      "stage": "concrete_underlying_pressure",
+      "doctor": "What was pressing on you underneath the urge during that episode?",
+      "patient": "My body wanted a cigarette. I felt tight, restless, and wound up. I was also exhausted, annoyed, and short on patience. I wanted a break by myself and a few minutes without thinking about work. I honestly cannot tell how much came from withdrawal, how much was habit after work, and how much was just needing some space. It all ran together."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "Here is my current understanding. After about three smoke-free days, smoking resumed on several days and is moving toward the earlier pattern, although you have not made a permanent decision to abandon the effort. The body practice was partially executed when one suitable break was available; it briefly eased shoulder tension, but there is no clear evidence that it changed craving or later smoking. The after-work sequence was used in part at home and interrupted the moment temporarily, but it did not transfer well to the car or to being away from home, and the shower-based routine was too burdensome. Coffee remained smoke-free and acceptable, but that success began before the experiment and did not carry over to the after-work period. In the latest episode, a strong physical pull occurred alongside fatigue, irritation, easy access to cigarettes in the center console, and a wish for a private interruption. Smoking occupied you and briefly reduced the edge, but it did not resolve the workday, tiredness, or risk of another cigarette. We know where the cigarettes were during that episode, but we do not know where they are now. We also cannot yet separate the contributions of withdrawal, routine, access, fatigue, and the need for privacy. What needs correcting in that account?",
+      "patient": "Most of it is right. I did not want the after-work steps turned into a regular routine, although I used some of them after I got home. The movement only fit at work, and I could not tell that it changed the urge. The body pull mattered at least as much as getting a break, but I cannot pull those apart. Coffee is not the trouble spot. I am smoking again, but that does not make those first smoke-free days worthless."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "planning_transition_and_initial_offer",
+      "stage": "planning_transition_and_initial_offer",
+      "doctor": "The earlier versions clarified what should change. Because the scheduled first-break cue was not consistently usable and began to feel like an obligation, I recommend retiring that cue rather than repeating it. The shower-based routine is also a poor fit and should be removed. My initial recommendation for the next five workdays is a coordinated, cue-based sequence used only after a late or hectic day. At the first strong physical warning sign, and only in a safe private place near the work exit or while parked before driving, notice the pull, walk slowly for about two minutes while releasing your shoulders and jaw, and allow your breathing to settle for about one minute without forcing deep breaths or expecting complete calm. Then take the next ordinary step toward leaving. There would be no use on calm days and no make-up session. For the car-to-home transition, decide not to stop at a shop during that drive, drive home safely without handling a phone or cigarettes, leave the car after parking, make tea, and take about ten private minutes indoors before making another smoking decision. Away from home, use a safe private nonsmoking place only if one is genuinely available. This recommendation does not require moving or discarding cigarettes, changing coffee, using medication or nicotine products, tracking anything, or making a permanent quit promise. The limited purpose is to learn whether a brief response at the physical cue changes the transition at all and whether leaving the car provides some of the interruption smoking has been providing. Neither outcome is guaranteed, and neither step can fix the workday. What is your reaction to this recommendation?",
+      "patient": "Both pieces together still sound like a whole program. I do not want something for every break or every drive, and I do not want to sit around examining the urge. The shower was definitely too much, and I am still not moving or throwing away the pack."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "planning_transition_and_initial_offer_clarification_1",
+      "stage": "planning_transition_and_initial_offer_clarification_1",
+      "doctor": "What would make this feel like too much rather than a workable step?",
+      "patient": "When I am away from home, there may be nowhere private to go. I might manage one quick thing when the body pull is strong, and I can try going inside once I reach home. I do not want to be graded on doing a routine perfectly."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "revision_to_body_plan",
+      "stage": "revision_to_body_plan",
+      "doctor": "Your objection fits the evidence, so I am narrowing the body recommendation rather than asking for more effort. Use it only at the first unmistakable physical pull on an eligible late or hectic workday. If a safe opportunity exists, describe the feeling to yourself in ordinary words, walk slowly for about one minute while releasing your shoulders and jaw, pause for another thirty to sixty seconds without a required breathing exercise, and then continue toward leaving work or going home. There is only one opportunity at the first relevant cue on each eligible day for up to five workdays. There is no scheduled break practice, no use on non-workdays, and no replacement attempt after a missed opportunity. A private place near the work exit is preferred; otherwise, it may be used while safely parked before starting the car, but never while driving. If no safe place exists, skip it without penalty. We will separately examine whether you remembered the step, continued the transition, noticed any brief bodily change, and delayed or avoided the first cigarette, without assuming that one caused another. I would retire or revise it if it became compulsory, unsafe, aggravating, or repeatedly offered no help with tolerating the physical state. Does this narrower version stay within your limits?",
+      "patient": "Yes, I can try the short step when the physical pull is strong and there is somewhere safe to do it. I am not doing it at every break, on every drive, on days off, or when there is no real urge. If there is no safe spot, I will leave it alone. I will tell you if it starts feeling forced, useless, or worse than doing nothing."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "revision_to_car_home_plan",
+      "stage": "revision_to_car_home_plan",
+      "doctor": "I also recommend a separate, limited home-transition step after a late or hectic workday when your familiar warning pattern appears. Before driving, decide not to make a shop stop during that trip. Drive directly home when it is safe, do not handle a phone or cigarettes while driving, and pull over safely if your attention becomes impaired. Once parked, leave the car instead of remaining there, go indoors, and take a private pause lasting five to ten minutes. Tea is optional, and the shower is retired from the plan. After the pause, continue the evening and respond to the next cue rather than treating smoking as inevitable. If you are away from home, use a safe private nonsmoking place only when one is readily available; otherwise, do not force the pause or search unsafely, and return to the plan at the next safe cue. Moving or discarding cigarettes is not required, and their current location remains unknown. Coffee stays unchanged unless automatic reaching returns. If one cigarette occurs, that is a lapse within the sequence, not proof that all prior progress is gone. When safely able, stop that episode, avoid buying the next pack during the transition, and return at the next relevant cue that day. I would change this recommendation if it became unsafe, impossible, perfectionistic, more preoccupying, or repeatedly led straight to smoking or a shop stop. Are you willing to use this limited home-transition version?",
+      "patient": "I can try getting out of the car and taking a few minutes alone inside after a late or hectic day when I notice those signs. If I am away from home and there is nowhere safe and private, I will not force it."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "revision_to_car_home_plan_clarification_1",
+      "stage": "revision_to_car_home_plan_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "I am not moving or throwing away the cigarettes, and I am not promising to quit forever. I will speak up if it feels pointless or turns into another chore. If I smoke, I will try not to use it as a reason to keep smoking."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "limited_acceptance_and_status",
+      "stage": "limited_acceptance_and_status",
+      "doctor": "We have limited but genuine agreement on a five-workday test. The body step will occur only once, at the first strong physical cue on an eligible day and only when it can be done safely. The home step will be leaving the car for a brief private pause after a late or hectic day when the warning pattern appears. There is no practice required at every break, on every drive, or every day. The plan excludes the shower, cigarette disposal or relocation, a permanent quit declaration, tracking, and added coffee steps unless automatic reaching returns. Skipping a step because no safe opportunity existed, or reporting no benefit, burden, poor fit, or worsening, will not be interpreted as resistance. Both revised plans remain untested. Your broader goal is still to move beyond cigarette addiction while retaining control over any permanent commitment. Is that an accurate statement of what you are accepting?",
+      "patient": "Yes. I can try both pieces for five workdays without calling it a forever promise. I still want to get past the cigarette addiction, but I want the final decision about a permanent commitment to stay mine. I will tell you what happened, even if a step did nothing, felt like too much, made things worse, or had to be skipped because there was no safe chance."
+    }
+  ],
+  "doctor_close": "For the next five workdays, we will focus on two points in the sequence: one brief body step at the first strong physical warning sign when it is safe, and leaving the car for a short private pause after a late or hectic day. Coffee remains unchanged. If you smoke one cigarette, it does not erase the earlier smoke-free days or end the effort; when safely able, stop that episode and return at the next relevant cue that same day. At review, we will look at the smoking pattern and amount if you are able to observe it, the physical urges, what you could use, what did not fit, and whether either step provided any part of the interruption or private pause that smoking had provided. We will review after five workdays, or sooner if you smoke or come close to smoking.",
+  "patient_close": "All right. I can try it for five workdays without treating it as a permanent promise. I will come back with what really happened, including anything I skipped because it was unsafe or unavailable, or because it became too much."
+}

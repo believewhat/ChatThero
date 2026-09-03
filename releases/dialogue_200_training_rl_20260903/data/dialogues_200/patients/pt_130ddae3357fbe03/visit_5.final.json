@@ -1,0 +1,192 @@
+{
+  "patient_id": "pt_130ddae3357fbe03",
+  "profile_id": "pt_130ddae3357fbe03",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_review",
+      "doctor": "Tell me how things have gone with smoking since our last visit.",
+      "exchange_id": "v5_e01",
+      "patient": "I am still smoking about the same amount. I never really got either plan going. A few times I waited a little when an urge came, but usually I did what I normally do and smoked.",
+      "stage": "opening_and_interval_review"
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "Walk me through what happened when unfinished-work messages came up.",
+      "exchange_id": "v5_e02",
+      "patient": "There were two messages. The first came while I was handling something urgent, so I could not step away. The second one was safe enough, but I was tired and had already opened or reread it before the plan came back to me. I did not move the cigarette bag, leave it behind, or take the ten-minute break first. I did not do the work step either. I might have gone for water, but I was just getting water. I was not following the plan.",
+      "stage": "work_plan_review"
+    },
+    {
+      "controller_key": "work_plan_outcome_and_empathy",
+      "doctor": "You smoked after both situations. The urgent situation was not eligible for the plan, and the safer one was an occasion when the plan was not started because you were depleted and had already begun reading before you remembered. We therefore do not have a completed work trial or evidence about whether it would have affected the reach or timing. Remembering the sequence also became one more demand. How did you feel about the work plan afterward?",
+      "exchange_id": "v5_e03",
+      "patient": "I did smoke both times. Since I never did the steps, I have no idea whether the break or moving the bag would have slowed anything down. The unfinished work was still waiting, and the pressure was still there. I still like the idea of a real break, but the full plan felt like too much when I was tired. I was not refusing to quit. I just did not have the energy to make work into one more task. I also do not want a routine built around every cigarette at work.",
+      "stage": "work_plan_outcome_and_empathy"
+    },
+    {
+      "controller_key": "home_plan_review",
+      "doctor": "Tell me what occurred at home when the plan might have fit.",
+      "exchange_id": "v5_e04",
+      "patient": "There were a couple of evenings after I had gone several hours without smoking. One time I was cleaning up, but the urge was already pretty strong and the cigarette bag was sitting right there. The other time, I remembered only after my hand was already going toward the cigarettes. I never moved the bag at the start, and I did not keep doing the activity for ten minutes because of the plan. I did not watch my body, use my phone, write anything, or keep a record. I just did not get the plan started.",
+      "stage": "home_plan_review"
+    },
+    {
+      "controller_key": "home_plan_outcome_and_empathy",
+      "doctor": "The first home opportunity came too late in the craving wave, and the second cue arrived after the reach had begun. In both cases, poor timing or fit kept the plan from starting; neither was a completed attempt that failed. You also avoided the body monitoring and tracking you had rejected. How was the plan sitting with you afterward?",
+      "exchange_id": "v5_e05",
+      "patient": "I smoked afterward. I cannot say whether the plan would have changed the urge or stopped me from reaching because I never got into it. Staying with something I am already doing still sounds better than stopping for a special exercise. Even so, remembering to move the bag and then keep going for ten minutes felt like another job. I was a little annoyed when I remembered too late. Maybe that was the plan, or maybe I was simply tired. I do not want something ordinary at home turned into a chore or a test.",
+      "stage": "home_plan_outcome_and_empathy"
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "home_plan_outcome_and_empathy_followup_1",
+      "stage": "home_plan_outcome_and_empathy",
+      "doctor": "What happened next?",
+      "patient": "I also do not want being late or forgetting treated like I failed."
+    },
+    {
+      "controller_key": "earlier_experiment_history",
+      "doctor": "Earlier results were limited. Movement gave a small, short-lived change and was followed by smoking. On one occasion, a genuine work break without the bag interrupted the immediate reach and delayed smoking by about fifteen minutes, although you smoked afterward. A later work trial again interrupted the reach and preserved a real break, but smoking followed. During an earlier home trial, the urge became less distracting briefly, returned, and was followed by smoking. None of these produced a lasting reduction. Does that match what you remember?",
+      "exchange_id": "v5_e07",
+      "patient": "Yes. A few things gave me some extra time or changed what I did first. I still smoked afterward, and the amount has not stayed lower.",
+      "stage": "earlier_experiment_history"
+    },
+    {
+      "controller_key": "current_smoking_state_and_readiness",
+      "doctor": "Where do things stand now with your smoking and your wish to quit?",
+      "exchange_id": "v5_e08",
+      "patient": "Most days it is five or six cigarettes. It can be seven when work is more stressful. I still have the first one around forty-five minutes to an hour after waking. I do want to quit, but I am not ready to set a date or promise that I will stop completely. I cannot promise that I will handle every craving or irritable moment perfectly either.",
+      "stage": "current_smoking_state_and_readiness"
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "current_smoking_state_and_readiness_followup_1",
+      "stage": "current_smoking_state_and_readiness",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I do not want a daily routine or steps for every cigarette."
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What do you notice in yourself and in your day after you have gone several hours without smoking?",
+      "exchange_id": "v5_e10",
+      "patient": "The craving usually starts building after three or four hours, and it comes in waves. I get keyed up and restless. Sometimes I am short with people, but I cannot blame every irritable moment on nicotine. I can mostly concentrate, although I reread things when the urge is strong. My sleep and appetite are about the same. I still work and do the usual things. The smoking breaks can stretch the work out, though.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "smoking_function",
+      "doctor": "When you are about to smoke, what are you hoping the cigarette will give you?",
+      "exchange_id": "v5_e11",
+      "patient": "There is usually a strong craving and that wound-up feeling. If I am tired or stuck with a task, I also want permission to leave it alone for a few minutes. Smoking gives me a gap more than it calms me. I honestly do not know whether the bodily craving starts first or whether I first want out of the pressure.",
+      "stage": "smoking_function"
+    },
+    {
+      "controller_key": "recent_smoking_chain",
+      "doctor": "Take me through one recent smoking episode from the beginning.",
+      "exchange_id": "v5_e12",
+      "patient": "It was evening, and I was cleaning up at home after several hours without smoking. I checked how long it had been. Then I got impatient and tense, especially in my jaw and shoulders. I felt restless, almost wound up. I kept glancing at the cigarette bag and wanted to get away from the cleanup for a bit.",
+      "stage": "recent_smoking_chain"
+    },
+    {
+      "controller_key": "recent_chain_meaning_access_and_effect",
+      "doctor": "What happened from the moment you noticed the bag through the period after you smoked?",
+      "exchange_id": "v5_e13",
+      "patient": "I wanted a quick excuse to stop looking at the cleanup. It felt like permission to step away, not like I expected to become peaceful. The bag was already on the counter, so there was hardly any decision to make. Nobody offered me a cigarette. I took one and smoked it. The craving got quieter for a few minutes, and I had some distance from the task. That break was real, but it was short. I was not truly calmer, the tension did not go away, and the cleanup was still there. Then the restless feeling came back.",
+      "stage": "recent_chain_meaning_access_and_effect"
+    },
+    {
+      "controller_key": "previously_helpful_coping_and_early_cues",
+      "doctor": "Tell me what has ever given you even a little room before you reach for a cigarette.",
+      "exchange_id": "v5_e14",
+      "patient": "Sometimes I finish a shower and wait five or ten minutes. The urge can get quieter for a short while, but I cannot tell if that is the time passing, being busy, or just the craving changing on its own. Keeping on with a normal activity can help a bit. Movement or a real break can buy some time too. Before I reach, I may check the time, tighten my jaw or shoulders, get impatient and restless, or look at the bag. Still, none of that tells me I could handle a much longer wait.",
+      "stage": "previously_helpful_coping_and_early_cues"
+    },
+    {
+      "controller_key": "context_comparison",
+      "doctor": "What differences, if any, have you noticed among the situations in which you smoke?",
+      "exchange_id": "v5_e15",
+      "patient": "There might be a difference, but I cannot sort it out yet. At work, I may want distance from something unfinished. At home, it can be the craving plus wanting a break from whatever I am doing. I do not want either one explained as all nicotine or all work pressure. I have not worked out how social situations or other settings fit.",
+      "stage": "context_comparison"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history",
+      "doctor": "For the historical record, tell me about any planned quit attempt, nicotine replacement, or cessation medicine you have used.",
+      "exchange_id": "v5_e16",
+      "patient": "I have never made a serious planned attempt to quit. I have never used a nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion. Prescription tablets make me a little uneasy.",
+      "stage": "medication_and_nicotine_history"
+    },
+    {
+      "controller_key": "safety_review",
+      "doctor": "Since our last meeting, what physical or emotional changes have concerned you?",
+      "exchange_id": "v5_e17",
+      "patient": "The chest tightness is still brief and mild, about the same as before. It did not happen during the short wait after the shower. I have not had major trouble breathing, faintness, severe chest pain, a major mood change, thoughts of hurting myself, or any feeling that I am unsafe.",
+      "stage": "safety_review"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "This remains ongoing smoking because there was no period of stopping followed by a cigarette or a return to regular smoking. An isolated cigarette after stopping would be a lapse, while resumed regular smoking would generally be called relapse. Does that distinction fit your experience?",
+      "exchange_id": "v5_e18",
+      "patient": "Yes, because I never stopped smoking in the first place. I also do not want missing one of these plans taken to mean that I failed.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is my tentative summary. The recent work and home plans were not tried in qualifying situations because urgency, fatigue, late recall, a strong urge, and the effort of holding the steps in mind got in the way. We still cannot tell whether craving or escape pressure starts first, whether work and home smoking serve the same function, or what caused the brief relief during earlier delays. What needs correcting in that account?",
+      "exchange_id": "v5_e19",
+      "patient": "That is mostly right. The craving and restlessness are a big part of it. When I am tired, I also want permission to get away for a while. I do not know which comes first, and I do not want everything blamed on nicotine or on work. Smoking gives me a break more than calm. The plans were simply too much to remember at the right moment. I was not trying to push back against quitting.",
+      "stage": "tentative_summary"
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "tentative_summary_followup_1",
+      "stage": "tentative_summary",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I still want to quit, but I have no idea whether I could stand a longer delay."
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "My current understanding is that two processes may be strengthening each other. At the same time, smoking has become a learned way to step out of pressure or an unwanted task for a few minutes. Those pressures occur before the immediate reach, while a nearby bag makes the final action quick. Smoking provides a genuine but brief gap and quiets the craving temporarily, yet it neither produces lasting calm nor resolves the task. What would you change in that summary?",
+      "exchange_id": "v5_e21",
+      "patient": "I can go with that if we leave the order uncertain. It cannot be just a nicotine explanation or just a work explanation. The break matters more to me than feeling calm. Also, a short wait helping once in a while does not mean quitting will be easy.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "initial_planning_options",
+      "doctor": "Because the early access cue was not tried across two reviews, I am dropping it as the main trigger instead of asking you to remember it again during an ordinary task. Before opening or rereading it, you would place the closed cigarette bag out of immediate reach if practical and take a genuine ten-minute movement break before doing any work. You would not force it if the urge were already strong, the shower were not naturally starting, the cue came after the reach, handling the bag were impractical, or the plan added pressure. How does this recommendation land with you?",
+      "exchange_id": "v5_e22",
+      "patient": "It still sounds like two new procedures I have to remember. At work, I would be noticing my body, moving the bag, and keeping several steps straight when I am already tired. I do not want the break turned into more work. At home, I do not want to handle the bag or turn a shower into treatment.",
+      "stage": "initial_planning_options"
+    },
+    {
+      "exchange_id": "v5_e23",
+      "controller_key": "initial_planning_options_followup_1",
+      "stage": "initial_planning_options",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "If the craving is already strong, I do not want anyone judging me for skipping it. I might consider something much smaller, but not a routine or a way to prove I can quit."
+    },
+    {
+      "controller_key": "plan_revision",
+      "doctor": "Your concern is clear: the work break must not become an assignment, and the shower must remain an ordinary shower. At work, there will be no bag movement, body checking, relaxation exercise, message analysis, or required work step. For one safe, non-urgent unfinished-work message, and only if the idea occurs before you open or reread it, take a genuine ten-minute break first and walk naturally wherever it is safe. Then choose whether to work or smoke. How does that plan sound to you?",
+      "exchange_id": "v5_e24",
+      "patient": "Yes, those are actually different from the earlier plans. I would not have to move the bag, watch my body, write anything, or do work before I get a break. I can consider one safe work message and one shower that is already happening. They still have to stay limited. I do not want them repeated automatically or used to tell me quitting should be easy.",
+      "stage": "plan_revision"
+    },
+    {
+      "controller_key": "home_if_then_rehearsal",
+      "doctor": "The home cue can be rehearsed once in a single sentence: if a shower is already starting, the urge remains manageable, and you notice the early sign before reaching, finish the ordinary shower and then decide. There is no longer delay to prove and no required outcome.",
+      "exchange_id": "v5_e25",
+      "patient": "All right. If I am already getting into the shower and notice it before I reach, I can finish showering and decide afterward. If the urge is too strong or I remember too late, I will do what I usually do.",
+      "stage": "home_if_then_rehearsal"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "The agreement would cover only one safe, non-urgent work message and one naturally occurring shower. There will be no body monitoring, bag movement, work before the break, writing, tracking, phone, app, manager, partner, or supporter. There is no requirement to delay or stop smoking, and there is no quit date, abstinence promise, or expectation of perfect control. Do you agree to these two limited applications?",
+      "exchange_id": "v5_e26",
+      "patient": "Yes. I can use the real break first with one safe, non-urgent work message, and I can finish one ordinary shower if I notice the sign before reaching. For now I am only trying the small step, and I may still smoke. If I smoke afterward or the situation does not fit, I do not want that held against me.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "You are leaving with two small, limited applications, not a commitment to quit and not a claim that quitting should be easy. We will review the two situations separately in about one to two weeks and decide what should be retained, changed, or dropped. We will also preserve the uncertainty about whether craving or the wish to escape pressure comes first. If the chest tightness becomes new or severe, or if you develop significant trouble breathing, faintness, or severe pain, seek medical assessment rather than assuming it is related to craving. Otherwise, we will base the next step on what actually happens.",
+  "patient_close": "That seems reasonable. I can try those two situations without using the result to judge whether I am succeeding."
+}

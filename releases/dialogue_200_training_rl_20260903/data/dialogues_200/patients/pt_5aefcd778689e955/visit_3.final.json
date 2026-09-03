@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_5aefcd778689e955",
+  "profile_id": "pt_5aefcd778689e955",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_interval_update",
+      "doctor": "Tell me what happened during the late workdays and how smoking has been since we last met, including today.",
+      "exchange_id": "v3_e01",
+      "patient": "I had three late workdays. I followed some of the plan on one day and a little of it on another. I smoked during one of the breaks. Overall, my smoking is about the same: around five cigarettes on a normal day and six or seven when I work late. I have had three today. There have been no completely smoke-free days, and I can feel the urge now, but it is not extreme.",
+      "stage": "opening_and_interval_update"
+    },
+    {
+      "controller_key": "other_tobacco_nicotine_and_medication_history",
+      "doctor": "Tell me about any tobacco, nicotine, cannabis, or quit-smoking aids you have used since the last visit.",
+      "exchange_id": "v3_e02",
+      "patient": "I used only cigarettes. I did not use cannabis, nicotine gum, or quit-smoking medication. That old gum experience is still just the two pieces I tried in one day. They tasted unpleasant and made me mildly nauseated, and I barely used them, so I still cannot say whether they helped.",
+      "stage": "other_tobacco_nicotine_and_medication_history"
+    },
+    {
+      "controller_key": "upstream_plan_review",
+      "doctor": "Taking the screen plan by itself, walk me through what you noticed and did on each late workday.",
+      "exchange_id": "v3_e03",
+      "patient": "The first day, the deadline had been moved up and the messages were piling up. I caught myself thinking about needing a break while I was still sitting at the screen. I spent about 90 seconds deciding that the shipment report had to come first, left the other messages alone, and worked on the report for 15 minutes. I did not ask anyone what to do because the priority was obvious. On the second day, I kept replying to messages and did not remember the plan until I was standing up to leave, so I never did it.",
+      "stage": "upstream_plan_review"
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "upstream_plan_review_followup_1",
+      "stage": "upstream_plan_review",
+      "doctor": "What happened next?",
+      "patient": "The third day did not run very late, so the same situation did not come up."
+    },
+    {
+      "controller_key": "upstream_plan_effect_burden_and_appraisal",
+      "doctor": "The first day included the full screen step, while the second day was an occasion when the plan was not started because the reminder came after you were already leaving. What did you notice about its benefit, burden, and timing?",
+      "exchange_id": "v3_e05",
+      "patient": "On that first day, it got me out of the loop of staring at messages and helped me begin something. I could focus better during those 15 minutes, but I was still under nearly the same pressure and wanted a break afterward. I did not smoke during the block, although I smoked later that evening. The 90 seconds felt manageable when I remembered early. Once I was tired and wound up, though, it felt like one more job and did not come to mind. I did not notice any other downside. It was useful for starting, not for making the workload feel smaller.",
+      "stage": "upstream_plan_effect_burden_and_appraisal"
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "upstream_plan_effect_burden_and_appraisal_followup_1",
+      "stage": "upstream_plan_effect_burden_and_appraisal",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "On the day I missed it, I was not rejecting the idea. I had just spent too long answering messages, and walking away seemed easier than making another decision."
+    },
+    {
+      "controller_key": "proximal_plan_review",
+      "doctor": "Now walk me through what happened with the planned walking route and the break it was meant to provide.",
+      "exchange_id": "v3_e07",
+      "patient": "I picked a route that stayed away from the smoking area. It was open on the first late day, and I took it before I got near the smoking exit. I walked for about five minutes and did not answer messages or smoke. It felt more like a proper break than sitting at my desk, and the distance from the messages made it easier to return for a while. I still wanted a cigarette, and the walk did not feel quite as complete as my usual break outside. It also took a few extra minutes, which was hard to justify when I was worried about the deadline.",
+      "stage": "proximal_plan_review"
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "proximal_plan_review_followup_1",
+      "stage": "proximal_plan_review",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "There was no problem with safety or permission. The route was technically open on the second late day too, but I remembered it only after I had started toward the smoking area. By then, my usual path felt automatic. Choosing the route ahead of time did not make it pop into my mind when I needed it."
+    },
+    {
+      "controller_key": "coworker_offer_partner_boundary_and_smoking_outcome",
+      "doctor": "What happened with the coworker offer and any involvement from your partner once you reached the smoking area?",
+      "exchange_id": "v3_e09",
+      "patient": "A coworker offered me a cigarette after I was already outside. I did not give an explanation or use a prepared line. I took the cigarette and smoked all of it. I did not contact my partner because I still do not want that to turn into someone watching me.",
+      "stage": "coworker_offer_partner_boundary_and_smoking_outcome"
+    },
+    {
+      "controller_key": "specific_empathy_after_lapse",
+      "doctor": "The route was usable and helped when you reached it early. On the second day, however, the step was not tried because the familiar path had already taken over before the alternative came to mind. That points to a precise retrieval and timing problem, not to the route being physically unavailable.",
+      "exchange_id": "v3_e10",
+      "patient": "Yes, that is what happened. The walk was helpful when I remembered it before getting near the smoking area. Once I was already on my way outside, I was not considering anything else.",
+      "stage": "specific_empathy_after_lapse"
+    },
+    {
+      "controller_key": "lapse_containment_review_and_explanation",
+      "doctor": "I would describe that cigarette as a lapse: a cigarette or brief smoking event rather than automatic proof that the entire effort is over. A relapse refers to a return to an ongoing pattern. What did you do after this lapse, and how useful was the backup response?",
+      "exchange_id": "v3_e11",
+      "patient": "I reminded myself that one cigarette did not mean everything was ruined. I did not buy a new pack, and I put the pack I already had into a drawer. I smoked again with coffee the next morning instead of waiting for a new quit date, and I did not call my partner. Thinking about it that way kept me from giving up and automatically buying another pack. It did not prevent the next cigarette, though, and I have stayed around my usual amount. It helped with the all-or-nothing reaction, but it did not make me stop smoking.",
+      "stage": "lapse_containment_review_and_explanation"
+    },
+    {
+      "controller_key": "concrete_stress_sequence",
+      "doctor": "Please take me through that smoking episode from the beginning until after the cigarette.",
+      "exchange_id": "v3_e12",
+      "patient": "It was near the end of the second late day. A deadline had been brought forward, more messages kept arriving, and I had eaten only a small amount. I kept answering one message after another without deciding what was most important. My jaw and shoulders were tight, and I felt restless, irritated, and boxed in. I was thinking, \"I need to get out of here for five minutes.\" I wanted a real pause when no one expected a reply. It was not about how I felt about myself or thinking I had failed.",
+      "stage": "concrete_stress_sequence"
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "concrete_stress_sequence_followup_1",
+      "stage": "concrete_stress_sequence",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "I was already walking toward the smoking area when a coworker offered me a cigarette. I took it and smoked it. Outside, nobody asked anything of me, and my shoulders relaxed a little. That feeling did not last long. I came back to the same deadline, incoming messages, and unfinished work."
+    },
+    {
+      "controller_key": "meaning_function_and_previous_coping",
+      "doctor": "How do you understand what was driving that episode, including anything that might have helped earlier?",
+      "exchange_id": "v3_e14",
+      "patient": "Mostly, I wanted to escape and feel allowed to stop for a few minutes. There was some craving too. Smoking is the familiar, socially easy way to take that kind of break at work. I still cannot tell how much came from nicotine and how much came from the usual work-break habit. I also have no idea whether I would have smoked without the coworker's offer. The screen step got me started on the first day, and the walk helped when I took it before reaching the smoking area. Tea and a walk around the block can help on calmer days.",
+      "stage": "meaning_function_and_previous_coping"
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "meaning_function_and_previous_coping_followup_1",
+      "stage": "meaning_function_and_previous_coping",
+      "doctor": "What happened next?",
+      "patient": "That day, I was already too worked up, and I did neither before leaving."
+    },
+    {
+      "controller_key": "craving_withdrawal_and_functioning",
+      "doctor": "How have you been feeling and functioning since our last visit?",
+      "exchange_id": "v3_e16",
+      "patient": "I still get cravings, especially with coffee and around the late work break, but they are not unbearable. If I keep working without a proper pause, I become fidgety and irritable. My sleep has stayed about the same. I concentrate better when I pick one task early, and worse when I keep rereading messages. I have not noticed a definite appetite change, although missing lunch makes the evening pressure and the urge to smoke worse. I am still doing my job and taking care of normal responsibilities.",
+      "stage": "craving_withdrawal_and_functioning"
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "craving_withdrawal_and_functioning_followup_1",
+      "stage": "craving_withdrawal_and_functioning",
+      "doctor": "How did the other person fit into this?",
+      "patient": "I snapped at my partner once, but it did not turn into a serious relationship problem."
+    },
+    {
+      "controller_key": "reasons_concerns_and_readiness_boundary",
+      "doctor": "How have your reasons for changing your smoking and your concerns about stopping shifted, if at all?",
+      "exchange_id": "v3_e18",
+      "patient": "They are pretty much the same. Cigarettes cost more than they seem to, my clothes smell, and I hate feeling as though smoking is the only acceptable excuse for a break. I also do not want one awful stretch at work to set the pattern afterward. I still worry that I will get wound up and irritable if I cannot take a break that actually feels real.",
+      "stage": "reasons_concerns_and_readiness_boundary"
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "reasons_concerns_and_readiness_boundary_followup_1",
+      "stage": "reasons_concerns_and_readiness_boundary",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I am not willing to promise that I will not smoke."
+    },
+    {
+      "controller_key": "new_or_changed_factors",
+      "doctor": "What else has changed in the circumstances around smoking since the last visit?",
+      "exchange_id": "v3_e20",
+      "patient": "Two of the deadlines moved earlier, and the messages came in less predictably. I missed a proper meal on one day. The walking route stayed available, but remembering it before I had already started leaving was harder. A coworker offered me a cigarette on one of the late days. My sleep and everything else are mostly unchanged.",
+      "stage": "new_or_changed_factors"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Please tell me about any safety concerns since our last visit, including panic, severe distress, a marked mood change, or thoughts of harming yourself or ending your life. If any of those develop, you would need prompt help from a person or service rather than relying on this behavioral plan.",
+      "exchange_id": "v3_e21",
+      "patient": "I feel safe. I have not had panic, severe distress, a major mood change, thoughts of harming myself, or suicidal thoughts. This has been work stress, frustration, and irritability, not a crisis.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "pre_formulation_uncertainty",
+      "doctor": "Before I summarize, how would you describe what was underneath the pressure in that episode?",
+      "exchange_id": "v3_e22",
+      "patient": "There were too many jobs in front of me, no obvious point where I could stop, and messages that would not quit coming. I had not eaten properly, and I felt as if I could not leave until I had done more. Then my whole body tightened up, and I wanted five minutes when nobody needed an answer. A cigarette is a fast, familiar way to get that pause. I still do not know how much of the urge is nicotine and how much is simply wanting out for a few minutes.",
+      "stage": "pre_formulation_uncertainty"
+    },
+    {
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "doctor": "My current understanding is that smoking becomes most likely when work has no clear boundary and a protected five-minute exit feels necessary. The first late day shows that the completed screen step can help you initiate one task, but it did not substantially lower the pressure and did not prevent smoking later. The completed walking break provided genuine separation and no smoking occurred during it, although craving remained, the break felt less complete than usual, and the extra time felt burdensome. What would you change in that account?",
+      "exchange_id": "v3_e23",
+      "patient": "That is mostly right. The key for me is feeling that I am allowed to stop, not merely going for a walk. Picking one task can help me begin, but it does not take away the pressure. The walk was useful when I remembered it early. The trouble is that it disappears from my mind before I start down the usual route. Craving, stress, hunger, and habit all seem tangled together, and I cannot tell which one is strongest.",
+      "stage": "tentative_formulation_and_patient_correction"
+    },
+    {
+      "controller_key": "initial_treatment_options_and_patient_objection",
+      "doctor": "I do not recommend simply repeating a plan that depends on remembering two separate steps at the most overloaded moment. When the repeated thought about needing a break begins while you are still at the screen, pause new messages and work only on that prepared deliverable for 15 minutes. No coworker explanation, prepared refusal, partner involvement, monitoring, permanent abstinence promise, or claim that this will remove craving is included. What about this recommendation feels most likely to get in your way?",
+      "exchange_id": "v3_e24",
+      "patient": "It still sounds like two things I have to remember when my head is already full. If I am tired, even the screen part can feel like one more deadline. The route might be open and still not occur to me. I do not want to explain myself to a coworker, and I do not want the walk to become one more thing I can get wrong.",
+      "stage": "initial_treatment_options_and_patient_objection"
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "initial_treatment_options_and_patient_objection_followup_1",
+      "stage": "initial_treatment_options_and_patient_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I can try something for one late day, but I cannot promise that I will not smoke."
+    }
+  ],
+  "doctor_close": "That concern is reasonable. On the next late workday, use the first sign of an earlier deadline or message overload to put one already-known deliverable at the top of your existing work list. End the block when the timer ends; do not sort the whole workload, add extra work, or judge your productivity. Partner contact remains optional, and neither your partner nor a coworker will monitor you. Are you willing to try this narrower version and observe what happens?",
+  "patient_close": "Yes, I can try it once on the next late day. I will put one task first before the pressure builds and try to take the route when the work block ends. I will see what happens. I can try the agreed step, but I may still smoke. I also do not want my coworker or partner involved."
+}

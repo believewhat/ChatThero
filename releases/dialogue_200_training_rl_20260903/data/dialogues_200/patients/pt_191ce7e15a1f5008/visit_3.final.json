@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_191ce7e15a1f5008",
+  "profile_id": "pt_191ce7e15a1f5008",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_nicotine_status",
+      "doctor": "Tell me how this week has gone and whether you have smoked or used any nicotine since our last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "It has been up and down. Things felt a bit easier for the first few days, and then the cravings returned to about their usual level. I have not smoked or used nicotine. I am still cigarette-free from sometime in November, but I cannot remember the exact date.",
+      "stage": "opening_and_nicotine_status"
+    },
+    {
+      "controller_key": "craving_course",
+      "doctor": "What did you notice about the change from the easier days to the harder ones?",
+      "exchange_id": "v3_e02",
+      "patient": "The calmer days were just easier, and I was watching more closely for a craving to start. Then work wore me out and annoyed me, and the restless feeling came back. Maybe paying attention helped, or maybe those were simply better days. I really cannot tell.",
+      "stage": "craving_course"
+    },
+    {
+      "controller_key": "concrete_episode",
+      "doctor": "Walk me through the latest strong craving, beginning with the first thing you remember noticing.",
+      "exchange_id": "v3_e03",
+      "patient": "It was after work, probably Wednesday or Thursday evening. A bunch of little problems had piled up. I vaguely thought about the small store while I was heading home, although I am not sure exactly when that thought showed up. Once I got home, I somehow ended up by the back steps where I used to smoke.",
+      "stage": "concrete_episode"
+    },
+    {
+      "controller_key": "body_emotion_and_meaning",
+      "doctor": "That sounds like a draining finish to a frustrating day. What was happening inside you, and what did smoking seem likely to give you at that moment?",
+      "exchange_id": "v3_e04",
+      "patient": "My jaw felt clenched, and my legs would not settle. I was tired and irritated, with this feeling that I had to do something immediately. A cigarette seemed like it might switch the pressure off for a little while and give me a break. I mostly wanted some relief and an easier evening.",
+      "stage": "body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "underlying_pressure_and_context",
+      "doctor": "What was happening around you and within you when that pressure was strongest?",
+      "exchange_id": "v3_e05",
+      "patient": "It seemed mostly physical, plus I was worn out and wanted a break after work. There might have been some boredom in it too, but I am not certain.",
+      "stage": "underlying_pressure_and_context"
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "underlying_pressure_and_context_followup_1",
+      "stage": "underlying_pressure_and_context",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I had no cigarettes at home, no one offered me one, and I had not had alcohol. I could have driven to the store, but I did not."
+    },
+    {
+      "controller_key": "actions_and_outcome",
+      "doctor": "What happened from there until the craving settled down?",
+      "exchange_id": "v3_e07",
+      "patient": "I hung around near the steps for a while, and later I walked around. Eventually the craving backed off somewhat, although it came up again later at something closer to its normal strength. I never went to the store, bought cigarettes, or smoked that night or the following day.",
+      "stage": "actions_and_outcome"
+    },
+    {
+      "controller_key": "warning_signs_and_possible_helpers",
+      "doctor": "The physical sensations may have begun before the store thought became clear. What seemed to help you continue without smoking?",
+      "exchange_id": "v3_e08",
+      "patient": "The tight jaw and fidgety feeling probably came first. By the time I noticed much else, I was already close to the back steps. Sometimes walking, waiting, or having a shower takes the sharp edge off. Still, I cannot separate what those things do from the effect of simply giving it time.",
+      "stage": "warning_signs_and_possible_helpers"
+    },
+    {
+      "controller_key": "functioning_mood_and_safety",
+      "doctor": "How have you been feeling and functioning between the strongest cravings?",
+      "exchange_id": "v3_e09",
+      "patient": "Most of the time, I am not restless or irritable. That mainly happens with a hard craving. I am sleeping okay, eating normally, and concentrating well enough, though a strong urge can make me lose my place. Work is fine, and I have not missed anything important, but one of these episodes can wreck an evening. I have not felt out of control, depressed, or anxious in general, and I have had no thoughts of hurting myself.",
+      "stage": "functioning_mood_and_safety"
+    },
+    {
+      "controller_key": "cannabis_and_safety",
+      "doctor": "Tell me how cannabis and safety have figured into this week.",
+      "exchange_id": "v3_e10",
+      "patient": "I did not use cannabis during the episode we just discussed. I used it on some other evenings, but I was not keeping track of the amount or when I used it. I do not use cannabis before driving. It has not caused a driving problem or made my work dangerous.",
+      "stage": "cannabis_and_safety"
+    },
+    {
+      "controller_key": "prior_workday_plan_review",
+      "doctor": "On the clearly frustrating workday, what happened when you reached your usual sign-off point?",
+      "exchange_id": "v3_e11",
+      "patient": "I got to sign-off, but it did not register as the moment to do anything. I did not enter a next step or its timing in the work system, and I did not intentionally keep the first twenty minutes at home free of work. I eventually shut work down and left, but that was just what I ended up doing. Writing one more thing at the end of an aggravating day still felt like extra work.",
+      "stage": "prior_workday_plan_review"
+    },
+    {
+      "controller_key": "prior_environmental_plan_review",
+      "doctor": "So the sign-off part was not tried at its intended cue, although you later closed work on your own. What happened with the store and back-steps part?",
+      "exchange_id": "v3_e12",
+      "patient": "The thought about the store was faint, and I realized where I was only after I had gone near the steps. I did not think, 'This is the cue,' and then go inside. I never played the audio or made the optional drink. Even so, I did not pull into the store or buy anything.",
+      "stage": "prior_environmental_plan_review"
+    },
+    {
+      "controller_key": "prior_body_plan_review",
+      "doctor": "What did you actually do with the limited standing sequence?",
+      "exchange_id": "v3_e13",
+      "patient": "I did not do it. There was a quieter moment when I could have practiced, but I forgot about it. During the stronger craving, I remembered it and still did not use it. Since I have never done the movement, I cannot say whether it would soothe me or annoy me. I just know that I do not want it assigned every day.",
+      "stage": "prior_body_plan_review"
+    },
+    {
+      "controller_key": "cannabis_observation_review",
+      "doctor": "This is You did not get to try the second review in a row in which the standing sequence, so its internal body cue appears to be hard to use. I am dropping that cue rather than asking you to work harder at it. What did you happen to notice about your cannabis use?",
+      "exchange_id": "v3_e14",
+      "patient": "Not much, honestly. I was not watching it on purpose. I used cannabis on some evenings, but I do not count the occasions or the amount, and I did not notice whether I paused beforehand. Sometimes I reach for it because I am bored. I do not know how often a cigarette craving has anything to do with it.",
+      "stage": "cannabis_observation_review"
+    },
+    {
+      "controller_key": "medication_nicotine_product_and_lapse_history",
+      "doctor": "Your history indicates that you have never used nicotine patches, nicotine gum, lozenges, varenicline, bupropion, vaping, or any other nicotine product. Did you smoke even one cigarette during this interval?",
+      "exchange_id": "v3_e15",
+      "patient": "That history is correct. I have never used any of those medications or nicotine products, and I did not smoke even one cigarette this time.",
+      "stage": "medication_nicotine_product_and_lapse_history"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "Let me check that I have this right. Withdrawal may contribute, while learned links with the store and back steps may also play a role. The work and store parts were not tried at their planned cues, so we cannot judge whether they would have helped. The standing sequence has now gone unused across two reviews, so I am treating its cue because it did not fit and dropping it. What needs correcting in that summary?",
+      "exchange_id": "v3_e16",
+      "patient": "Most of it fits. The physical urge, being exhausted, and wanting the day to be over were the biggest things for me. The store thought was so fuzzy that I did not know when I was supposed to act. Walking and waiting may have helped, but I cannot be sure. Cannabis is not always standing in for cigarettes; sometimes I am simply bored.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_upstream_option",
+      "doctor": "Based on what you described, let’s keep the plan simple. When tension is the main cue, use the brief physical reset once rather than turning it into a routine. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. What would you change to make that workable this week?",
+      "exchange_id": "v3_e17",
+      "patient": "A body-focused exercise is the part that does not fit for me. When I need the plan to be least demanding, the step has to be easier than the work problem itself.",
+      "stage": "initial_upstream_option"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "I do not want to keep cycling through options after you have ruled out body-focused exercises and adding another work task. What matters most in choosing the next step?",
+      "exchange_id": "v3_e18",
+      "patient": "When the next action is not obvious, I need the plan to avoid becoming another deadline.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "simplified_store_plan",
+      "doctor": "You can leave the plan open, or consider adding a new home routine because it fits the limit you just set. Based on what you described, let’s keep the plan simple. When the home cue comes up, give the brief alternative one chance without adding a new routine. When the plan does not fit the moment, let it go and tell me what got in the way. Next time, we’ll review whether it was usable and what happened with smoking. Would that be realistic to try before we meet again?",
+      "exchange_id": "v3_e19",
+      "patient": "The smaller version feels more workable. I could give the familiar alternative one chance when the cue appears. Please keep it simple and free of formal tracking.",
+      "stage": "simplified_store_plan"
+    },
+    {
+      "controller_key": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding a new home routine as the main plan, so I am leaving moving the pack or changing access out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "exchange_id": "v3_e20",
+      "patient": "Before adding anything else, I want fewer demands and a clearer purpose.",
+      "stage": "shared_decision_keep_selected_plan"
+    }
+  ],
+  "doctor_close": "Let’s stop there for today. Let the plan stay optional when the moment does not fit. Next time, tell me what fit and what did not.",
+  "patient_close": "This version feels workable. I can try the short home-based option without turning it into a larger plan. I’ll let you know what got in the way if it did not fit."
+}

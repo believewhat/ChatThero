@@ -1,0 +1,157 @@
+{
+  "patient_id": "pt_a6977ffeb3960294",
+  "profile_id": "pt_a6977ffeb3960294",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_state",
+      "doctor": "Tell me how the past several days have gone with smoking, cravings, work, and life at home.",
+      "exchange_id": "v3_e01",
+      "patient": "It did not go as smoothly as I wanted. A few days ago, near the end of the workday, a coworker gave me two cigarettes and I smoked them. I stopped after that. I have not smoked or taken a puff since, and I have not tried to find cigarettes or bought a pack. There are still no cigarettes at home or in my car. I am bothered by what happened, but I do not feel as though I have gone back to smoking regularly.",
+      "stage": "opening_and_current_smoking_state"
+    },
+    {
+      "controller_key": "recent_smoking_chain_context",
+      "doctor": "I hear that you are taking those cigarettes seriously without treating them as the end of your quit. Please take me through what happened before you smoked the first one.",
+      "exchange_id": "v3_e02",
+      "patient": "I was behind on a report and stayed late. I had slept badly, and I was tired but wound up at the same time. I kept reading the same paragraph without getting anywhere. A coworker was outside smoking and offered me a cigarette. I had not gone to work planning to smoke, but I walked outside instead of pausing to think.",
+      "stage": "recent_smoking_chain_context"
+    },
+    {
+      "controller_key": "recent_smoking_chain_body_emotion_and_thought",
+      "doctor": "What was that moment like inside you, and what seemed appealing about the cigarette then?",
+      "exchange_id": "v3_e03",
+      "patient": "My jaw felt clenched, my hands would not settle, and everything was irritating me. The urge was very much in my body. I was thinking that I needed to get away from the report for a minute. I told myself one cigarette might carry me through the rest of the afternoon. Mostly, I wanted the agitation to quiet down and wanted a pause. I was not deciding that I wanted to smoke regularly again.",
+      "stage": "recent_smoking_chain_body_emotion_and_thought"
+    },
+    {
+      "controller_key": "recent_smoking_chain_access_and_action",
+      "doctor": "What happened from the coworker's offer until you began smoking?",
+      "exchange_id": "v3_e04",
+      "patient": "I was already close to the smoking area when the coworker held one out to me. Somewhere in my mind, I knew I was supposed to move away, but I could not bring the steps together fast enough. Before either cigarette, I did not say the refusal line, go inside, or wait for ten minutes.",
+      "stage": "recent_smoking_chain_access_and_action"
+    },
+    {
+      "controller_key": "immediate_effect_and_recovery",
+      "doctor": "Please describe what happened from the first cigarette through the point when you left work.",
+      "exchange_id": "v3_e05",
+      "patient": "For a few minutes, I slowed down and felt less stirred up. Smoking gave me something to do outside instead of looking at the report. The report was still unfinished, the deadline had not moved, and I was still exhausted. That calmer feeling faded pretty fast. After the second cigarette, I left work. When the bodily urge came back later, I used a Zyn pouch, walked part of the way home, and called my partner. I did think about smoking again, but I did not get another cigarette and I did not buy a pack.",
+      "stage": "immediate_effect_and_recovery"
+    },
+    {
+      "controller_key": "lapse_relapse_meaning",
+      "doctor": "I would call this a brief lapse rather than a return to your previous smoking pattern. You smoked two cigarettes, then stopped again without buying a pack or smoking afterward. That distinction does not make the episode harmless, because the first cigarette could have opened the way to more smoking. How does that framing sit with you?",
+      "exchange_id": "v3_e06",
+      "patient": "That seems fair. I do not want to brush it off, because it could have kept going. I also do not want those two cigarettes treated as proof that everything is over. Stopping there and not getting a pack mattered to me, but it did not make the whole thing feel like a win.",
+      "stage": "lapse_relapse_meaning"
+    },
+    {
+      "controller_key": "withdrawal_symptoms_and_functioning",
+      "doctor": "How have you been feeling physically and emotionally since then, and how have you been managing your responsibilities?",
+      "exchange_id": "v3_e07",
+      "patient": "The cravings are still coming in waves, especially when I am worn out. A tight jaw and restless feeling are usually the first things I notice. I have also been more irritable. My sleep got somewhat better after that stretch at work, although I am still waking earlier than usual. In the afternoons, my thinking gets foggy and I catch myself rereading things. I am a little hungrier and snack more. I have not missed work, and I am still meeting my responsibilities, even though I move more slowly later in the day. Things at home are basically normal.",
+      "stage": "withdrawal_symptoms_and_functioning"
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "withdrawal_symptoms_and_functioning_followup_1",
+      "stage": "withdrawal_symptoms_and_functioning",
+      "doctor": "What did you want from the support part?",
+      "patient": "I was short with my partner once, but it did not turn into a serious argument."
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Has anything about your mood, thoughts, or physical state made you concerned for your safety or health?",
+      "exchange_id": "v3_e09",
+      "patient": "No. I have not felt unsafe, and there has not been a severe change in my mood. I have not thought about hurting myself or anyone else. I have not had panic, dizziness, a detached feeling, or any other worrying physical reaction. I barely did the body exercise, so I did not have a reaction to report from it.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "current_nicotine_and_medication_history",
+      "doctor": "What, if anything, has changed in your use of nicotine, tobacco, or cessation medication since our last visit?",
+      "exchange_id": "v3_e10",
+      "patient": "Nothing has changed apart from those two cigarettes. I still use Zyn pouches when the physical urge gets strong, probably about as often as before, but I do not count them. I still do not know their strength or how much nicotine I get in a day. I have not started a patch, nicotine gum, a lozenge, or bupropion, and I have not restarted varenicline.",
+      "stage": "current_nicotine_and_medication_history"
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "current_nicotine_and_medication_history_followup_1",
+      "stage": "current_nicotine_and_medication_history",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am not taking varenicline now, and I am not ready to decide anything about the pouches today. When I took varenicline in the past, the cravings were less sharp, but I felt nauseated if I took it without food and had a few vivid dreams."
+    },
+    {
+      "controller_key": "review_work_problem_solving_v2",
+      "doctor": "The late-work situation included the exact warning we had discussed: repeated reading and bargaining for a smoking break. Tell me what you actually did with the work plan and where it became difficult.",
+      "exchange_id": "v3_e12",
+      "patient": "I noticed that I was reading the same thing again, but I was not consciously watching for that sign. By the time it registered that I was stuck, I was already near the smoking area and the coworker was there. I did not really start the plan. I never chose the next report decision or spent ten minutes on one section before going outside. I also did not make a clear choice about staying or leaving until after I had smoked. At the time, I could not sort out whether I was meant to stop, choose a section, or keep pushing.",
+      "stage": "review_work_problem_solving_v2"
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "review_work_problem_solving_v2_followup_1",
+      "stage": "review_work_problem_solving_v2",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I was tired and foggy, and it felt like too many decisions. I was also afraid that stopping would somehow keep me at work even longer. Since I never got into the steps, I did not notice any help or any unwanted effect from them."
+    },
+    {
+      "controller_key": "review_direct_offer_boundary_v2",
+      "doctor": "The direct offer also happened in the setting we anticipated. What came to mind from the offer plan, and when did it come to mind?",
+      "exchange_id": "v3_e14",
+      "patient": "The coworker offered me a cigarette while I was already heading toward the smoking area. I did not stay outside the area, say anything, go indoors, or take the ten-minute break. It was only afterward that I clearly remembered that moving away was supposed to be the main point. I left after the second cigarette, not before I smoked. I honestly do not know exactly why I missed it. The offer happened fast, and the craving was already strong. I also did not want to make a scene or explain myself.",
+      "stage": "review_direct_offer_boundary_v2"
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "review_direct_offer_boundary_v2_followup_1",
+      "stage": "review_direct_offer_boundary_v2",
+      "doctor": "How workable did that part feel?",
+      "patient": "Maybe there were too many steps, or maybe I remembered too late. I cannot really tell. I did not do enough of it to notice any unwanted effect."
+    },
+    {
+      "controller_key": "review_plan_outcomes_and_paused_body_plan",
+      "doctor": "The one step we are carrying forward is this. At the social cue, use the short refusal you chose and put some distance between you and the smoking group. Do not force it when the setting makes it impractical. At follow-up, tell me whether it was usable and what happened with smoking. Does that feel workable?",
+      "exchange_id": "v3_e16",
+      "patient": "That feels manageable. I could use the short response and step away if someone offers me a cigarette.",
+      "stage": "review_plan_outcomes_and_paused_body_plan"
+    },
+    {
+      "controller_key": "underlying_current_pressure",
+      "doctor": "When you look back at the whole episode, what most pushed you toward smoking?",
+      "exchange_id": "v3_e17",
+      "patient": "The physical craving was the biggest part. My whole body felt wound up, my jaw was tight, and I wanted that feeling to stop. The bad sleep and unfinished report made it harder to handle, and being there late put the cigarette right in front of me. Smoking looked like a quick break from the deadline. I cannot separate how much was withdrawal from how much was exhaustion, bad sleep, or too much work. My partner was away, so I was handling the evening by myself, but I did not feel isolated.",
+      "stage": "underlying_current_pressure"
+    },
+    {
+      "controller_key": "tentative_formulation_and_plan_status",
+      "doctor": "What I’m hearing is that this was a significant but contained two-cigarette lapse during a tiring late-work period. Smoking briefly slowed the agitation and provided a pause, but it did not change the report, deadline, or exhaustion. The previous direct-offer sequence will be replaced because it was not retrievable and did not fit your need for privacy. What needs to be changed in that understanding?",
+      "exchange_id": "v3_e18",
+      "patient": "You have it right. The bodily craving was what really pushed me, not just the report. I gave the brief physical reset a try when the cue came up. I also do not want the two cigarettes dismissed or my stopping afterward turned into some huge victory. I still cannot sort out whether I remembered too late, got confused, had too many steps, or was simply craving too hard. I am leaving the pouch question alone for now.",
+      "stage": "tentative_formulation_and_plan_status"
+    },
+    {
+      "controller_key": "initial_upstream_plan_applied_arousal_context_v3",
+      "doctor": "Let’s focus on one workable change for the next week. At the first sign of physical restlessness, try one short movement or breathing pause if the setting allows it. When the step would create a problem, do not force it; simply notice that it did not fit. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Would that be realistic to try before we meet again?",
+      "exchange_id": "v3_e19",
+      "patient": "I understand why you suggested it, but a body-focused exercise is not workable for me. On the days when work takes everything I have, another task would make it harder to start.",
+      "stage": "initial_upstream_plan_applied_arousal_context_v3"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "I do not want to keep cycling through options after you have ruled out body-focused exercises and adding another work task. What matters most in choosing the next step?",
+      "exchange_id": "v3_e20",
+      "patient": "When work is already piling up, extra instructions are the part that makes the plan unusable.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "material_revision_direct_offer_access_v3_and_limited_acceptance",
+      "doctor": "You can leave the plan open, or consider using a social refusal step because it fits the limit you just set. That version put too much on you at once. Let’s make the next step smaller. If someone offers a cigarette, use the brief response you chose and move away from the smoking area before deciding what comes next. If it cannot be done safely in that moment, use no substitute and move on. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Does any part of that still need to change before we finish?",
+      "exchange_id": "v3_e21",
+      "patient": "I can try staying out of the smoking area and going inside if I notice what is happening. I need the plan to stay simple and flexible. I am also still not making a decision about the pouches.",
+      "stage": "material_revision_direct_offer_access_v3_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Let’s leave the rest until next time. Use the plan only when it fits safely. We’ll review whether the step fit the moment.",
+  "patient_close": "I can work with that. I’ll keep it to the short response and move away. We can decide next time whether to keep, change, or drop it."
+}

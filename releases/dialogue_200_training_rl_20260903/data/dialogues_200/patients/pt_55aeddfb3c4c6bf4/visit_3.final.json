@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_55aeddfb3c4c6bf4",
+  "profile_id": "pt_55aeddfb3c4c6bf4",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Bring me up to date on your smoking and on what happened when the two work plans were available.",
+      "exchange_id": "v3_e01",
+      "patient": "My smoking is about the same. I never really got either plan going. The work situation did come up, but remembering extra steps felt like too much when I was trying to get back to the job. I made one small effort to sit with an urge before smoking, but it was still hard to handle.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "upstream_plan_review",
+      "doctor": "Let us take the mental next-step plan first. Please walk me through what happened each time a meeting ran long and the project was still unfinished.",
+      "exchange_id": "v3_e02",
+      "patient": "It happened twice. The first time, I had enough time, but I did not consciously use the plan. I left the project open and headed toward my break and a cigarette. I never picked one next step on purpose, built my work around it, or made a point of returning to it afterward. The second time, the work was urgent, so I kept moving and left the plan alone.",
+      "stage": "upstream_plan_review"
+    },
+    {
+      "controller_key": "upstream_plan_appraisal",
+      "doctor": "How did the mental plan fit the reality of those moments?",
+      "exchange_id": "v3_e03",
+      "patient": "It felt like one more thing to remember when I was already trying to finish something. I understood the idea, but it felt like too much in the moment. Since I did not actually do it, I do not know whether it would have slowed my rushing, helped me keep the unfinished work organized, or made it easier to come back. It did not cause a major work problem because I mostly left it out.",
+      "stage": "upstream_plan_appraisal"
+    },
+    {
+      "controller_key": "proximal_plan_review",
+      "doctor": "Tell me how the warning signs and the timing of an ordinary break lined up with the walking plan.",
+      "exchange_id": "v3_e04",
+      "patient": "I had the warning signs both times. On one occasion, there was no regular break because the work needed to continue. On the other, I did not catch the urge until the cigarette was already out. Neither moment left a real chance to use the usual walking route the way we had discussed.",
+      "stage": "proximal_plan_review"
+    },
+    {
+      "controller_key": "proximal_plan_appraisal",
+      "doctor": "What, if anything, did you actually do from the walking sequence?",
+      "exchange_id": "v3_e05",
+      "patient": "I did not use the route, and I did not deliberately keep the pack closed for the plan. I did not watch the time or create an extra trip either. There was no break in the first situation, and the cigarette was already out in the second. A walk still seems like it could loosen some tension, but adding a step feels awkward when I need to return to work. Since I never did it, I cannot tell whether it would have changed the tension, the urge, the timing, or how necessary the cigarette felt.",
+      "stage": "proximal_plan_appraisal"
+    },
+    {
+      "controller_key": "plan_interpretation_and_labels",
+      "doctor": "The distinction is important. In the first usable work-plan episode, the mental step was not tried because it was too burdensome to retrieve under pressure. The urgent episode was an appropriate skip under the agreed limits. The walking plan had no workable opportunity because one break was unavailable and the other cue was noticed too late. Therefore, neither plan received a completed test. Your smoking was also not a lapse or relapse because you were continuing to smoke and had made no commitment to stop. Does that description fit what happened?",
+      "exchange_id": "v3_e06",
+      "patient": "Yes. I was not refusing to cooperate; the steps just did not fit those moments. I was still smoking all along, so calling the cigarettes a lapse would not make sense to me.",
+      "stage": "plan_interpretation_and_labels"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "What has your tobacco use looked like since we last met?",
+      "exchange_id": "v3_e07",
+      "patient": "I am still at roughly fifteen cigarettes a day, with more on some stressful workdays. My first cigarette is usually within fifteen or twenty minutes after I wake up. I also use blunts that contain tobacco on some evenings, but I have no idea how much tobacco is in them.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What do you notice when smoking is delayed, and how does it affect your daily functioning?",
+      "exchange_id": "v3_e08",
+      "patient": "The craving narrows my attention and becomes hard to ignore. I get restless and fidgety, my shoulders sometimes tighten, and I become irritable and keyed up. My mind keeps circling back to smoking, and I look at the clock a lot. My sleep is generally fine, and I have not seen a clear change in appetite. I can still work and handle ordinary responsibilities, but I sometimes reread things, lose time thinking about a cigarette, or rush to reach a break. I can also get short with my partner at home.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "withdrawal_and_functioning_followup_1",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "How did that affect your energy or functioning?",
+      "patient": "It is distracting and uncomfortable, but I can still function."
+    },
+    {
+      "controller_key": "history_only_medications_and_products",
+      "doctor": "For history only, please tell me about any past use of nicotine patches, nicotine gum, lozenges, varenicline, bupropion, vaping, or chewing tobacco, including any benefits or unwanted effects.",
+      "exchange_id": "v3_e10",
+      "patient": "I have never used nicotine patches, nicotine gum, lozenges, varenicline, or bupropion. I have not vaped or used chewing tobacco either. Since I never used any of them, I have no effects or side effects to report.",
+      "stage": "history_only_medications_and_products"
+    },
+    {
+      "controller_key": "recent_smoking_chain_setting_and_warning_signs",
+      "doctor": "Please take me through one recent cigarette from the beginning of the situation.",
+      "exchange_id": "v3_e11",
+      "patient": "I was sitting at my desk after a meeting had gone long, and the unfinished project was still open. I had already expected to take a break, and I was getting impatient to leave the desk. My pack was in my bag. Nobody offered me a cigarette, and I had not been drinking. My shoulders were tight, I was fidgeting, and I kept looking at the clock. I felt irritated and wound up, and I wanted to get away from the desk. Then I started telling myself to wait five more minutes while also thinking I should just go.",
+      "stage": "recent_smoking_chain_setting_and_warning_signs"
+    },
+    {
+      "controller_key": "recent_smoking_chain_meaning",
+      "doctor": "What was the cigarette doing for you in that moment?",
+      "exchange_id": "v3_e12",
+      "patient": "The physical pull was there first. Then the long meeting and the unfinished project made me more frustrated. Smoking gave me a reason to stop working for a few minutes and feel like the break was legitimate. It was not about how I felt about myself or making some statement about who I am. I am not sure the evening smoking comes from the same place.",
+      "stage": "recent_smoking_chain_meaning"
+    },
+    {
+      "controller_key": "recent_smoking_chain_action_and_effect",
+      "doctor": "What happened next, including what changed after you smoked?",
+      "exchange_id": "v3_e13",
+      "patient": "I left the pack closed for a little while during the break I had planned, and then I went outside and smoked. The craving eased quickly, my body felt less wound up, and my head cleared for a while. I did not light another cigarette right away. The project was still unfinished, though, and I was still annoyed about the meeting running over. Smoking took down the bodily pressure and gave me a pause, but it did not do anything to fix the work.",
+      "stage": "recent_smoking_chain_action_and_effect"
+    },
+    {
+      "controller_key": "other_coping_and_early_action",
+      "doctor": "What have you noticed about anything else you did when an urge appeared?",
+      "exchange_id": "v3_e14",
+      "patient": "Water or regular gum can stretch the time by about ten minutes, but I usually smoke after that. Once, I tried waiting when an urge first started instead of lighting up immediately. My attention kept getting dragged back to the craving. A quick walk can reduce some tension, but I did not take one in those work situations.",
+      "stage": "other_coping_and_early_action"
+    },
+    {
+      "controller_key": "relative_contribution_and_uncertainty",
+      "doctor": "Looking back at the episode, how do the different pressures fit together, and what remains unclear to you?",
+      "exchange_id": "v3_e15",
+      "patient": "The physical craving feels strongest, and it shows up first. The work frustration comes after that. Having a real reason to interrupt the work matters too. I still cannot tell whether the evening blunts work the same way, how much tobacco they contain, or whether I feel withdrawal differently after using one.",
+      "stage": "relative_contribution_and_uncertainty"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Since we last met, what concerns have come up about your safety or anyone else's safety, including while driving or completing required tasks?",
+      "exchange_id": "v3_e16",
+      "patient": "I have not had any unsafe driving or stopping situations, and I can continue doing the tasks I am responsible for. The urges distract me, but they have not felt dangerous or disabling. I have not thought about harming myself or anyone else.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "readiness_position",
+      "doctor": "Where do you currently stand on making a change in your smoking?",
+      "exchange_id": "v3_e17",
+      "patient": "I am thinking about changing it, and I want to understand the craving better. I am not ready to choose a quit date or promise that I will stop. I also do not want something I have to do for every urge or every cigarette.",
+      "stage": "readiness_position"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "My current understanding is that you continue to smoke daily, with a strong physical pull that begins early in the day and becomes especially focused when a cigarette is delayed. In the work episode, that physical pressure came first. The walking plan had no usable opportunity because the break was absent once and the cue was noticed after the cigarette was out once. What needs to be corrected in that understanding?",
+      "exchange_id": "v3_e18",
+      "patient": "That is close. The physical craving is first, and the work mess and the need for a real break pile on afterward. I mostly did not get the plans started because they felt like too much to remember, not because I was trying to be difficult. The work episode was not about my worth or identity. I also want the evening pattern and the amount of tobacco in the blunts left open because I truly do not know.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "treatment_planning_rationale_and_objection",
+      "doctor": "Because the physical craving is the strongest supported driver, I would not expect organizing the work task to remove nicotine withdrawal. Smoking is also giving you a legitimate interruption, so ignoring that function would miss part of the episode. My recommendation is to keep those jobs separate and never require both actions in the same event: one narrow work action for unfinished-task pressure and one separate break action when an early cue appears before a cigarette is out. Neither would be a quit contract or a conclusion about evening blunt use. What about that structure would make it impractical for you?",
+      "exchange_id": "v3_e19",
+      "patient": "The work piece seems more relevant than trying to battle every craving. Still, I do not want two sequences running through my head at once. I do not want regular gum turned into a rule either.",
+      "stage": "treatment_planning_rationale_and_objection"
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "treatment_planning_rationale_and_objection_followup_1",
+      "stage": "treatment_planning_rationale_and_objection",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "A lot of the time, I have no break or I notice the urge after the cigarette is already in my hand. If this becomes a whole routine, I will probably just return to work or smoke."
+    },
+    {
+      "controller_key": "material_revision_and_revised_plan",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Those limits change the recommendation. The two actions will never be stacked in the same episode, and there will be no gum requirement, timer, writing, note, fixed work period, separate work block, extra trip, or all-day tracking. Next, choose one specific next step in your mind, work on that step during the ordinary work time before the break you already planned, take the usual break, and return to the same step if you continue working afterward. How does this revised recommendation fit your limits?",
+      "exchange_id": "v3_e21",
+      "patient": "I can agree to it on a small scale. I could use the mental next step once or twice if a meeting runs long and the project is still unfinished. At a different time, I could take my usual walk during a break if I catch the urge early enough. I do not want to combine them, record everything, use them for every cigarette, or call this quitting. I will leave either one out if the work is urgent or the situation does not fit.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "scope_and_review_confirmation",
+      "doctor": "The scope will remain narrow. During the next week, each action may be used in only one or two work episodes that meet its conditions, and the two actions will never be used in the same episode. Neither applies to every cigarette, a morning urge, or an evening blunt. Any smoking afterward will be recorded without being labeled a failure, and these work observations will not be used to draw conclusions about the evening blunts. Does this accurately state your agreement?",
+      "exchange_id": "v3_e22",
+      "patient": "Yes. I am only agreeing to try each one once or twice when the right work situation actually comes up. I want to see what happens, but this is not a quit plan. The evening blunts and the amount of tobacco in them are still unknown.",
+      "stage": "scope_and_review_confirmation"
+    }
+  ],
+  "doctor_close": "For the next week, use the mental next-step action only once or twice when a meeting runs long and the project remains unfinished. Do not combine the actions. Whether you smoke afterward remains your decision and would not be considered a lapse. Evening blunt use is outside this work plan, and I made no medication or nicotine product recommendation today. We will review what each action changed and what remained unchanged, including the physical craving, in about one to two weeks.",
+  "patient_close": "Okay. I can try each one in the limited situations we discussed. I want to keep the scope small, and I am not choosing a quit date or promising abstinence."
+}

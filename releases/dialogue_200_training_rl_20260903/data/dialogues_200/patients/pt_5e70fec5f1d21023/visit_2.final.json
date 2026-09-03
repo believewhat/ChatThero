@@ -1,0 +1,255 @@
+{
+  "patient_id": "pt_5e70fec5f1d21023",
+  "profile_id": "pt_5e70fec5f1d21023",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_and_current_nicotine_status",
+      "stage": "opening_and_current_nicotine_status",
+      "doctor": "Tell me about any smoking or nicotine use since our last visit.",
+      "patient": "I stayed away from nicotine except for one cigarette during a rough period at work. It did not turn into daily smoking, and I have not smoked again since then. I also have not used nicotine pouches, nicotine gum, or any other nicotine product. The work urges are still showing up, though, and I want to talk through how the plans went."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "urge_and_withdrawal_review",
+      "stage": "urge_and_withdrawal_review",
+      "doctor": "How have the urges and the symptoms you associate with withdrawal been since then?",
+      "patient": "I have had a few strong urges. They usually came when work was unfinished or a new deadline message showed up. Bad sleep made them worse, especially when I was dealing with the problem alone. At the office, the urge felt closer when I was near the smoking area or a coworker had cigarettes. It still happens occasionally, but I am not constantly irritable or fidgety. I slept poorly on some work nights, and overload made it hard to concentrate. It did not feel like that first week after I quit. My appetite has been pretty normal."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "functioning_substance_and_safety_review",
+      "stage": "functioning_substance_and_safety_review",
+      "doctor": "How have daily functioning, substance use around the cigarette, and your mood and safety been during this period?",
+      "patient": "I am working full-time and getting things done at home. I skipped some exercise on the worst days, but I am still doing my regular activities. Stress or an urge can scatter my attention for a bit, but I keep functioning. There was no alcohol, cannabis, or anything else involved when I smoked. My mood is basically all right. I have not thought about hurting myself or anyone else, and I have not felt unsafe."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "historical_aid_update",
+      "stage": "historical_aid_update",
+      "doctor": "Have you begun or resumed any quit-smoking medication or nicotine product since the last appointment?",
+      "patient": "No. I did not restart the nicotine patch, nicotine gum, or varenicline. I also did not start bupropion or use any other nicotine product."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "work_plan_opportunities",
+      "stage": "work_plan_opportunities",
+      "doctor": "When did the agreed work-message cue show up?",
+      "patient": "It happened twice. The first time was at the office during the day after a deadline message. The second was at home late at night when another work email came in."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "work_plan_daytime_trial",
+      "stage": "work_plan_daytime_trial",
+      "doctor": "Walk me through what you did with the daytime message.",
+      "patient": "I opened the real email and figured out what was actually due. I picked the next step in my head instead of putting it on a separate sheet. There was nothing factual I needed to ask, so I did not message my manager. Then I spent about fifteen minutes on one part of the work. I did not write down what I had done afterward."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "work_plan_daytime_effect",
+      "stage": "work_plan_daytime_effect",
+      "doctor": "What effect did that reset have while you were doing it and afterward?",
+      "patient": "For a while, I knew what to do next. I was still tense, though, and I worked late anyway. I could not really tell whether it did much to the urge. It definitely did not feel as if the whole work problem was fixed."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "work_plan_home_trial",
+      "stage": "work_plan_home_trial",
+      "doctor": "What did you do when the late-night email reached you at home?",
+      "patient": "I read it and could feel myself getting boxed in by it. The ten-minute reset crossed my mind, but I was exhausted, and by then it sounded like more work. I did not sort out the due item or choose a next step. I left the email until the next regular work period."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "The daytime reset was completed and briefly clarified the next action, although it did not clearly reduce the pressure or urge and you still worked late. At home, the reset was not started because it had become an added demand, and you deferred the work instead. How well did the plan fit across those two occasions?",
+      "patient": "Using the real message was fine, and I liked not having a worksheet or daily log. It was manageable while I was already sitting at my desk. Late at night, it just felt like one more assignment. At least it did not push me into contacting my manager for no reason. Still, I did not notice much change in the overall pressure or the urge to smoke. I did some of it, but I am not convinced it helped enough."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "smoking_pathway_opportunities",
+      "stage": "smoking_pathway_opportunities",
+      "doctor": "Tell me about the times when cigarettes became accessible and the route-interruption plan could have come into play.",
+      "patient": "There were two times. A coworker headed outside to smoke at work and offered me a cigarette. Then, after the late email at home, I began thinking about going out to buy a pack."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "workplace_lapse_actions",
+      "stage": "workplace_lapse_actions",
+      "doctor": "What happened from the first moment you noticed the workplace situation?",
+      "patient": "I had the thought that I needed five minutes away, and I noticed the cigarettes with my coworker. I did not go somewhere else for a break. I also did not text my friend or step away before the offer. I took the cigarette and smoked outside with the coworker."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "lapse_chain_context",
+      "stage": "lapse_chain_context",
+      "doctor": "Please describe what led up to the offer and what you were experiencing at the time.",
+      "patient": "The workday had gone badly, and I was on a late shift. I had slept badly, missed lunch, and gotten behind on the project. Then another deadline message arrived when I was already wound tight. My jaw was clenched. I felt tired, frustrated, and restless, and I wanted to get away from the screen."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "lapse_chain_meaning_access_and_effect",
+      "stage": "lapse_chain_meaning_access_and_effect",
+      "doctor": "Walk me through what the cigarette meant in that moment and what changed after you smoked it.",
+      "patient": "It looked like five minutes when I would not have to stare at the project. I was not thinking, 'I am going back to smoking now.' I just wanted an exit. The cigarettes were already there, so I did not have to go buy a pack or make some big decision. I accepted one and smoked it. Being outside and away from the screen helped me loosen up for a few minutes. Then I went back to the same project, deadline, lack of sleep, and work stress. The wish to get away came back later."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "lapse_warning_signs",
+      "stage": "lapse_warning_signs",
+      "doctor": "What are the earliest signs you can see now that the situation was building?",
+      "patient": "I had slept poorly, skipped lunch, and stayed late. I was stuck alone with a work problem that did not have a clear next move. Then the message came in, and I ended up beside someone who was smoking. By that point, I was telling myself that one cigarette could simply be a break."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "post_lapse_status",
+      "stage": "post_lapse_status",
+      "doctor": "What happened with smoking after that cigarette?",
+      "patient": "Nothing else happened. I was scared it might unfold like the last time, but I did not buy a pack, and I did not smoke the following day."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "lapse_recovery_empathy",
+      "stage": "lapse_recovery_empathy",
+      "doctor": "You were exhausted, had missed lunch, were working late, and had a cigarette placed within easy reach. You smoked one, but then stopped the sequence before it became the several-day return to daily smoking that happened in the past. I would call this an isolated lapse rather than a return to your former pattern. How does that description sit with you?",
+      "patient": "That feels more accurate than saying I ruined everything. I was disappointed in myself, sure, but I did not want one cigarette to become my excuse to continue."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "same_day_lapse_response",
+      "stage": "same_day_lapse_response",
+      "doctor": "How did you respond during the rest of that day?",
+      "patient": "I decided it had to end with that cigarette. I left the smoking area, turned down any more, and did not buy a pack. Later, I texted my friend and said that I had smoked. I did not wait for a new quit date."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "lapse_response_appraisal",
+      "stage": "lapse_response_appraisal",
+      "doctor": "You completed the core same-day response, but it occurred after the cigarette and therefore could not prevent the lapse itself. We also cannot know with certainty what would have happened without it. How usable and helpful did that response feel?",
+      "patient": "It was straightforward. There was no log to fill out and no extra project."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "lapse_response_appraisal_followup_1",
+      "stage": "lapse_response_appraisal",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "Maybe it helped me stop before I bought a pack, but I cannot know that for sure. It came too late to stop the cigarette I had already smoked."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "home_purchase_sequence",
+      "stage": "home_purchase_sequence",
+      "doctor": "What unfolded when you considered buying cigarettes at home?",
+      "patient": "Another difficult work email arrived late after a night of bad sleep. I started talking myself into buying only one pack, and I put on my shoes. I did not remember the route plan until I was already headed toward the store."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "home_interruption_steps",
+      "stage": "home_interruption_steps",
+      "doctor": "Although you noticed the plan after the route had begun, you changed course before reaching the store. What did you do from that point?",
+      "patient": "I sent my friend a text while I was outside. They did not answer right away, and I did not stand there waiting. I turned around, went inside, and took a break without smoking. A walk that late did not seem safe or practical, so I stayed indoors. I never entered the store, and I did not buy a pack."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "home_interruption_effect_and_fit",
+      "stage": "home_interruption_effect_and_fit",
+      "doctor": "At home, the interruption began late, after your shoes were on, but you then changed the route, used the indoor backup, and avoided both store entry and a purchase. How did those actions affect the urge, the work problem, and the burden you felt?",
+      "patient": "I turned around, and I did not buy anything. Sending the text took the edge off a little, even though my friend had not answered. The break indoors did not make the urge vanish, and of course the deadline was still waiting. Eventually, I settled enough to leave the work for the next day. I needed the backup because waiting for a reply was not useful, and walking alone that late was a bad idea. The break itself felt restless, not calming. It was better at keeping me away from the store than at making me feel better."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "home_interruption_effect_and_fit_followup_1",
+      "stage": "home_interruption_effect_and_fit",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "At work, I did not step away before I accepted the cigarette."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "underlying_pressure_and_helpful_coping",
+      "stage": "underlying_pressure_and_helpful_coping",
+      "doctor": "What were you trying to get from leaving the work, and how did your usual ways of coping fit into that night?",
+      "patient": "I wanted a few minutes when I was not staring at an unfinished mess. I wanted my mind off work, and I wanted the next step to stop feeling impossible. I was tired and dealing with it alone. It was not mainly withdrawal, and it was not about judging myself as a person. The text helped during the store situation even without a quick answer. Walking has helped me before, but late at night it was not safe or practical. At work, the offer came before I gave myself time to do either thing."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "changes_and_uncertainty",
+      "stage": "changes_and_uncertainty",
+      "doctor": "What feels different since our last visit, and what are you still unsure about?",
+      "patient": "The biggest change is that I stopped after one cigarette instead of going out for a pack. The bad-sleep and work pattern has not changed much. I do not know if I can do the work reset when I am already worn out at home. I am also unsure whether I could get away from a workplace offer when it happens before I even notice myself bargaining."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "There was no return to daily smoking, no pack purchase, and no use of other nicotine. Current risk seems more connected with poor sleep, missed meals, demanding unfinished work, staying late, facing an unclear task alone, exposure to a smoking area, and immediate access through a coworker or nearby store. What would you correct or emphasize in that assessment?",
+      "patient": "The main thing I would underline is how little thinking I have left in me at home late at night. Going back through the email then feels like more work. Turning around kept me out of the store, but the indoor break did not take away the pressure. I believe stopping that same day helped me avoid buying a pack, even if I cannot be completely sure. And yes, this feels much more like needing to escape the work than dealing with ongoing withdrawal."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "scope_and_nonselected_approaches",
+      "stage": "scope_and_nonselected_approaches",
+      "doctor": "Poor sleep remains a contributor, but the information so far does not establish chronic insomnia, a persistent sleep disorder, or enough daytime impairment to make sleep treatment the primary focus today. We will continue to assess sleep separately rather than promise that improving sleep would cause smoking cessation. I am also not recommending a medication or nicotine product at this visit.",
+      "patient": "Yes, that is what I mean. I needed some way to get out of the work for a few minutes, especially when I was exhausted and could not see what to do next."
+    },
+    {
+      "exchange_id": "v2_e28",
+      "controller_key": "initial_revised_options_and_objection",
+      "stage": "initial_revised_options_and_objection",
+      "doctor": "Let’s keep the two situations separate. During work hours, use the actual message to identify one due item and one next step; contact someone only if a factual answer is truly needed. Once home and exhausted, leave the message for the next work period. For cigarette access, if you see a coworker head toward smoking or cigarettes become visible, move to a chosen nonsmoking place before the offer; at home, step away from the store route and take a ten-minute indoor break. A text to your friend is optional and needs no reply. What concerns you?",
+      "patient": "It still sounds like two plans I could turn into a whole project. I do not want to watch every little sign or record whether I completed each piece. The offer at work can happen before I catch what I am thinking. The indoor break at home was pretty restless, and I do not want to rely on my friend answering."
+    },
+    {
+      "exchange_id": "v2_e29",
+      "controller_key": "initial_revised_options_and_objection_followup_1",
+      "stage": "initial_revised_options_and_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I am not willing to explain myself to the coworker, either. I also do not want any required conversation with my manager."
+    },
+    {
+      "exchange_id": "v2_e30",
+      "controller_key": "material_revision_after_objection",
+      "stage": "material_revision_after_objection",
+      "doctor": "Those limits are reasonable, and the recommendation needs to change around them. There will be no log, worksheet, required manager contact, disclosure to the coworker, or dependence on your friend replying. You will not be asked to monitor every warning sign or perform every step perfectly. The work decision will occur only during an ordinary work period; when you are already exhausted at home, deferring the email will be the intended response rather than a failure to do more work. How does that plan sound to you?",
+      "patient": "That sounds more workable. I can try acting sooner and having something that still works when nobody answers. I still do not want a log, a manager conversation, or any explanation to the coworker."
+    },
+    {
+      "exchange_id": "v2_e31",
+      "controller_key": "accepted_work_plan",
+      "stage": "accepted_work_plan",
+      "doctor": "For the next seven days, the work part will use the actual deadline message, email, or calendar during ordinary work hours. If the process would extend your night, or you are already exhausted at home, leave the issue for the next ordinary work period. Next time, we will review whether it was usable and what got in the way.",
+      "patient": "I can give that a one-week try if the actual work happens during normal work time. I also need leaving it until the next day to count as the right move at night, not as me doing it wrong."
+    },
+    {
+      "exchange_id": "v2_e32",
+      "controller_key": "accepted_access_and_break_plan",
+      "stage": "accepted_access_and_break_plan",
+      "doctor": "The options discussed were a safe, available walk or indoor non-smoking break. Any involvement from your coworker and friend is optional. Next time, we will review what fit and what got in the way. How does that fit for you?",
+      "patient": "I can try it. I cannot promise I will notice every cue or feel okay during every urge. Seeing the coworker move or noticing my shoes gives me something more obvious to catch. I also like that I do not have to wait for my friend, walk late at night, or discuss it with the coworker."
+    },
+    {
+      "exchange_id": "v2_e33",
+      "controller_key": "lapse_contingency",
+      "stage": "lapse_contingency",
+      "doctor": "The same-day response will remain as a backup if another cigarette occurs. It is not the preventive treatment, and using it would not prove that the earlier plan worked. If you smoke, I will treat it as a lapse rather than evidence that the quit has ended. Stop that day, do not accept a second cigarette or buy a pack, and leave the smoking or purchase setting when it is safe. You may text your friend later or take a non-smoking break if one is available. Do not wait for a new quit date. If smoking begins to build over several days as it did before, contact the clinic promptly so we can revise the plan before daily smoking returns.",
+      "patient": "I want to keep that backup. I think stopping that day probably helped me avoid buying a pack last time. It did not stop the cigarette, though, and I cannot know for certain what would have happened without it."
+    },
+    {
+      "exchange_id": "v2_e34",
+      "controller_key": "bounded_trial_agreement",
+      "stage": "bounded_trial_agreement",
+      "doctor": "The revised preventive plan is therefore limited to a seven-day trial, while the same-day response remains available only if a cigarette occurs. There is no tracking task, mandatory manager conversation, coworker disclosure, late-night walk, required friend reply, or expectation of perfect completion. I will treat using only part of the plan or not using it as information about whether the plan fits, not as a grade. You are not promising that urges will stop, feel comfortable, or always be noticed early. You are also not promising guaranteed abstinence, better concentration, lower stress, or a relaxing indoor break.",
+      "patient": "I can try it for a week with those limits. I am not saying every urge will be manageable or that I will catch every cue. Acting on something visible and having a backup I can do alone both make more sense. I still do not want tracking or a required talk with my manager."
+    },
+    {
+      "exchange_id": "v2_e35",
+      "controller_key": "next_review",
+      "stage": "next_review",
+      "doctor": "At the next review, we will examine the work and smoking pathways separately. For smoking risk, we will review when urges appeared, the first cue you noticed, whether the break gave you time away from the screen, any workplace offer or smoking-area event, and any movement toward the store at home. We will note whether you acted before putting on your shoes or entering the store, whether a text helped without a reply, and whether any cigarette, pack purchase, or other nicotine use occurred. Does that review plan work for you?",
+      "patient": "All right. Keeping the work part separate from cigarette access makes sense to me. If something does not fit, we can change it instead of saying I simply did not work hard enough."
+    }
+  ],
+  "doctor_close": "We will continue to describe your current status as abstinent after one isolated lapse, while being honest that no plan can guarantee what happens next. The seven-day trial will show us what is worth keeping, what needs a different trigger or mechanism, and what remains uncertain.",
+  "patient_close": "Okay. I can try it for the week. I will work on stepping out of the sequence sooner, and I will not treat an urge or one cigarette as meaning the whole quit is over."
+}

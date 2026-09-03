@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_aceb6bced4b9c975",
+  "profile_id": "pt_aceb6bced4b9c975",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "interval_smoking_state",
+      "stage": "interval_smoking_state",
+      "doctor": "Bring me up to date on smoking, urges, and work since our last appointment.",
+      "patient": "I have not smoked since then, and I have not slipped back into my old routine. Before that earlier cigarette, I had gone almost a year without smoking. Work got rough twice, and both times I came close. I did not buy a pack or keep cigarettes around. Parts of the plan seemed useful in one situation, but not in the other, so I am still not sure how much they mattered."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "recent_high_risk_sequence",
+      "stage": "recent_high_risk_sequence",
+      "doctor": "Please take me through the latest time you nearly smoked, starting with what was happening at work.",
+      "patient": "It was late in the day, I was already behind, and then another change request arrived. I felt wound up and annoyed. Mostly, I wanted to get away from the screen. I had missed my usual break, and my coworker was outside smoking, so that familiar way out was right there. Before going anywhere, I used the work thread to ask which change needed to come first and what could wait."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "action_and_immediate_effect",
+      "stage": "action_and_immediate_effect",
+      "doctor": "You were under pressure, had missed a break, and could easily have followed the usual smoking route. What happened after you sent the question?",
+      "patient": "Nobody answered right away, so I picked one task and stopped trying to untangle everything at once. Later, when I could step away, I spent a few minutes in the hallway and then went back to that task. I did not smoke, nobody offered me a cigarette, and I did not buy a pack."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "action_and_immediate_effect_clarification_1",
+      "stage": "action_and_immediate_effect_clarification_1",
+      "doctor": "What conclusion would be premature from that experience?",
+      "patient": "The hallway got me away from the computer and made returning to one thing easier. It did not change the deadline or get rid of the extra work. I honestly cannot tell whether the urge changed or whether I just got the break I had wanted."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "patient_meaning_and_warning_points",
+      "stage": "patient_meaning_and_warning_points",
+      "doctor": "How do you understand what you were needing in that moment, including the first signs that the situation was becoming risky?",
+      "patient": "I needed a reason to stop working for a few minutes. I was behind, one more request had landed, and I had worked through my break. It felt like too much, and I wanted a quick exit. I do not connect it with feeling worthless, punishing myself, or trying to prove something."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "patient_meaning_and_warning_points_clarification_1",
+      "stage": "patient_meaning_and_warning_points_clarification_1",
+      "doctor": "What did that setting provide that the alternative did not?",
+      "patient": "I still do not see some hidden explanation underneath it. The warning signs were staying late, missing the break, spotting my coworker outside, and wanting to get away from the computer."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "coping_used_and_not_used",
+      "stage": "coping_used_and_not_used",
+      "doctor": "What did you actually use to get through that situation?",
+      "patient": "I asked the priority question, chose one task when no answer came, and used the hallway later. I did not have time to walk, and I did not contact my partner. It also mattered that I did not have cigarettes or a pack sitting nearby."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "craving_functioning_and_uncertainty",
+      "stage": "craving_functioning_and_uncertainty",
+      "doctor": "How have you been feeling and functioning from day to day?",
+      "patient": "The urges still show up on most days, usually when work is unfinished or the day is nearly over. They run for about five minutes. They distract me, but I can manage them. During the worst work stretches, I get edgy."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "craving_functioning_and_uncertainty_clarification_1",
+      "stage": "craving_functioning_and_uncertainty_clarification_1",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "I cannot separate work stress from not smoking, and it may be both. Sleep and appetite are the same. My focus is generally okay unless the pressure at work is high. I am still handling my normal responsibilities at work and at home."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "safety",
+      "stage": "safety",
+      "doctor": "Have you noticed any physical or emotional safety concerns since we last met?",
+      "patient": "My chest felt tight once for a short time, and it seemed tied to stress. It was not severe and did not last. There was no severe pain, trouble breathing, fainting, or anything else alarming. I have not felt unsafe or had thoughts of harming myself."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "substance_and_medication_history",
+      "stage": "substance_and_medication_history",
+      "doctor": "I want to update the current substance picture and confirm your previous experience with quitting aids, without recommending medication today. What is the current history?",
+      "patient": "Since our last visit, I have not smoked or used vaping, chewing tobacco, nicotine pouches, alcohol, or other substances. I have not taken any quitting medication either. Cigarettes were the only tobacco product I used. Years ago, during a quit attempt, I tried nicotine gum for one day. I did not like the taste, and it made me mildly queasy."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "substance_and_medication_history_clarification_1",
+      "stage": "substance_and_medication_history_clarification_1",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "One day was too short for me to know whether it helped or whether more effects would have shown up. I have never used a nicotine patch or lozenge, and I have never taken varenicline or bupropion. Before the long smoke-free stretch, I usually smoked about five cigarettes a day, and I did not wake up needing one."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Tell me how the work-priority and non-smoking-break plan fit the opportunities that came up.",
+      "patient": "Several extra change requests came in. In the situation we just discussed, I asked the question once. No answer came, so I settled on one task, used the next available hallway break, and then returned to the task. On a different high-pressure day, I was rushing too much."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "work_plan_review_clarification_1",
+      "stage": "work_plan_review_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I just kept working and did not ask the question or step away first. I did not make lists or use a worksheet, diary, app, or separate calendar reminder. I never took on the older version with every demand written down, a whole routine, and a formal break setup. That felt like extra work."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "What difference did those actions make when you used them, and what got in the way on the other day?",
+      "patient": "The question made the next task clearer the first time. The hallway gave me room to breathe, although I do not know if the urge itself dropped. The work pressure did not go away. On the faster day, asking the question and finding a pause felt like two extra jobs, so I skipped both."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "work_plan_appraisal_clarification_1",
+      "stage": "work_plan_appraisal_clarification_1",
+      "doctor": "When that opportunity arose, which steps were usable and which were not?",
+      "patient": "I still did not smoke or buy cigarettes, but I cannot say the plan was the whole reason. It was easier to use when I had a little room and the hallway was open to me. When everything sped up, it did not come to mind easily."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "coworker_route_plan_review_and_appraisal",
+      "stage": "coworker_route_plan_review_and_appraisal",
+      "doctor": "How did the plan involving your coworker, the smoking route, and pack access play out?",
+      "patient": "I saw my coworker smoking outside once, but there was no offer. I headed for the hallway instead of the smoking area and stayed there for a few minutes. Walking was not practical, and I did not message my partner."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "coworker_route_plan_review_and_appraisal_clarification_1",
+      "stage": "coworker_route_plan_review_and_appraisal_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "I neither bought nor kept a pack. The hallway gave me a short pause and stopped me from drifting outside automatically, but I cannot say whether I wanted a cigarette less afterward. I did not smoke, and there was no string of cigarettes."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "coworker_route_plan_review_and_appraisal_clarification_2",
+      "stage": "coworker_route_plan_review_and_appraisal_clarification_2",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "On a separate hard day, an urge came after work, but my coworker and the usual route were not around. I never got to see how moving away would work in that setting. I still do not want a prepared refusal, mandatory walks, routine partner messages, or anyone watching me. Those ideas feel awkward and burdensome."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "current_risk_and_label_uncertainty",
+      "stage": "current_risk_and_label_uncertainty",
+      "doctor": "As you look ahead, where do you still feel uncertain or at risk?",
+      "patient": "The same work problems are still there: changing requests, unclear priorities, deadlines, unfinished tasks, late days, and missed breaks. My coworker is easy to reach, and the old smoking route is familiar. I do not know what I would do if I were offered a cigarette directly."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "current_risk_and_label_uncertainty_clarification_1",
+      "stage": "current_risk_and_label_uncertainty_clarification_1",
+      "doctor": "What happened next with smoking or access to cigarettes?",
+      "patient": "I might accept it, and I cannot be sure I would stay away from buying a pack or that one cigarette would end there. I understand what people mean by lapse and relapse, but I am not ready to choose a label. I am glad I have not smoked again, but I do not assume I am in the clear."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "formulation_correction",
+      "stage": "formulation_correction",
+      "doctor": "Here is my clinical reading of what happened. You have remained smoke-free throughout this interval and have neither bought nor kept a pack. The narrowed work sequence was completed in one high-risk episode: you asked the question, selected one task when no answer came, took a permitted hallway pause, and returned to the task. On the faster workday, that sequence was not initiated. The route-interruption step was carried out once when you saw your coworker smoking, although there was no direct offer. The after-work urge did not include the coworker or route, so it did not evaluate that specific trigger. In the episodes where the steps were used, they improved task clarity or provided a real pause. We still cannot tell whether they reduced craving or caused the no-smoking outcome. The main pattern continues to be work overload, a missed pause, and smoking as quick permission to step away, rather than a deeper issue involving worth or punishment. Your edginess could reflect work stress, withdrawal, or both. What needs correcting in that formulation?",
+      "patient": "Most of that fits. The steps were useful when I had enough room and somewhere indoors to go. They did not fix the pressure at work, and I cannot count on them to keep me from smoking. Getting a brief break is still the main thing for me. I do not see a deeper reason behind it. I also want to leave the name for the earlier cigarette unsettled."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "bounded_options_and_patient_objection",
+      "stage": "bounded_options_and_patient_objection",
+      "doctor": "The evidence points to one linked mechanism: work pressure creates a need for a legitimate pause, and the coworker or smoking route can provide fast access to one. I recommend a single time-limited response with two entry points rather than bringing back the broader routines you rejected. At the first relevant added request on a high-risk day, ask once which change comes first and what can wait. If no answer arrives promptly, choose one immediate task. Take a non-smoking pause only if an ordinary permitted opening appears; do not schedule, record, or make up a break. If the coworker is smoking, an offer occurs, you feel pulled toward the smoking or purchase route, or you think about buying cigarettes, turn away before getting caught in a long decision and use whatever non-smoking place is available. Walking remains optional. If no suitable place exists, create whatever safe distance is practical and avoid the purchase route. No prepared speech, monitoring, or routine partner contact is required. If possible, remain away during the usual five-minute urge period, but the time is not a performance standard. Continue not to buy or keep a pack. If you smoke a cigarette, stop there and return to not smoking that day. This recommendation is not expected to remove work stress, end every urge, or guarantee abstinence. How does it land with you?",
+      "patient": "It still feels like two plans dressed up as one. I am also not sure one cigarette calls for this much structure when I did not go back to regular smoking. When work is moving fastest, I may not remember the question or have anywhere to step away. A direct offer could be awkward too. I do not want the whole thing to become a work project or a test that I can fail."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Your concern matches the implementation evidence. The steps worked only when there was enough time and a usable place, so adding demands during the busiest moments would reproduce the overload. I am narrowing the recommendation rather than asking you to try harder. For work, use only the first relevant priority question and select one task if no answer comes. A pause is optional unless a normal, permitted opening is genuinely available; there is no scheduled or make-up break. When the coworker, an offer, the smoking route, or the purchase route appears, make one physical turn away if feasible. Use a non-smoking place if one is available. If it is not, create safe separation and stay away from buying cigarettes. Walking, partner contact, confrontation, and formal refusal wording remain unnecessary. I recommend retaining the no-pack boundary and the same-day return to not smoking because those steps directly address your concern about a cigarette growing into pack access and repeated smoking. A missed opportunity will be treated as information about timing and fit, not as failure. Are you willing to try this narrower version for about two weeks?",
+      "patient": "I can try the question at the first request that really matters, but I will not use it for every change. If there is no real chance for a break, I am not going to force one. I can turn away and use an indoor non-smoking place when my coworker or that route shows up, as long as it is actually possible."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_1",
+      "stage": "material_revision_and_limited_acceptance_clarification_1",
+      "doctor": "Which part of that result can you not confidently explain?",
+      "patient": "I do not know what I will do if someone puts a cigarette right in front of me, and I am not promising never to smoke again. I can agree not to buy or keep a pack. If I do smoke one, I will try to stop there and go back to not smoking that day."
+    }
+  ],
+  "doctor_close": "This keeps the next two weeks within the boundaries you set. You do not have to decide whether the earlier cigarette was a lapse, a relapse, or something else. The work response is limited to one priority question at the first relevant added demand and choosing one next task if no answer comes. A non-smoking pause happens only when work rules and the workload allow it. The access response is one feasible turn away when the coworker, a direct offer, the smoking route, or the purchase route appears. There will be no tracking, partner monitoring, prepared refusal, required walking, permanent quit promise, or demand for a perfect record. An unavailable place, missed break, or missed action will give us information about access, timing, and fit rather than resistance or failure. If a cigarette occurs, the agreed recovery step is to stop at that cigarette, avoid buying a pack, and return to not smoking the same day. At follow-up, we will review the work-pressure sequence separately from the access sequence. We will examine whether the priority question clarified the next task without adding strain, whether a permitted pause was available, what happened around the coworker or purchase route, whether turning away created a useful pause without conflict or unwanted attention, whether any pack was bought or kept, and whether any cigarette remained isolated or led to repeated smoking. We will also review work pressure, urges, smoking, and functioning separately. If chest tightness becomes new, severe, persistent, or occurs with severe pain, trouble breathing, fainting, or another alarming symptom, seek prompt medical assessment. We will meet in about two weeks, or sooner if smoking becomes repeated, urges grow much stronger, work or home functioning worsens, or a safety concern develops.",
+  "patient_close": "That stays within what I can tolerate. I will try the two small responses without keeping records or choosing a final label, and we can change them after we see what actually happens."
+}

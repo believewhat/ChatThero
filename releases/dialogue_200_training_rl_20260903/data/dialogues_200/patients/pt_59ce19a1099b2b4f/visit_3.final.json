@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_59ce19a1099b2b4f",
+  "profile_id": "pt_59ce19a1099b2b4f",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "Tell me how smoking and the two-day work try went after our last appointment.",
+      "patient": "I followed it on both workdays. It helped some, although it took effort. A few days after that, I made it four days without smoking. Then I had a cigarette during a rough day at work, and now I am smoking again."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Walk me through your current smoking pattern.",
+      "patient": "I am back to smoking every day, usually around 24 or 25 cigarettes. A stressful workday can push it closer to 28. The first one is generally within 10 to 15 minutes after I wake up. Cigarettes are the only tobacco product I use, and I am not using nicotine gum, patches, or anything else containing nicotine."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "smoke_free_interval_and_withdrawal",
+      "stage": "smoke_free_interval_and_withdrawal",
+      "doctor": "Going four days without smoking while work was demanding took substantial effort. What did you notice during those days and when you postpone a cigarette now?",
+      "patient": "Those first two days were pretty bad. The cravings were strong, and I was irritable, jumpy, restless, and wound up. I kept looking at the time, and cigarettes stayed in my head. I could do my job, but once the craving got loud, I would read the same thing again and start wondering when I could get away for a break. My shoulders tighten too. My appetite has not changed much, though I snack a bit more. By the fourth day, the pressure at work was building again."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "sleep_energy_review",
+      "stage": "sleep_energy_review",
+      "doctor": "What have you noticed about your sleep and energy lately?",
+      "patient": "I get about six hours, and it does not feel very restful. It was especially poor around the deadline. I honestly cannot tell whether the smoking, the stress, or something else is behind it. By late afternoon I am worn out, and work is harder to deal with then."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "functioning_safety_and_physical_review",
+      "stage": "functioning_safety_and_physical_review",
+      "doctor": "Please tell me how you have been functioning and whether anything concerning has happened physically or with safety.",
+      "patient": "I am still getting through work and taking care of things at home. Smoking breaks up my day, adds extra breaks, and sometimes makes me put work off, but I am still functioning. I have not felt out of control. I have not thought about hurting myself or anybody else, and nothing unsafe has happened while I was driving. I have not noticed a new physical symptom, but I have not really been watching closely. I still want a more complete medical and physical review."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "work_plan_use",
+      "stage": "work_plan_use",
+      "doctor": "Let us examine the work portion by itself. What happened when you had a chance to use it on those two days?",
+      "patient": "I had the morning opening on both days, and I got properly stuck once each day. The first day, I also caught myself watching the clock and talking myself toward a cigarette. Both mornings I marked one important result in the queue I already use and picked one next step I could actually see. After about ten minutes of being stuck on day one, I wrote down the question I could not answer and moved to a higher-priority task that did not need my manager. On day two, I used the single-next-step idea once and then switched tasks."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "work_plan_use_followup_1",
+      "stage": "work_plan_use",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "I did not repeat it after another stuck point, and I never brought my manager into it."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "work_plan_effects_and_appraisal",
+      "stage": "work_plan_effects_and_appraisal",
+      "doctor": "How did using the work step affect you and the rest of the workday?",
+      "patient": "Both times, I quit staring at the same task sooner. I put off a little less work so I could smoke, but I still smoked and the pressure was still there. I did not keep an exact count. My best guess is that I had one or two fewer of those automatic work cigarettes on each of those days. It took some effort when I was tired, but it was manageable and did not feel like an entirely new planning system. Writing down the blocker felt a little forced sometimes, though it did not cause any trouble at work. Earlier was better."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "work_plan_effects_and_appraisal_followup_1",
+      "stage": "work_plan_effects_and_appraisal",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "It gave me permission to quit pushing at one stuck task, which helped a bit. It did not take away the craving or get me to stop smoking. So, a small improvement, not some magic fix. I was glad it did not turn into homework or a judgment about how productive I was."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "break_access_plan_use",
+      "stage": "break_access_plan_use",
+      "doctor": "Now I want to review the cigarette-access and break portion separately. Tell me what you were able to do.",
+      "patient": "There is a closed drawer at work that I already have permission to use. I made sure of that before the first day. Both mornings, I took the pack out of my coat and put it in that drawer before starting work. I also took the planned break before the usual late-afternoon buildup on both days. On day two, my shoulders tightened earlier, so I used the planned break at that point instead of taking an extra one. I sat somewhere away from the screen and the smoking area for about five minutes, just as an ordinary break. I did not take work with me."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "break_access_plan_use_followup_1",
+      "stage": "break_access_plan_use",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "I let the craving be there, went back, and then chose whether I was going to smoke. I did not do the old seven-minute walking route because we had dropped that."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "break_access_effects_and_burden",
+      "stage": "break_access_effects_and_burden",
+      "doctor": "What did you notice from using the drawer and taking the planned break?",
+      "patient": "The drawer made me stop for a moment instead of reaching straight into my coat. One day, I waited several minutes after the break before having a cigarette. The other day, I smoked once the break was over. Getting away from the screen was real, and I felt a little less desperate to escape. The craving stayed, though, and I still smoked. My work-break cigarettes felt somewhat less automatic. The break felt allowed because it was a normal permitted break, especially the first day."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "break_access_effects_and_burden_followup_1",
+      "stage": "break_access_effects_and_burden",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "On the second day I was a bit awkward about it and wondered if people thought I was hiding, but nobody complained and it caused no problem. I could tolerate it, but it was not easy. I would not want it made into a strict assignment. What mattered was actually getting a pause instead of dressing up more work as a break."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "break_access_interpretation",
+      "stage": "break_access_interpretation",
+      "doctor": "You completed the access and pause steps, and they changed part of the sequence without preventing every cigarette. How significant did that change feel to you?",
+      "patient": "It was noticeable, just not huge. I had to interrupt the usual grab from my coat, and I got a proper pause. The craving was still strong. Once the deadline pressure climbed, I smoked anyway. I would keep the small difference in mind, but I would not expect this by itself to be enough."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "lapse_recovery_review",
+      "stage": "lapse_recovery_review",
+      "doctor": "Let us consider the written recovery plan on its own. What did you do after the cigarette that ended the four smoke-free days?",
+      "patient": "It happened late on a hard workday. Afterward, I took out the card and told myself it was one cigarette after four days without smoking, not a reason to throw everything away. I did not buy a pack that night. I left the smoking area and looked back at the poor sleep, the deadline, and how easy the cigarette was to get. Later that same day, I went back to the short work step and the break step. I thought it through that evening and again the next day. I did not message my friend because I did not want that to become somebody checking up on me."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "lapse_recovery_review_followup_1",
+      "stage": "lapse_recovery_review",
+      "doctor": "And after that?",
+      "patient": "I used the card for what happened, then put it away rather than turning it into a daily thing."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "lapse_recovery_effect",
+      "stage": "lapse_recovery_effect",
+      "doctor": "Where did the card help, and what was it unable to prevent?",
+      "patient": "It kept me from going straight out to buy a pack, and I did not tell myself I had to wait for Monday. That part helped. But I did not stay smoke-free. I had another cigarette the next morning, and within a couple of days I was back to smoking every day. It slowed down what happened right then, but it did not stop the rest."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "The single cigarette after four smoke-free days is best described as a lapse or slip, while the return to regular smoking over the following days is a relapse. Calling them differently does not make the cigarette safe, but it prevents one cigarette from erasing what happened during those four days. How does that distinction fit your experience?",
+      "patient": "It fits. There was the one cigarette first, and then over the next few days I went back to my usual smoking. The card stopped me from buying a pack immediately, even though I still started smoking again. My first reaction was that I had ruined everything. Later, I could see that the one cigarette did not have to mean it was ruined forever."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "recent_lapse_chain",
+      "stage": "recent_lapse_chain",
+      "doctor": "Even though the smoke-free period ended, you interrupted the immediate move toward buying a pack. Please take me through what happened around that first cigarette.",
+      "patient": "It was late afternoon, and I was sitting at my desk. Another message came in about the backlog. I had already been reading the same part of a task over and over, and the deadline was getting closer. The pack was in the allowed drawer rather than my coat, and I had taken the ordinary break earlier. Then my shoulders tightened. I was restless, annoyed, and wanting a cigarette more and more."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "recent_lapse_chain_followup_1",
+      "stage": "recent_lapse_chain",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I kept checking the clock and thinking, \"I need five minutes out of here\" and \"I cannot focus like this.\" I still do not know whether the pressure at work started it or the craving did. Each one seemed to make the other worse. I wanted away from the screen, and smoking felt like a break I was allowed to take. Nicotine was part of it, but I also wanted a few minutes without the pressure. I knew exactly where the pack was, so I went to the drawer. Nobody offered me a cigarette. I took one outside and smoked all of it."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "recent_lapse_chain_followup_2",
+      "stage": "recent_lapse_chain",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "For a few minutes, the craving eased and I felt less wound up. I was away from the screen and could go back to my desk. Still, the deadline, backlog, stuck task, and work problem had not changed. I started watching the clock again, thinking about one more cigarette, and telling myself I had already messed everything up. The card helped me catch those thoughts, but I smoked again the following morning."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "supports_and_prior_attempts",
+      "stage": "supports_and_prior_attempts",
+      "doctor": "You noticed the warning signs and interrupted part of the escalation during a very difficult sequence. What has helped during smoke-free periods, including your shorter attempts?",
+      "patient": "Not keeping cigarettes in the house helped a little. A walk after dinner could settle me for a while, but it did nothing for the work situation. I did not text my friend during those four days. At work, the short task step and the proper break were somewhat useful, although I still had to sit with most of the craving. I have tried several other times and lasted a day or two. Usually those first days were rough. I craved cigarettes, got irritable and jumpy, and slept worse."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "supports_and_prior_attempts_followup_1",
+      "stage": "supports_and_prior_attempts",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I could keep working, but I was always looking at the clock and thinking about smoking. I do not remember my appetite changing much."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "cessation_aid_history",
+      "stage": "cessation_aid_history",
+      "doctor": "For the history, please describe your prior experiences with the nicotine patch and nicotine gum, as well as whether you ever began varenicline or bupropion.",
+      "patient": "I tried the patch once for around four days. The cravings were still strong, and I stopped after getting red, itchy skin where the patch sat. Years ago, I used nicotine gum for about two days. At first I chewed it the way I would chew ordinary gum. The taste was awful, my jaw became sore, and I had mild nausea. I could not tell if it helped. I have never started varenicline or bupropion. I also have not tried the patch or gum again."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "underlying_pressure_and_break_function",
+      "stage": "underlying_pressure_and_break_function",
+      "doctor": "When the work pressure and craving were building together, what were you hoping the cigarette or break would give you?",
+      "patient": "Mostly, I wanted to get away from sitting stuck at the screen while the deadline closed in. I needed the pressure to let up for a few minutes. The break had to feel real and allowed, not like a productivity trick. The craving made it feel much more urgent. I do not see this as me being weak or a failure as a person, and I do not want us searching for some deep explanation that is not there."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "patient_correction",
+      "stage": "patient_correction",
+      "doctor": "Before I organize what we have learned, what have I missed or misunderstood about what happened?",
+      "patient": "The biggest thing is that I did use both plans this time, even though neither one was easy. They helped a little, but they did not quiet the craving or stop me from smoking. Also, the break is important on its own. I do not want one cigarette turned into a judgment about me, and I do not want being back to smoking to mean the whole try was useless."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "assessment_formulation",
+      "stage": "assessment_formulation",
+      "doctor": "There is also a learned work pattern: a blocked task and an approaching deadline combine with late-day fatigue, and poor sleep may increase your vulnerability. We still cannot say whether work pressure or craving usually begins the sequence. You fully used the agreed work and access-and-break plans. What would you change in that summary?",
+      "patient": "That is mostly right. I would put even more weight on the break. It is a major reason I reach for a cigarette, not just something added to the craving. Both plans were manageable, but they still took work. The little bit they helped matters, even though they did not solve things. I also still cannot say whether the job pressure starts first or the craving does. Other than that, yes."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "planning_transition_and_objection",
+      "stage": "planning_transition_and_objection",
+      "doctor": "Based on what happened, I recommend retaining the early, brief use of your existing work queue while stopping the old movement route and any requirement to turn your seated break into homework. I also recommend a separate two-morning access test around coffee, when your first cigarette is usually very early. The work part is intended to reduce the time you remain trapped at a blocked task before craving is loud. What concerns come up when you hear that recommendation?",
+      "patient": "The work part could help me stop staring at a task, but once I badly want a cigarette, I doubt it will change much. Moving the cigarettes before morning coffee also sounds like one more thing I have to remember, and it does not really address what happens late in the workday. The drawer and the break only made a small difference. I am not willing to track every cigarette, follow a long set of steps, or say I will quit during this."
+    },
+    {
+      "exchange_id": "v3_e29",
+      "controller_key": "material_revision_and_final_plan",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. For two workdays, use the existing queue to mark one important result and one independent fallback task. On two mornings, move the cigarettes away from coffee the night before only if a safe private place exists. Neither step is a quit promise. How does this sound?",
+      "patient": "I can try the shorter work step for two days and move the cigarettes on two mornings if I find a safe closed place. I can try the agreed step, but I may still smoke. The effect on the craving is still an open question."
+    }
+  ],
+  "doctor_close": "For two workdays, you will use the shortened queue step at the beginning of the day and no more than once after genuine stuckness. For two mornings, you will change cigarette access only if a safe, private, acceptable closed location already exists; otherwise, you will leave things as they are rather than improvise. We will also continue reviewing sleep, physical health, and medical history. At follow-up, we will discuss each part separately, including task stuckness, the need for a genuine break, access, first-cigarette timing, craving, burden, and smoking.",
+  "patient_close": "That works for me. I will try the brief work step and see whether I have an acceptable place for the cigarettes before the two mornings. I do not want any of this treated like a promise, but I can come back and tell you how it went."
+}

@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_21f22e1e9331beb6",
+  "profile_id": "pt_21f22e1e9331beb6",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Bring me up to date on your smoking since our last appointment.",
+      "exchange_id": "v4_e01",
+      "patient": "There has not been much change. I smoke every day, usually around ten cigarettes, although some days it is twelve. I smoked about forty-five minutes ago. The first cigarette is generally within thirty minutes of waking, and it can be sooner on a workday. No. Cigarettes are the only tobacco product I use.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "Describe what you experience after two or three hours without a cigarette and how it affects your day.",
+      "exchange_id": "v4_e02",
+      "patient": "By then the craving feels pretty sharp. My jaw tightens, I get fidgety, and I can be snappy with people. I start looking at the time a lot too. Otherwise, I am sleeping and eating normally, my concentration is mostly fine, and I am getting my work done. It mainly gets in the way because I arrange my breaks around smoking.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have the frustration or irritability raised any safety concerns for you or anyone else?",
+      "exchange_id": "v4_e03",
+      "patient": "No. I get annoyed, but I do not feel unsafe or as if I am losing control. I have not thought about hurting myself or anybody else.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "goal_and_boundaries",
+      "doctor": "What matters most for us to work toward at this point?",
+      "exchange_id": "v4_e04",
+      "patient": "I want to feel more in charge of it, and I do not want the smoking to keep creeping up. I am not saying I will quit right away. I am also not setting a date or calling this an official quit attempt.",
+      "stage": "goal_and_boundaries"
+    },
+    {
+      "controller_key": "movement_plan_review",
+      "doctor": "Tell me how the movement plan went when an ordinary, safe work transition came up.",
+      "exchange_id": "v4_e05",
+      "patient": "I did it once. A meeting had been pushed back, there was a stack of email, and I noticed my jaw was tense and that I kept checking the time. I was getting up for water anyway, so I did not have to invent a break. I kept the pack in my jacket and walked for about two minutes with nothing in my hands through an area where smoking was not allowed. I paid attention to where I was walking and what I could see. I let my jaw and shoulders ease on their own, went back to the same task, and worked on it for about ten minutes.",
+      "stage": "movement_plan_review"
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "movement_plan_review_followup_1",
+      "stage": "movement_plan_review",
+      "doctor": "What happened with smoking after that?",
+      "patient": "After that, I made the decision about smoking."
+    },
+    {
+      "controller_key": "movement_plan_outcome",
+      "doctor": "You used the full sequence during a real transition and returned to your task. What did you notice through the rest of that episode?",
+      "exchange_id": "v4_e07",
+      "patient": "I was a little less wound up, and going back to the task was possible. The craving did not go away, though. I smoked afterward. I do not think it changed the timing by much, and my smoking stayed about the same afterward and later in the day.",
+      "stage": "movement_plan_outcome"
+    },
+    {
+      "controller_key": "movement_plan_burden",
+      "doctor": "How workable did the movement sequence feel in practice?",
+      "exchange_id": "v4_e08",
+      "patient": "It was safe, and it did not seem to make the craving worse. Still, I had to remember it and work it into what I was doing, so it was not completely easy. I could tolerate doing it once, but I would not want to use it every time I wanted a cigarette. It took the edge off a little, but it was not the answer.",
+      "stage": "movement_plan_burden"
+    },
+    {
+      "controller_key": "morning_plan_review",
+      "doctor": "Tell me what occurred with the morning plan that left the pack in its usual place.",
+      "exchange_id": "v4_e09",
+      "patient": "I used it on one morning. I caught myself making that first reach, left the pack where it normally sits, and walked out of the bedroom. Then I got dressed, which I would have done anyway, before deciding about the cigarette.",
+      "stage": "morning_plan_review"
+    },
+    {
+      "controller_key": "morning_plan_outcome",
+      "doctor": "How did that morning and the remainder of the day unfold?",
+      "exchange_id": "v4_e10",
+      "patient": "I smoked after I got dressed. The reach seemed a little less automatic, although maybe I just noticed it more clearly. The cigarette was still at roughly the usual time. I was not thinking about cigarettes any more than normal, and the rest of the day, including how much I smoked, was about the same.",
+      "stage": "morning_plan_outcome"
+    },
+    {
+      "controller_key": "morning_plan_burden",
+      "doctor": "What was your overall experience of using that morning sequence?",
+      "exchange_id": "v4_e11",
+      "patient": "It made a slight difference, but it did not solve much. I liked not having to move the pack, hunt for it, or write anything down. It was manageable, though not effortless. I do not want to prepare for it ahead of time or turn it into something I do every day.",
+      "stage": "morning_plan_burden"
+    },
+    {
+      "controller_key": "prior_plan_context",
+      "doctor": "Looking back at the older work-start and lobby plans, what stands out as worth remembering?",
+      "exchange_id": "v4_e12",
+      "patient": "The work-start one made me a bit less scattered on one morning, but my craving and smoking did not change. I do not want that turned into a daily tracking system. With the lobby plan, I sometimes waited a little longer and did not reach straight into my jacket, but the craving returned and I smoked normally later.",
+      "stage": "prior_plan_context"
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "prior_plan_context_followup_1",
+      "stage": "prior_plan_context",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not want those results blamed on me, and I do not want either plan repeated in the same form."
+    },
+    {
+      "controller_key": "concrete_recent_smoking_chain",
+      "doctor": "Take me through a recent cigarette from the first warning sign up to the point when you chose to smoke.",
+      "exchange_id": "v4_e14",
+      "patient": "One afternoon at work, it had been a few hours since my last cigarette. My jaw felt tight, I kept moving around in my chair, and I was watching the clock. A meeting had been delayed, and I had a pile of email waiting. I felt trapped at the desk and wanted to get outside. Mostly, though, the craving was pressing on me. My pack was right there in my jacket. Nobody offered me a cigarette.",
+      "stage": "concrete_recent_smoking_chain"
+    },
+    {
+      "controller_key": "access_and_function",
+      "doctor": "What were you expecting the cigarette to provide at that point?",
+      "exchange_id": "v4_e15",
+      "patient": "I do not remember thinking through much. It just seemed like the fastest way to settle the physical craving and get ten minutes away from the desk. I took a cigarette from the pack, went outside, and smoked.",
+      "stage": "access_and_function"
+    },
+    {
+      "controller_key": "immediate_effect_and_remaining_problem",
+      "doctor": "What was different after you smoked, and what remained unchanged?",
+      "exchange_id": "v4_e16",
+      "patient": "For a while, the craving and the restlessness eased, and I did not feel so wound up. Being outside helped as well. I still cannot separate how much came from the nicotine and how much came from getting a break. The email, the deadline, and the tired feeling were all waiting when I returned. My usual smoking pattern did not change either.",
+      "stage": "immediate_effect_and_remaining_problem"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "The best-supported explanation remains a physical craving and arousal cycle, not an undiscovered psychological cause. Pressure, fatigue, and feeling confined at your desk amplify that buildup, while immediate access to the pack and the chance to leave work make smoking easier. A cigarette briefly reduces the discomfort and provides a genuine break, but it does not alter the workload, tiredness, or broader smoking pattern. What, if anything, needs correcting in that summary?",
+      "exchange_id": "v4_e17",
+      "patient": "That is close. The craving is still the biggest part for me. Work pressure and being tired make it harder, but I do not see them as the real reason I smoke. Each plan helped a little in its own way, but neither fixed the problem. I prefer something simple that fits into what I am already doing. I also still cannot tell whether the nicotine or leaving the desk gives me more relief.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "planning_work_option_initial",
+      "doctor": "Because the movement sequence eased the wound-up feeling without clearly changing smoking, I recommend shifting the next work test toward the boxed-in part of the episode rather than asking you to monitor your body again. My initial version would use the calendar you already have to mark one finite work stopping point in advance on a single workday when a delayed meeting or heavy email load is likely. There would be no abstinence requirement. How does that recommendation strike you?",
+      "exchange_id": "v4_e18",
+      "patient": "I do not like having to choose it ahead of time or put it on the calendar. That starts sounding like more administration when I am already overloaded. I also do not want a work plan turned into an explanation of why I smoke.",
+      "stage": "planning_work_option_initial"
+    },
+    {
+      "controller_key": "planning_work_option_revision",
+      "doctor": "That concern makes sense, especially because the earlier calendar plan already felt like extra administration and did not change your smoking. I am removing all advance planning and any calendar step. The revised recommendation is one use during a naturally occurring episode in the next two weeks when a delayed meeting or an email pile brings on the familiar boxed-in feeling and early physical warning signs. How does this revision fit for you?",
+      "exchange_id": "v4_e19",
+      "patient": "I could do that once if the endpoint is obvious and it does not create more paperwork in my head. I do not want it used as some deeper story about my smoking. I might still smoke afterward. That is outside the plan I am willing to try.",
+      "stage": "planning_work_option_revision"
+    },
+    {
+      "controller_key": "planning_morning_option_initial",
+      "doctor": "For the morning, I recommend one practical use over the next two weeks that keeps the pack and your routine exactly where they are. When the first urge or reach occurs, you would leave the pack alone and continue one getting-ready step that you already perform. There would be no storage change, record, app, device, daily practice, required delay, abstinence rule, or involvement from anyone else. What concern comes up for you about this version?",
+      "exchange_id": "v4_e20",
+      "patient": "It still sounds a bit like I am supposed to watch the craving or repeat something to myself. I do not want that. I also do not want daily practice, tracking, or pressure to skip the cigarette afterward.",
+      "stage": "planning_morning_option_initial"
+    },
+    {
+      "controller_key": "planning_morning_option_revision",
+      "doctor": "You are drawing a firm line against body-checking, mental rehearsal, and concealed pressure not to smoke. I will make that explicit: you do not label the urge, examine any sensation, repeat a phrase, or check whether the craving is changing. Stop if it feels like monitoring, increases cigarette thoughts, causes rushing or lateness risk, becomes unsafe or impractical, or adds burden. How does the narrower version sit with you?",
+      "exchange_id": "v4_e21",
+      "patient": "I can try it once if it stays that ordinary and does not make me search or rush. For now I am only trying the small step, and I may still smoke. I can tell you what happened even if I smoke.",
+      "stage": "planning_morning_option_revision"
+    },
+    {
+      "controller_key": "limited_acceptance_and_review_boundaries",
+      "doctor": "Our agreement is therefore limited to one use of the single-endpoint work plan during a naturally occurring delayed-meeting or email episode and one use of the revised routine plan on a practical workday morning. If no suitable opportunity occurs, you do not use a plan, you become more aware of cigarettes, the burden is too high, or smoking remains unchanged, I will treat that as information about fit rather than resistance or failure. Does that accurately define what you are willing to accept?",
+      "exchange_id": "v4_e22",
+      "patient": "Yes. I am willing to give each one a single practical try within those limits. My goal is still to have more control and keep the smoking from increasing. I am not making a promise to quit.",
+      "stage": "limited_acceptance_and_review_boundaries"
+    }
+  ],
+  "doctor_close": "We have kept the focus on greater control rather than turning this into a quit attempt. We do not yet know whether either plan will affect craving, cigarette timing, cigarette preoccupation, perceived control, later smoking, or total smoking, and neither is expected or proven to produce abstinence. At follow-up, we will review what actually occurred, including no suitable opportunity, non-use, or smoking afterward. The purpose is to judge fit and results, not perfect performance.",
+  "patient_close": "That makes sense. I will try each plan once if the right situation comes up and the steps stay within those limits. I can try the agreed step, but I may still smoke. I may try it without knowing whether the urge will shift."
+}

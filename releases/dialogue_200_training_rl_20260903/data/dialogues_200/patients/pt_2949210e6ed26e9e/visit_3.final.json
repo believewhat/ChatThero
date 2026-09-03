@@ -1,0 +1,157 @@
+{
+  "patient_id": "pt_2949210e6ed26e9e",
+  "profile_id": "pt_2949210e6ed26e9e",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_nicotine_status",
+      "doctor": "Bring me up to date on your smoking and nicotine use since the Monday cigarette, along with how the current plans have fit into your days.",
+      "exchange_id": "v3_e01",
+      "patient": "I have not smoked or used nicotine since that Monday cigarette. It seems like a little more than two weeks, but I cannot pin down the date. The earlier estimate was about twelve days, so I am not sure of the exact length.",
+      "stage": "opening_and_current_nicotine_status"
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "opening_and_current_nicotine_status_followup_1",
+      "stage": "opening_and_current_nicotine_status",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "There have been no cigarettes, not even a puff. I also have not vaped, used smokeless tobacco or nicotine pouches, used nicotine gum, lozenges, or patches, or gone to buy cigarettes. The two plans gave me some help on regular days. When work got really bad, though, they did not fit very well."
+    },
+    {
+      "controller_key": "withdrawal_cravings_and_functioning",
+      "doctor": "What changes have you noticed in yourself and in your daily functioning since our last visit?",
+      "exchange_id": "v3_e03",
+      "patient": "Most cravings are between two and four out of ten, and they usually pass a bit faster now. One work craving got up to about six. I notice them most after waking and while I am at my desk. I am still more irritable than normal, though perhaps a little less than before. Sleep starts about twenty minutes later than usual. I can concentrate most of the time, except that I reread things when work gets intense. My appetite is about the same, apart from extra snacking. I sometimes feel keyed up, but I am not especially restless.",
+      "stage": "withdrawal_cravings_and_functioning"
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "withdrawal_cravings_and_functioning_followup_1",
+      "stage": "withdrawal_cravings_and_functioning",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "I am still keeping up with work and things at home."
+    },
+    {
+      "controller_key": "relationship_and_safety",
+      "doctor": "How have things been with your relationship, mood, and personal safety?",
+      "exchange_id": "v3_e05",
+      "patient": "I snapped at my partner once, then caught it and apologized. I have not felt unsafe. I have not thought about hurting myself or anybody else. I also have not been depressed or had any unusual panic.",
+      "stage": "relationship_and_safety"
+    },
+    {
+      "controller_key": "work_overload_plan_review",
+      "doctor": "You noticed the strain with your partner and made a repair. Now, walk me through when the work step was available and what you actually did.",
+      "exchange_id": "v3_e06",
+      "patient": "I used the project document I already had on two normal work mornings. I also used it after a message said the project was behind and when I noticed I was reading the same material again. I took about two minutes to write down the next deliverable and marked one other item as not for now. Once, I was still stuck, so I picked the first ten-minute piece of work I could see. I did not contact my manager because the priorities were not actually in conflict. During one urgent call, I could not stop to write first, so I stayed with the call.",
+      "stage": "work_overload_plan_review"
+    },
+    {
+      "controller_key": "work_overload_plan_appraisal",
+      "doctor": "That gives us completed uses of the step as well as an urgent call when there was no realistic chance to begin it. What was the experience like when you did use it?",
+      "exchange_id": "v3_e07",
+      "patient": "Sometimes it stopped me from going over the same lines and helped me see what to do next. The deadline was still there, and I still felt trapped. Even two minutes could feel like one more demand. Once, I thought I was organizing instead of getting started. I would not call it useless, because it did help some. I just do not know whether it belongs in a severe deadline. Also, I do not want the time on the call counted against me when I could not do it.",
+      "stage": "work_overload_plan_appraisal"
+    },
+    {
+      "controller_key": "desk_and_morning_plan_review",
+      "doctor": "Walk me through how the morning and desk routines unfolded, including what happened during the most urgent work period.",
+      "exchange_id": "v3_e08",
+      "patient": "The morning craving showed up before work messages on most days. On several mornings, I waited about five minutes and had tea before opening them. At two ordinary desk moments, I noticed the first rereading, closed the email, stood up, and went away from the screen for a break where I could not smoke. The cigarettes stayed out of the drawer. I walked once, but doing that every time would not be practical. I did not message my partner whenever I had a craving. During the severe deadline, the calls came too quickly for a pause.",
+      "stage": "desk_and_morning_plan_review"
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "desk_and_morning_plan_review_followup_1",
+      "stage": "desk_and_morning_plan_review",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I stayed there, but I did not go searching for cigarettes."
+    },
+    {
+      "controller_key": "desk_and_morning_plan_appraisal",
+      "doctor": "You remained free of smoking and did not search for cigarettes even when the pause was unavailable. What did changing access and leaving the screen do for you on the occasions when you could use them?",
+      "exchange_id": "v3_e10",
+      "patient": "With the cigarettes moved, my hand was less likely to go toward the drawer on its own. On ordinary days, the morning pause and getting away from the screen helped a little. The craving did not completely leave, and I kept thinking about the unfinished work. Tea and a break did not always feel as satisfying as smoking used to. I need it to stay loose. I do not want a walk required every time, and I do not want my partner pulled into all the routine cravings.",
+      "stage": "desk_and_morning_plan_appraisal"
+    },
+    {
+      "controller_key": "lapse_recovery_review",
+      "doctor": "We have defined a lapse as one cigarette or puff and relapse as a return toward regular smoking. Because neither occurred, the recovery sequence was not activated and remains untested. How has simply remembering the boundary affected you?",
+      "exchange_id": "v3_e11",
+      "patient": "It helps me remember that one cigarette would be dangerous without automatically ending everything. I still do not know what I would do if it really happened. I do not want one cigarette made to sound harmless. I could feel ashamed, hide it, forget what I meant to do, or buy a pack later. Those possibilities still worry me.",
+      "stage": "lapse_recovery_review"
+    },
+    {
+      "controller_key": "medication_and_substance_history",
+      "doctor": "Tell me about any recent medication, nicotine product, alcohol, or substance-use changes, and please remind me of the relevant history with cessation aids.",
+      "exchange_id": "v3_e12",
+      "patient": "There have been no new medications or nicotine products, and alcohol or other substances have not been part of the urges. Varenicline was only in the earlier quit attempt. I took it most days for about five weeks, and it noticeably lowered the background cravings. I had vivid dreams during the first week, but I could handle them and there was no serious side effect. I stopped after I had gone back to smoking, not because it had quit helping or because the dreams were too much.",
+      "stage": "medication_and_substance_history"
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "medication_and_substance_history_followup_1",
+      "stage": "medication_and_substance_history",
+      "doctor": "And after that?",
+      "patient": "I have never used bupropion, nicotine patches, nicotine gum, or nicotine lozenges."
+    },
+    {
+      "controller_key": "concrete_high_pressure_sequence",
+      "doctor": "Please take me through the hardest recent work episode from the beginning.",
+      "exchange_id": "v3_e14",
+      "patient": "It was late in the afternoon, and I was at my desk. An urgent message said the project was still behind. We had already had several close calls, and I kept reading the same unfinished section. I was tired. My shoulders tightened, and I felt irritated and boxed in. The craving reached about six out of ten. I remember thinking, \"I need five minutes away from this.\" There were no cigarettes in the drawer, and no one offered me one. I could have looked for some or gone to a shop, but I did not.",
+      "stage": "concrete_high_pressure_sequence"
+    },
+    {
+      "controller_key": "high_pressure_action_and_effect",
+      "doctor": "You stayed on the urgent call without smoking or searching for cigarettes. Tell me what you did afterward and what changed.",
+      "exchange_id": "v3_e15",
+      "patient": "I could not leave during the call, so I stayed at the desk until it ended. Then I closed the email, got up, made tea, and spent about five minutes away from the screen. After that, I chose one work step I could actually begin. The urge came down to about three or four out of ten, and I was less wound up. I was still tired, the work was still unfinished, and the deadline pressure had not gone anywhere. The break gave me some breathing room, but it did not fix the project.",
+      "stage": "high_pressure_action_and_effect"
+    },
+    {
+      "controller_key": "warning_signs_and_uncertainty",
+      "doctor": "Looking across that episode and the more manageable ones, walk me through the first signs you noticed and what was genuinely useful.",
+      "exchange_id": "v3_e16",
+      "patient": "I would start reading the same thing again, my shoulders would tighten, and I would stay planted at the desk as if I could not leave until the work was solved. Moving the cigarettes, pausing in the morning, stepping away after the call, and picking one visible task all helped in certain moments. I could have walked or contacted my partner, but I did not need either one then. I cannot tell whether the stress came first or the craving did. They were too close together. I do not have some deeper reason for it.",
+      "stage": "warning_signs_and_uncertainty"
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "warning_signs_and_uncertainty_followup_1",
+      "stage": "warning_signs_and_uncertainty",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "The morning craving might be habit, withdrawal, or something else, but I really do not know."
+    },
+    {
+      "controller_key": "tentative_shared_formulation",
+      "doctor": "My tentative reading is that you remain free of smoking and nicotine by your report, although the exact duration is still uncertain. Easy access and an automatic reaching habit form a related pathway, while the morning pattern may be different. The work and break plans produced modest benefits when they were used on manageable days, yet an active urgent call left no opportunity to begin them. What needs correcting in that summary?",
+      "exchange_id": "v3_e18",
+      "patient": "Most of it sounds right. I would not put bad sleep or work stress above easy access and habit. Moving the cigarettes changed what I did first. The plans were mostly useful in the morning or when the workday was manageable. The feeling after waking does not necessarily seem the same as being trapped at the desk. Also, nothing happened that required me to use the steps for one cigarette.",
+      "stage": "tentative_shared_formulation"
+    },
+    {
+      "controller_key": "planning_and_options_before_objection",
+      "doctor": "The evidence points to two linked jobs within one safe-transition plan. Neither changed the deadline, and neither was available during an active call. At the start of work, after a behind-schedule message, or at the first repeated reread, stay with any active call until it ends. Tea, a timer, a worksheet, a walk around the block, and partner contact are not requirements. How would this recommendation fit the urgent work situation that concerns you most?",
+      "exchange_id": "v3_e19",
+      "patient": "I understand why the work part and the reaching part are different. Still, on the worst deadline I might not be able to stand up or spend two minutes writing. I do not want to keep track of two routines. I do not want a timer or another checklist either. When calls are coming fast, leaving the screen feels irresponsible. My partner should not be involved in ordinary cravings.",
+      "stage": "planning_and_options_before_objection"
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "planning_and_options_before_objection_followup_1",
+      "stage": "planning_and_options_before_objection",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I can try a smaller version, but I will not promise to do it during every urgent call."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "That is a meaningful problem with fit, not a lack of motivation. Next, use one genuine transition as the trigger: the start of work, the point after a behind-schedule message when action is possible, or the first real transition after an urgent call. At the first workable sign of shoulder tightening, repeated reading, or movement toward the drawer, close the work item briefly and stand when practical. Are you willing to try this revised version for seven days without any requirement during active calls or any promised craving result?",
+      "exchange_id": "v3_e21",
+      "patient": "Yes, I can try this version. The work step after a call and the earlier movement cue seem reasonable enough. I need them to stay flexible, without tracking every urge or having to get them right on the worst day. I am still doubtful about severe deadlines. I also cannot promise that I will never smoke.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "We have a clear boundary for the coming week: this is a limited test, not a performance promise. We will continue treating the morning craving as a separate open question rather than assuming it has the same cause as the desk pattern. The lapse-recovery boundary remains available but untested. In about one week, we will separately review your smoking and nicotine status, the work sequence, the desk sequence, the burden of each component, and the morning pattern.",
+  "patient_close": "That seems reasonable. I am still unsure about the worst workday, but I understand that I am seeing whether this fits. I may not use it every time. I do not know whether it will change the urge."
+}

@@ -1,0 +1,213 @@
+{
+  "patient_id": "pt_9df0eac518900a63",
+  "profile_id": "pt_9df0eac518900a63",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "It is good to meet you. What would be most useful for us to focus on today?",
+      "patient": "I want to quit smoking. It is not a lot, maybe two cigarettes on the heaviest day, but I keep delaying the whole thing."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_smoking_pattern",
+      "stage": "current_smoking_pattern",
+      "doctor": "Please walk me through your usual smoking pattern, including the last cigarette you had.",
+      "patient": "I smoked one with coffee at about eight this morning. That is my usual one. On most days, that is all I have, but I sometimes smoke another after work when the day has been tense. I never go over two."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "time_to_first_cigarette",
+      "stage": "time_to_first_cigarette",
+      "doctor": "How much time usually passes between waking up and having the cigarette with coffee?",
+      "patient": "It is roughly forty-five minutes. I shower first and then make coffee. I am not waking up with an immediate need to smoke."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "other_nicotine",
+      "stage": "other_nicotine",
+      "doctor": "Besides cigarettes, do you currently use any nicotine or tobacco products?",
+      "patient": "No. Cigarettes are the only tobacco product I use."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "craving_and_withdrawal",
+      "stage": "craving_and_withdrawal",
+      "doctor": "What happens for you when you put off a cigarette or do not have the second one?",
+      "patient": "I notice the urge and think about smoking, but it is not overpowering. If something else catches my attention, it usually fades within a few minutes. I do not get especially irritable or restless. Work can make me tense, but waiting for a cigarette does not seem to change that much. I have not noticed my mood dropping either."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "sleep_concentration_appetite_and_functioning",
+      "stage": "sleep_concentration_appetite_and_functioning",
+      "doctor": "When you smoke less, what changes have you noticed in your sleep, appetite, concentration, or ability to manage daily life?",
+      "patient": "My sleep and appetite stay normal. I can concentrate unless work is hectic and distracting. I still manage my job, relationships, and things at home. The urge gets my attention, but it does not keep me from doing what I need to do."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "prior_quit_and_reduction_history",
+      "stage": "prior_quit_and_reduction_history",
+      "doctor": "Tell me about any times you have deliberately stopped or reduced your smoking.",
+      "patient": "I have never chosen a quit day or seriously tried to stay smoke-free. There have been times when I skipped one or did not smoke for a day. Nothing major happened. I thought about having a cigarette, carried on, and usually had one with coffee again the next morning."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "cessation_aid_history",
+      "stage": "cessation_aid_history",
+      "doctor": "Have you ever tried a nicotine patch, nicotine gum, a nicotine lozenge, varenicline, or bupropion to help you stop smoking?",
+      "patient": "No, I have never tried any of them. I tend to be careful about medicines, although the main reason is that I never reached the point of trying one."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "reason_for_visit",
+      "stage": "reason_for_visit",
+      "doctor": "Why does stopping matter to you at this point?",
+      "patient": "I do not like noticing that stress can send me toward a cigarette. It is only one or two now, but I am concerned that the number could slowly creep up."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "recent_episode_selection",
+      "stage": "recent_episode_selection",
+      "doctor": "Think of the latest cigarette that seemed tied to stress. What was happening then?",
+      "patient": "It was the one I smoked after work yesterday. I had a deadline and a flood of emails to deal with."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "episode_preceding_event",
+      "stage": "episode_preceding_event",
+      "doctor": "What took place immediately before you decided to smoke?",
+      "patient": "The deadline had suddenly been brought forward. I was trying to send one final email, but I kept reading the same words and getting nowhere."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "episode_body_emotion_and_thought",
+      "stage": "episode_body_emotion_and_thought",
+      "doctor": "That sounds like a frustrating point to get stuck. What were you noticing in yourself at that moment?",
+      "patient": "My shoulders had tightened up. I felt wound up and irritated, and I kept thinking that I needed five minutes away from the screen."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "patient_meaning",
+      "stage": "patient_meaning",
+      "doctor": "What did having a cigarette seem to offer you in that moment?",
+      "patient": "It gave me a reason to stop working for a few minutes. I do not attach some bigger meaning to it. I just wanted a break."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "access_and_context",
+      "stage": "access_and_context",
+      "doctor": "Tell me how you had access to the cigarette and what else was going on around you.",
+      "patient": "The pack was sitting in my bag already. I was by myself, nobody had offered me a cigarette, and I was not drinking alcohol."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "smoking_action_and_immediate_effect",
+      "stage": "smoking_action_and_immediate_effect",
+      "doctor": "What did you do, and how did the next few minutes feel?",
+      "patient": "I stepped onto the balcony and smoked the entire cigarette. It made the break feel definite, and I was a little less wound up for a few minutes."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "what_did_not_change",
+      "stage": "what_did_not_change",
+      "doctor": "Once those few minutes passed, what remained unresolved?",
+      "patient": "The earlier deadline had not gone anywhere, and the email was still waiting. I felt stressed again when I came back inside, although I did manage to finish it."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "sequence_after_cigarette",
+      "stage": "sequence_after_cigarette",
+      "doctor": "How did your smoking unfold after that cigarette?",
+      "patient": "I did not smoke again yesterday. I had the usual one with coffee this morning, but the cigarette after work did not lead to smoking for the rest of the day."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "warning_signs_and_prior_coping",
+      "stage": "warning_signs_and_prior_coping",
+      "doctor": "Looking back at similar days, how do you first recognize that you are becoming stuck, and what have you done that sometimes helps?",
+      "patient": "Reading the same thing again and feeling my shoulders tighten are probably the early signs. Sometimes I make tea or take a short walk around the building. That can help, though it is harder when the deadline is very close."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "other_contexts_and_routine",
+      "stage": "other_contexts_and_routine",
+      "doctor": "How does this after-work pattern compare with your smoking in other settings, especially the cigarette with coffee?",
+      "patient": "The morning cigarette is mostly part of having coffee. The second one is more connected with a stressful workday. I rarely smoke around other people, and alcohol is not much of a cue for me."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "What seems to keep the pressure going when you end up smoking after work?",
+      "patient": "The biggest part is having too much work stacked up. Sitting there feeling unable to get away makes it worse. A cigarette gives me one small, clear pause, but it does not fix the work."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "safety_and_functioning",
+      "stage": "safety_and_functioning",
+      "doctor": "How are you functioning and keeping yourself safe when the work stress is at its highest?",
+      "patient": "I am still sleeping, working, and taking care of myself. I have not had a severe change in mood, felt unsafe, or thought about harming myself. I get stressed, but it has not reached that level."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "lapse_relapse_clarification",
+      "stage": "lapse_relapse_clarification",
+      "doctor": "You have not described a sustained quit period followed by smoking again, so I would not describe your history as a lapse or relapse. A lapse generally means smoking a cigarette or briefly slipping after quitting, while relapse means returning toward the former regular pattern. If a slip ever happened, it would be important to examine, but it would not cancel the time you had gone without smoking.",
+      "patient": "I understand. I have never been in that position, so I did not know whether either term described me."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "Here is my current understanding. You usually smoke one cigarette and never more than two, and delaying one has not produced strong physical withdrawal symptoms. The first cigarette is closely tied to coffee. A second cigarette is more likely when work accumulates, you feel tense and unable to step away, and the pack is easy to reach. Smoking creates a short, clearly defined pause and may ease the tension briefly, but it does not alter the deadline or remove the unfinished task. You have not made a formal quit attempt, and you have never used nicotine replacement, varenicline, or bupropion. What needs correcting in that summary?",
+      "patient": "Most of it fits. The break matters more than feeling calmer. Also, I sometimes have the second cigarette because the pack is nearby, even when work has not been especially awful. The coffee habit and the work stress are both part of it."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "post_assessment_formulation",
+      "stage": "post_assessment_formulation",
+      "doctor": "That correction helps narrow the understanding. Nothing you have said requires us to turn this into a deeper issue about your worth or identity. The coffee cigarette appears mostly habitual, while the possible second cigarette can serve as a definite break during work pressure or happen because cigarettes are readily available. It changes the immediate moment without solving the workload. Since you want to stop but do not want to make a sweeping commitment before learning what is workable, I recommend starting with a limited experiment rather than pressing you to choose a quit date today.",
+      "patient": "That suits me better. I do want to quit, but I am not comfortable making a huge promise before I have some idea of what I can actually manage."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out adding another work task and moving the pack or changing access. Before considering anything else, what would make the next plan feel usable?",
+      "patient": "Before we settle on a next step, the option should feel collaborative rather than assigned."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "upstream_plan_revision",
+      "stage": "upstream_plan_revision",
+      "doctor": "Those concerns identify where the first version would place too much demand on you. When a deadline first changes, or when a similar deadline starts the same stuck pattern, use your existing calendar or inbox and one short note for a three-minute reset. Next time, we will review whether it was usable and what got in the way.",
+      "patient": "That seems more doable. Starting earlier sounds better than trying to organize myself when I am already in the worst of it."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "proximal_plan_revision",
+      "stage": "proximal_plan_revision",
+      "doctor": "Leaving the plan open remains an option. For the smoking cue, I recommend leaving the morning coffee routine alone for now and limiting this seven-day test to the possible cigarette after work. When work ends and you reach toward the bag or think about the cigarette being available, leave the pack closed and walk for five to seven minutes around the building on a non-smoking route. We will revise the plan if it increases impulsive buying or pressure, feels unsafe, fails to provide a usable stopping point, or no longer matches when the cigarette occurs. What is your reaction to this narrower version?",
+      "patient": "That fits better. I can leave the pack in my bag but put it somewhere less convenient. Keeping this only about after work also feels much more manageable than changing coffee at the same time."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "limited_acceptance",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. The revised seven-day test is now one brief work reset when a deadline changes or the familiar stuck pattern starts, together with the closed-pack delay whenever the after-work cue occurs. We are deliberately leaving the coffee cigarette unresolved for now. Are you willing to test this version for one week?",
+      "patient": "Yes, I can try the three-minute reset when a deadline changes. After work, I can leave the pack shut while I take the walk. I can try the agreed step, but I may still smoke. I can at least find out whether I still reach for the second one after the pause."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "That is sufficient for an initial test. If you smoke, we will not label it a failed quit attempt, and one delayed or skipped cigarette will not prove that the whole issue is resolved. At our review in about a week, we will separately examine whether the work reset affected rereading, task completion, or pressure; whether you carried out the after-work delay; whether the second cigarette was delayed, skipped, or still smoked; and whether the plan was manageable or became another burden.",
+      "patient": "Okay. This is limited enough that I think I can give it a try."
+    }
+  ],
+  "doctor_close": "That is sufficient for an initial test. If you smoke, we will not label it a failed quit attempt, and one delayed or skipped cigarette will not prove that the whole issue is resolved. At our review in about a week, we will separately examine whether the work reset affected rereading, task completion, or pressure; whether you carried out the after-work delay; whether the second cigarette was delayed, skipped, or still smoked; and whether the plan was manageable or became another burden. We will also note that the coffee routine remained unchanged and decide later whether it should become a target. This is a defined seven-day experiment rather than a broad promise: intervene earlier in the work spiral and interrupt the immediate after-work reach without claiming that the morning cigarette has already been addressed. Bring back an honest account of what occurred, including anything that was unhelpful. We can then decide together whether to revise this plan, work on the coffee cigarette, or set a specific quit attempt.",
+  "patient_close": "Okay. This is limited enough that I think I can give it a try."
+}

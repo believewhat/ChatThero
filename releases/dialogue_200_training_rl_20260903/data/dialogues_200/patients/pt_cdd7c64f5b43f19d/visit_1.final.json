@@ -1,0 +1,178 @@
+{
+  "patient_id": "pt_cdd7c64f5b43f19d",
+  "profile_id": "pt_cdd7c64f5b43f19d",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. What would you like us to work on today?",
+      "patient": "I want to quit weed and nicotine this weekend and have it be the last time. I just do not know if I can stick with it."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_nicotine_use",
+      "stage": "current_nicotine_use",
+      "doctor": "Walk me through your usual tobacco use from the time you wake up through the rest of the day.",
+      "patient": "I only smoke cigarettes, and I do not use chewing tobacco. It is usually three or four cigarettes a day. Stress can push it to five, while some days it is only two. I normally wait about an hour to an hour and a half after waking before the first one."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_status_and_cannabis_pattern",
+      "stage": "current_status_and_cannabis_pattern",
+      "doctor": "Please describe your most recent cigarette and how cannabis currently fits around your smoking.",
+      "patient": "I had a cigarette outside my building around an hour ago. I use weed on most evenings, about four or five nights each week. It is generally a joint with no tobacco in it. If I need to be up early, I sometimes leave it alone."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "reasons_for_change",
+      "stage": "reasons_for_change",
+      "doctor": "Why does stopping both feel important this weekend?",
+      "patient": "I am tired of feeling foggy, and I do not like that I seem to need something to calm down at night. I am not smoking a huge number of cigarettes, but I keep reaching for them when my anxiety gets loud."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "craving_and_withdrawal",
+      "stage": "craving_and_withdrawal",
+      "doctor": "What do you notice as the time since your last cigarette gets longer?",
+      "patient": "There is already a mild urge, and part of my mind is working out when I can smoke again. If I go longer than normal, I get irritable and kind of restless. I can still get things done, but smoking keeps popping into my head. I honestly cannot tell whether that is withdrawal or my regular anxiety."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "sleep_concentration_and_appetite",
+      "stage": "sleep_concentration_and_appetite",
+      "doctor": "During your previous quit or a longer stretch without smoking, what changed in your sleep, focus, and appetite?",
+      "patient": "The last time I stopped, falling asleep was harder. My focus was uneven for a few days, although I could still work. I did not notice much difference in my appetite."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "Tell me how anxiety has been affecting your daily functioning and your ability to remain safe.",
+      "patient": "Mostly, I am managing. Work takes more effort when I am already wound up, but I still show up and finish what I need to do. I can get snappy with my partner. I have not thought about hurting myself. If things get intense, I can step away, speak to someone, or just go to bed."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "physical_safety",
+      "stage": "physical_safety",
+      "doctor": "Have you noticed any new or worrying physical symptoms related to smoking or cutting down?",
+      "patient": "I have not had chest pain or fainted. There is sometimes a cough in the morning, but it has not seemed severe."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "prior_attempt_and_aid_history",
+      "stage": "prior_attempt_and_aid_history",
+      "doctor": "Tell me about the quit attempt you consider serious and any medication or nicotine replacement you used.",
+      "patient": "There is one attempt I really count. Last year, I went about ten days without smoking and then started again. On one day I tried three pieces of nicotine gum. The taste was awful, and it made me a little nauseated. I might have chewed it like regular gum instead of using it properly. I have never tried a nicotine patch or lozenge, and I have not taken varenicline or bupropion. Since I quit using the gum after that day, I cannot tell whether it helped."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_lapse_context",
+      "stage": "prior_lapse_context",
+      "doctor": "Going ten days required effort. What do you remember about the circumstances surrounding the first cigarette?",
+      "patient": "Work had been rough that week, though I cannot remember the exact day. I was sleeping badly, and my thoughts kept circling. After a late shift, I stayed in the car outside my apartment, worrying about money and replaying a conversation with my manager."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_lapse_meaning",
+      "stage": "prior_lapse_meaning",
+      "doctor": "What was happening in your body and mind while you sat there?",
+      "patient": "My jaw was clenched, and I felt completely keyed up. I remember thinking that I needed a break from all of it. I wanted a pause and something simple to do without having to fix the problem."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_access_and_effect",
+      "stage": "prior_access_and_effect",
+      "doctor": "Walk me through how you got the cigarette and what changed once you smoked it.",
+      "patient": "There was an old pack in a drawer. No one gave me a cigarette. I went onto the balcony and smoked one. For a few minutes, I was less jumpy and had one thing to pay attention to. The money problem and the conversation with my manager had not gone anywhere, though, and I still had to walk back inside."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_escalation_and_warning_signs",
+      "stage": "prior_escalation_and_warning_signs",
+      "doctor": "I would call that first cigarette a lapse, while relapse means returning toward the old regular pattern. How did the return unfold, and what warning signs can you see now?",
+      "patient": "It happened over a couple of days rather than all at once. After the first cigarette, I told myself I had already wrecked the quit, so I bought a pack. Then I was smoking with coffee and again after work, and pretty soon I was back where I had been. Even checking to see whether the old pack was still in the drawer was a sign. I was sitting in the car, running through the same thoughts, and I had stopped taking my evening walk because I felt too wound up. I treated that one cigarette as meaning I had failed."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "previously_helpful_coping",
+      "stage": "previously_helpful_coping",
+      "doctor": "Once the first cigarette meant the whole attempt was ruined, containing the lapse became much harder. What had given you even a little relief before then?",
+      "patient": "Going for a walk helped. Sometimes texting my sister did too. That night I did not message her because I thought I ought to deal with it by myself."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "recent_episode",
+      "stage": "recent_episode",
+      "doctor": "I do not want to assume the old episode explains every cigarette now. Please take me through the most recent one.",
+      "patient": "It came after a phone call about a bill. I was tense, but it was not a disaster. I was home and had not used weed yet. The pack was sitting on the counter. My chest felt tight, though it did not hurt, and I thought that I wanted ten minutes when nobody expected anything from me."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "recent_episode_effect",
+      "stage": "recent_episode_effect",
+      "doctor": "Describe what the cigarette changed and where the lead-in might have been interrupted.",
+      "patient": "It gave me a short pause, and I was not quite as agitated for a while. The bill was still waiting, of course, and I still had to handle it. Afterward, I was irritated with myself. Maybe going around the block, calling my sister, or just not having the pack right there on the counter could have slowed me down."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "contextual_risks",
+      "stage": "contextual_risks",
+      "doctor": "What circumstances tend to increase your smoking?",
+      "patient": "Evenings are the hardest, especially when I am by myself. Finishing work and drinking coffee can set it off just because they are familiar times to smoke. On weekends, a couple of drinks can take me up to five or six cigarettes. Socially, I usually do not smoke much if the people around me are not smoking."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "readiness_and_concerns",
+      "stage": "readiness_and_concerns",
+      "doctor": "What feels most difficult about making this quit attempt over the weekend?",
+      "patient": "I am worried that my anxiety will get louder and that I will not sleep. I could get irritable and start telling myself there is no point. I do want to quit. Still, part of me thinks talking here may not matter much once I am seriously wound up."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "corrected_formulation",
+      "stage": "corrected_formulation",
+      "doctor": "My tentative understanding is that you want both cigarettes and cannabis out of your routine, while expecting less sleep and more anxiety when the quick pause is gone. Smoking has briefly reduced the jumpy feeling, but it has not resolved the bill, work problem, or repetitive worry. In the earlier attempt, immediate access to a pack, dropping helpful routines, and interpreting one cigarette as complete failure all helped a lapse grow into regular smoking again. Some details remain uncertain. What would you correct in that summary?",
+      "patient": "Most of it fits. Not every cigarette comes from anxiety; some are simply tied to coffee. Also, I am not sure the bad sleep came before the first cigarette. It may have become worse after I started smoking again. But being alone, wanting a break, and deciding one cigarette meant I had blown everything are all accurate."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "planning_explanation_and_upstream_option",
+      "stage": "planning_explanation_and_upstream_option",
+      "doctor": "The pattern you described points to one small next step. If a work message leaves you stuck, identify one concrete next move and start it without reorganizing everything. When the step would create a problem, do not force it; simply notice that it did not fit. At our next conversation, we’ll review how well it fit and what happened afterward. Would that be realistic to try before we meet again?",
+      "patient": "Adding another work step is the part that does not fit for me. At a busy point in the day, I need something I can begin without organizing the whole problem."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "We have ruled out adding another work task and moving the pack or changing access. Rather than keep offering new steps, what does a workable plan need to protect?",
+      "patient": "Based on what has not worked, I need to understand the choice without taking on several tasks."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "response_to_objection_and_revision",
+      "stage": "response_to_objection_and_revision",
+      "doctor": "You can leave the plan open, or consider adding a new home routine because it fits the limit you just set. You’ve identified too many moving parts. Let’s keep only the most workable step. When the usual home trigger arrives, start with the short alternative you already chose. If the situation does not allow it, leave the step for that occasion. We’ll use the next visit to decide whether this helped, added work, or needs replacing. What would you change to make that workable this week?",
+      "patient": "That feels a lot more doable. Two short times during the week sounds possible. A worksheet every day does not."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "revised_bounded_plan",
+      "stage": "revised_bounded_plan",
+      "doctor": "That lapse backup is only for a future quit attempt, so there is nothing to do with it this week. Does that distinction make sense?",
+      "patient": "I understand. We can return to it later if needed."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "limited_acceptance_and_boundaries",
+      "stage": "patient_choice_to_reconsider_revised_strategy",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. Let me confirm the small plan you’re willing to try. Add a little distance from the pack or device at the cue you identified, without making it a major task. If it cannot be done safely in that moment, use no substitute and move on. At our next conversation, we’ll review how well it fit and what happened afterward. Does any part of that still need to change before we finish?",
+      "patient": "I can agree to that small step. That access step is small enough for me to consider."
+    }
+  ],
+  "doctor_close": "Let’s stop there for today. Take only the small action we agreed on. We’ll review whether the step fit the moment.",
+  "patient_close": "I can give that a try. I’ll see how the step that puts the pack or device farther away fits in the real situation. We can review whether it was usable rather than whether I did it perfectly."
+}

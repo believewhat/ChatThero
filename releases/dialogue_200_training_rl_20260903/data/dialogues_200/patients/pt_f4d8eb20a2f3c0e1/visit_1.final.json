@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_f4d8eb20a2f3c0e1",
+  "profile_id": "pt_f4d8eb20a2f3c0e1",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "It is good to meet with you. What would be most useful for us to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "I came home from rehab not long ago. I have not gone back to weed or nicotine, but I did not expect the depression to hit this hard. I mostly feel flat, and I do not really know what to do with my time.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_nicotine_status",
+      "doctor": "Coming home has clearly brought a different kind of difficulty. What has your smoking or nicotine use been since you left rehab?",
+      "exchange_id": "v1_e02",
+      "patient": "I have not smoked or used nicotine since I left. It has been roughly six weeks now.",
+      "stage": "current_nicotine_status"
+    },
+    {
+      "controller_key": "usual_prior_smoking",
+      "doctor": "Before rehab, what did smoking usually look like over the course of a day?",
+      "exchange_id": "v1_e03",
+      "patient": "Most days it was about five cigarettes. On a really bad day, it might have been seven. It was not something I did nonstop.",
+      "stage": "usual_prior_smoking"
+    },
+    {
+      "controller_key": "dependence_markers",
+      "doctor": "About how much time usually passed between waking up and your first cigarette?",
+      "exchange_id": "v1_e04",
+      "patient": "I usually ate breakfast first, so maybe forty-five minutes. If I had to go somewhere stressful, I sometimes smoked sooner.",
+      "stage": "dependence_markers"
+    },
+    {
+      "controller_key": "other_tobacco",
+      "doctor": "Besides cigarettes, did you use any other tobacco or nicotine product?",
+      "exchange_id": "v1_e05",
+      "patient": "No. Cigarettes were the only tobacco product I used.",
+      "stage": "other_tobacco"
+    },
+    {
+      "controller_key": "quit_history",
+      "doctor": "Tell me about any attempts to quit before you entered rehab.",
+      "exchange_id": "v1_e06",
+      "patient": "This was the first time I seriously tried. Before that, I would say I should cut back, but I never did much about it.",
+      "stage": "quit_history"
+    },
+    {
+      "controller_key": "withdrawal_and_craving_pattern",
+      "doctor": "What have the cravings been like since you stopped?",
+      "exchange_id": "v1_e07",
+      "patient": "They still surprise me sometimes. I get maybe two or three in a day, usually at night. The bad ones last around five or ten minutes and tend to happen when I am by myself after dinner. They are not there all day. Honestly, the low mood feels like the bigger problem.",
+      "stage": "withdrawal_and_craving_pattern"
+    },
+    {
+      "controller_key": "withdrawal_symptoms",
+      "doctor": "How have your mood and level of physical tension changed since you stopped nicotine?",
+      "exchange_id": "v1_e08",
+      "patient": "I have not been especially irritable. I do get restless, and I worry about what comes next. The depression had already started near the end of rehab, though. It became worse at home, so I cannot tell how much nicotine has to do with it.",
+      "stage": "withdrawal_symptoms"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite",
+      "doctor": "What changes have you noticed in your sleep, attention, or eating?",
+      "exchange_id": "v1_e09",
+      "patient": "I sleep about five or six hours and then wake up too early. Reading is harder because I keep having to reread things. I am not as hungry as usual, but I am still eating.",
+      "stage": "sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "ordinary_functioning",
+      "doctor": "What has an ordinary day been like for you since coming home?",
+      "exchange_id": "v1_e10",
+      "patient": "I still make it to recovery meetings, and I handle the basic errands. I am also working part-time. The hard part is getting myself started. I manage the day, but everything seems to take more effort.",
+      "stage": "ordinary_functioning"
+    },
+    {
+      "controller_key": "proportionate_safety",
+      "doctor": "You are continuing to do important things even though they feel much harder. I want to ask directly about safety: have you had thoughts of harming yourself or of not wanting to be alive?",
+      "exchange_id": "v1_e11",
+      "patient": "No.",
+      "stage": "proportionate_safety"
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "proportionate_safety_followup_1",
+      "stage": "proportionate_safety",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I am not thinking about killing myself, and I do not have a plan to hurt myself."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "proportionate_safety_followup_2",
+      "stage": "proportionate_safety",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "Sometimes I wish all the pressure would stop for a while, but I do not mean that I want my life to end. I feel safe going home."
+    },
+    {
+      "controller_key": "prior_quit_treatment_history",
+      "doctor": "What nicotine replacement or prescription cessation medication have you ever used?",
+      "exchange_id": "v1_e14",
+      "patient": "I have never used a nicotine patch, nicotine gum, or a lozenge. I have also never taken varenicline or bupropion. While I was in rehab, I did not want to add a prescription. That was not because I had reacted badly to one.",
+      "stage": "prior_quit_treatment_history"
+    },
+    {
+      "controller_key": "abstinence_support_history",
+      "doctor": "What made it possible to stay away from smoking during the first part of the quit?",
+      "exchange_id": "v1_e15",
+      "patient": "Rehab gave every day some structure, and cigarettes were not sitting around. The people there also knew I was trying to quit. Meetings helped. At home I have all this empty time, and that is where I get into trouble.",
+      "stage": "abstinence_support_history"
+    },
+    {
+      "controller_key": "recent_near_lapse_episode",
+      "doctor": "Please take me through the most recent episode when smoking felt like a real possibility.",
+      "exchange_id": "v1_e16",
+      "patient": "It was last Saturday. I had spent most of the afternoon lying around, and then my sister sent me a difficult text. I felt heavy but restless at the same time. By evening, I was alone in my apartment. My chest was tight, and I was bored and lonely. Mostly, I felt stuck. I did not want to answer the text or face the rest of the night.",
+      "stage": "recent_near_lapse_episode"
+    },
+    {
+      "controller_key": "patient_meaning",
+      "doctor": "At that point, what were you hoping a cigarette would give you?",
+      "exchange_id": "v1_e17",
+      "patient": "I wanted a break for a few minutes. I did not think it would solve anything. It would just give me something familiar to do and maybe take the edge off.",
+      "stage": "patient_meaning"
+    },
+    {
+      "controller_key": "access_or_offer",
+      "doctor": "How did you come to have a cigarette available in the apartment?",
+      "exchange_id": "v1_e18",
+      "patient": "I found an old half-pack in one of my coat pockets. No one had offered me a cigarette.",
+      "stage": "access_or_offer"
+    },
+    {
+      "controller_key": "smoking_action",
+      "doctor": "What did you do after finding the pack?",
+      "exchange_id": "v1_e19",
+      "patient": "I pulled out one cigarette and held it for a minute. I had the lighter in my other hand too. Then I put the cigarette back, called somebody from my recovery group, and walked around the block.",
+      "stage": "smoking_action"
+    },
+    {
+      "controller_key": "immediate_effect_and_nonchange",
+      "doctor": "You reached the point of holding both the cigarette and the lighter, but you stopped before smoking and contacted someone. Tell me how the next fifteen minutes went.",
+      "exchange_id": "v1_e20",
+      "patient": "The urge settled down after about ten or fifteen minutes. I cannot tell whether talking to someone did it or whether enough time just passed. I was still depressed afterward, and nothing about the situation with my sister was fixed.",
+      "stage": "immediate_effect_and_nonchange"
+    },
+    {
+      "controller_key": "warnings_and_helpful_coping",
+      "doctor": "Looking back over the whole stretch from the urge building to it easing, what stands out to you?",
+      "exchange_id": "v1_e21",
+      "patient": "Spending hours in bed was probably an early sign. I had also stopped answering people, and I had kept that old pack instead of getting rid of it. Having structure usually helps me. Calling someone works better than sitting alone and going over everything in my head. The walk might have helped, but I cannot separate it from the call or the time passing.",
+      "stage": "warnings_and_helpful_coping"
+    },
+    {
+      "controller_key": "past_smoking_effect",
+      "doctor": "When you smoked regularly, what effect did a cigarette actually have?",
+      "exchange_id": "v1_e22",
+      "patient": "It gave me a short pause and one familiar thing to pay attention to. Sometimes I felt a little calmer for a few minutes. The depression was still there afterward, and so was whatever problem had started the day.",
+      "stage": "past_smoking_effect"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "Because you did not smoke, I would describe Saturday as a near-lapse rather than a lapse. A lapse means smoking one cigarette or having a brief slip. Relapse means returning toward the former regular pattern. Even if a lapse occurred, it would deserve attention because it could reopen the old pattern, but it would not cancel the six nicotine-free weeks you had already completed. How does that way of distinguishing them sit with you?",
+      "exchange_id": "v1_e23",
+      "patient": "That makes sense to me. Before, I probably would have thought one cigarette meant I was completely back to smoking. Still, I have not actually smoked since rehab.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "underlying_current_pressure",
+      "doctor": "What seems to be driving the pressure to smoke or escape right now?",
+      "exchange_id": "v1_e24",
+      "patient": "A lot of it is losing the structure I had in rehab. When I am depressed, normal stretches of time feel empty, and being alone makes that worse. A cigarette looks like a quick way to fill a few minutes and step away from everything. I do not think it is about believing I am a bad person. I am not sure there is one big reason underneath it all.",
+      "stage": "underlying_current_pressure"
+    },
+    {
+      "controller_key": "tentative_formulation_and_correction",
+      "doctor": "I want to organize what I have heard, while keeping it tentative. The depression began before discharge and became more noticeable at home, so nicotine withdrawal by itself does not adequately explain it. On Saturday, several factors came together: prolonged time in bed, isolation, a hard family text, and immediate access to an old pack and lighter. The call, the walk, and the passage of time occurred together, so we cannot say which one reduced the urge. What needs correcting in that summary?",
+      "exchange_id": "v1_e25",
+      "patient": "Most of it fits. The depression did not begin once I got home; it was already starting in rehab. Being home just made it harder to ignore. The empty time and being alone mattered more than my sister's text. I was trying to get away from that empty feeling, not really calm down from anxiety.",
+      "stage": "tentative_formulation_and_correction"
+    },
+    {
+      "controller_key": "initial_behavioral_options_and_objection",
+      "doctor": "That correction matters. Based on this episode, I would recommend one coordinated evening plan aimed at the combination of unstructured isolation and easy access to smoking. The same plan would also close the immediate route to smoking by safely discarding the old half-pack and lighter today. If there were no answer, you would leave a message and keep walking rather than remain near the tobacco. What concerns you about this recommendation?",
+      "exchange_id": "v1_e26",
+      "patient": "I probably need some structure and something for the really bad urges, but this sounds like a lot. I heard two meetings a week plus errands, and that could start feeling like rehab all over again. I also cannot see myself walking every time a craving comes when I am already depressed. I can get rid of the pack. I just do not want a daily program or a worksheet that I end up feeling bad about.",
+      "stage": "initial_behavioral_options_and_objection"
+    },
+    {
+      "controller_key": "revised_low_burden_plan_and_limited_acceptance",
+      "doctor": "That is a reasonable limit, and it helps me make the recommendation fit your life. At the first warning and before tobacco was in your hand, you would make one call to the recovery contact and then walk around the block for about ten minutes if you felt physically able. This version changes the timing, access, support, and fallback based on Saturday, while leaving open whether the walk itself helped. How does this smaller version feel to you?",
+      "exchange_id": "v1_e27",
+      "patient": "That feels more manageable. I can throw away the pack and lighter. This week I can try one meeting and one errand, and I can use the call and walk when an evening urge is really strong. The effect on the craving is still an open question. I am willing to give this version a try.",
+      "stage": "revised_low_burden_plan_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Here is the agreement I am hearing. You are willing to remove the old pack and lighter, attend one recovery meeting, complete one necessary errand, and use the call followed by a brief walk only if a stronger evening urge occurs and walking feels physically safe. We are also not claiming that either the call or the walk has already been shown to be the reason Saturday's urge eased. Before you go, do you still feel safe returning home?",
+  "patient_close": "Yes. I still feel safe going home."
+}

@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_cdd7c64f5b43f19d",
+  "profile_id": "pt_cdd7c64f5b43f19d",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_follow_up",
+      "doctor": "Please give me the rough version of how things have gone since our last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "It has been uneven. I used some of the ideas, just not every time. I am still smoking, and I did not write anything down. I have not had much energy for extra tasks, so I mainly remember the moments that really stood out.",
+      "stage": "opening_follow_up"
+    },
+    {
+      "controller_key": "current_smoking_and_substance_state",
+      "doctor": "Bring me up to date on your current cigarette and cannabis use.",
+      "exchange_id": "v3_e02",
+      "patient": "I am smoking about three or four cigarettes each day. I had one with coffee this morning, around an hour after I woke up. Cannabis is still most evenings, probably four nights a week, and I smoke a joint without tobacco. I have not started using any other nicotine.",
+      "stage": "current_smoking_and_substance_state"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What stood out to you when there was a longer stretch between cigarettes?",
+      "exchange_id": "v3_e03",
+      "patient": "I wanted a cigarette, felt irritable and restless, and kept thinking about smoking. My focus was a bit scattered, but I could still get things done. My appetite seemed the same. Sleep was uneven, and I still cannot tell how much came from nicotine, anxiety, cannabis, or expecting a bad night.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "ordinary_functioning_and_safety",
+      "doctor": "Tell me how you have been coping at work and at home, including whether the strain has affected your ability to stay safe.",
+      "exchange_id": "v3_e04",
+      "patient": "I am still showing up for work and finishing things, although everything takes more effort when I am wound up. I snapped at my partner a couple of times. I have not thought about hurting myself, and I have not felt unable to stay safe. If it gets too intense, I can leave the situation, talk with someone, or go to bed.",
+      "stage": "ordinary_functioning_and_safety"
+    },
+    {
+      "controller_key": "physical_safety",
+      "doctor": "How has your physical health been since we last spoke?",
+      "exchange_id": "v3_e05",
+      "patient": "I have not had chest pain, fainting, or serious breathing trouble. The occasional morning cough is still there, but I have not noticed it clearly getting worse.",
+      "stage": "physical_safety"
+    },
+    {
+      "controller_key": "medication_and_nicotine_history_update",
+      "doctor": "Tell me about any nicotine aid or medication use since our last visit.",
+      "exchange_id": "v3_e06",
+      "patient": "I have not used any. I left the nicotine gum alone because it tasted awful before and gave me mild nausea. I did not start a nicotine patch, a lozenge, varenicline, bupropion, or anything else.",
+      "stage": "medication_and_nicotine_history_update"
+    },
+    {
+      "controller_key": "structured_problem_solving_opportunities",
+      "doctor": "Walk me through what happened with the two planned 12-minute appointments.",
+      "exchange_id": "v3_e07",
+      "patient": "I did one for the bill after work. I sat down, wrote only what was actually known, picked one thing I could do, arranged a call, noted when I would come back to it, and stopped when the timer sounded. I never did the second one. A work message came up that I could have dealt with, but I was exhausted and kept avoiding it.",
+      "stage": "structured_problem_solving_opportunities"
+    },
+    {
+      "controller_key": "structured_problem_solving_review",
+      "doctor": "You turned the bill problem into one concrete action. What was the rest of that experience like for you?",
+      "exchange_id": "v3_e08",
+      "patient": "Setting up the call helped, and for a little while I did not feel quite as stuck. Then the worry returned. I could not tell that it made any difference to my smoking. Twelve minutes was easier than the longer version, but writing it out and keeping an eye on the time still felt like work. I was not going to push myself through the second one just so I could say it was done.",
+      "stage": "structured_problem_solving_review"
+    },
+    {
+      "controller_key": "structured_problem_solving_appraisal",
+      "doctor": "I would separate the two opportunities. The bill appointment was completed and produced a useful action, although its effect on smoking is unknown. The second appointment was not started because you were depleted and the format still carried some burden. Does that fit what happened?",
+      "exchange_id": "v3_e09",
+      "patient": "Yes, that fits. It helped with the bill that one time, but I cannot count on doing it when I am already running on empty. I skipped the other one because I had nothing left for it, not because I thought none of this mattered.",
+      "stage": "structured_problem_solving_appraisal"
+    },
+    {
+      "controller_key": "acute_pause_opportunities",
+      "doctor": "Tell me what happened when the after-work cue showed up and the fixed pause was available.",
+      "exchange_id": "v3_e10",
+      "patient": "There were two times. After one bill message, I noticed my jaw getting tight and my thoughts looping. I put down my phone, went to the place I had picked, played the same ten-minute audio track, and left the bill alone during that time. The other time was in the car after a message from my manager. I was already very wound up and reached for the pack. I only remembered the pause afterward. The car was parked, and I was not driving.",
+      "stage": "acute_pause_opportunities"
+    },
+    {
+      "controller_key": "acute_pause_effects_and_smoking_outcome",
+      "doctor": "Tell me what happened after each of those moments.",
+      "exchange_id": "v3_e11",
+      "patient": "The time I used the pause, I got a few quiet minutes and waited longer before smoking. The urge returned, though, and I smoked later. Nothing about the bill or work problem changed. In the car, I smoked without doing the pause. I did not buy a new pack. The pack at home was still in a drawer, but the one in the car was right there and easy to grab. I remained at about three or four cigarettes a day, including the usual ones with coffee. The one fixed version was simpler, and I liked not having to keep a log or call my sister.",
+      "stage": "acute_pause_effects_and_smoking_outcome"
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "acute_pause_effects_and_smoking_outcome_followup_1",
+      "stage": "acute_pause_effects_and_smoking_outcome",
+      "doctor": "Where did the limit of that approach show up?",
+      "patient": "Still, when I was at my most worked up, I could not depend on remembering it."
+    },
+    {
+      "controller_key": "acute_pause_review",
+      "doctor": "I’d describe those moments differently. One pause was completed and briefly supplied a quiet delay, but it did not prevent later smoking. The other pause was not tried because recall came after the cigarette, while the car pack remained immediately accessible. You started the step but could not finish it in that situation. How does that assessment land with you?",
+      "exchange_id": "v3_e13",
+      "patient": "That sounds fair. I could do it when I noticed things early enough. Once I was really worked up, it did not come to mind, and I was not choosing to ignore it. The quiet time was helpful in the moment, but I still smoked later.",
+      "stage": "acute_pause_review"
+    },
+    {
+      "controller_key": "alcohol_boundary_review",
+      "doctor": "Tell me how alcohol fit into this past week and how you view it going forward.",
+      "exchange_id": "v3_e14",
+      "patient": "I did not drink this week. I still do not want avoiding alcohol to become a permanent rule. The earlier time I had a couple of drinks, I ended up smoking five or six cigarettes over the evening pretty quickly. That situation did not happen again this week.",
+      "stage": "alcohol_boundary_review"
+    },
+    {
+      "controller_key": "cannabis_review",
+      "doctor": "How did cannabis fit into the week from your point of view?",
+      "exchange_id": "v3_e15",
+      "patient": "I used it about as usual, around four evenings. I skipped one night, had trouble settling down, and used it again the next night. The joint does not contain tobacco, so it feels separate from cigarettes to me. I still do not know whether cannabis actually helps me sleep or whether I am simply used to having it. I cannot tell if it affects my cigarette urges either.",
+      "stage": "cannabis_review"
+    },
+    {
+      "controller_key": "concrete_current_smoking_sequence",
+      "doctor": "Please tell me the full story of the recent moment when the pressure to smoke felt strongest.",
+      "exchange_id": "v3_e16",
+      "patient": "The worst moment was in my car after work. I was alone and had just received a message from my manager. My jaw tightened, my chest felt tight but not painful, and I kept replaying the conversation in my head. I wanted ten minutes when nobody expected anything from me. The pack was already in the car, within reach. I smoked, felt less jumpy for a short time, and had something else to focus on. Afterward, the manager situation and the bill were both still waiting for me, and I was irritated with myself.",
+      "stage": "concrete_current_smoking_sequence"
+    },
+    {
+      "controller_key": "meaning_and_warning_signs",
+      "doctor": "I would like to understand what the cigarette meant to you and what you can recognize before reaching that point. Tell me about that.",
+      "exchange_id": "v3_e17",
+      "patient": "It was about needing a break. It was not about being a bad or useless person. Before I smoked, I kept rereading the message, stayed sitting in the car, felt my jaw tighten, and started reaching toward the pack. Sometimes walking or simply going inside has given me a short break. Sending my sister a message has helped before too, but I do not want to be required to do that.",
+      "stage": "meaning_and_warning_signs"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "Because you did not first reach abstinence, I would not call the car cigarette a lapse from being smoke-free. The more accurate description is that you carried out parts of a reduction effort while smoking continued at roughly its usual level. Does that wording fit better?",
+      "exchange_id": "v3_e18",
+      "patient": "Yes. I never got to zero, so it does not feel like I slipped from being smoke-free. I made some of the changes, but my smoking stayed close to normal.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "The pattern you described points to one small next step. At the usual coffee, dinner, or evening cue, begin with the one alternative that already feels natural. If it cannot be done safely in that moment, use no substitute and move on. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Could you see yourself trying that when the cue comes up?",
+      "exchange_id": "v3_e19",
+      "patient": "I would leave a new home routine out of the plan. At the peak of the urge, I need something that still fits the actual moment.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out adding a new home routine and moving the pack or changing access. Before considering anything else, what would make the next plan feel usable?",
+      "exchange_id": "v3_e20",
+      "patient": "When the physical pull is intense, I need something that still fits the actual moment.",
+      "stage": "shared_decision_after_objections"
+    },
+    {
+      "controller_key": "material_revision_and_car_cue_plan",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. That version put too much on you at once. Let’s make the next step smaller. After work, keep cigarettes out of easy reach in the car and give the planned transition a chance first. When the plan does not fit the moment, let it go and tell me what got in the way. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. What would you change to make that workable this week?",
+      "exchange_id": "v3_e21",
+      "patient": "I can agree to that small step. I could keep the pack away from the driver’s seat and pause before I decide.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "bounded_acceptance_and_review_plan",
+      "doctor": "Before we finish, I want to keep the plan to one clear action. At the usual car cue, put some distance between you and the pack before making a smoking decision. If it adds pressure in the moment, let it go and tell me what got in the way. At follow-up, tell me whether it was usable and what happened with smoking. Is that small enough to take into the week?",
+      "exchange_id": "v3_e22",
+      "patient": "I can try the short transition before deciding whether to smoke. I would rather describe it later than fill out anything during the week.",
+      "stage": "bounded_acceptance_and_review_plan"
+    }
+  ],
+  "doctor_close": "We can stop at this point. Try the agreed action only when it fits. We’ll talk next time about what happened in practice.",
+  "patient_close": "I can give that a try. I’ll treat the drive-home step as the only action for now. We can review what happened next time."
+}

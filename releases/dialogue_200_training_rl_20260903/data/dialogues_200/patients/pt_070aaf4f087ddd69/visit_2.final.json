@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_070aaf4f087ddd69",
+  "profile_id": "pt_070aaf4f087ddd69",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "exchange_id": "v2_e01",
+      "controller_key": "opening_and_interval_course",
+      "stage": "opening_and_interval_course",
+      "doctor": "Tell me how smoking went while you were trying the plan this week and what stands out most to you.",
+      "patient": "I gave it a real try, but I did not quit completely. A few breaks at work were easier, although late afternoon was still rough. I smoked each day, mostly four or five cigarettes. On the worst day, I had seven."
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Please describe your current smoking pattern, including the first and most recent cigarettes and any other tobacco or nicotine use.",
+      "patient": "I still have the first cigarette about twenty or thirty minutes after waking, usually while I drink coffee. The last one was around fifty minutes ago. Cigarettes are the only tobacco or nicotine product I use. I am not using nicotine gum, patches, pouches, or anything similar."
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "overall_interval_pattern",
+      "stage": "overall_interval_pattern",
+      "doctor": "What happened to the timing of your smoking across the seven workdays?",
+      "patient": "A few times, I went two or three hours before smoking. I did not have a whole day without cigarettes. On the fourth workday, I smoked one during the late-afternoon break and did not smoke again that day. Then the same thing happened the next afternoon, and I had another one."
+    },
+    {
+      "exchange_id": "v2_e04",
+      "controller_key": "medication_and_nicotine_history_update",
+      "stage": "medication_and_nicotine_history_update",
+      "doctor": "Since our last visit, what quit-smoking medicine or nicotine replacement have you actually used? I mean nicotine replacement, varenicline, bupropion, or any similar medicine, and I am asking about history rather than recommending it.",
+      "patient": "I have not used any of them. I still do not want to go in that direction. Since I never started one, there are no benefits, effects, or side effects for me to describe."
+    },
+    {
+      "exchange_id": "v2_e05",
+      "controller_key": "review_upstream_work_pressure_plan",
+      "stage": "review_upstream_work_pressure_plan",
+      "doctor": "Walk me through how much of the work-pressure plan you were able to carry out.",
+      "patient": "The afternoon pressure showed up on every workday. On five mornings, I took the minute to mark one priority and one thing that could wait. I missed two mornings because I was rushing and answering messages right away. I returned to the marked priority and did the fifteen-minute block on five days. On another day, I began it but got interrupted. An urgent request took over the remaining day. I never contacted a supervisor or whoever assigned the work."
+    },
+    {
+      "exchange_id": "v2_e06",
+      "controller_key": "upstream_plan_burden_and_effects",
+      "stage": "upstream_plan_burden_and_effects",
+      "doctor": "How did using those work steps affect your workload experience, attention, breaks, and smoking?",
+      "patient": "The one-minute step was manageable. The fifteen-minute stretch sometimes seemed like one more deadline, but I could usually do it. It helped me quit reading the same thing over and over, and I knew the next task more clearly. I watched the clock less on three days. Still, there was just as much work, and the craving did not go away. On three days, I put off the break cigarette for maybe twenty or thirty minutes, but I smoked later. When the day was especially hard, I ended up smoking more than I normally do."
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "upstream_plan_appraisal",
+      "stage": "upstream_plan_appraisal",
+      "doctor": "You completed the morning step on five days, and the two non-starts occurred when work began without a usable opening, not because you refused the plan. The work block was completed on five days, interrupted once, and displaced once by an urgent request, so that component had mixed feasibility. Which part, if any, still seems worth keeping?",
+      "patient": "I would keep the one-minute part. I was willing on the two rushed mornings; there just was not a quiet moment before everything started. It organized me a little, but it did not fix the actual work problem or reduce what people expected from me."
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "review_proximal_cue_redesign_plan",
+      "stage": "review_proximal_cue_redesign_plan",
+      "doctor": "Describe what you did with the earlier cue and the non-smoking break plan when late afternoon arrived.",
+      "patient": "That cue came up every day. Four times, I caught it before getting up from my desk. On three of those days, I decided on the ten-minute break and went to the permitted place away from the smokers. The other time, I was already outside, so I stepped away for the two-minute version."
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "review_proximal_cue_redesign_plan_clarification_1",
+      "stage": "review_proximal_cue_redesign_plan_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "I left the closed pack in my desk instead of putting it in my pocket on four days. Twice, I did not remember until I was already standing with the smoking group. On one day, an urgent task left no workable time for a break. Altogether, I used either the non-smoking location or the shorter fallback four times."
+    },
+    {
+      "exchange_id": "v2_e10",
+      "controller_key": "proximal_plan_social_context_and_effects",
+      "stage": "proximal_plan_social_context_and_effects",
+      "doctor": "Tell me what those changed breaks were like and what happened with smoking during them.",
+      "patient": "The non-smoking spot was open, but most of my coworkers stayed where people smoke. One person came with me once, and on two days I met back up with everyone later. The other times felt lonely and not quite as refreshing, though the walking did help some."
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "proximal_plan_social_context_and_effects_clarification_1",
+      "stage": "proximal_plan_social_context_and_effects_clarification_1",
+      "doctor": "How did the smoking pattern itself unfold after that?",
+      "patient": "Coworkers offered me cigarettes three times that week. I gave a quick no twice. The other time, the craving had been building, and I took the cigarette. I got through three breaks without smoking and waited longer on another one, but the afternoon pull came back afterward."
+    },
+    {
+      "exchange_id": "v2_e12",
+      "controller_key": "proximal_plan_burden_and_appraisal",
+      "stage": "proximal_plan_burden_and_appraisal",
+      "doctor": "The cue plan was fully used on some opportunities and missed or unavailable on others. When used, it prevented smoking during three breaks and delayed it during one, but it did not remove the recurring trigger and sometimes reduced the social value of the break. How tolerable was that tradeoff?",
+      "patient": "I could tolerate it, but it was not easy. Walking away sometimes felt like losing my only chance to talk with people. The two-minute version fit better when work was tight than trying to force ten minutes. Catching the urge sooner was helpful. Still, the different break did not always feel like I was truly off the clock, so it only replaced part of what smoking gave me."
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "review_same_day_lapse_recovery_plan",
+      "stage": "review_same_day_lapse_recovery_plan",
+      "doctor": "After the cigarette you accepted, tell me how you handled the rest of that day.",
+      "patient": "I did not decide that the whole day was ruined. I left the smoking area, and I did not buy a pack or find more cigarettes that day. At the next break, I used the plan by myself. I chose not to message my sister because I did not want her keeping tabs on my smoking. The next afternoon brought the same situation, though, and I smoked again."
+    },
+    {
+      "exchange_id": "v2_e14",
+      "controller_key": "same_day_plan_effects_and_appraisal",
+      "stage": "same_day_plan_effects_and_appraisal",
+      "doctor": "What was the practical value and burden of responding that way?",
+      "patient": "It stopped me from buying a pack after that cigarette, and I did something right away instead of putting it off until tomorrow. It did not help enough with the next day's craving and break. Leaving my sister out of it made the response feel like my own choice and not something embarrassing. It was not hard to do, but it felt like a short-term stop rather than the whole answer."
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "specific_empathy_after_plan_review",
+      "stage": "specific_empathy_after_plan_review",
+      "doctor": "You made substantial use of the plans under real work pressure. The morning step was partially completed, the cue plan interrupted several break cigarettes, and the same-day response contained one lapse for the remainder of that day. None of those outcomes establishes that the underlying late-afternoon problem was resolved, because the craving and setting returned the next day.",
+      "patient": "Yes, that is about right. I handled the cigarette better than I usually would have, but the same situation kept pulling me back."
+    },
+    {
+      "exchange_id": "v2_e16",
+      "controller_key": "withdrawal_and_functioning",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "Describe what you experienced when you postponed smoking and how it affected your usual functioning.",
+      "patient": "The urge rose and fell in waves. I got restless and wound up. I was mostly irritable when I could not smoke, not throughout the whole day. When it got strong, I kept looking at the time and reading the same lines again. I did not measure the waves. They might have lasted ten or twenty minutes, but I am not certain. Sleep and appetite were about normal. I still worked, did my regular things at home, and drove without a problem, although concentrating at work was harder during an urge."
+    },
+    {
+      "exchange_id": "v2_e17",
+      "controller_key": "safety_and_physical_symptoms",
+      "stage": "safety_and_physical_symptoms",
+      "doctor": "I also need to check your emotional, physical, and driving safety. What concerns, if any, came up in those areas this week?",
+      "patient": "I did not have panic, a major mood change, or a feeling that I was losing control. I had no thoughts about hurting myself or anyone else. I did not smoke while driving, and there were no new physical symptoms that worried me."
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "new_or_changed_contextual_factors",
+      "stage": "new_or_changed_contextual_factors",
+      "doctor": "What did you notice about the circumstances surrounding smoking and breaks this week?",
+      "patient": "The amount of work was pretty much unchanged. One urgent interruption made the fifteen-minute block impossible. The usual coworkers were there, and someone offered me a cigarette on three days. I still pair my morning coffee with the first cigarette. I did not pick up on a separate urge after meals this week, so I hardly used that part of the plan. There is a non-smoking place, but it is not usually where everyone gathers."
+    },
+    {
+      "exchange_id": "v2_e19",
+      "controller_key": "concrete_recent_smoking_chain",
+      "stage": "concrete_recent_smoking_chain",
+      "doctor": "Take me through the fourth workday cigarette from the first thing you remember until after you returned from the break.",
+      "patient": "It was near my normal late-afternoon break. I had spent a while on the same work, I was behind, and I kept rereading it. I felt restless and wound tight, and the urge was strong. Mostly, I wanted five minutes when no one expected anything from me. Smoking felt like permission to be off-duty for a moment. I did not expect it to fix the work. Several coworkers were smoking, and one of them offered me a cigarette."
+    },
+    {
+      "exchange_id": "v2_e20",
+      "controller_key": "concrete_recent_smoking_chain_clarification_1",
+      "stage": "concrete_recent_smoking_chain_clarification_1",
+      "doctor": "How did that fit the way the workday was actually unfolding?",
+      "patient": "I took it before I really thought about it. The urge settled down for a few minutes, and I enjoyed the break. Going back inside seemed easier for a little while, but the work was waiting and I was still tired. Even before I went outside, I had been looking forward to the break. Then I saw the group and told myself one cigarette would not make a difference."
+    },
+    {
+      "exchange_id": "v2_e21",
+      "controller_key": "concrete_coping_and_meaning",
+      "stage": "concrete_coping_and_meaning",
+      "doctor": "What, if anything, did you try before smoking, and what did you feel you were trying to get away from in that moment?",
+      "patient": "Right then, I did not walk or wait ten minutes. On different days, I used the two-minute walk, and the urge shifted a little. This time it was the craving, that keyed-up feeling, and being desperate for a real break from the screen. I do not see some hidden problem underneath it, and it was not about thinking I was worthless. I just wanted to be out of that moment."
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "lapse_relapse_understanding",
+      "stage": "lapse_relapse_understanding",
+      "doctor": "Clinically, I would describe the first cigarette after the interruption in smoking as a lapse. Stopping after that cigarette prevented an immediate same-day return to the prior pattern. The cigarette in the same setting the next day shows that the risk continued, although it still does not erase the earlier smoke-free time or mean that a full return happened instantly. How does that description sit with you?",
+      "patient": "That makes sense to me. I stopped after one on the first day, which was different from going straight back to a pack. But I smoked again when the afternoon situation repeated, and I was not back to having smoke-free days. I also do not think the days when I avoided smoking suddenly stopped counting."
+    },
+    {
+      "exchange_id": "v2_e23",
+      "controller_key": "formulation",
+      "stage": "formulation",
+      "doctor": "My current formulation has two connected pathways. One is the direct pressure that comes when smoking is delayed: craving waves, restlessness, feeling keyed up, irritability, clock-watching, and rereading. The other is the late-afternoon work-break setting, where fatigue, prolonged screen time, falling behind, ready access, coworker offers, and the need for a genuine off-duty moment make smoking the fastest available exit. The cigarette briefly reduced the craving and made returning indoors feel easier, but it did not reduce the workload or tiredness. The priority marker improved organization at times, while the fifteen-minute block sometimes became another deadline and did not alter the amount of work. The earlier cue and location change prevented or delayed some cigarettes, but the loss of coworker contact made several breaks less restorative. The same-day response contained one lapse through the end of that day, yet it did not protect the next afternoon. I do not hear evidence that low self-worth or an undisclosed deeper issue is driving this. The treatment targets are therefore the keyed-up craving state and the social work-break sequence that makes a cigarette feel like immediate permission to stop working. Important uncertainties remain. We do not know the exact dates of the earlier ten smoke-free days or the two later cigarette episodes. The craving waves were not timed, ordinary variation may account for some of the lower daily smoking, and the separate influence of coffee, meals, and individual coworkers is still unclear. Your medical history and longer-term smoking-related physical symptoms were also not assessed during this visit.",
+      "patient": "Yes, although I would put the craving first. The workday seems to give it an opening. Marking the priority helps me get less scattered, but the same amount of work is still there. A cigarette remains the quickest way I know to feel briefly off-duty, even though it wears off fast."
+    },
+    {
+      "exchange_id": "v2_e24",
+      "controller_key": "initial_treatment_options_and_patient_objection",
+      "stage": "initial_treatment_options_and_patient_objection",
+      "doctor": "Based on this week, my initial recommendation is one seven-workday behavioral trial centered on protecting the late-afternoon break before smoking becomes the way you earn it. I would retain the one-minute morning priority marker because it was manageable and sometimes reduced rereading, but I would not expect it to reduce the craving or fix the workload. At the first late-afternoon sign that you are rereading, watching the clock, falling behind, or anticipating a cigarette, return briefly to the marked priority instead of sorting the whole workload again, then take the ordinary off-screen break before beginning another extended work period. Finishing the task would not be a condition for resting. Use the nearest permitted place least connected with smoking, while keeping coworker contact whenever a workable non-smoking setting allows it. If the preferred place is unavailable, use the nearest permitted off-screen location rather than waiting for ideal circumstances. During the break, respond to the keyed-up body state with ordinary walking, relaxed shoulders, and natural breathing. This fits the episode you described because the two-minute walks sometimes shifted the urge, while standing with the smoking group and receiving an offer shortened the time available to choose. I would initially have you rehearse the movement during an existing break each workday and begin it at the earliest real cue. If a longer break is unavailable, use the two-minute fallback. If you are already with the smoking group, step away when feasible, and a brief refusal is enough if someone offers a cigarette. You could rejoin coworkers later rather than avoid them permanently. The aim is a pause and a more deliberate choice, not proof that the craving disappeared or a promise of abstinence. There would be no routine supervisor contact, no need to finish the work before resting, and no requirement to cut yourself off from coworkers. We would reconsider the plan if it became another performance demand, interfered with work, left every break socially empty, worsened physical or emotional symptoms, or repeatedly provided no added pause. What concerns do you have about trying it this way?",
+      "patient": "I am worried about treatment turning into one more job. The fifteen-minute block already felt like another deadline, and I am not willing to record urges or fill out anything. I also do not want to spend every break by myself, because talking to people is part of what makes the break useful."
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "initial_treatment_options_and_patient_objection_clarification_1",
+      "stage": "initial_treatment_options_and_patient_objection_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "Once the craving is strong and cigarettes are being offered, I do not know whether I can calmly practice a routine. I could try something for one week, but I will not promise no cigarettes. I also do not want my sister, coworkers, or anyone at work checking on me."
+    },
+    {
+      "exchange_id": "v2_e26",
+      "controller_key": "material_revision_and_limited_acceptance",
+      "stage": "material_revision_and_limited_acceptance",
+      "doctor": "Those limits are reasonable. A useful plan should not disguise another deadline as treatment, remove the social value of your break, or recruit people to watch you. I recommend revising the trial rather than asking for more effort. The fifteen-minute work block is now retired completely. There will also be no late-afternoon workload sorting, additional written task, diary, worksheet, supervisor contact, or monitoring. When practical, keep only the approximately one-minute morning step in the work system you already use: mark one priority and one item that can wait. If the morning is already rushed, skip it without self-criticism and choose the next work action in under a minute when pressure first appears. At the first late-afternoon rereading, clock-watching, or thought that a cigarette is needed to escape, do not begin another work block or reorganize everything. Take the normal permitted off-screen break before finishing the task. Use the closest permitted place least associated with smoking. Keep social contact if a non-smoking social setting is available, but spending the break alone is neither required nor evidence of doing the plan correctly. Afterward, return to the marked priority when practical and consider the workload separately from the urge to smoke. This leaves one possible morning step and one break-first response on each of the seven workdays. The reason is that your evidence supports protecting a legitimate break, while the extra work block added pressure and did not reduce the workload or craving. We will judge this portion a poor fit if even the one-minute step feels like a deadline, the workplace does not permit a usable break, it pressures you to lose needed social contact, or work functioning worsens. For the craving itself, we will rehearse ordinary walking at a comfortable pace in a permitted area, releasing shoulder tension while allowing your breathing to remain natural. On three of the seven workdays, practice this during a break you were already going to take, even if the urge is only moderate. Nothing needs to be recorded. During an actual late-afternoon urge, begin at the first restlessness, keyed-up feeling, clock-watching, or anticipation of the break, before you move toward the smoking group when possible. Continue the movement and off-screen break for about five minutes simply to see whether it creates a pause. Use at least two minutes when five is not workable. If you cannot leave the smoking area immediately, move to the nearest permitted place when it is safe and postpone the smoking decision until the next safe opening. If there is no walking route, use ordinary posture and shoulder release at the permitted break location without forcing stillness or controlled breathing. After an offer, a short refusal can create enough space to continue, and you may decide what to do afterward. Rejoining coworkers later remains acceptable. This trial does not promise that craving will fall or that smoking will stop. It requires no medication, nicotine product, diary, sister contact, coworker monitoring, permanent separation from coworkers, or permanent quit date. Stop the movement component and seek review if it causes dizziness, panic, pain, dissociation, or another concerning physical or emotional symptom. We will also retire or revise it if it feels like a test you can fail, repeatedly gives no pause or additional choice, makes the break less restorative without benefit, or is only remembered after a cigarette has already been accepted. The same-day response remains a self-directed safety net. If you smoke, stop at that cigarette rather than wait until tomorrow, avoid buying or obtaining more that day when safe and practical, and use the next break-first or movement response independently. A message to your sister remains optional, and no one else becomes responsible for your smoking. Are you willing to test this revised plan for seven workdays?",
+      "patient": "Yes, I can give this version a week. I can use the quick morning marker when there is room for it, take the break before everything is finished, and try walking when I first notice myself getting wound up. I am still not promising that I will smoke no cigarettes, and I am not setting a permanent quit date."
+    },
+    {
+      "exchange_id": "v2_e27",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_1",
+      "stage": "material_revision_and_limited_acceptance_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "I do not want forms, medication or nicotine products, contact with a supervisor, complete separation from coworkers, or anyone monitoring me. I am unsure whether it will help, but it sounds less like extra work now."
+    }
+  ],
+  "doctor_close": "We have agreed on a limited seven-workday behavioral trial, not a declaration that treatment has worked or that you have stopped smoking. At follow-up, I will distinguish steps that were never started from those that were partly used, fully completed, helpful but burdensome, or completed without benefit. A missed opportunity will be information about timing and fit rather than evidence of unwillingness. A strong urge will not invalidate the plan, and any cigarette will be reviewed within the sequence without erasing earlier smoke-free periods. We will examine smoking separately from sleep, appetite, and ordinary functioning. We will review whether the one-minute morning marker was usable, especially on rushed days; whether taking a break before finishing the work reduced the trapped feeling; whether the break actually felt off-duty; and whether you could preserve social contact without being monitored. We will also look at whether the earliest bodily cue was noticed before an offer or only afterward, whether ordinary movement changed the keyed-up feeling or merely changed the timing of your response, and whether it produced any pause or additional choice. We will note any cigarettes that were delayed or prevented and whether a cigarette stopped on the same day without buying more or moving toward the previous smoking pattern. Workplace layout, workload, and any social, occupational, physical, or emotional costs will be considered directly. If the workload needs a workplace response beyond individual counseling, we will keep that separate from the tobacco treatment. Coffee, meals, and individual coworkers remain unresolved unless a clear pattern happens to stand out; no formal tracking is required. We will meet after seven workdays, or earlier if smoking quickly rises toward the previous usual amount, the plan increases distress or interferes with work, or a concerning new symptom develops. If you experience a concerning physical symptom, severe mood change, loss of control, or another safety problem, pause the trial and seek appropriate clinical assessment. You do not need to dismiss the earlier smoke-free days or prove commitment by promising zero cigarettes. This week is only a test of whether a protected break and an earlier response to the keyed-up craving state offer more choice without creating another job or removing all coworker contact.",
+  "patient_close": "I can agree to that. One week feels manageable, and I am not committing to anything beyond the trial."
+}

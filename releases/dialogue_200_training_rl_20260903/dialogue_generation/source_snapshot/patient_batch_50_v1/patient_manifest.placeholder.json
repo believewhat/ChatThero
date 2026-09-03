@@ -1,0 +1,571 @@
+{
+  "schema_version": "chatthero.patient_batch_50.manifest.v1",
+  "status": "interface_placeholder",
+  "batch_id": "patient_batch_50_v1_placeholder",
+  "seed": "REPLACE_WITH_FROZEN_BATCH_SEED",
+  "difficulty_control": {
+    "profile_weight": 0.7,
+    "random_weight": 0.3,
+    "easy_max": 0.34,
+    "medium_max": 0.67,
+    "hard_visit6_probability": 0.5
+  },
+  "cost_assumptions": {
+    "estimated_luna_call_usd": 0.027,
+    "estimated_sol_call_usd": 0.285,
+    "currency": "USD",
+    "provenance": "calibrated_from_53_existing_calls_with_visit5_6_growth_margin"
+  },
+  "patients": [
+    {
+      "patient_id": "patient_001",
+      "profile_id": "pending_profile_001",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_002",
+      "profile_id": "pending_profile_002",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.37,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_003",
+      "profile_id": "pending_profile_003",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.74,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_004",
+      "profile_id": "pending_profile_004",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.1,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_005",
+      "profile_id": "pending_profile_005",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.47,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_006",
+      "profile_id": "pending_profile_006",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.84,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_007",
+      "profile_id": "pending_profile_007",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.2,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_008",
+      "profile_id": "pending_profile_008",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.57,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_009",
+      "profile_id": "pending_profile_009",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.94,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_010",
+      "profile_id": "pending_profile_010",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.3,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_011",
+      "profile_id": "pending_profile_011",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.67,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_012",
+      "profile_id": "pending_profile_012",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.03,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_013",
+      "profile_id": "pending_profile_013",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.4,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_014",
+      "profile_id": "pending_profile_014",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.77,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_015",
+      "profile_id": "pending_profile_015",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.13,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_016",
+      "profile_id": "pending_profile_016",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.5,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_017",
+      "profile_id": "pending_profile_017",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.87,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_018",
+      "profile_id": "pending_profile_018",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.23,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_019",
+      "profile_id": "pending_profile_019",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.6,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_020",
+      "profile_id": "pending_profile_020",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.97,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_021",
+      "profile_id": "pending_profile_021",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.33,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_022",
+      "profile_id": "pending_profile_022",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.7,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_023",
+      "profile_id": "pending_profile_023",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.06,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_024",
+      "profile_id": "pending_profile_024",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.43,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_025",
+      "profile_id": "pending_profile_025",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.8,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_026",
+      "profile_id": "pending_profile_026",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.16,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_027",
+      "profile_id": "pending_profile_027",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.53,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_028",
+      "profile_id": "pending_profile_028",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.9,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_029",
+      "profile_id": "pending_profile_029",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.26,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_030",
+      "profile_id": "pending_profile_030",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.63,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_031",
+      "profile_id": "pending_profile_031",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 1,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_032",
+      "profile_id": "pending_profile_032",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.36,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_033",
+      "profile_id": "pending_profile_033",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.73,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_034",
+      "profile_id": "pending_profile_034",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.09,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_035",
+      "profile_id": "pending_profile_035",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.46,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_036",
+      "profile_id": "pending_profile_036",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.83,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_037",
+      "profile_id": "pending_profile_037",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.19,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_038",
+      "profile_id": "pending_profile_038",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.56,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_039",
+      "profile_id": "pending_profile_039",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.93,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_040",
+      "profile_id": "pending_profile_040",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.29,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_041",
+      "profile_id": "pending_profile_041",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.66,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_042",
+      "profile_id": "pending_profile_042",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.02,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_043",
+      "profile_id": "pending_profile_043",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.39,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_044",
+      "profile_id": "pending_profile_044",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.76,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_045",
+      "profile_id": "pending_profile_045",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.12,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_046",
+      "profile_id": "pending_profile_046",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.49,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_047",
+      "profile_id": "pending_profile_047",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.86,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_048",
+      "profile_id": "pending_profile_048",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.22,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_049",
+      "profile_id": "pending_profile_049",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.59,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    },
+    {
+      "patient_id": "patient_050",
+      "profile_id": "pending_profile_050",
+      "runnable": false,
+      "profile_features": {
+        "difficulty_score": 0.96,
+        "provenance": "interface_placeholder_replace_with_profile_derived_score"
+      },
+      "difficulty_override": null,
+      "authority_binding": null
+    }
+  ]
+}

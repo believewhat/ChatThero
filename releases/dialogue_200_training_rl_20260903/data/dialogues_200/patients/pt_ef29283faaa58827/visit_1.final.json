@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_ef29283faaa58827",
+  "profile_id": "pt_ef29283faaa58827",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. Please tell me what you most want help with today.",
+      "exchange_id": "v1_e01",
+      "patient": "I want help with stopping weed. I also smoke nicotine, and sometimes smoking nicotine leaves me wanting weed. I cannot tell whether the nicotine or the habit of smoking is causing more trouble.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "clarifying_the_presenting_concern",
+      "doctor": "Please tell me exactly what you are smoking now.",
+      "exchange_id": "v1_e02",
+      "patient": "I use a nicotine cigarette. I am not smoking regular cigarettes now, and I do not use cigars or any other tobacco product.",
+      "stage": "clarifying_the_presenting_concern"
+    },
+    {
+      "controller_key": "current_nicotine_pattern",
+      "doctor": "Describe how smoking fits into an ordinary day for you.",
+      "exchange_id": "v1_e03",
+      "patient": "I smoke every day, and I usually keep it close throughout the day. I reach for it more when I feel stressed. I honestly do not know how many puffs I take.",
+      "stage": "current_nicotine_pattern"
+    },
+    {
+      "controller_key": "dependence_markers",
+      "doctor": "How long after waking do you usually wait before smoking?",
+      "exchange_id": "v1_e04",
+      "patient": "I usually smoke within twenty minutes of waking. On some mornings, I reach for it before I have fully gotten out of bed.",
+      "stage": "dependence_markers"
+    },
+    {
+      "controller_key": "recent_withdrawal_experience",
+      "doctor": "Please describe the last time you tried to delay smoking.",
+      "exchange_id": "v1_e05",
+      "patient": "Yesterday, I waited for about three hours. The craving kept coming back, and I became irritable and could not settle down.",
+      "stage": "recent_withdrawal_experience"
+    },
+    {
+      "controller_key": "withdrawal_symptoms",
+      "doctor": "Tell me what you noticed while you were waiting and how you have otherwise been feeling lately.",
+      "exchange_id": "v1_e06",
+      "patient": "I felt restless and a little anxious. My mood was already low in the evenings, so I cannot tell how much of that came from waiting to smoke. My sleep has been poor, but I think that is mostly tied to the weed problem. I have been putting things off and reading the same parts again, although I can still concentrate somewhat. My appetite is about the same.",
+      "stage": "withdrawal_symptoms"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How have these problems affected your usual responsibilities and your time with other people?",
+      "exchange_id": "v1_e07",
+      "patient": "I still go to work and take care of the basics, and I have not missed any shifts. I have been putting more things off, though, and I tend to avoid people in the evenings.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "mood_and_acute_safety",
+      "doctor": "Have the nighttime low mood or anxiety ever led to thoughts of harming yourself or made you feel unable to stay safe?",
+      "exchange_id": "v1_e08",
+      "patient": "Those feelings have been around for quite a while, mostly at night, and there has not been a sudden major change. I have not thought about hurting myself, and I feel safe. I just have a hard time getting through the evenings.",
+      "stage": "mood_and_acute_safety"
+    },
+    {
+      "controller_key": "prior_quit_attempt",
+      "doctor": "Tell me about the longest recent period when you stopped or greatly reduced nicotine smoking.",
+      "exchange_id": "v1_e09",
+      "patient": "A few months ago, I went about six days without smoking. After that, I started again.",
+      "stage": "prior_quit_attempt"
+    },
+    {
+      "controller_key": "relapse_chain_context",
+      "doctor": "Please take me back to what was happening before you first smoked again after those six days.",
+      "exchange_id": "v1_e10",
+      "patient": "It was the night of the sixth day. I had barely gotten anything done, and by nighttime I felt low and restless. I was alone in my apartment and could not wind down.",
+      "stage": "relapse_chain_context"
+    },
+    {
+      "controller_key": "relapse_chain_body_emotion_meaning",
+      "doctor": "What were you experiencing when you decided to reach for the cigarette?",
+      "exchange_id": "v1_e11",
+      "patient": "My chest felt tight, and my body had a buzzing, worked-up feeling. I was lonely too. I thought smoking might take the edge off. I was only trying to get through the next few minutes, not deciding anything about what kind of person I was.",
+      "stage": "relapse_chain_body_emotion_meaning"
+    },
+    {
+      "controller_key": "access_and_action",
+      "doctor": "How did the cigarette come to be in your hands that night?",
+      "exchange_id": "v1_e12",
+      "patient": "An old pack was still in a drawer. Nobody offered me one, and I had not been drinking. I took two puffs and told myself that would be all.",
+      "stage": "access_and_action"
+    },
+    {
+      "controller_key": "immediate_effect",
+      "doctor": "What happened after those two puffs?",
+      "exchange_id": "v1_e13",
+      "patient": "For a few minutes, I felt less wound up, although I might simply have been occupied. I still felt low, and it did not help me sleep. The first two puffs did not feel like enough, so I continued smoking.",
+      "stage": "immediate_effect"
+    },
+    {
+      "controller_key": "escalation_and_warning_signs",
+      "doctor": "Please walk me through how smoking returned after that night, starting with anything you noticed before the first puffs.",
+      "exchange_id": "v1_e14",
+      "patient": "Earlier that evening, I had been thinking about the drawer and checking where the cigarette was, and I was more irritable. I smoked again the next morning and took it to work. The day after that, I bought a new pod. Within a few days, I was smoking throughout the day again.",
+      "stage": "escalation_and_warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What made the cravings or difficult evenings a little easier during those six days?",
+      "exchange_id": "v1_e15",
+      "patient": "Taking a shower, walking around the block, and texting a friend all helped a little. Texting probably helped the most, but I worried that I was bothering my friend. Those things did not work as well once it was nighttime and I was alone.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "lapse_relapse_education",
+      "doctor": "I would describe the first two puffs as a lapse, meaning a brief slip rather than the loss of the entire effort. Smoking the next morning, carrying the cigarette, buying a pod, and returning to smoking all day marked the relapse into the previous pattern. Those later steps mattered, but they did not erase the six days when you did not smoke.",
+      "exchange_id": "v1_e16",
+      "patient": "I thought the first use meant I had ruined everything, so stopping again during that week seemed pointless. It helps to think of those first puffs as a wrong turn instead of proof that the whole effort was gone.",
+      "stage": "lapse_relapse_education"
+    },
+    {
+      "controller_key": "prior_cessation_aid_history",
+      "doctor": "Please tell me about every quit-smoking medicine or nicotine-replacement product you have tried in the past.",
+      "exchange_id": "v1_e17",
+      "patient": "I tried a nicotine patch once and used nicotine gum one time. I have never taken varenicline or bupropion, and I have never used a lozenge.",
+      "stage": "prior_cessation_aid_history"
+    },
+    {
+      "controller_key": "details_of_prior_aid_use",
+      "doctor": "Describe what happened when you used the patch and the gum.",
+      "exchange_id": "v1_e18",
+      "patient": "I wore the patch for about four days. It made my skin itchy, and I took it off at night, so I cannot tell whether it helped. The gum tasted awful, and one piece irritated my mouth, so I never used it again. I did not use either one consistently enough to learn much from it.",
+      "stage": "details_of_prior_aid_use"
+    },
+    {
+      "controller_key": "nicotine_cannabis_relationship",
+      "doctor": "How do nicotine smoking and weed smoking tend to connect in your daily life?",
+      "exchange_id": "v1_e19",
+      "patient": "They do not always happen in the same order. Sometimes I smoke nicotine and then want weed, while other times I reach for nicotine after I have already smoked weed. The smoking routine might matter more than the nicotine itself. Weed is what I mainly want to stop, and I am not ready to quit nicotine now.",
+      "stage": "nicotine_cannabis_relationship"
+    },
+    {
+      "controller_key": "tentative_summary_and_correction",
+      "doctor": "My current understanding is that you do not smoke regular cigarettes or use other tobacco products, but you smoke a nicotine cigarette every day, usually within twenty minutes of waking and repeatedly afterward. The first puffs briefly calmed or occupied you but did not improve your mood or sleep. Smoking the next morning, carrying the cigarette to work, and buying a pod helped smoking spread through the day again. What should I correct in that summary?",
+      "exchange_id": "v1_e20",
+      "patient": "Most of it is right. Smoking nicotine does not always make me want weed; they are only connected sometimes. The poor sleep was mainly happening around the weed problem, not clearly when I waited to smoke nicotine. I am also not planning to quit nicotine yet.",
+      "stage": "tentative_summary_and_correction"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "I will keep cannabis as your main concern and will not make quitting nicotine an assignment today. I consider the first puffs a lapse, while smoking the next morning, carrying the cigarette, and buying a pod moved you back toward smoking all day. This suggests two separate areas to address: making lonely evenings more manageable and preventing one unplanned use from automatically leading to carrying, purchasing, and regular smoking. What would you change in that summary?",
+      "exchange_id": "v1_e21",
+      "patient": "That fits better. Being alone with the old cigarettes close by seems more important than saying nicotine always makes me want weed.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "initial_evening_option",
+      "doctor": "Because you are not ready to stop nicotine, I recommend preparation rather than a quit date or abstinence. My first suggestion is that, on two difficult evenings during the next week, you take a ten- to fifteen-minute walk around the block when the familiar low and restless feeling begins. A shorter walk along the same safe route would also count. Afterward, you could send your friend one brief message without expecting an immediate reply or making your friend responsible for your smoking. How does this suggestion feel to you?",
+      "exchange_id": "v1_e22",
+      "patient": "I think I could manage the walk. The message bothers me because I do not want my friend to feel that I am always putting this on them.",
+      "stage": "initial_evening_option"
+    },
+    {
+      "controller_key": "initial_lapse_option_and_objection",
+      "doctor": "Your concern is reasonable because contact is less helpful when it creates pressure. If you later decided to try a nicotine-free period, my initial recommendation would be to move the old pack away from the drawer, take a ten-minute shower when the first urge appeared, and try to stop after any unplanned puff instead of treating the effort as ruined. To reduce the chance of smoking growing from there, you would leave the cigarette behind the next morning, tell your friend what occurred, and avoid buying a new pod that day. The goal would be to contain a lapse rather than require perfection. How well would this plan fit your current limits?",
+      "exchange_id": "v1_e23",
+      "patient": "It would not fit because it assumes I have agreed to go without nicotine, and I have not. I do not want to throw away the cigarette or promise a nicotine-free evening. I also do not want a rule saying that I must message my friend after smoking or take a shower whenever I want nicotine. Calling a puff a slip would not necessarily make me stop. Even the walk could feel like pressure if it became a fixed evening chore with a message attached.",
+      "stage": "initial_lapse_option_and_objection"
+    },
+    {
+      "controller_key": "objection_acknowledged",
+      "doctor": "I understand those limits and will respect them. A plan based on a nicotine-free period would pressure you into a commitment you have not made. You do not agree to permanent removal of the cigarette, required contact with your friend would create strain, and the walk needs to remain flexible rather than becoming an obligation. I will change the plan instead of asking you to follow one that does not fit.",
+      "exchange_id": "v1_e24",
+      "patient": "Yes, that is what I was trying to say. I can see that the hard evenings and what happened after the first puffs are two separate problems, but I have not agreed to a nicotine quit plan.",
+      "stage": "objection_acknowledged"
+    },
+    {
+      "controller_key": "revised_plans",
+      "doctor": "I recommend a narrower plan that stays within your limits. During the next seven days, choose any two evenings when you begin feeling low, restless, or withdrawn, and take a ten- to fifteen-minute walk before the evening becomes more isolated. If either event occurs, make a short private note on paper or your phone describing where you were, what had just happened, and what you expected smoking to do. What is your response to this revised plan?",
+      "exchange_id": "v1_e25",
+      "patient": "This feels less like you are pushing me to quit before I am ready. I can try walking on two rough evenings, and if something like last time happens, I can make a private note. That is outside the plan I am willing to try.",
+      "stage": "revised_plans"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "I understand that your agreement is limited to two flexible walks of ten to fifteen minutes during difficult evenings over the next seven days and a private event-based note if an unplanned puff occurs or the next morning brings an urge to carry the cigarette or buy a pod. We will review whether the situation progresses to carrying or purchasing. You are not agreeing to nicotine abstinence, a quit date, a nicotine-free evening, permanent disposal, a required shower, required contact with your friend, medication, or a nicotine product. We will leave a detailed cannabis plan open until we understand your cannabis use better.",
+      "exchange_id": "v1_e26",
+      "patient": "All right. I am willing to try those limited parts, but I still need weed to remain the main thing we focus on.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "review_and_boundaries",
+      "doctor": "At the next visit, we will review whether you tried the two walks and what happened afterward with evening isolation, anxiety, low mood, or smoking for quick relief or something to do. We will also discuss any checking of the drawer, unplanned puff, next-morning urge to carry the cigarette, or urge to buy a pod, including whether the private note was easy to find and useful. Cannabis use and urges will be considered separately from nicotine, and sleep and concentration will not automatically be attributed to nicotine withdrawal. What stands out to you about what happened?",
+      "exchange_id": "v1_e27",
+      "patient": "That makes sense. I want to see what actually happens without letting the nicotine discussion take over the weed problem.",
+      "stage": "review_and_boundaries"
+    }
+  ],
+  "doctor_close": "We can finish here for today without asking you to make a larger commitment. We have agreed on a small, specific trial and a way to look at any return to smoking without treating it as a final judgment. Today’s safety check is reassuring because you feel safe and report no thoughts of suicide or self-harm, with no intent or plan. If your mood changes sharply, you feel unable to keep yourself safe, or thoughts of self-harm appear, seek prompt help from a trusted person or an appropriate service rather than waiting for the next visit.",
+  "patient_close": "That feels fair. I will try the two walks, remember the private note if one of those moments comes up, and tell you honestly what happened next time, whether it helped or not."
+}

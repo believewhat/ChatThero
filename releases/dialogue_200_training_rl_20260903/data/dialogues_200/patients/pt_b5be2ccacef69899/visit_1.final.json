@@ -1,0 +1,234 @@
+{
+  "patient_id": "pt_b5be2ccacef69899",
+  "profile_id": "pt_b5be2ccacef69899",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What feels most important for us to talk about today?",
+      "exchange_id": "v1_e01",
+      "patient": "I quit cigarettes and weed at the same time, about a month and a half ago. I just stopped without using anything. I have been doing fairly well, but sometimes a cigarette craving comes out of nowhere.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "smoking_history",
+      "doctor": "You have put a great deal of effort into staying away from both for roughly six weeks. Please tell me what you remember about your last cigarette and your usual smoking before you stopped.",
+      "exchange_id": "v1_e02",
+      "patient": "I do not know the exact day of my last cigarette. It was roughly six weeks back. Before quitting, I usually had ten or twelve cigarettes in a day, although a rough day at work could push it to about fifteen. My first one was normally within thirty minutes of getting up. If I was rushing, it might have been forty-five minutes.",
+      "stage": "smoking_history"
+    },
+    {
+      "controller_key": "other_substance_use",
+      "doctor": "Besides cigarettes, were you using any other nicotine or tobacco product?",
+      "exchange_id": "v1_e03",
+      "patient": "No. Cigarettes were the only tobacco product I used. I did smoke weed sometimes, but I quit that when I quit cigarettes. I was not using cigars or chewing tobacco.",
+      "stage": "other_substance_use"
+    },
+    {
+      "controller_key": "reason_for_visit_and_current_craving",
+      "doctor": "What has made the cravings worth discussing at this point in the quit?",
+      "exchange_id": "v1_e04",
+      "patient": "They are not there all the time, but they can be hard to argue with when they show up. I once went a long time without smoking and then started again, so that is in the back of my mind. During the first few days, it seemed like my brain asked for a cigarette over and over. Now it happens in waves on most days, and each wave is shorter.",
+      "stage": "reason_for_visit_and_current_craving"
+    },
+    {
+      "controller_key": "early_withdrawal_like_symptoms",
+      "doctor": "What was that first week without cigarettes and cannabis like for you physically and mentally?",
+      "exchange_id": "v1_e05",
+      "patient": "For about a week, I was restless and much more irritable than usual. I snapped at people. I was not depressed; I just could not get comfortable. Falling asleep was hard for the first three or four nights, and I kept waking up, but my sleep is mostly normal again. At first, I had to read things more than once because my focus was off. I can work normally now, though a strong urge can still throw me off for a few minutes. I have also been eating a bit more in the evenings, but not by much.",
+      "stage": "early_withdrawal_like_symptoms"
+    },
+    {
+      "controller_key": "functioning_and_safety",
+      "doctor": "How are you managing daily life now, including your emotional safety?",
+      "exchange_id": "v1_e06",
+      "patient": "I am getting my work done and taking care of the usual things. There were some arguments when I was irritable at the beginning, but that has calmed down. I have not felt unsafe, and I have had no thoughts about harming myself or anybody else.",
+      "stage": "functioning_and_safety"
+    },
+    {
+      "controller_key": "previous_quit",
+      "doctor": "Tell me about the earlier period when you stayed away from cigarettes and how smoking returned.",
+      "exchange_id": "v1_e07",
+      "patient": "I went about nine months without cigarettes, possibly a little longer. Then I smoked one. After that, it slowly became a regular thing again.",
+      "stage": "previous_quit"
+    },
+    {
+      "controller_key": "previous_cessation_aids",
+      "doctor": "What experience have you had with nicotine patches, nicotine gum, lozenges, varenicline, or bupropion during any quit attempt?",
+      "exchange_id": "v1_e08",
+      "patient": "I have never used a nicotine patch or lozenges. One time I tried nicotine gum for a few days, but I was not regular about using it. I have never taken varenicline or bupropion.",
+      "stage": "previous_cessation_aids"
+    },
+    {
+      "controller_key": "previous_gum_experience",
+      "doctor": "How did the nicotine gum work out for you during those few days?",
+      "exchange_id": "v1_e09",
+      "patient": "The taste bothered me, and I could not tell whether it was helping. Since I only used it for a few days, I really do not know what it would have done with consistent use. It did not cause any serious side effect.",
+      "stage": "previous_gum_experience"
+    },
+    {
+      "controller_key": "previous_lapse_context",
+      "doctor": "I would like to understand the first cigarette after that nine-month quit. What do you remember about the period surrounding it?",
+      "exchange_id": "v1_e10",
+      "patient": "The date is fuzzy. Work had been bad for a while, with a lot of late nights. I was spending more time alone than usual, and I was sleeping poorly.",
+      "stage": "previous_lapse_context"
+    },
+    {
+      "controller_key": "previous_lapse_setting",
+      "doctor": "What was going on when you smoked that first cigarette?",
+      "exchange_id": "v1_e11",
+      "patient": "I had just finished working late, and my mind was still stuck on everything I had not finished. A coworker went outside to smoke, and I went with him. He offered me a cigarette.",
+      "stage": "previous_lapse_setting"
+    },
+    {
+      "controller_key": "previous_lapse_body_state_and_thought",
+      "doctor": "What were you experiencing inside yourself as he made the offer?",
+      "exchange_id": "v1_e12",
+      "patient": "My jaw was clenched, and my whole body felt wound tight. I was tired and irritated. I remember thinking that I needed a break. I was not telling myself that I was a bad person or anything along those lines.",
+      "stage": "previous_lapse_body_state_and_thought"
+    },
+    {
+      "controller_key": "previous_lapse_action_and_access",
+      "doctor": "What did you do after the cigarette was offered?",
+      "exchange_id": "v1_e13",
+      "patient": "I agreed almost right away and smoked it. I had been drinking with the group too, although I cannot say how much the alcohol affected my decision. The cigarette was already in front of me, so I did not have time to reconsider between wanting it and smoking it.",
+      "stage": "previous_lapse_action_and_access"
+    },
+    {
+      "controller_key": "previous_lapse_immediate_effect",
+      "doctor": "Once you had smoked it, what effect did you notice?",
+      "exchange_id": "v1_e14",
+      "patient": "I was not quite as wound up for a few minutes. More than anything, going outside let me stop thinking and stand there for a while. I was still exhausted, the work was still waiting, and none of the actual problems had changed.",
+      "stage": "previous_lapse_immediate_effect"
+    },
+    {
+      "controller_key": "previous_relapse_progression",
+      "doctor": "How did smoking develop from there?",
+      "exchange_id": "v1_e15",
+      "patient": "I did not immediately go out and buy cigarettes. Two days later, I smoked another one under similar circumstances. Then I bought a pack, and by the following week I was smoking on most days.",
+      "stage": "previous_relapse_progression"
+    },
+    {
+      "controller_key": "previous_warning_signs",
+      "doctor": "That was a fast progression from one cigarette to smoking most days. Looking back, what did you notice before the old pattern was fully back?",
+      "exchange_id": "v1_e16",
+      "patient": "The smoking area started coming to mind again. I kept telling myself that one cigarette did not count. I also quit going for walks when work got stressful, and I was putting myself around cigarettes more often.",
+      "stage": "previous_warning_signs"
+    },
+    {
+      "controller_key": "previously_helpful_coping",
+      "doctor": "What had helped you get through the earlier months without smoking?",
+      "exchange_id": "v1_e17",
+      "patient": "Going for walks helped. Ordinary gum did a little, and on difficult evenings it helped to text a friend. A lot of the time, I stayed occupied and waited for the urge to ease. I did not always believe I could handle it, but usually it passed anyway.",
+      "stage": "previously_helpful_coping"
+    },
+    {
+      "controller_key": "lapse_and_relapse_education",
+      "doctor": "I would distinguish the first cigarette from what followed. One cigarette after a period of abstinence is a lapse, while relapse is the return toward regular smoking. That cigarette was important, but it did not cancel the nine months you had already completed. The pattern became established again when more cigarettes followed, you bought a pack, and smoking became regular. How does that distinction fit with what you experienced?",
+      "exchange_id": "v1_e18",
+      "patient": "It fits. I saw the first cigarette as proof that the whole quit was finished. After that, I let things keep going instead of stopping them.",
+      "stage": "lapse_and_relapse_education"
+    },
+    {
+      "controller_key": "recent_craving_episode",
+      "doctor": "Please take me through a recent cigarette craving from the moments just before it started.",
+      "exchange_id": "v1_e19",
+      "patient": "Last week, I had a tense call after work. I was sitting in my car when I suddenly wanted a cigarette badly. A gas station where I used to buy them is only a short distance away.",
+      "stage": "recent_craving_episode"
+    },
+    {
+      "controller_key": "recent_craving_body_state_and_thought",
+      "doctor": "What was the urge like in your body and in your thoughts?",
+      "exchange_id": "v1_e20",
+      "patient": "My hands would not settle, and my mouth felt like it wanted a cigarette. The craving was around a seven or eight out of ten. I thought one cigarette might help me shut down before going home.",
+      "stage": "recent_craving_body_state_and_thought"
+    },
+    {
+      "controller_key": "recent_craving_access_action_and_effect",
+      "doctor": "Walk me through what you did next and what changed afterward.",
+      "exchange_id": "v1_e21",
+      "patient": "There were no cigarettes in my car, but the store was only a couple of minutes away. I could have bought them easily. I considered turning into the station, but instead I drove home and went once around the block on foot. After about fifteen minutes, the craving had dropped. The difficult call and the work issue had not gone away. The walk just gave me enough time for the urge to settle.",
+      "stage": "recent_craving_access_action_and_effect"
+    },
+    {
+      "controller_key": "current_cues",
+      "doctor": "When else do you tend to notice cigarette urges?",
+      "exchange_id": "v1_e22",
+      "patient": "They come after coffee and dinner, sometimes when I am driving, and when somebody near me is smoking. The strongest ones tend to be after work. Smoking used to be how I marked that the day was done.",
+      "stage": "current_cues"
+    },
+    {
+      "controller_key": "current_underlying_pressure",
+      "doctor": "When the pressure to smoke builds, what are you hoping the cigarette will give you?",
+      "exchange_id": "v1_e23",
+      "patient": "I mostly want a quick pause and some relief from the restless feeling. Stress turns up the volume, but it does not feel like some deep belief that I am a failure as a person. Sometimes the physical urge seems to arrive first and the stress adds to it. Other times, I think the stress starts it. I am not fully sure.",
+      "stage": "current_underlying_pressure"
+    },
+    {
+      "controller_key": "current_appraisal",
+      "doctor": "As you compare this quit with the earlier one, what stands out to you now?",
+      "exchange_id": "v1_e24",
+      "patient": "I quit both cigarettes and weed this time, and I have not gone back to either one when cravings came. I also understand better how one cigarette could end with me buying a pack. Still, if I were exhausted, under pressure, or drinking around people who smoke, I could see myself saying yes too quickly again.",
+      "stage": "current_appraisal"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "Here is how I am organizing what you have told me. The current urges appear connected both to lingering bodily craving and to learned situations such as coffee, meals, driving, seeing smoking, and ending the workday. More recently, cigarettes were easy to obtain, yet you drove home and walked; the urge eased in about fifteen minutes while the original stress remained. What would you correct in that summary?",
+      "exchange_id": "v1_e25",
+      "patient": "Most of it sounds right. Sometimes the physical craving comes first and stress makes it worse, and sometimes stress gets there first. I also want to be careful about the walk. It helped once, but I do not always feel as if I have that much control.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "planning_options_overview",
+      "doctor": "That caution is important. One successful walk is useful information, not proof that every urge will be manageable in the same way. Because you are currently abstinent, the goal is not to make you demonstrate that you can quit. I recommend addressing three distinct points in the pattern: practicing a brief response to bodily restlessness before a crisis, interrupting the route from leaving work to buying cigarettes, and preparing a same-day response if one cigarette occurs. Each serves a different purpose, so no single activity has to carry the entire plan.",
+      "exchange_id": "v1_e26",
+      "patient": "The part about not automatically going to the store seems especially useful. I am not as convinced about doing relaxation exercises, although I understand why you see it as a separate piece.",
+      "stage": "planning_options_overview"
+    },
+    {
+      "controller_key": "initial_body_regulation_option",
+      "doctor": "For the bodily restlessness, my initial recommendation is an eight-minute practice once daily for two weeks, preferably after your first coffee at home rather than during an emergency. In a safe place, you would release tension in your jaw, shoulders, hands, and abdomen one area at a time, take several comfortable slower breaths without forcing them, notice the craving as a body sensation rather than an instruction, and then continue with the activity you had planned. How does that recommendation sit with you?",
+      "exchange_id": "v1_e27",
+      "patient": "Eight minutes every single day feels like one more thing I could get wrong. If I were desperate in the car, I would not want to sit there doing a breathing exercise. I would probably avoid it if it started to feel too formal.",
+      "stage": "initial_body_regulation_option"
+    },
+    {
+      "controller_key": "initial_access_redesign_option",
+      "doctor": "For the after-work access chain, I recommend choosing a route that avoids the familiar store before you start driving. After arriving home, the planned break would be the fifteen-minute walk that has helped before. If the route or walk could not be used, the fallback would be to skip the immediate store stop, enter a safe place, and wait fifteen minutes before doing anything to obtain cigarettes. What concerns do you have about using it for two weeks?",
+      "exchange_id": "v1_e28",
+      "patient": "Changing the route could help, but I will not take a big detour every day. If I am worn out or the weather is bad, I might not be willing to walk. I also do not want my friend checking on me whenever I feel an urge.",
+      "stage": "initial_access_redesign_option"
+    },
+    {
+      "controller_key": "initial_lapse_recovery_option",
+      "doctor": "I also recommend a same-day safety plan that is used only if a cigarette occurs. You would stop after that cigarette instead of deciding that abstinence was over and, when safely possible, avoid buying a pack or getting more cigarettes. This does not make one cigarette harmless or make a return to regular smoking inevitable; it specifically targets the second cigarette, the pack purchase, and the two-day progression from your history. What is your reaction to that safety plan?",
+      "exchange_id": "v1_e29",
+      "patient": "That makes sense to me. Before, I told myself the first cigarette did not matter, and later I bought a pack. This time, I could at least deal with it that day instead of letting two days go by.",
+      "stage": "initial_lapse_recovery_option"
+    },
+    {
+      "controller_key": "revised_body_regulation_plan",
+      "doctor": "Your objections point to fit problems, not a shortage of commitment. For two weeks, the body sequence will last four minutes and happen after your first coffee at home on four days each week, before you are in a desperate state. If a session is missed, you will wait for the next coffee cue rather than doubling up. We will change or drop the practice if it leads to dizziness, panic, dissociation, greater distress, or increased preoccupation with craving. Would this smaller trial be workable?",
+      "exchange_id": "v1_e30",
+      "patient": "Four minutes on a few days sounds much more manageable. I would rather try it when I am not already at the end of my rope.",
+      "stage": "revised_body_regulation_plan"
+    },
+    {
+      "controller_key": "revised_access_redesign_plan",
+      "doctor": "I am revising the access plan as well. On every drive, safety remains primary: do not divert to a store, use a phone, or handle another item while driving, and pull over only when it can be done safely if the craving interferes with attention. After you are stationary, you may send your friend a brief message if you want support, but your friend will not check, verify, or report on you. How does this revised version fit?",
+      "exchange_id": "v1_e31",
+      "patient": "It fits better. I can make the route decision before leaving, and it helps that walking is my choice. I might message my friend once in a while, but I do not want each message to feel like a report.",
+      "stage": "revised_access_redesign_plan"
+    },
+    {
+      "controller_key": "support_boundary_and_lapse_plan",
+      "doctor": "That limit will be part of the plan. The same-day safety plan remains available if a cigarette occurs, with no requirement to contact anyone. You will stop after that cigarette rather than declare the quit finished, avoid obtaining more cigarettes when that can be done safely, make the short factual note once stationary, find the earliest point that could be changed next time, and return to not smoking that day. Can you agree to those boundaries?",
+      "exchange_id": "v1_e32",
+      "patient": "Yes, I can agree to them. What matters most to me is not spending two days acting as if the first cigarette meant nothing and then ending up with a pack.",
+      "stage": "support_boundary_and_lapse_plan"
+    }
+  ],
+  "doctor_close": "We have reached a limited but meaningful agreement. The body sequence will last four minutes after your first coffee at home on four days each week. When a strong urge occurs after work or while driving, choose your route before the car is moving, bypass the familiar store when indicated, and keep your full attention on safe driving. At our next review, we will examine the bodily cravings and the after-work chain separately.",
+  "patient_close": "I am willing to try the four-minute exercise after coffee on four days a week. When the after-work craving is strong, I can choose the different route before I start driving. I can walk when it works for me and wait fifteen minutes at home when it does not. I am not expecting this to make every craving go away, and I cannot promise that I will always feel in control. If I smoke one cigarette, I can deal with it that day and try not to buy a pack instead of letting two days pass."
+}

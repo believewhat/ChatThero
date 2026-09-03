@@ -1,0 +1,255 @@
+{
+  "patient_id": "pt_62cc499b3e301daf",
+  "profile_id": "pt_62cc499b3e301daf",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Tell me how smoking and the two small plans went this week, along with where your smoking stands now.",
+      "exchange_id": "v2_e01",
+      "patient": "The week was up and down. I did some of each plan, but I kept smoking. One work situation went a little better, and mornings were tougher. The plans were not always easy to remember. I still smoke every day, usually about twenty to twenty-five cigarettes. I smoked roughly half an hour ago. I still have the first one within fifteen or twenty minutes of getting up, and the total amount is about the same.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "controller_key": "current_products_and_historical_cessation_aids",
+      "doctor": "Please update me on any tobacco, nicotine, cannabis, nicotine replacement, or stop-smoking medication you have used since our last conversation, and remind me what happened with the products and medications you tried previously.",
+      "exchange_id": "v2_e02",
+      "patient": "Cigarettes are the only tobacco or nicotine product I am using now, and I have not started using marijuana again. Since we spoke, I have not used the patch, nicotine gum, a lozenge, varenicline, bupropion, or any smoking medication. Years ago, I wore a nicotine patch for around two weeks. It softened the morning craving, but the skin underneath became itchy, so I stopped. I used nicotine gum off and on for about a week. I did not like the taste, and I was never sure I was chewing it correctly.",
+      "stage": "current_products_and_historical_cessation_aids"
+    },
+    {
+      "exchange_id": "v2_e03",
+      "controller_key": "current_products_and_historical_cessation_aids_followup_1",
+      "stage": "current_products_and_historical_cessation_aids",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I have never tried a nicotine lozenge, and I have never taken bupropion. I took varenicline for about seven or eight weeks. Cigarettes were less constantly on my mind, and that was when I stayed smoke-free for about six weeks. I felt nauseated if I took it without eating and had a few vivid dreams, but nothing serious happened. I stopped after the supply ran out. That is still my full experience with those products and medications."
+    },
+    {
+      "controller_key": "craving_and_delayed_smoking",
+      "doctor": "What do you notice when you put off smoking a cigarette?",
+      "exchange_id": "v2_e04",
+      "patient": "The urge ramps up fast and will not leave me alone. Then I am thinking about where the pack is. I get short-tempered and restless, like I need to do something but cannot figure out what. It is not unbearable every single time. It just keeps pressing at me.",
+      "stage": "craving_and_delayed_smoking"
+    },
+    {
+      "controller_key": "sleep_appetite_concentration_and_functioning",
+      "doctor": "How have you been doing with sleep, eating, concentration, work, home responsibilities, and your relationships?",
+      "exchange_id": "v2_e05",
+      "patient": "My sleep is still broken up. I usually get five or six hours and sometimes wake during the night. That started around the breakup, so I cannot tell how much nicotine has to do with it. When I hold off smoking, I snack more, but I still eat normal meals. I can focus on straightforward things. Work is slower because I reread things and hesitate before starting. I am still doing my job, taking care of things at home, and staying connected with people. I am tired, though, and I have less patience with my partner.",
+      "stage": "sleep_appetite_concentration_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Tell me about any recent concerns involving hopelessness, harm to yourself or someone else, feeling unsafe, or smoking-related driving safety.",
+      "exchange_id": "v2_e06",
+      "patient": "I have not felt hopeless or unsafe, and I have not thought about hurting myself or anybody else. I do not smoke when I drive. Craving or smoking has not caused a driving problem for me. Nothing feels immediately unsafe.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "work_trial_opportunities_and_steps",
+      "doctor": "Looking only at the shortened work plan, what work-pressure situations came up, and what did you do in each one?",
+      "exchange_id": "v2_e07",
+      "patient": "There were two times when I was clearly stuck on a work problem. On another day I was tired and behind, but there was no particular project I could not start, so the plan did not really have anything to attach to. The first time, I put the message and project in front of me, wrote the three lines, and worked for ten minutes. I did not keep going for another ten minutes, and I did not write down where to begin next. The second time, writing three lines felt like too much.",
+      "stage": "work_trial_opportunities_and_steps"
+    },
+    {
+      "exchange_id": "v2_e08",
+      "controller_key": "work_trial_opportunities_and_steps_followup_1",
+      "stage": "work_trial_opportunities_and_steps",
+      "doctor": "What happened with smoking after that?",
+      "patient": "I said the first visible piece out loud and opened the project, but I walked away before I had worked for the full ten minutes. I did not keep daily notes or use a worksheet, quota, or smoking diary."
+    },
+    {
+      "controller_key": "work_trial_effects",
+      "doctor": "During those two work situations, what happened with the project and with smoking?",
+      "exchange_id": "v2_e09",
+      "patient": "The first time, seeing the first piece clearly did help. I stayed on the project for ten minutes instead of going back for more coffee. I did not smoke during those ten minutes, although I smoked later. The second time, opening the project helped a bit, but I still felt pushed and went to the kitchen for a cigarette. I ended up smoking later in both situations.",
+      "stage": "work_trial_effects"
+    },
+    {
+      "controller_key": "work_trial_burden_and_appraisal",
+      "doctor": "What made the work plan helpful in one moment and difficult in the other?",
+      "exchange_id": "v2_e10",
+      "patient": "It went both ways. The three lines helped once, but when I was already overloaded, the steps felt like another assignment. On the other occasion, remembering everything I was meant to do made me want to avoid it. I was not blowing the plan off. There was just too much to hold in my head while I was stressed. The tired day without one specific work problem was different because there was no clear place to use it.",
+      "stage": "work_trial_burden_and_appraisal"
+    },
+    {
+      "controller_key": "empathy_after_work_review",
+      "doctor": "You started the plan in both clear work-pressure episodes. In the first, you completed the three-line step and the ten-minute work period, although you did not continue or mark the next starting point. In the second, you used the spoken fallback and opened the project but stopped before ten minutes, so you tried part of the plan. What felt useful, and what did not fit?",
+      "exchange_id": "v2_e11",
+      "patient": "Yes, that is how it felt. The shorter plan was easier than the original one, but it still was not simple when I needed it.",
+      "stage": "empathy_after_work_review"
+    },
+    {
+      "controller_key": "morning_trial_opportunities_and_steps",
+      "doctor": "Now tell me what happened with the pack, the lighter, and the planned kitchen pauses in the morning.",
+      "exchange_id": "v2_e12",
+      "patient": "I took the pack and lighter out of the kitchen drawer and put them on a shelf near the back door. I could still get to them, but my hand did not go straight to them in the usual place. I chose three mornings. On the first one, I reached toward the drawer without thinking, remembered the pack was elsewhere, left the kitchen, and waited ten minutes. Then I smoked. On the second morning, I left the room and texted my friend, but they were not free. I waited the ten minutes and went a little longer before smoking. The third morning was rushed.",
+      "stage": "morning_trial_opportunities_and_steps"
+    },
+    {
+      "exchange_id": "v2_e13",
+      "controller_key": "morning_trial_opportunities_and_steps_followup_1",
+      "stage": "morning_trial_opportunities_and_steps",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "I went directly to the shelf and smoked without stopping first. I did not involve my partner, and I still do not want them checking up on my smoking."
+    },
+    {
+      "controller_key": "morning_trial_effects_burden_and_appraisal",
+      "doctor": "What did you notice about the effects and burden of changing access and pausing on those mornings?",
+      "exchange_id": "v2_e14",
+      "patient": "Moving the pack broke up that automatic reach for the drawer. The first two mornings, I smoked later than usual, and on the second one I ate breakfast before I smoked. The downside was that the urge got louder while I waited. I kept thinking about the pack. I did not smoke extra afterward to catch up, but I have no idea whether that would stay true over time. I still smoked through the rest of the day the way I normally do, so my daily amount did not change. Sending a text also felt like one more arrangement, especially when my friend did not answer.",
+      "stage": "morning_trial_effects_burden_and_appraisal"
+    },
+    {
+      "exchange_id": "v2_e15",
+      "controller_key": "morning_trial_effects_burden_and_appraisal_followup_1",
+      "stage": "morning_trial_effects_burden_and_appraisal",
+      "doctor": "What was happening physically at that point?",
+      "patient": "So it helped a little with having a choice, but it did not take the craving away. Some mornings it was simply too many steps."
+    },
+    {
+      "controller_key": "empathy_after_morning_review",
+      "doctor": "The access change was carried out and did interrupt the automatic reach. You completed the pause on the first two mornings, and it delayed smoking without reducing your overall daily amount; it also increased thoughts about the pack. On the rushed third morning, the pause was not started. That supports keeping the small increase in choice while dropping the assumption that a longer delay or more contact would help.",
+      "exchange_id": "v2_e16",
+      "patient": "Exactly. Waiting twice does not mean I want to wait longer next time or add more things to the morning.",
+      "stage": "empathy_after_morning_review"
+    },
+    {
+      "controller_key": "lapse_recovery_review",
+      "doctor": "The cigarette during the selected delayed interval was a lapse within that chosen period. What did you do afterward, and how manageable was the recovery sequence?",
+      "exchange_id": "v2_e17",
+      "patient": "I stopped after that one cigarette. I did not go out for another pack, and I did not decide the whole day was wrecked. I knew the usual morning pull and easy access were part of it. Smoking gave me a quick break, but nothing was actually fixed. I did not formally work through every step. I let some time pass before the next cigarette instead of lighting another one immediately, but later I went back to smoking as usual. Not giving up on the whole day probably helped, and I did not buy a pack right then.",
+      "stage": "lapse_recovery_review"
+    },
+    {
+      "exchange_id": "v2_e18",
+      "controller_key": "lapse_recovery_review_followup_1",
+      "stage": "lapse_recovery_review",
+      "doctor": "What did you notice during the evening?",
+      "patient": "Still, I already had cigarettes at home and smoke every day, so it barely changed the amount. The basic idea made sense. Remembering the entire sequence did not."
+    },
+    {
+      "controller_key": "empathy_after_lapse_review",
+      "doctor": "You partially used the recovery plan. The immediate protective outcomes occurred: you ended the episode, avoided an automatic purchase, and did not turn the cigarette into an all-or-nothing reaction. At the same time, you later resumed your established daily pattern, and the full sequence was too cumbersome. That is limited information about one narrow function, not proof that the broader smoking pattern changed.",
+      "exchange_id": "v2_e19",
+      "patient": "That sounds fair. I do not want to make too much of what happened in either direction.",
+      "stage": "empathy_after_lapse_review"
+    },
+    {
+      "controller_key": "concrete_work_pressure_episode",
+      "doctor": "Please take me through the clearest recent work episode, beginning with the situation and what was happening for you before you smoked.",
+      "exchange_id": "v2_e20",
+      "patient": "I received a message saying a project had to be redone. I had already delayed it because I could not see where to begin. My jaw tightened, then my shoulders did too. I felt irritated and cornered. My thought was that I could not deal with one more thing. Mostly, I wanted five minutes away from the screen. It was not about judging myself as a person. I cannot tell whether the stress brought on the craving or whether the craving made the stress harder.",
+      "stage": "concrete_work_pressure_episode"
+    },
+    {
+      "controller_key": "concrete_work_pressure_chain",
+      "doctor": "What happened from that point until after the cigarette?",
+      "exchange_id": "v2_e21",
+      "patient": "I read the message over and over, made coffee, and wandered around instead of opening the project. The rereading, walking, and tight jaw were the signs I noticed. The cigarettes were on the shelf by the back door, and no one gave me one. I went over, lit one, and stepped outside. For a few minutes, my body loosened up and breathing felt easier. The project was still there, though. I still did not want to begin, and I was no clearer about the first step. I thought briefly about walking or texting my friend, but I smoked before doing either.",
+      "stage": "concrete_work_pressure_chain"
+    },
+    {
+      "exchange_id": "v2_e22",
+      "controller_key": "concrete_work_pressure_chain_followup_1",
+      "stage": "concrete_work_pressure_chain",
+      "doctor": "What happened on the work side of it?",
+      "patient": "In a different work situation, I managed to open the project and say the first piece out loud, and that got me started for a little while."
+    },
+    {
+      "controller_key": "meaning_and_uncertainty",
+      "doctor": "When you consider that particular episode, how do you understand what was driving the smoking?",
+      "exchange_id": "v2_e23",
+      "patient": "The biggest part was being trapped by a task I did not know how to start. I wanted away from the pressure. The craving was there, and the cigarettes were easy to reach, so smoking became the quickest way out. I still cannot separate the nicotine part from the relief of leaving the screen. Mornings seem different to me. Those cigarettes feel more tied to routine and craving.",
+      "stage": "meaning_and_uncertainty"
+    },
+    {
+      "controller_key": "support_and_other_contexts",
+      "doctor": "What have you noticed about available support and about smoking in settings outside these specific work episodes?",
+      "exchange_id": "v2_e24",
+      "patient": "Before the clearest work incident, I did not take a walk or message my friend. Sometimes my friend might be free, but I cannot predict when. I am fine contacting them when it feels natural. My partner is different. I might tell my partner that a craving is strong, but I do not want them asking whether I smoked or behaving like an inspector. I have not paid close attention to weekends, drinking alcohol, social situations, or travel.",
+      "stage": "support_and_other_contexts"
+    },
+    {
+      "exchange_id": "v2_e25",
+      "controller_key": "support_and_other_contexts_followup_1",
+      "stage": "support_and_other_contexts",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "Weekend mornings may be less structured, but I do not know whether I smoke more then. I have barely traveled lately. I also cannot say whether alcohol or being around other people changes my smoking."
+    },
+    {
+      "controller_key": "integrated_summary",
+      "doctor": "Delaying brings a quickly building craving, irritability, restless energy, and repeated thoughts about the pack. You completed the main ten-minute start in the first but not the later steps, and you partially used the fallback in the second. The first helped you start and delayed smoking; the burden of remembering steps limited the second attempt. What needs to be changed in that summary?",
+      "exchange_id": "v2_e26",
+      "patient": "Most of it is right. I want it clear that I did not just disregard the plans. I tried parts of them, but too many steps were hard to manage under stress. Having the pack elsewhere did give me a little more room to choose. I also want mornings kept separate from what happens when work boxes me in.",
+      "stage": "integrated_summary"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Morning smoking involves rapid craving, routine, and familiar access. Work-pressure smoking follows an unclear or postponed task into feeling trapped, physical tension, repetitive reading or wandering, and a strong wish to leave the screen. We also still do not know whether loneliness or being alone with difficult feelings matters in any particular episode, and there is no basis for applying that explanation to every cigarette. How well does this understanding fit your experience?",
+      "exchange_id": "v2_e27",
+      "patient": "It fits pretty well. I do not want morning craving explained as avoiding work, and I do not want the uneven week turned into a criticism of how hard I tried. The description of the work situation feels accurate. As for loneliness or being alone with hard feelings, I honestly do not know whether that was involved in any one episode.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "planning_rationale",
+      "doctor": "The information points toward simplification, not greater effort. The useful part of the work plan was contact with the actual project, while the written structure became another demand. In the morning, moving the pack interrupted habit, but waiting with the craving increased attention to smoking, and contacting someone created extra arranging. I recommend keeping the two situations separate and replacing the burdensome parts. How does that direction sound?",
+      "exchange_id": "v2_e28",
+      "patient": "That direction makes sense. I can talk about small changes. I do not want one useful moment to turn into a reason for adding more steps.",
+      "stage": "planning_rationale"
+    },
+    {
+      "controller_key": "initial_work_option",
+      "doctor": "For work pressure, my first suggestion is a one-screen start used during the next three clear episodes over roughly seven days. With the message and project visible, you would open the actual project, say the first visible piece aloud, and work on it for ten minutes. Afterward, you could continue for ten more minutes or note where to restart. If writing became avoidance, you could leave the project open instead. What is your reaction?",
+      "exchange_id": "v2_e29",
+      "patient": "I see what you mean, but it still sounds like several things to remember. Saying the piece, working for ten minutes, and then deciding whether to continue or write something could feel like another job when I am already overloaded.",
+      "stage": "initial_work_option"
+    },
+    {
+      "controller_key": "initial_morning_option",
+      "doctor": "The earlier version still adds too much work, so I will not ask you to keep using it. Before going to the shelf, you would get your usual breakfast and eat while seated away from the shelf, then decide for yourself whether to smoke. How does that recommendation sit with you?",
+      "exchange_id": "v2_e30",
+      "patient": "I do not want to move the pack again, sit around thinking about smoking, or arrange a text. Some mornings are too rushed for breakfast. I am not saying I will put off every morning cigarette. I am only trying the step itself, without a smoking or tracking target.",
+      "stage": "initial_morning_option"
+    },
+    {
+      "controller_key": "response_to_objection_and_material_revision",
+      "doctor": "Those limits are consistent with what happened this week. The work plan will begin with one observable cue and go directly to the project. The morning plan will use breakfast only when it already fits the morning, with no additional movement of the pack. A rushed morning or a day without a specific blocked work task will not be described as refusal. Does this revision better match what you could tolerate?",
+      "exchange_id": "v2_e31",
+      "patient": "Yes, that is closer. It needs to stay very simple. I also need a rushed morning or an ordinary tired workday to be left out rather than held against me.",
+      "stage": "response_to_objection_and_material_revision"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "The earlier version remains out; leaving the plan open is still an option. The updated plan is the first-reread work start, limited to the next two clear work-pressure episodes over about seven days. You may say the first visible piece aloud if it helps, but you may omit that step if it feels like another demand. Work directly on the first piece for ten minutes. Are you willing to try that limited version?",
+      "exchange_id": "v2_e32",
+      "patient": "I can try it in two clear work situations as long as there is no writing or daily record. If saying the first piece feels awkward or adds work, I will leave that out. I cannot promise it will keep me from smoking.",
+      "stage": "patient_choice_to_reconsider_revised_strategy"
+    },
+    {
+      "controller_key": "revised_morning_plan",
+      "doctor": "The revised morning recommendation is breakfast before deciding on only two genuinely unhurried mornings over about seven days. Keep the pack and lighter safely accessible in their present location; do not move them again. If thoughts about the pack intensify or agitation increases, stop and return to your ordinary routine rather than forcing a delay. What is your reaction to this narrower version?",
+      "exchange_id": "v2_e33",
+      "patient": "I can eat before deciding on two mornings when I actually have time. That does not mean I will delay every morning or cut down my daily smoking. I also want my partner left out of it.",
+      "stage": "revised_morning_plan"
+    },
+    {
+      "controller_key": "brief_lapse_protection",
+      "doctor": "I also recommend retaining one brief protective response rather than the full recovery sequence. If a cigarette occurs during either selected smoke-free interval, treat it as a lapse in that interval, end the episode instead of automatically continuing, avoid an automatic pack purchase or the conclusion that the entire effort is over, briefly notice what changed and what remained unresolved, and move into the next ordinary interval without paperwork. How manageable does that sound?",
+      "exchange_id": "v2_e34",
+      "patient": "I can keep it that brief. I do not want a formal checklist every time I smoke, and I do not want one cigarette to decide what the whole day means.",
+      "stage": "brief_lapse_protection"
+    },
+    {
+      "controller_key": "limited_acceptance_and_review",
+      "doctor": "We have agreed on two clear work-pressure episodes and two mornings that are truly not rushed. Next time, tell me whether the situation arose, what you tried, and what made it easier or harder. We will examine whether the work start creates movement, whether breakfast changes automatic morning smoking, whether either plan raises pressure or preoccupation, and whether smoking increases later. Does that capture the limit you are accepting?",
+      "exchange_id": "v2_e35",
+      "patient": "Yes. I will try the work step in two clear situations and eat before deciding on two mornings when there is enough time. I am not setting a quit date or agreeing to stop completely, delay every morning cigarette, or lower the daily amount.",
+      "stage": "limited_acceptance_and_review"
+    }
+  ],
+  "doctor_close": "We still do not know whether either revised plan will reduce smoking, and next time, tell me whether the situation arose, what you tried, and what made it easier or harder. We now have one very narrow response for the work-pressure escape sequence and a separate routine change for feasible mornings. Your commitment is limited to the small plans you accepted, not a quit date or complete abstinence.",
+  "patient_close": "That feels manageable. I can try the two small versions and see how they go without turning the outcome into a judgment about me."
+}

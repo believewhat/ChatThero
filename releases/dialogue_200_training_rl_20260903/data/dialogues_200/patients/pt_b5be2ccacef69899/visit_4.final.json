@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_b5be2ccacef69899",
+  "profile_id": "pt_b5be2ccacef69899",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "assessment_current_state",
+      "doctor": "Please tell me what has happened with cigarettes and cravings since our last visit.",
+      "exchange_id": "v4_e01",
+      "patient": "I have not returned to smoking regularly. I had one cigarette after a late shift about a week ago, but I do not know the exact date. I also cannot remember the exact date when I first quit. I have not smoked since that one cigarette, so I am not smoking now. It was a serious warning that I am still vulnerable after work, but I did not go back to the ten or twelve cigarettes a day that I used to smoke.",
+      "stage": "assessment_current_state"
+    },
+    {
+      "controller_key": "assessment_substances_and_medication_history",
+      "doctor": "Tell me about any substance use or stop-smoking treatment during this period.",
+      "exchange_id": "v4_e02",
+      "patient": "I did not drink alcohol when I smoked that cigarette, and I am still not using cannabis. I have not used any other tobacco or nicotine, and I have not started any medicine or nicotine product. During an older quit attempt, I tried nicotine gum for a short time, but I did not use it regularly. I disliked the taste and could not tell whether it helped. I have never used nicotine patches or lozenges, and I have never taken varenicline or bupropion.",
+      "stage": "assessment_substances_and_medication_history"
+    },
+    {
+      "controller_key": "assessment_craving_and_functioning",
+      "doctor": "Describe how the cravings have been affecting your daily life.",
+      "exchange_id": "v4_e03",
+      "patient": "I still get cravings most days, although they pass more quickly than they used to. After work, they can reach a seven or eight out of ten. My hands get restless, my jaw tightens, and my mouth strongly wants a cigarette. I am much less irritable, the arguments have calmed down, and my sleep is almost normal. I am working and keeping up with my usual life. A strong craving can interrupt my concentration for a few minutes. I also snack a little more in the evening, but it is not severe.",
+      "stage": "assessment_craving_and_functioning"
+    },
+    {
+      "controller_key": "assessment_safety",
+      "doctor": "Did anything feel unsafe while you were driving or trying the plans?",
+      "exchange_id": "v4_e04",
+      "patient": "No, nothing unsafe happened. I did not use my phone or hold anything while driving. The exercises did not make me dizzy, panicked, detached, more upset, or unsafe in any other way. I have not had thoughts of hurting myself or anyone else.",
+      "stage": "assessment_safety"
+    },
+    {
+      "controller_key": "assessment_work_closure_review",
+      "doctor": "Please walk me through every real opportunity you had to use the work handoff.",
+      "exchange_id": "v4_e05",
+      "patient": "After one tense call, I had enough privacy to finish it at work. I wrote down the issue, the next action, and when I would return to it. I marked the part that could not be changed that evening, closed my work materials, and left. I replayed the call less on the way home. I still had a craving, but I did not smoke. On another day, I was rushing and only started the note. I did not add the return time or the part that had to remain unresolved. Writing something helped a little because the issue had somewhere to sit, but I still carried the tension home.",
+      "stage": "assessment_work_closure_review"
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "assessment_work_closure_review_followup_1",
+      "stage": "assessment_work_closure_review",
+      "doctor": "What did you notice during the evening?",
+      "patient": "On one late shift, I had no private or workable time, so I did not start it and did not try to finish it at home."
+    },
+    {
+      "controller_key": "assessment_work_closure_appraisal",
+      "doctor": "There was one completed use, one incomplete use, and one day with no workable opportunity. How well does the work handoff suit you?",
+      "exchange_id": "v4_e07",
+      "patient": "It helped more when I could do it early and was not rushed. The unfinished note did not show me much, and the late shift gave me no chance to try. I do not want either situation treated as though I refused. Most of all, the note has to stay at work.",
+      "stage": "assessment_work_closure_appraisal"
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "assessment_work_closure_appraisal_followup_1",
+      "stage": "assessment_work_closure_appraisal",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "If I cannot do it there, I am not taking it home or making it up later."
+    },
+    {
+      "controller_key": "assessment_access_plan_review",
+      "doctor": "Tell me what happened when you used the route-and-access plan during the strongest after-work situations.",
+      "exchange_id": "v4_e09",
+      "patient": "There were two clear times. The first time, I was still safely parked when I noticed that I was almost automatically thinking about the station. I chose the bypass before I started driving, went straight home, and began an ordinary activity that I was already going to do. The urge became less sharp, and I did not smoke. On the night I had the cigarette, I also took the bypass and went home. I changed clothes and started making food, but I was exhausted, the evening was getting later, and the whole thing felt forced.",
+      "stage": "assessment_access_plan_review"
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "assessment_access_plan_review_followup_1",
+      "stage": "assessment_access_plan_review",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "After a while, I drove back to the station, bought a pack, and smoked one cigarette. I did not take a walk, and I do not want walking to become mandatory."
+    },
+    {
+      "controller_key": "assessment_access_plan_limits",
+      "doctor": "The first route decision helped once but did not prevent a later return on the lapse evening. How broadly have you actually tried this plan?",
+      "exchange_id": "v4_e11",
+      "patient": "I have mostly tried it after work. I do not know how it would go after dinner, with coffee, on a different road, after drinking alcohol, or around people who are smoking. It can slow my first move toward the station, but I can still change my mind later. I need to be able to say that I did only part of it, skipped it, or caught it too late without getting into an argument about how hard I tried.",
+      "stage": "assessment_access_plan_limits"
+    },
+    {
+      "controller_key": "assessment_body_practice_review",
+      "doctor": "Tell me what you did with the optional morning body practice.",
+      "exchange_id": "v4_e12",
+      "patient": "I drank coffee on most mornings. I did the full exercise about three times and only part of it once. I loosened my jaw, shoulders, hands, and stomach, took a few comfortable slower breaths, noticed where I felt the urge in my body, and then went back to breakfast or whatever I had been doing. I skipped it when I was rushing. I never used it during the strong after-work craving, and I did not do it while driving.",
+      "stage": "assessment_body_practice_review"
+    },
+    {
+      "controller_key": "assessment_body_practice_appraisal",
+      "doctor": "What did you notice after using it?",
+      "exchange_id": "v4_e13",
+      "patient": "One morning, my jaw and shoulders felt a little looser, and I paid less attention to the craving while I ate breakfast. The other times, I honestly could not tell that anything changed. It did not make me feel worse. If I am expected to finish it, though, it starts to feel like one more chore. I was not doing it when I smoked the cigarette, so it did not stop or cause that lapse, and it is not the reason I am not smoking now. It may be okay when I am fairly settled, but I cannot picture using it when I am desperate for a cigarette.",
+      "stage": "assessment_body_practice_appraisal"
+    },
+    {
+      "controller_key": "assessment_lapse_recovery",
+      "doctor": "I consider this a serious lapse after a period without smoking, not a return to your former daily pattern. Please take me through the sequence and what you did afterward.",
+      "exchange_id": "v4_e14",
+      "patient": "It happened after a late shift and a tense phone call. I was tired and annoyed when I sat in the car. My hands were restless, my jaw was tight, and the craving in my mouth was strong. I kept thinking that one cigarette would help me switch off. At first, I bypassed the station and went home. I still felt wound up, so later I decided to go back. I drove there safely, bought a pack, and smoked one cigarette. Then I stopped instead of smoking more.",
+      "stage": "assessment_lapse_recovery"
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "assessment_lapse_recovery_followup_1",
+      "stage": "assessment_lapse_recovery",
+      "doctor": "What happened on the work side of it?",
+      "patient": "I threw away the rest of the cigarettes, wrote a short note about what happened, and saw that leaving work and later turning back toward the station were two earlier moments that might have gone differently. I went back to not smoking that same evening. I did not call or message my friend."
+    },
+    {
+      "controller_key": "assessment_lapse_meaning",
+      "doctor": "What did the cigarette provide briefly, and what remained unchanged afterward?",
+      "exchange_id": "v4_e16",
+      "patient": "For a few minutes, it felt like a real break. It marked the end of work, and the restless feeling eased a little. It did not fix the work problem, the tense call, the tiredness, or everything I was still carrying from the day. The switched-off feeling did not last. I do not want the cigarette minimized, but I also do not want it treated as proof that quitting is impossible or that I am back where I began.",
+      "stage": "assessment_lapse_meaning"
+    },
+    {
+      "controller_key": "assessment_uncertainty_and_boundaries",
+      "doctor": "What remains unclear to you, and what boundaries should I respect?",
+      "exchange_id": "v4_e17",
+      "patient": "Some days it seems as though work stress starts everything. On other days, my body may start wanting a cigarette first. I cannot give one neat explanation for all of it. I want the record to show that I stopped smoking again, but I do not think the danger has passed. My friend stays out of this unless I choose to make contact.",
+      "stage": "assessment_uncertainty_and_boundaries"
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "assessment_uncertainty_and_boundaries_followup_1",
+      "stage": "assessment_uncertainty_and_boundaries",
+      "doctor": "What would keep the plan from becoming a burden?",
+      "patient": "I do not want my friend monitoring me, reminding me, checking whether I am telling the truth, criticizing me, or reporting on me. I also cannot promise that the cravings will disappear or that I will always feel in control."
+    },
+    {
+      "controller_key": "assessment_shared_formulation",
+      "doctor": "My current understanding is that the clearest remaining risk is the after-work sequence. A tense call, a late shift, or another difficult day can keep work active in your mind during the drive and into the evening. The completed work handoff was followed by less replay, but we cannot say that it caused the smoking outcome. The cigarette briefly eased the physical urge but did not resolve the work problem or the fatigue. What should I correct in that understanding?",
+      "exchange_id": "v4_e19",
+      "patient": "That sounds right as long as we keep it open to change. After work is still when I seem most at risk. I agree that stress and the physical craving can come in either order. We still know almost nothing about what would happen with alcohol, a different route, or people smoking around me.",
+      "stage": "assessment_shared_formulation"
+    },
+    {
+      "controller_key": "formulation_and_options",
+      "doctor": "I recommend addressing two connected points in the same after-work chain. First, one specific work problem needs either a next step or a clear decision that it will wait until the next work period, so it is less likely to follow you into the evening. Second, the route and station sequence needs to be interrupted when the promise of a quick cigarette becomes immediate. Smoking is serving as a rapid transition and brief physical relief, not as a solution to unfinished work. What would you change in that summary?",
+      "exchange_id": "v4_e20",
+      "patient": "Okay, I will listen to the details. I just do not want either part turned into a promise or a test of whether I am quitting the right way.",
+      "stage": "formulation_and_options"
+    },
+    {
+      "controller_key": "option_one_root_work_problem_solving",
+      "doctor": "The first part is a brief work decision after a tense call, a late shift, or another clearly high-risk workday when the issue is still following you and a private opening exists. You would use your usual calendar, task system, or one short note at work. You would name one exact issue in a sentence and decide whether any part can be acted on before the next work period. If it cannot, you would mark it as unresolved until the next work period. How does this proposal sit with you?",
+      "exchange_id": "v4_e21",
+      "patient": "I can see how it might help when I really have two quiet minutes. I still want to know what happens when there is no real chance to do it. I also need a way to tell if the note is just adding more work.",
+      "stage": "option_one_root_work_problem_solving"
+    },
+    {
+      "controller_key": "option_one_details",
+      "doctor": "If there is no privacy or usable time, you skip the step entirely. I would consider it a poor fit if it increases replay, extends your workday, feels like an extra assignment, or repeatedly cannot be used because no two-minute opening is available. It is not meant to solve every work problem that evening. We will examine whether the step reduced replay or evening carryover, produced one clear next action when one was possible, and allowed an issue that could not be solved to remain at work. How does that plan sound to you?",
+      "exchange_id": "v4_e22",
+      "patient": "That separation matters to me. If I am interrupted, only write part of it, or have no chance at all, I do not want to be blamed. I need to find out whether it helps me leave work behind or simply gives me another work task.",
+      "stage": "option_one_details"
+    },
+    {
+      "controller_key": "option_two_proximal_access_redesign",
+      "doctor": "The second part acts earlier in the route-and-station sequence. If bypassing it is practical and safe, choose the route then. At home, begin whatever ordinary non-work activity would naturally come next and continue to a short stopping point, roughly ten to fifteen minutes, without going out to obtain cigarettes. The craving does not have to decrease for the plan to count as completed. How does this match your experience on the two after-work occasions?",
+      "exchange_id": "v4_e23",
+      "patient": "It sounds close to what helped the first time and was not enough on the night I went back. I do not want you choosing a home activity for me. I want the plan limited to the one step we chose.",
+      "stage": "option_two_proximal_access_redesign"
+    },
+    {
+      "controller_key": "option_two_details",
+      "doctor": "Your experience on the lapse evening shows that delaying the first station decision does not guarantee protection from a later return. If no ordinary home activity is available, use only a brief no-purchase pause in your usual non-smoking space. If the transition or pause feels forced, artificial, punitive, or like another obligation, stop it and bring that mismatch back rather than pushing through. This part is limited to strong after-work warning situations for the next two weeks. How does that plan sound to you?",
+      "exchange_id": "v4_e24",
+      "patient": "That is more flexible, but I am still worried that it could slowly become a rule about where I am allowed to drive or how I have to spend my time at home.",
+      "stage": "option_two_details"
+    },
+    {
+      "controller_key": "patient_objection",
+      "doctor": "Before I finalize anything, please tell me what would make the plan feel controlling or unfair.",
+      "exchange_id": "v4_e25",
+      "patient": "I do not want two new checklists hanging over me or making me prove that I am quitting correctly. The work note could stretch out my workday, and the station plan could start controlling my route and my evening. I am willing to try it for two weeks only if I can skip it when there is no real opening, stop when it feels punishing, and come back honestly if it does not suit me without being told that I did not care enough. I also do not want my friend involved.",
+      "stage": "patient_objection"
+    },
+    {
+      "controller_key": "material_revision_and_confirmation",
+      "doctor": "Those boundaries call for a narrower recommendation. At work, make one concrete decision about one problem: record the next action and when work resumes, or mark the issue as not changeable that evening. At home, use only the ordinary non-work transition already available, with a brief no-purchase pause if nothing natural fits. The coffee-linked body practice remains separate and optional on up to four settled mornings each week. What is your reaction to this revised recommendation?",
+      "exchange_id": "v4_e26",
+      "patient": "This version is easier for me to live with. I can use the work note when there is a genuine opening at work. I can also try making the station decision while I am safely parked and then see whether an ordinary home transition feels natural. The morning exercise can stay optional, and I want to keep the steps for what to do after a cigarette. The effect on the craving is still an open question.",
+      "stage": "material_revision_and_confirmation"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "We will treat this as a limited two-week trial of the revised work plan and the revised after-work route-and-access plan. The morning practice remains optional and limited to settled situations, while the same-day lapse response remains available. You are agreeing to report what actually occurs, not to prove constant control, reduced craving, or guaranteed freedom from cigarettes. Are you willing to proceed on those terms?",
+      "exchange_id": "v4_e27",
+      "patient": "Yes, I can try it for two weeks. I will tell you when there was a real chance, when I did only part of a step, when I skipped it, and when it felt awkward, burdensome, or unhelpful. I will also tell you if anything helped. I am not smoking now, but I cannot promise that the urges will disappear or that I will always feel in control.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "You are leaving today without smoking again after one serious lapse, and you have not returned to your former daily smoking pattern. Your friend remains outside treatment unless you voluntarily choose contact, and any contact will not involve monitoring, reminding, verifying, criticizing, or reporting. At our review in two weeks, we will examine every genuine high-risk work opportunity and distinguish completed use, partial use, non-use, and lack of opportunity. No outcome needs to be proved.",
+  "patient_close": "That is acceptable to me. I will bring back what actually happened, including anything I skipped, only partly completed, found unclear or burdensome, felt did not suit me, or could not tolerate. I will also report any unwanted effect. The next review is in two weeks unless smoking starts recurring or spreading, I want help sooner after another lapse, a plan causes serious distress, or something feels unsafe."
+}

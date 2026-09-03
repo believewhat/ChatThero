@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_e45046dca12a6358",
+  "profile_id": "pt_e45046dca12a6358",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_and_interval_update",
+      "stage": "opening_and_interval_update",
+      "doctor": "What has happened since our last visit with your nicotine use, the pressure at work, and the plans we discussed?",
+      "patient": "A few things happened, but it was uneven. I used one piece of the old work idea once. At home, I remembered to put the supplies away on one evening, and the drawer made me stop and get up once, maybe twice. After that, things mostly went back to normal. I am still using nicotine. I have not stopped."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_nicotine_update",
+      "stage": "current_nicotine_update",
+      "doctor": "How are you using nicotine now, including vaping, cigarettes, and the timing of your first use after waking?",
+      "patient": "I still vape on and off through much of the day. I have no idea how much I use or what the nicotine concentration is. The first use is usually after coffee, probably within half an hour of waking, although I have never timed it. Cigarettes are still occasional, not daily."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "current_nicotine_update_followup_1",
+      "stage": "current_nicotine_update",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "Since the bad evening, I do not clearly remember smoking another one, but I cannot be completely certain."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "current_nicotine_update_followup_2",
+      "stage": "current_nicotine_update",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not think I have gone back to regular cigarette smoking, and some days I smoke no cigarettes."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "lapse_relapse_review",
+      "stage": "lapse_relapse_review",
+      "doctor": "One isolated cigarette would be considered a lapse rather than a relapse to an established pattern of regular smoking. How does that distinction fit your experience?",
+      "patient": "That fits better. I do not want one uncertain night used to say that I am smoking cigarettes all the time again."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Please tell me what happened when the work situation brought the old work step back to mind.",
+      "patient": "It was one rough workday. I opened an email, read it several times, and thought, \"I cannot deal with this today.\" I remembered part of what we had discussed, but I was already behind and more work kept coming in. I left the email open and typed a simple next step into it: ask finance for one number. I never sent the question, put a block on my schedule, or closed the email the way we had talked about. On another day, I noticed the same thing after it was already too late, so I left it alone."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "work_plan_effect_burden_and_empathy",
+      "stage": "work_plan_effect_burden_and_empathy",
+      "doctor": "You carried out one part of the old sequence, but the rest did not fit once the workday was already overloaded. What followed after you wrote the next step?",
+      "patient": "For a little while, the email seemed less confusing. I still put it off, though. Later I used nicotine the way I normally would, and I could not see any difference that night. The work idea was simpler than the earlier version, but it still felt like one more demand and made me tense for a while. I did not stay late to catch up. I was not trying to ignore it. There just was not a good opening."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "home_plan_opportunity_and_steps",
+      "stage": "home_plan_opportunity_and_steps",
+      "doctor": "Please walk me through the evening when you put the nicotine supplies away.",
+      "patient": "It was after another difficult day. When I got home, before I had my first drink, I put the nicotine supplies and the bong in a closed drawer. I did not start doing that every evening or look for another chance to repeat it. Later, after I had been drinking, I reached for nicotine and had to stand up and open the drawer. I noticed the reach, but I did not do the old ten-minute seated break. I got the nicotine and used it. I did not leave the room or try to follow a whole sequence once I had been drinking."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "home_plan_effect_safety_and_appraisal",
+      "stage": "home_plan_effect_safety_and_appraisal",
+      "doctor": "The arrival-home setup was completed, and it made access less immediate on that occasion. What was the experience like for you afterward?",
+      "patient": "It held me up for a few minutes and made me notice what I was doing. The urge did not go away, and I still used nicotine. I do not think I smoked a cigarette that night, but I cannot swear to that. There was a quick buzz, and I felt calmer for maybe fifteen or twenty minutes. The work problem was still waiting, and I kept avoiding it. Nobody got upset, and nothing unsafe happened. I stayed inside and did not drive. Putting everything away beforehand was possible that one time."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "home_plan_effect_safety_and_appraisal_followup_1",
+      "stage": "home_plan_effect_safety_and_appraisal",
+      "doctor": "What do you want us to leave out?",
+      "patient": "Having to get up was annoying, even though it interrupted the automatic reach for a moment. I am not sure that is enough to matter, and I do not want to be judged because I used nicotine afterward."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "safety_fallback_review",
+      "stage": "safety_fallback_review",
+      "doctor": "Have there been any other nicotine- or alcohol-related safety concerns since our last visit?",
+      "patient": "No. I remained indoors, did not drive, and did not go walking outside. I did not handle nicotine or my phone while driving. I also did not try to move things around after I had started drinking."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "concrete_episode_reconstruction",
+      "stage": "concrete_episode_reconstruction",
+      "doctor": "Starting before the nicotine use, please describe the most recent episode in the order you remember it.",
+      "patient": "A work message needed a decision, and I could not decide what to answer first. I opened it and kept reading the same parts. My body felt tight and restless. I was tired and irritated too. I kept thinking, \"I cannot deal with this today.\" Mostly, I wanted the feeling to stop. I wanted a break from the whole thing."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "patient_meaning_access_and_immediate_effect",
+      "stage": "patient_meaning_access_and_immediate_effect",
+      "doctor": "What was nicotine doing for you in that moment?",
+      "patient": "It gave me an escape. I did not want to solve the work message right then. I just wanted not to deal with it for a while. I was alone at home and had been drinking. The nicotine was in the drawer, but it was still easy enough to get. Once I had been drinking, my attitude became more like, \"Whatever.\" I got the nicotine and used it. I do not think I smoked a cigarette that time, although I cannot promise my memory is right. I got a quick buzz and felt calmer for around twenty minutes."
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "patient_meaning_access_and_immediate_effect_followup_1",
+      "stage": "patient_meaning_access_and_immediate_effect",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "Then the email was still there, I still had not answered it, and the pressure returned. I felt bad the next morning."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "warnings_prior_coping_and_underlying_pressure",
+      "stage": "warnings_prior_coping_and_underlying_pressure",
+      "doctor": "Looking back in ordinary terms, how do you understand what led up to that reach for nicotine?",
+      "patient": "I had already been avoiding the work issue for a while. Drinking was probably the biggest warning sign. Being alone and having nicotine easy to get mattered too. At other times, walking, staying busy, leaving the room, or getting farther from nicotine has helped. After drinking, I did not feel safe going outside, and I did not feel like doing much of anything. The immediate problem was that work message. I knew I had to answer it, but I did not want to choose the first thing to do. It had been hanging over me."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "warnings_prior_coping_and_underlying_pressure_followup_1",
+      "stage": "warnings_prior_coping_and_underlying_pressure",
+      "doctor": "What did you notice from there?",
+      "patient": "I do not think there has to be some deeper meaning. I wanted the feeling gone, and I wanted out of the situation for a while."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "withdrawal_and_functioning",
+      "stage": "withdrawal_and_functioning",
+      "doctor": "When several hours pass without nicotine, what do you notice and how does it affect your daily functioning?",
+      "patient": "The craving can become pretty strong. I get edgy and irritable, and I feel too restless to sit comfortably. My attention gets worse, so I end up reading the same material again. I still cannot tell how much of that is withdrawal and how much is stress or habit. I usually sleep all right, and my appetite has not really changed. I keep working and doing errands, but I delay things and sometimes snap at people. I can still function."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "current_and_recent_safety",
+      "stage": "current_and_recent_safety",
+      "doctor": "Please tell me about your safety since the last visit, including how safe you feel today.",
+      "patient": "I feel safe now. I have not had thoughts about hurting myself or anybody else. I cannot remember another event like the drinking episode. I still do not know how often alcohol is part of this, how much I drink overall, or what the consequences are. I do not want a separate alcohol review today."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "historical_cessation_aids",
+      "stage": "historical_cessation_aids",
+      "doctor": "Has your history or preference changed regarding the nicotine patch, nicotine gum, a lozenge, varenicline, or bupropion?",
+      "patient": "No. I have never used the patch, gum, lozenge, varenicline, or bupropion. I am still not interested in prescription tablets."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "My current understanding is that the work message called for a decision you did not want to make, which led to rereading, mounting pressure, and avoidance. Nicotine provided a brief buzz, calm, and escape for about fifteen to twenty minutes, but it did not resolve the message or the returning pressure. What needs correcting?",
+      "patient": "Most of that sounds right. Alcohol and having nicotine nearby, even in the drawer, were at least as important as the work stress. The basic problem was that I did not want to choose what to do about the message. I do not see anything deeper in it. Writing the next step helped a little, but it came at the wrong time. I do not want this called definite withdrawal or a return to regular smoking. I also do not want talking about the pattern taken as an agreement to quit."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "prior_plan_history",
+      "stage": "prior_plan_history",
+      "doctor": "The first work plan was elaborate and included a separate calendar task. This week, you independently remembered one fragment and wrote a next step, but you did not send the question, schedule a block, or close the item. It briefly improved clarity without showing a change in evening pressure or nicotine use. Is that the history you want us to carry forward?",
+      "patient": "Yes. I did not do the whole work routine, and I do not want one note in an email made into more than it was. The email looked a little clearer, but I still delayed it. I did manage to put the nicotine away once, and then I still went back for it. I am also not completely sure whether I smoked a cigarette that night."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "options_and_mechanism_objection",
+      "stage": "options_and_mechanism_objection",
+      "doctor": "The comparison points away from another work-cue assignment. The work fragment briefly helped the email but did not address what nicotine provided, while the home setup at least entered the evening routine and made access less immediate once. That single episode still does not tell us whether changing access affects craving or use. I recommend leaving the work cue stopped and focusing only on an earlier home access change. What concerns do you have about that direction?",
+      "patient": "I agree that sending one work question might help the email without changing what I do with nicotine later. Once I have been drinking, I am not going to remember a pause or care about a sequence. Preparing some special activity can feel like another chore too. I can try it without predicting the outcome."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "The repeated-reread work cue has been set aside because it failed to fit across successive reviews, and the fragment you used this week did not show that work routing changes nicotine use. I also will not restore an after-drinking pause that you did not use. The purpose is only to make nicotine less immediately available before drinking and fatigue make planning harder. It is not being presented as a way to lower the urge or prevent use. How does that revision sit with you?",
+      "patient": "That is more believable. It does not act like fixing an email will fix nicotine, and it does not expect me to follow instructions after drinking. I still do not know whether putting things away will make any real difference. I may use nicotine anyway, and I do not want the evening treated like something I passed or failed."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "revised_work_plan",
+      "stage": "revised_work_plan",
+      "doctor": "For work, there will be no revised nicotine plan. The repeated-reread cue, three-minute exercise, factual question, work-queue step, calendar block, and late catch-up are not assignments. This keeps a potentially useful work behavior separate from nicotine treatment. What is your reaction to leaving work observational rather than assigning another exercise?",
+      "patient": "That feels easier. If I happen to send a question because it helps me do my job, that is fine. I do not want to watch for a special signal or turn it into homework. I also do not want anyone assuming it will change my nicotine use later."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "revised_home_plan",
+      "stage": "revised_home_plan",
+      "doctor": "On one naturally occurring high-risk evening, when you arrive home and before you sit in the usual place or begin drinking, place the nicotine supplies and bong in a closed location farther from that seat. If you already want to have a familiar show or something to listen to ready, you may do that, but it is not a required technique or outcome. At the first reach, you remain free to retrieve the nicotine and use it. How does this recommendation fit?",
+      "patient": "I can probably put the nicotine and bong away once when I get home, as long as it is easy. I might also queue up something familiar if I already feel like it, but I may not use it. I may still go to the drawer and use nicotine. I can try it without predicting the outcome."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "bounded_trial_agreement_and_boundaries",
+      "stage": "bounded_trial_agreement_and_boundaries",
+      "doctor": "The home access setup was completed once and was helpful only at the narrow goal of making access less immediate for a few minutes; it was somewhat annoying, nicotine was still used, and no craving or reduction benefit was demonstrated. You are giving limited permission to use the same simple setup on one future naturally occurring evening if it remains safe and easy. You do not have to prove that the setup worked. Does that preserve your boundary?",
+      "patient": "Yes. I am willing to look at what happens and maybe put the supplies away on another suitable evening. For now I am only trying the small step, and I may still smoke."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "safety_and_follow_up",
+      "stage": "safety_and_follow_up",
+      "doctor": "Do not handle nicotine or a phone while driving. Do not walk outside after alcohol has affected your balance or judgment, and do not move supplies or attempt a complicated rearrangement once alcohol has affected planning. At our next contact, we will use ordinary memory rather than a log. Is that manageable?",
+      "patient": "Yes. I do not want formal counts or daily tracking. If nothing comes up, I forget the setup, I only do part of it, or my nicotine use stays the same, I want us to talk about that without treating it as a personal failure."
+    },
+    {
+      "exchange_id": "v3_e28",
+      "controller_key": "open_questions",
+      "stage": "open_questions",
+      "doctor": "Several points remain unresolved. What, if anything, should I state differently?",
+      "patient": "I would leave it that way. I do not want alcohol called a disorder, and I do not want that episode declared to be withdrawal or a return to regular smoking. The work problem should not be treated as the only reason I used nicotine."
+    }
+  ],
+  "doctor_close": "One uncertain cigarette episode does not show a return to regular smoking, and your willingness to examine the pattern is not an agreement to quit. The repeated-reread work cue has been set aside as a bad match after successive reviews, so work will not be assigned as a nicotine plan. The home setup was completed once and made access less immediate for a few minutes, although nicotine was still used and no change in craving or overall use was demonstrated.",
+  "patient_close": "All right. I can try the small setup without turning it into a big quit attempt."
+}

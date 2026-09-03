@@ -1,0 +1,248 @@
+{
+  "patient_id": "pt_e7a448d266209a8d",
+  "profile_id": "pt_e7a448d266209a8d",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would you like us to spend our time on today?",
+      "exchange_id": "v1_e01",
+      "patient": "I would like to talk about smoking. I have managed to cut down some, but when work piles up, my smoking climbs again.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_status",
+      "doctor": "Tell me where smoking stands for you today.",
+      "exchange_id": "v1_e02",
+      "patient": "I am still smoking. I had one this morning before coming here.",
+      "stage": "current_smoking_status"
+    },
+    {
+      "controller_key": "daily_amount",
+      "doctor": "About how many cigarettes are you smoking on an ordinary day now?",
+      "exchange_id": "v1_e03",
+      "patient": "It is usually eighteen or twenty, so roughly a pack. On especially rough workdays, I smoke more. Some days had been getting close to a pack and a half.",
+      "stage": "daily_amount"
+    },
+    {
+      "controller_key": "first_cigarette_timing",
+      "doctor": "When does your first cigarette usually happen after you wake up?",
+      "exchange_id": "v1_e04",
+      "patient": "It is generally within the first half hour. I make coffee, look at my phone, and then have a cigarette.",
+      "stage": "first_cigarette_timing"
+    },
+    {
+      "controller_key": "other_tobacco",
+      "doctor": "Besides cigarettes, have you used any other tobacco or nicotine products?",
+      "exchange_id": "v1_e05",
+      "patient": "No. I only smoke cigarettes.",
+      "stage": "other_tobacco"
+    },
+    {
+      "controller_key": "recent_change",
+      "doctor": "How have you been cutting back, and what led you to begin?",
+      "exchange_id": "v1_e06",
+      "patient": "I noticed I was nearing a pack and a half on some days. I began leaving a few cigarettes in the car instead of keeping the full pack with me. That helps for a while, but when I get tense, I go back out and get them.",
+      "stage": "recent_change"
+    },
+    {
+      "controller_key": "craving",
+      "doctor": "What do you notice between cigarettes?",
+      "exchange_id": "v1_e07",
+      "patient": "Some of it happens without much thought. If I make myself wait, though, the urge gets hard to ignore, and I keep wondering when I can smoke.",
+      "stage": "craving"
+    },
+    {
+      "controller_key": "withdrawal_irritability_restlessness",
+      "doctor": "What happens in your body and mood when you postpone a cigarette?",
+      "exchange_id": "v1_e08",
+      "patient": "I become impatient and snap at people. I am not sure whether that is withdrawal because my job already puts me on edge. Still, I feel restless and wound up, and sometimes I pace in the kitchen.",
+      "stage": "withdrawal_irritability_restlessness"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite",
+      "doctor": "What have you noticed about your sleep, concentration, and appetite, particularly when you smoke less?",
+      "exchange_id": "v1_e09",
+      "patient": "My sleep has been poor for quite a while. I fall asleep, but then I wake up with work on my mind. When I am holding off on smoking, I have more trouble focusing and read the same things again. My appetite has not changed much, although I may eat more snacks in the afternoon.",
+      "stage": "sleep_concentration_appetite"
+    },
+    {
+      "controller_key": "ordinary_functioning",
+      "doctor": "How are you managing your regular responsibilities at work and home?",
+      "exchange_id": "v1_e10",
+      "patient": "I am mostly keeping up. The work gets finished, although I take extra breaks and put some tasks off until later. At home, I am tired and less patient, but I still do what I need to do.",
+      "stage": "ordinary_functioning"
+    },
+    {
+      "controller_key": "prior_quit_attempts",
+      "doctor": "Have you ever stopped smoking completely as part of a full quit attempt?",
+      "exchange_id": "v1_e11",
+      "patient": "No, I have never really done that. I have smoked less for a few days at a time, often before seeing a doctor, but I have not made a serious attempt to stop completely.",
+      "stage": "prior_quit_attempts"
+    },
+    {
+      "controller_key": "prior_cessation_aids",
+      "doctor": "When you cut down, did you use nicotine patches, nicotine gum, lozenges, varenicline, or bupropion?",
+      "exchange_id": "v1_e12",
+      "patient": "No, I have never used any of them. I have heard about nicotine patches and gum, but I have not tried either one. I have also never taken varenicline or bupropion.",
+      "stage": "prior_cessation_aids"
+    },
+    {
+      "controller_key": "recent_stress_episode_setup",
+      "doctor": "Please walk me through a recent time when stress led closely to a cigarette.",
+      "exchange_id": "v1_e13",
+      "patient": "Tuesday afternoon stands out. I was finishing a report when an email came in asking me to revise work that I had already stayed late to complete. I looked at the message and thought, \"I cannot go through this again.\"",
+      "stage": "recent_stress_episode_setup"
+    },
+    {
+      "controller_key": "episode_setting_and_cue",
+      "doctor": "What happened after you received that email?",
+      "exchange_id": "v1_e14",
+      "patient": "I stayed at my desk and read it twice. Then I looked at the clock and realized my jaw was clenched. I often go outside around then anyway, and a cigarette came to mind.",
+      "stage": "episode_setting_and_cue"
+    },
+    {
+      "controller_key": "episode_body_emotion_and_meaning",
+      "doctor": "What did you feel then, and what did you expect the cigarette to give you?",
+      "exchange_id": "v1_e15",
+      "patient": "I felt tense and stuck in front of the screen. My chest was tight in the familiar way it gets with stress, not like a medical problem. I wanted the cigarette because it gave me a reason to leave the desk for a few minutes. I did not expect it to fix the report.",
+      "stage": "episode_body_emotion_and_meaning"
+    },
+    {
+      "controller_key": "access_and_smoking_action",
+      "doctor": "How did you get the cigarette, and what followed?",
+      "exchange_id": "v1_e16",
+      "patient": "The pack was in the bottom drawer of my desk. I took out a cigarette, went to the back entrance, and smoked there. No one gave it to me, and alcohol was not involved.",
+      "stage": "access_and_smoking_action"
+    },
+    {
+      "controller_key": "immediate_effect",
+      "doctor": "Once you had smoked, what was different?",
+      "exchange_id": "v1_e17",
+      "patient": "I settled down for a few minutes because I was doing something besides staring at that email. The report and its revisions were still waiting, though. About ten minutes later, I was back at the desk and irritated again.",
+      "stage": "immediate_effect"
+    },
+    {
+      "controller_key": "later_smoking",
+      "doctor": "How did the rest of that day's smoking go?",
+      "exchange_id": "v1_e18",
+      "patient": "I did not keep smoking one after another. I had one when I got home and another after dinner. The trouble is that after I smoke at work, I usually give up on keeping the total down. I tell myself, \"I already did it,\" and stop keeping track for the rest of the day.",
+      "stage": "later_smoking"
+    },
+    {
+      "controller_key": "warning_signs_and_prior_coping",
+      "doctor": "Looking back, what warned you that the pressure was rising, and what has ever helped take the edge off?",
+      "exchange_id": "v1_e19",
+      "patient": "Clenching my jaw and repeatedly checking the time are warning signs. I also keep reopening the same email without acting on it. Walking once around the building has sometimes helped, but recently I have headed straight for the smoking area. A quick conversation with a coworker can help too, as long as I do not have to explain what is going on.",
+      "stage": "warning_signs_and_prior_coping"
+    },
+    {
+      "controller_key": "patient_meaning",
+      "doctor": "What tends to run through your mind just before you smoke in those situations?",
+      "exchange_id": "v1_e20",
+      "patient": "I tell myself that I need to step away and can handle the problem after a cigarette. There is not much more thought than that. I know smoking does not solve it, but leaving the desk feels easier at that moment.",
+      "stage": "patient_meaning"
+    },
+    {
+      "controller_key": "current_concerns_and_ambivalence",
+      "doctor": "What draws you toward changing your smoking, and what holds you back?",
+      "exchange_id": "v1_e21",
+      "patient": "Smoking takes up more time than I want, and the health part worries me. My partner notices the smell too. At the same time, it is the fastest way I know to get away when everything feels like too much. I do not know whether I am ready to quit altogether.",
+      "stage": "current_concerns_and_ambivalence"
+    },
+    {
+      "controller_key": "medical_boundary",
+      "doctor": "You understood Tuesday's chest tightness as your familiar stress response, and I will respect that description. If it ever feels new, severe, or persistent, or occurs with other concerning physical symptoms, it needs medical review rather than being treated as a smoking cue. Does familiar stress still describe Tuesday accurately?",
+      "exchange_id": "v1_e22",
+      "patient": "Yes, familiar stress is what I meant. It did not feel like a new medical issue.",
+      "stage": "medical_boundary"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "You have described stress, discouragement, poor sleep, and impatience while continuing to function. How far has the discouragement gone, including whether you have thought about harming yourself or felt unsafe?",
+      "exchange_id": "v1_e23",
+      "patient": "It has not gone that far. I feel overwhelmed and discouraged sometimes, but I have not thought about harming myself, and I feel safe. I mainly struggle with reaching for a cigarette when the pressure builds.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "You currently smoke about eighteen to twenty cigarettes on a usual day and sometimes close to thirty when work is especially stressful. Your sleep trouble began earlier, and your appetite is largely unchanged except for possible afternoon snacking. A walk or a brief conversation with a coworker has occasionally reduced the pressure. What needs correcting in that summary?",
+      "exchange_id": "v1_e24",
+      "patient": "Most of it is accurate. Work is not the only reason I smoke because a lot of my smoking at home is just routine. Still, work pressure is what pushes the number up and makes me stop trying to cut back. The cigarette feels like a quick way out, not something that will actually solve the problem.",
+      "stage": "tentative_summary"
+    },
+    {
+      "controller_key": "working_formulation",
+      "doctor": "My working explanation has two linked pieces. Separately, work revisions appear to trigger an escape-and-break sequence, while much of the home smoking is more automatic. Once you smoke at work, the thought that the day is already lost may make later cigarettes easier to overlook. What would you change or emphasize in that summary?",
+      "exchange_id": "v1_e25",
+      "patient": "That makes sense to me. I would like to change the parts that get worse with work, even though I am still uncertain about quitting completely.",
+      "stage": "working_formulation"
+    },
+    {
+      "controller_key": "initial_work_option",
+      "doctor": "We can stay in a preparation stage and address a specific work pattern without choosing a quit date. At the first revision episode on each of the next five workdays, you would stop the repeated rereading and mark one requested change, one unclear point, and one next step in the email or report itself. If something truly needs clarification, you would send one brief factual question. How does that recommendation strike you?",
+      "exchange_id": "v1_e26",
+      "patient": "I can see the reasoning, but when I am already swamped, setting up another plan can feel like extra work.",
+      "stage": "initial_work_option"
+    },
+    {
+      "controller_key": "initial_home_option",
+      "doctor": "Before dinner, the pack and lighter would go together in the same place outside your usual smoking seat rather than following you from room to room. When the urge arrived, you would move to a different room and spend ten minutes in a normal transition such as taking a shower or listening to music before deciding whether to smoke. If the activity was not available, you would still change rooms and wait until the next natural point for a decision. What concerns do you have about that version?",
+      "exchange_id": "v1_e27",
+      "patient": "Changing something at home sounds more realistic than quitting in one step. I am just not sure I want to make myself do the same ten-minute routine every time.",
+      "stage": "initial_home_option"
+    },
+    {
+      "controller_key": "practical_objection",
+      "doctor": "I would rather understand what will not fit than have you agree out of politeness. What would get in the way during your actual week?",
+      "exchange_id": "v1_e28",
+      "patient": "The work plan feels like one more assignment. I do not want a worksheet, a personal conversation with a coworker, or a walk that becomes an excuse to stay away from the report. At home, I do not want a required routine, and I definitely do not want my partner supervising me. I am also not willing to promise that I am quitting. I could maybe try one change, but not the whole package.",
+      "stage": "practical_objection"
+    },
+    {
+      "controller_key": "response_to_objection",
+      "doctor": "Those limits are useful.",
+      "exchange_id": "v1_e29",
+      "patient": "Yes, that is the issue. I am open to trying one change, but I do not want all those rules attached to it.",
+      "stage": "response_to_objection"
+    },
+    {
+      "controller_key": "revised_work_plan",
+      "doctor": "I recommend a much simpler work test that begins when the revision email first arrives, before the jaw tension becomes intense. Mark one requested change and one next action directly in the email or report. When workplace rules permit, keep the pack and lighter together in one closed place away from your chair rather than in the desk or on your person. Does this simpler version feel usable?",
+      "exchange_id": "v1_e30",
+      "patient": "This sounds less like homework. I think I can mark one next action in the email and move the pack out of my desk drawer.",
+      "stage": "revised_work_plan"
+    },
+    {
+      "controller_key": "revised_home_plan",
+      "doctor": "The earlier version still adds too much work, so I will not ask you to keep using it. Use a normal ten-minute transition, such as music or a shower, only when it feels natural and practical, and then make a separate decision about that cigarette regardless of what happened at work. What is your reaction to this narrowed version?",
+      "exchange_id": "v1_e31",
+      "patient": "I am still unsure about doing it at home. I could try it on two evenings, though, as long as my partner is not checking up on me.",
+      "stage": "revised_home_plan"
+    },
+    {
+      "controller_key": "lapse_clarification",
+      "doctor": "Agreed. You are currently smoking and have not committed to quitting, so this is preparation focused on particular cues rather than a demand for abstinence. If you later choose to quit and then smoke one cigarette, we would describe that as a lapse or slip, not proof that the entire effort failed. The useful response would be to identify what led into it and return to the next decision that day instead of waiting for a new week. During this test, you do not owe me a perfect result.",
+      "exchange_id": "v1_e32",
+      "patient": "That helps. I can do the work test, and I may try the home one. I do not want a single cigarette to mean I ruined everything.",
+      "stage": "lapse_clarification"
+    },
+    {
+      "controller_key": "limited_acceptance_and_review",
+      "doctor": "You are accepting a five-workday test in which you notice the revision email early, mark one next action, reduce immediate access to the pack when workplace rules permit, and return to the marked action. The home piece remains an optional two-evening test that you can omit if it feels coercive or impractical. Does that match what you are willing to try?",
+      "exchange_id": "v1_e33",
+      "patient": "Yes, that matches what I am agreeing to. I will test the work piece, and I can decide whether the home piece feels worth trying.",
+      "stage": "limited_acceptance_and_review"
+    },
+    {
+      "controller_key": "close",
+      "doctor": "To close, during the next five workdays, notice the first revision email early, mark one requested change and one next action in the email or report, move the pack out of the desk drawer when that is workable, take a brief non-smoking break only when practical, and return to the marked action before deciding about a cigarette. The home test is optional on two evenings, and your partner will not monitor it. Does that match what you are willing to try?",
+      "exchange_id": "v1_e34",
+      "patient": "I can manage trying that. I am still not sure I want to quit completely, but I can test the work piece and find out how it goes.",
+      "stage": "close"
+    }
+  ],
+  "doctor_close": "To close, during the next five workdays, notice the first revision email early, mark one requested change and one next action in the email or report, move the pack out of the desk drawer when that is workable, take a brief non-smoking break only when practical, and return to the marked action before deciding about a cigarette. The home test is optional on two evenings, and your partner will not monitor it. We will continue to leave the sleep and possible withdrawal questions open rather than assuming a cause.",
+  "patient_close": "I can manage trying that. I am still not sure I want to quit completely, but I can test the work piece and find out how it goes."
+}

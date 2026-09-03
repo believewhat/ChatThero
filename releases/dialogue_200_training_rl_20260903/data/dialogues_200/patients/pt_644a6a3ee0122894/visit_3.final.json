@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_644a6a3ee0122894",
+  "profile_id": "pt_644a6a3ee0122894",
+  "difficulty": "easy",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to see you. What has the time since our last visit been like?",
+      "exchange_id": "v3_e01",
+      "patient": "Pretty much the same. I still vape a few times most days. Nothing big has happened.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "What moment since our last meeting would be most helpful to understand today?",
+      "exchange_id": "v3_e02",
+      "patient": "There was an online group chat that stands out. People started casually talking about taking a break to vape. I grabbed mine and used it without leaving the conversation.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "plan_opportunity",
+      "doctor": "Was there a puzzle cleanup at the table when the shelf plan could have been used?",
+      "exchange_id": "v3_e03",
+      "patient": "Yeah, once. I never put the vape on the shelf after the last piece, and I vaped while I was packing the puzzle away.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_setting",
+      "doctor": "Take me back to the start of that online conversation. What was going on before vaping came up?",
+      "exchange_id": "v3_e04",
+      "patient": "It was just the usual group conversation at first. Then it drifted into this casual side talk about people stepping away to vape.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_action",
+      "doctor": "Once the conversation changed, what did you do?",
+      "exchange_id": "v3_e05",
+      "patient": "I chose to pick up my vape and use it. I kept talking with the group while I did.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "episode_effect",
+      "doctor": "What did you notice after you started vaping?",
+      "exchange_id": "v3_e06",
+      "patient": "I felt less awkward, so that helped. It still tasted bad, though. I stayed with the group afterward. I really don’t know whether I would’ve felt included if I hadn’t joined in.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "Even with the unpleasant taste, vaping seemed to make the social moment easier. What did you want it to do for you right then?",
+      "exchange_id": "v3_e07",
+      "patient": "Mostly I didn’t want to feel like the odd one out. I thought if I didn’t vape, I might lose that easy, relaxed feeling with everyone. Maybe that wouldn’t have happened—I’m not sure.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is how I’m understanding it. The group conversation shifted into relaxed talk about stepping away to vape, and you deliberately used yours while remaining in the exchange. You were trying to feel less out of place and preserve the easy connection, although the vape tasted unpleasant. We cannot tell from this episode whether not vaping would actually have changed your sense of belonging. It suggests a possible social role for vaping in that moment, but it does not establish why you vape in other settings. What would you adjust in that summary?",
+      "exchange_id": "v3_e08",
+      "patient": "That’s mostly it. I’d stress that I picked it up on purpose. It wasn’t some huge craving. I was more worried that if I just sat there, the relaxed part of the conversation would slip away. But I don’t know that it really would have.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "For the puzzle plan, there was an opportunity, but the planned shelf move was never initiated. You completed the cleanup while vaping, so the no-vaping goal was also not reached. The online group conversation was a separate episode and does not alter that result.",
+      "exchange_id": "v3_e09",
+      "patient": "Right. At the puzzle, I left the vape where it was and used it while putting everything away. The group chat was another time.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "In the group conversation, vaping gave you something to do and seemed to protect a sense of relaxed connection. What matters to you about holding on to that?",
+      "exchange_id": "v3_e10",
+      "patient": "I don’t want to feel out of place with everyone. That easy feeling is hard to give up. The vape gave my hands something to do, even though it tasted bad and I wasn’t really craving it.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "Belonging with the group matters, and you are not certain you could keep that feeling without vaping. If nothing about this pattern changed, what would concern you most?",
+      "exchange_id": "v3_e11",
+      "patient": "I don’t like the idea that I’d need the vape just to relax with people. I’d like to be able to stay in that kind of conversation without it. But I’m not ready to stop everywhere, and I still wonder if I’d feel like I fit in.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "I would not add another technique yet. I recommend repeating the one-cleanup experiment with only one required action: as soon as the final puzzle piece is placed, put the vape on the shelf before gathering anything. In the earlier cleanup when the vape was farther away, you finished without vaping. In the cleanup we just reviewed, the shelf move never happened and you vaped, so the distance step still has not received a fair repeat. The pause can remain entirely optional. What is your reaction to that recommendation?",
+      "exchange_id": "v3_e12",
+      "patient": "That sounds doable. Moving it is simple enough, and I’m relieved I don’t have to do the pause. I could still forget, but I’m willing to try it that way.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "If the last-piece reminder passes, you can still move the vape as soon as you notice and continue cleaning. Remembering late does not spoil the attempt; if you never remember, we will treat the shelf step as not initiated. Is that consistent with what you are willing to do?",
+      "exchange_id": "v3_e13",
+      "patient": "Yes. If it clicks after I’ve already started putting things away, I can move it then. I just can’t promise I’ll notice.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "For the next table cleanup, the goal is to put the puzzle away without vaping. At the last piece, place the vape on the shelf across the room before gathering the puzzle. If you remember after cleanup begins, move it then and carry on. The pause is optional. If you never notice the cue, we will record that the shelf step did not begin rather than judging the distance strategy as ineffective. What needs to be corrected?",
+      "exchange_id": "v3_e14",
+      "patient": "Nothing. Last piece, vape goes on the shelf before I start gathering. If I remember late, I’ll put it there then and keep cleaning. I don’t have to pause. And if it never crosses my mind, then I never did the shelf part.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to get in the way of starting this plan or finishing cleanup without vaping?",
+      "exchange_id": "v3_e15",
+      "patient": "I’ll probably get caught up in finishing and start grabbing the pieces before I think about the vape. By the time I notice, I may already be well into cleanup. Or I might not notice at all.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "The fallback, then, is to move the vape to the shelf whenever you notice it, even if gathering has already begun, and continue without restarting or adding a pause. Would that be manageable when the reminder comes late?",
+      "exchange_id": "v3_e16",
+      "patient": "Yeah, that’s realistic. I can put it on the shelf and carry on if I remember. It may just take me a while to catch it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "The final measure of success is completing that cleanup without vaping. Moving the vape—whether at the last piece or later—is the planned step, not the endpoint itself. If you move it and then vape, the step was completed but the endpoint was not. If you never move it, the experiment was not tried. If you move it late and finish without vaping, the cleanup still meets the endpoint, with a note that the original cue was missed. Does that capture what you want to find out?",
+      "exchange_id": "v3_e17",
+      "patient": "Yes. Getting all the way through cleanup without vaping would matter to me. Putting it on the shelf seems possible, even though I know I might forget.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "To make sure I explained it clearly, walk me through what you will do at the next puzzle cleanup if the reminder comes on time or late.",
+      "exchange_id": "v3_e18",
+      "patient": "When I set down the last piece, I’ll put the vape on the shelf across the room before I gather anything. If I’m already cleaning when I remember, I’ll move it then and continue. I can pause if I want, but I don’t have to.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "You are choosing a single-cleanup experiment: use the final puzzle piece as the reminder, move the vape to the shelf before gathering, or move it as soon as you remember if the cue passes. The pause remains optional. A missed cue tells us the step was not tried; it is not a personal failure. At our next review, we will look at whether the move occurred, whether you vaped, whether you completed cleanup without vaping, and how burdensome the plan felt. You can retain, revise, or stop it afterward.",
+      "exchange_id": "v3_e19",
+      "patient": "I can try that for the next cleanup. It still feels manageable. I’m just not sure I’ll catch the last-piece moment before I start putting things away.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing to try this only during the next puzzle cleanup at the table. You’ll move the vape to the shelf when the last piece is placed, or as soon as you remember if cleanup has already begun, and the pause remains optional. Next time we’ll review what occurred and how manageable it was. What you learn can guide whether you keep, adjust, or end the experiment.",
+  "patient_close": "Okay. I’ll try putting the vape on the shelf during the next cleanup, even if I remember after I’ve started. I still might miss the last-piece reminder."
+}

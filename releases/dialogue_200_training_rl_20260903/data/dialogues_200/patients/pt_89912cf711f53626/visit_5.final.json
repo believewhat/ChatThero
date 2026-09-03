@@ -1,0 +1,164 @@
+{
+  "patient_id": "pt_89912cf711f53626",
+  "profile_id": "pt_89912cf711f53626",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "exchange_id": "v5_e01",
+      "controller_key": "opening_and_current_interval",
+      "stage": "opening_and_current_interval",
+      "doctor": "Tell me how smoking has been since we last met and what happened with the home and work plans.",
+      "patient": "Nothing has really changed. I am usually at about ten cigarettes a day, or closer to twelve when work is rough. Neither plan gave me much to go on."
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "home_plan_review",
+      "stage": "home_plan_review",
+      "doctor": "Let us start at home. Please describe what happened when a craving came up around an ordinary household activity after work.",
+      "patient": "There was one evening when I was already doing something around the house, but it did not register as the moment for the plan. I probably kept going for another minute or two, just because I was already doing it. I did not purposely stay with it for two minutes, pay attention to my body, do anything with my breathing, or use the shorter version. The urge was still there, and I smoked. Another evening did not really fit because I was exhausted and the food was already made."
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "home_plan_appraisal",
+      "stage": "home_plan_appraisal",
+      "doctor": "That was one time you tried only part of the plan and one evening without the required opportunity. What did you notice about the burden of the plan and any change it may have produced?",
+      "patient": "Mostly it felt like one more thing to do, especially when I was worn out. Turning my attention toward my body felt unnatural, and being tired made me even less likely to do it on purpose. I finished what I was doing without getting upset or unsafe, but the craving stayed and I smoked. I cannot tell that the plan changed anything."
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "Please walk me through what happened with the location condition during the two selected work breaks.",
+      "patient": "There was no clearly usable place on either break. The first time, I thought somewhere else might exist, but I was not sure it was allowed or private enough. I went to the usual area, a coworker offered me a cigarette, and I took it. The second time I was busy and did not already know of anywhere else I could use. I smoked then too, and I do not remember anyone offering one. I did not start searching for a place while I was craving."
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "work_plan_appraisal",
+      "stage": "work_plan_appraisal",
+      "doctor": "Although the environmental step never started, you did preserve both legitimate breaks. What happened with the safeguards you had set around those breaks?",
+      "patient": "I took actual breaks instead of working through them. I did not ask the coworker to be involved, announce anything, use a prepared refusal, or move my cigarettes. Nobody noticed anything, there was no conflict, and nothing felt unsafe. I just never had the different place the plan depended on."
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "prior_plan_disposition",
+      "stage": "prior_plan_disposition",
+      "doctor": "I do not recommend repeating plans that rely on unavailable conditions or turn routine activity into an exercise. The home version had one time you tried only part of the plan and one unavailable evening, so its effect remains unknown and I am pausing it. The alternate-place cue has now gone through two consecutive reviews without producing a usable start, so I am retiring it as a poor fit and replacing it rather than asking you to repeat it. None of this indicates refusal or failure. Does that match your experience?",
+      "patient": "Yes. I do not want to keep trying to use a place that is not there, and I do not want regular things at home turned into exercises. If the situation never came up or I only did a small piece without meaning to, that should not be taken as me refusing to try."
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "Give me a brief picture of your current smoking, including your most recent cigarette, the first cigarette of the day, and any time without smoking.",
+      "patient": "The last one was this morning. I usually have my first cigarette within twenty minutes of waking up. I have not had any new stretch without smoking."
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "nicotine_and_medication_history",
+      "stage": "nicotine_and_medication_history",
+      "doctor": "Please update me on any nicotine product or medication you are using now and confirm what remains only part of your earlier history.",
+      "patient": "Nothing new has been started. I am not using a vape, nicotine replacement, or medication now. I tried nicotine gum once, but I hated the taste and the way it felt in my mouth. I wore a patch every day for about four days; it made my skin itch and gave me vivid dreams, and I could not tell that it helped. I have never tried nicotine lozenges, varenicline, or bupropion. All of that is past history."
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "recent_chain_reconstruction",
+      "stage": "recent_chain_reconstruction",
+      "doctor": "Take me through the clearest recent cigarette, beginning with what you first noticed and continuing through the moment you smoked.",
+      "patient": "It was one afternoon at work. I had gone longer than usual because I was trying to finish something on the computer. My jaw tightened, and I got restless, edgy, and irritated. I kept checking the time and glancing at the cigarettes in my pocket. I was thinking, \"I need one now\" and then, \"Just one more.\" It was harder to focus, so I kept rereading things and pushing myself through them. I wanted a proper break too. I went to the usual smoking area, pulled out a cigarette, lit it, and smoked most of it without really stopping to decide."
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "recent_chain_reconstruction_followup_1",
+      "stage": "recent_chain_reconstruction",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "A coworker was there and offered me one, but smoking was already on my mind before the offer."
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "smoking_function_and_limits",
+      "stage": "smoking_function_and_limits",
+      "doctor": "What changed immediately after you smoked, and what did the cigarette leave untouched?",
+      "patient": "There was a quick head spin, and for a moment it felt like everything had stopped. My mind came off the screen, I got a short break, and some of the tension eased. The job was still waiting, though. It had not become any smaller, I still had to go back, and the tension came back pretty soon."
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "driver_prioritization_and_functioning",
+      "stage": "driver_prioritization_and_functioning",
+      "doctor": "How do you understand what drove that episode and the way this pattern is affecting your daily life?",
+      "patient": "The waiting and the physical urge come first. If it has been longer between cigarettes, I get tense and edgy. My jaw and shoulders tighten, and I become irritable, restless, and fidgety. I keep looking at the time, and I have to read things again because concentrating takes more effort. Wanting a real break adds to it, and when I am tired I do not want to add anything else. Work was not especially bad that day. I still cannot tell if being alone after work makes me smoke or if it only means nobody breaks up the routine."
+    },
+    {
+      "exchange_id": "v5_e13",
+      "controller_key": "driver_prioritization_and_functioning_followup_1",
+      "stage": "driver_prioritization_and_functioning",
+      "doctor": "And what happened at home?",
+      "patient": "The smoking breaks take time and interrupt things, but I am still working and handling what I need to handle. I snack a bit more if I wait, although my appetite is generally the same. Sleep is usually fine, but skipping an evening cigarette can sometimes make it harder to settle down."
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "safety_review",
+      "stage": "safety_review",
+      "doctor": "Have there been any safety concerns while craving makes concentration more difficult?",
+      "patient": "No. I feel safe. I have not thought about harming myself, had a major mood change, noticed any frightening physical symptoms, or lost concentration badly enough for it to be dangerous."
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "lapse_boundary_clarification",
+      "stage": "lapse_boundary_clarification",
+      "doctor": "Because you never returned to a smoke-free state, the cigarettes in this interval represent continued smoking rather than separate lapses after abstinence. The earlier no-next-pack boundary also remained untested because cigarettes were already available. You did not buy a new pack, but there is no basis for attributing that to the plan. Is that accurate?",
+      "patient": "Yes. I have been smoking throughout, so I do not want every cigarette treated as if I had just broken a smoke-free stretch. And no, I would not say the plan was why I did not buy a pack."
+    },
+    {
+      "exchange_id": "v5_e16",
+      "controller_key": "readiness_goal_and_boundaries",
+      "stage": "readiness_goal_and_boundaries",
+      "doctor": "Where do you want to head from here, and what limits do you need respected right now?",
+      "patient": "I still want to get back to not smoking. I can try the agreed step, but I may still smoke. I may not use it every time. I also do not want a day-long assignment, a task for every urge, somebody checking on me, or more work instead of a real break."
+    },
+    {
+      "exchange_id": "v5_e17",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "My current understanding is that the best-supported driver is the physical craving that builds when the interval between cigarettes gets longer. Smoking briefly creates a head spin, a pause, an attention shift, and a small reduction in tension, but it does not change the task and the relief fades quickly. We still do not know whether being alone after work contributes or simply means the routine is uninterrupted. What would you correct in that understanding?",
+      "patient": "That is pretty close. I would put the bodily urge and the time between cigarettes even more at the front. I need anything we do to stay limited, not become something I perform whenever I crave. And if a place is not available or I only do a bit without realizing it, I do not want that taken as me refusing help."
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "option_one_proposal_and_objection",
+      "stage": "option_one_proposal_and_objection",
+      "doctor": "I am not recommending another home exercise or another attempt to find a work location. My first recommendation is a single ten-to-fifteen-minute review with me at the next visit, using one actual smoking episode. It fits because smoking is giving you a real but short pause while you also want to return to not smoking, and those two experiences deserve to be examined without demanding a quit date. What concerns you about this recommendation?",
+      "patient": "It sounds a lot like another conversation about whether I am ready. I am tired of explaining that I want to quit but am not giving you a date. Also, talking about it is not going to remove the physical craving. I do not want this to become a hurdle I have to clear before I can try something practical or before you make any other treatment decision."
+    },
+    {
+      "exchange_id": "v5_e19",
+      "controller_key": "option_one_revision_and_acceptance",
+      "stage": "option_one_revision_and_acceptance",
+      "doctor": "The smoking-related options discussed were a brief pause before acting on a smoking urge. Next time, we will review what fit and what got in the way. How does that narrower version sit with you?",
+      "patient": "I can agree to one short, focused review next time as long as it is not a test of whether I am ready. I am not saying it will change the craving, lower how much I smoke, or commit me to quitting."
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "option_two_proposal_and_objection",
+      "stage": "option_two_proposal_and_objection",
+      "doctor": "My second recommendation is conditional and would activate only after a genuine smoke-free interval. If a first cigarette occurred after that interval, I would describe it as a lapse rather than evidence that the entire quit was lost. This fits your history because buying a pack was the point where the earlier first cigarette began turning into regular smoking. What about this recommendation does not fit for you?",
+      "patient": "I am not throwing cigarettes away, making an announcement, or letting anyone keep tabs on me. I also do not want an order to stop the cigarette immediately. And while I am smoking regularly, I do not want the plan acting as if each cigarette is some brand-new event after quitting."
+    },
+    {
+      "exchange_id": "v5_e21",
+      "controller_key": "option_two_revision_and_acceptance",
+      "stage": "option_two_revision_and_acceptance",
+      "doctor": "The smoking-related options discussed were keeping the pack farther from immediate smoking access. This limited trial is not a promise to quit. Next time, we will review what fit and what got in the way. Is this conditional version acceptable within your limits?",
+      "patient": "Yes, with those conditions. If I get back to being smoke-free and then smoke one cigarette, I can try not to assume the whole thing is over. I might also try not to buy the next pack. I can try the agreed step, but I may still smoke."
+    },
+    {
+      "exchange_id": "v5_e22",
+      "controller_key": "final_summary_and_patient_close",
+      "stage": "final_summary_and_patient_close",
+      "doctor": "Neither outcome indicates refusal or failure. The current plan now consists of one focused ten-minute review with me at the next visit and a conditional lapse-recovery boundary that applies only after a genuine smoke-free interval. Neither recommendation promises to reduce craving or smoking. What is your reaction as we finish?",
+      "patient": "It feels more manageable this way. I can do the one short review, and if I ever have a real smoke-free stretch, I can remember the boundary around the first cigarette and the next pack. I can try the agreed step, but I may still smoke."
+    }
+  ],
+  "doctor_close": "Your smoking remains at roughly the same level, without a claimed reduction, smoke-free period, or craving benefit today. The home version is paused, and the alternate-place cue is retired after two consecutive reviews without a usable start; their effects remain unresolved rather than being treated as failures. The current plan is limited to one focused ten-minute review at the next visit and an attempt to avoid the next pack only if a first cigarette follows a genuine smoke-free interval. There is no requirement for a quit date, immediate abstinence, smoking reduction, an all-day procedure, action at every craving, monitoring, medication, nicotine products, forced disposal, access changes, or any promise of benefit.",
+  "patient_close": "This feels more manageable. I can do the single short review, and I can keep the next-pack boundary in mind if I ever become smoke-free and then smoke a first cigarette. I can try the agreed step, but I may still smoke."
+}

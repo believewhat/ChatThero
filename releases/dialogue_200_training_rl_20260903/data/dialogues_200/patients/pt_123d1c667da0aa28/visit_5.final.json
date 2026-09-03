@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_123d1c667da0aa28",
+  "profile_id": "pt_123d1c667da0aa28",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "exchange_id": "v5_e01",
+      "controller_key": "current_state",
+      "stage": "current_state",
+      "doctor": "Tell me how the past week has gone with smoking, cravings, and your usual activities.",
+      "patient": "Nothing has shifted much. I still have not smoked or bought another pack. Cravings show up about every couple of hours, and the worst part hangs around for several minutes. Work is still where they hit hardest. I am getting through work and errands, just more slowly, and I am worn out."
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "current_symptoms_functioning_and_safety",
+      "stage": "current_symptoms_functioning_and_safety",
+      "doctor": "Remaining smoke-free with cravings and fatigue this active has required a great deal from you. How have the symptoms, daily functioning, mood, and safety been since we last spoke?",
+      "patient": "It is mostly unchanged. I am touchy, tense, and restless sometimes. Falling asleep takes longer, and I usually wake up once or twice, so I am still tired. My focus is better than it was at first, but when I get tired, I lose my place and read the same thing again."
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "current_symptoms_functioning_and_safety_clarification_1",
+      "stage": "current_symptoms_functioning_and_safety_clarification_1",
+      "doctor": "What should I know about functioning or safety during that period?",
+      "patient": "I have been snacking more, though I am still eating regular meals. I am working, shopping, and taking care of normal errands. I have not felt depressed, panicky, or unsafe, and I have not thought about hurting myself."
+    },
+    {
+      "exchange_id": "v5_e04",
+      "controller_key": "smoking_substance_and_treatment_update",
+      "stage": "smoking_substance_and_treatment_update",
+      "doctor": "Since our last visit, what has happened with smoking or any related substance or treatment use, including access to cigarettes?",
+      "patient": "There has been none. I have not smoked, bought cigarettes, or carried any. I have not vaped or used nicotine pouches, nicotine gum, or lozenges. I also have not used cannabis, any other smoked substance, or medication for stopping smoking."
+    },
+    {
+      "exchange_id": "v5_e05",
+      "controller_key": "smoking_history_and_open_medical_questions",
+      "stage": "smoking_history_and_open_medical_questions",
+      "doctor": "Your most recent cigarette therefore remains the one at about 8:30 PM before our first visit, with no replacement pack purchased. Your broader medical history relevant to stopping smoking is still unclarified. The patch experience remains in the past, and we cannot yet say whether it caused the vivid dreams. What, if anything, needs correcting there?",
+      "patient": "That is right. I have not smoked or replaced the pack. We still have not gone through the wider medical background, and I am not sure whether the patch was responsible for those vivid dreams."
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "prior_plan_work_start_one_move_v5_review",
+      "stage": "prior_plan_work_start_one_move_v5_review",
+      "doctor": "Walk me through what happened with the one-move work plan when the correction email and unfinished work came up.",
+      "patient": "A correction email did come in, and there was unfinished work. I caught myself scrolling, going over the same lines, and clenching my jaw. But I did not purposely stop scrolling, name one factual thing to do, spend eight minutes on it, or use the backup idea. I handled a small bit later, maybe, but I was not following the plan then."
+    },
+    {
+      "exchange_id": "v5_e07",
+      "controller_key": "prior_plan_work_start_fit",
+      "stage": "prior_plan_work_start_fit",
+      "doctor": "It sounds as though the response added another demand when you were already exhausted and stuck. Tell me how it fit that moment and whether you noticed any change you could reasonably connect to using it.",
+      "patient": "Once I was that tired and bogged down, remembering to pick one move felt like extra work. It also felt as if there were a right way I was supposed to do it."
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "prior_plan_work_start_fit_clarification_1",
+      "stage": "prior_plan_work_start_fit_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "There was no point when it seemed usable without piling on one more task. Some work got done later, but not because I followed those steps. I did not smoke or buy cigarettes either, but I would not give the plan credit for that."
+    },
+    {
+      "exchange_id": "v5_e09",
+      "controller_key": "prior_plan_work_exit_v5_review",
+      "stage": "prior_plan_work_exit_v5_review",
+      "doctor": "Now describe what happened with the ordinary work-exit plan on the days when it could have applied.",
+      "patient": "I left work several times. One day I was rushing, so I went straight home because that made sense. On the other days, I followed my regular route without thinking of it as something I was trying."
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "prior_plan_work_exit_v5_review_clarification_1",
+      "stage": "prior_plan_work_exit_v5_review_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "I did not purposely use leaving the smoking area and taking the practical route as a planned exercise. I did not add a wait, walk, detour, tea, shower, message, log, or rating."
+    },
+    {
+      "exchange_id": "v5_e11",
+      "controller_key": "prior_plan_work_exit_fit",
+      "stage": "prior_plan_work_exit_fit",
+      "doctor": "An ordinary trip home became something else to remember and assess, especially when you were late. How did that affect the fit of the plan and your ability to judge whether it changed the urge to buy cigarettes?",
+      "patient": "It made the trip feel like one more chore. When I was late, anything extra would have made things worse. Nobody was watching me, but I still did not want to wonder whether I had done it the right way. Honestly, I cannot tell whether it affected the urge or made buying cigarettes any less automatic. I did not smoke or buy any, but I was not following the plan."
+    },
+    {
+      "exchange_id": "v5_e12",
+      "controller_key": "plan_comparison_and_patient_correction",
+      "stage": "plan_comparison_and_patient_correction",
+      "doctor": "Both intended situations occurred, yet neither plan was deliberately started. What about those moments made the plans hard to begin?",
+      "patient": "They showed up when I was already tired, hurrying, or stuck. I knew what I was supposed to do. I just could not take on remembering it and then checking whether I had done it properly. That became part of the load. It was not that I did not care or would not try. I still have no idea whether either one would ease a craving or help me keep from smoking."
+    },
+    {
+      "exchange_id": "v5_e13",
+      "controller_key": "prior_plan_interpretation",
+      "stage": "prior_plan_interpretation",
+      "doctor": "Clinically, I would classify both version 5 plans as not initiated rather than completed and ineffective. The intended opportunities arose, but the timing and added mental burden prevented either response from entering the sequence. The earlier version 4 plans were each completed once and offered a small benefit in that particular setting, which is not enough to claim a general effect. Your continued abstinence belongs to you and cannot be credited to plans you did not use. Does that match the distinction you wanted preserved?",
+      "patient": "Yes. Please do not treat my not doing them as refusal or as me failing. I also do not want plans I never used getting credit for the fact that I have not smoked. The earlier ones helped a little on those particular occasions, but that does not mean they would help every time."
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "lapse_contingency",
+      "stage": "lapse_contingency",
+      "doctor": "You did not need the lapse response because no cigarette was smoked. Does our distinction between one cigarette and a return to regular smoking still make sense to you?",
+      "patient": "It does. I have not smoked. If I did have one cigarette, I would not think it wiped out all this smoke-free time or automatically meant I was back to my old pattern. I would still be worried, though, because one could lead to buying a pack."
+    },
+    {
+      "exchange_id": "v5_e15",
+      "controller_key": "assessment_formulation_confirmation",
+      "stage": "assessment_formulation_confirmation",
+      "doctor": "My narrow clinical formulation remains focused on the sequence you have described, not on a diagnosis or hidden explanation. Difficult or unfinished work, often after a correction email, becomes more vulnerable when you are tired and alone. Scrolling, rereading, jaw or chest tension, uncertainty about the first step, and feeling trapped can then build together. At that point, getting away from the screen or buying cigarettes may seem like a quick escape from deciding, even though smoking would leave the work untouched. Coffee, meals, and some routine work exits trigger separate urges. What needs changing in that account?",
+      "patient": "That is close enough. For me, the work itself, being exhausted and alone, and not knowing where to begin explain it. I do not want anything deeper added. Coffee and meals are their own thing. And please do not connect my staying smoke-free to plans I did not do."
+    },
+    {
+      "exchange_id": "v5_e16",
+      "controller_key": "strengths_preferences_and_uncertainties",
+      "stage": "strengths_preferences_and_uncertainties",
+      "doctor": "You continue to want a life that is not organized around cigarettes, and you have remained abstinent without buying a replacement pack despite work pressure and knowing where cigarettes were available. You also want any support or behavioral response to remain voluntary, narrow, and free of monitoring or proof. Important uncertainties remain about the course of withdrawal and cravings, future access to cigarettes, the separate effects of work pressure, whether routine coffee or meal urges will need attention, and whether your partner can be supportive without becoming a monitor. What would you change in that summary?",
+      "patient": "I would not change much. I want to stay away from cigarettes and stop planning breaks and errands around them. I also need room to make my own choices. There is still plenty we do not know, including whether my partner can help without it starting to feel like checking up on me."
+    },
+    {
+      "exchange_id": "v5_e17",
+      "controller_key": "planning_explanation",
+      "stage": "planning_explanation",
+      "doctor": "The evidence does not support using one response for every urge. My recommendation is to address the work-overload sequence earlier, before late-day exhaustion peaks, while keeping the routine exit sequence separate and ordinary. I will describe one narrowly matched response for each setting. Neither will involve medication, nicotine products, monitoring, proof, or a promise about craving or abstinence. How does that direction sit with you?",
+      "patient": "Keeping the two situations apart sounds sensible. I will hear you out. I just do not want either one to become a rule I have to carry out properly whenever a craving shows up."
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "initial_option_work_start_next_period_v6",
+      "stage": "initial_option_work_start_next_period_v6",
+      "doctor": "For the unfinished-work pathway, I recommend shifting the trigger away from the exhausted late-day moment. If a real correction remains open at the start of your next normal work period, you would use only the existing email, spreadsheet, or document. You would begin with the first factual correction already visible, rather than stopping to choose a coping strategy, and work through one naturally brief segment, no longer than about eight minutes if it remains manageable and with no timer. You could stop at an ordinary point and return during another normal work period. If starting would add pressure, you could close the work and leave it for a later ordinary time. This would be limited to one genuine episode over the next seven days. There would be no new note, diary, rating, tracking, partner or manager involvement, report, or proof. We would keep task movement, burden, work pressure, craving, smoking, and purchasing as separate areas of review. I would retire it if it delayed a necessary response, increased the trapped feeling, became a performance standard, required too many decisions, or was applied outside this work-overload sequence. What still feels uncomfortable about this recommendation?",
+      "patient": "Moving it earlier sounds better. I still do not like turning a piece of work into an exercise, though. If I am too tired, I do not want to feel that I should start anyway. Even a short work period could become something I judge myself on. I might manage a smaller version if there is no forced start and no checking myself afterward."
+    },
+    {
+      "exchange_id": "v5_e19",
+      "controller_key": "initial_option_work_exit_urge_nondecision_v6",
+      "stage": "initial_option_work_exit_urge_nondecision_v6",
+      "doctor": "For one safe, useful work exit during the next seven days, my recommendation is to interrupt only the automatic work-to-purchase sequence. At the first recognizable thought of escaping the screen or getting cigarettes, around the time you reach for your coat, you would leave the smoking area or desk and follow your usual practical route to the train, home, or another safe destination. A purchase thought would not require debate or a special decision; you would continue the ordinary transition. Nothing would be added after arrival. There would be no store rule, delay, walk, detour, tea, shower, message, log, rating, report, or restart if the cue was noticed late. When late, driving, rushed, or unsafe, you would go directly to the next safe place, with no distracting activity while driving. This would not apply to coffee or meal urges. I would retire it if it felt controlling, reduced safety, made you late, became an obligation, or required you to monitor and judge your thoughts. What does not fit for you here?",
+      "patient": "I do not want another instruction telling me to notice and handle a thought. If I only realize it later, or if I simply head home, I do not want that counted against me. I could maybe do something very plain, but not if I have to inspect what I did afterward."
+    },
+    {
+      "exchange_id": "v5_e20",
+      "controller_key": "real_objection",
+      "stage": "real_objection",
+      "doctor": "Your boundary is that earlier timing helps, but the work response cannot pressure you to begin when exhausted or convert the task into a performance test. The trip home also cannot become an exercise in monitoring thoughts, and missing a cue or going straight home cannot be judged as incorrect. Have I understood you accurately?",
+      "patient": "Yes. I might try each one once if it stays small and feels like part of an ordinary day. If I skip it, stop because I am exhausted, miss the moment, or go straight home, that cannot mean I failed. I also cannot say either one will help, and I will not promise to do them every time."
+    },
+    {
+      "exchange_id": "v5_e21",
+      "controller_key": "material_revision",
+      "stage": "material_revision",
+      "doctor": "That is clear, and I am changing both recommendations. I am retiring the work cue that depended on acting during peak fatigue. Its replacement trigger will be a naturally occurring, lower-pressure work period after a genuine correction, and opening the existing document will remain optional if your energy makes starting reasonable. I am also retiring the exit cue that required you to identify and manage an early thought. The replacement is simply the physical transition of leaving the desk or smoking area and continuing toward the next safe destination. A purchase thought, if one appears, does not need to be answered, suppressed, labeled, or reviewed for correct handling. You will not have to create an opportunity or explain afterward why you stopped or did not begin. Are these revisions closer to something you could tolerate?",
+      "patient": "Yes, much closer. I could try each once if the right situation comes up on its own. If I am too tired and leave it alone, I need that to be okay. I still cannot promise either one will do anything or that I would use it every time."
+    },
+    {
+      "exchange_id": "v5_e22",
+      "controller_key": "accepted_plan_work_start_next_period_v7",
+      "stage": "accepted_plan_work_start_next_period_v7",
+      "doctor": "The revised work recommendation is one voluntary problem-solving trial in the next seven days. It applies only if a real correction or unfinished task remains open, a normal work period arrives without creating an extra session, and your energy makes beginning reasonable. You may open the existing email, spreadsheet, or document and start with the first factual correction that is already apparent. There is no separate question to write and no treatment choice to compare. You may continue for a naturally brief part of that work period and stop at a normal point without measuring your performance. If beginning would add pressure because you are tired or overloaded, nothing is required; you may close the work and return at another ordinary time without giving a reason. The purpose is to offer one real correction a normal starting place under lower pressure, not to test you at your most exhausted. There will be no forced start, timer, analysis, diary, rating, report, proof, partner involvement, or manager involvement. It will not be used for coffee, meals, every craving, every difficult feeling, or unrelated work problems, and it must not delay a needed response or add more decisions than the work itself. If the episode occurs and you want to discuss it, we can separately review whether the task began, whether one factual part became clearer, how burdensome it felt, and what happened with work pressure, craving, smoking, and purchasing. Is that the limit of what you are willing to try?",
+      "patient": "Yes. I can try it once if there is real unfinished work, I am already starting a normal work period, and I have enough energy. I am not making myself begin if it feels like extra pressure."
+    },
+    {
+      "exchange_id": "v5_e23",
+      "controller_key": "accepted_plan_work_start_next_period_v7_clarification_1",
+      "stage": "accepted_plan_work_start_next_period_v7_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "There is no timer, record, report, proof, or contact with my partner or manager. If I am too tired, I can leave it for later. I am not promising that my focus will improve, the craving will ease, or I will stay smoke-free because of it."
+    },
+    {
+      "exchange_id": "v5_e24",
+      "controller_key": "accepted_plan_work_exit_ordinary_transition_v7",
+      "stage": "accepted_plan_work_exit_ordinary_transition_v7",
+      "doctor": "The revised exit recommendation is one voluntary trial during one safe and useful work exit in the next seven days. Its trigger is no longer a thought you must notice. It begins when you naturally leave the smoking area or desk or start putting on your coat. You leave when ready and follow the ordinary practical route to the train, home, or the next safe destination. If buying cigarettes crosses your mind, you may keep moving without debating it or treating it as a problem you must solve. If you recognize the situation late, you simply continue from where you are, with nothing to restart. If you are late, rushed, driving, unsafe, or need to go straight home, you proceed to the next safe place without adding any step. Coffee and meal urges remain outside this plan. There is no required store avoidance, delay, walk, detour, tea, shower, thought exercise, partner involvement, message, log, rating, report, or proof. The route must remain practical and autonomous rather than controlling, trapping, late-making, or focused on judging your thoughts. If you choose to discuss it later, we can separately consider practicality, autonomy, the automatic purchase sequence, smoking, purchasing, and whether the urge was truly work-related. No result is promised. Is this the bounded exit response you are willing to try?",
+      "patient": "Yes. If a safe, useful exit comes up naturally, I can do the ordinary trip once. I do not have to avoid a store, wait, take a detour, add an activity, watch my thoughts, or tell anyone about it."
+    },
+    {
+      "exchange_id": "v5_e25",
+      "controller_key": "accepted_plan_work_exit_ordinary_transition_v7_clarification_1",
+      "stage": "accepted_plan_work_exit_ordinary_transition_v7_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "If I am late, rushing, driving, unsafe, or simply need to go straight home, that is what I will do. This is not for coffee or meal cravings. I cannot promise the craving will drop or that this will keep me from smoking."
+    },
+    {
+      "exchange_id": "v5_e26",
+      "controller_key": "limited_acceptance_and_causal_boundary",
+      "stage": "limited_acceptance_and_causal_boundary",
+      "doctor": "Both version 7 plans are therefore accepted only as voluntary, bounded trials whose results are unknown. Use or non-use will provide information about fit, not a judgment about you. Your continued abstinence remains your accomplishment, and neither plan will be treated as the sole cause of it. Is that causal boundary correct?",
+      "patient": "Yes. I am only leaving room to try each one once under those conditions. I am not agreeing to do them every time. Whatever happens, neither one gets to be called the whole reason I have stayed away from cigarettes."
+    },
+    {
+      "exchange_id": "v5_e27",
+      "controller_key": "follow_up_and_unresolved",
+      "stage": "follow_up_and_unresolved",
+      "doctor": "At follow-up, we will preserve the unanswered questions rather than assume conclusions. We can review whether either opportunity occurred during the next seven days, whether moving the work response earlier reduced burden, whether the task moved without becoming a performance demand, and whether the exit stayed ordinary and autonomous. We can also examine any change in the automatic purchase sequence and keep work pressure separate from craving. Coffee and after-meal urges will remain separate as well. We will continue reviewing cravings, irritability, tension, restlessness, sleep, fatigue, concentration, appetite, daily functioning, smoking, purchasing, and stability when cigarettes are more accessible. Your partner's ability to offer support without monitoring, the broader medical history relevant to stopping smoking, and the uncertain cause and meaning of the vivid dreams during the earlier patch use also remain open. Does that accurately cover the next review?",
+      "patient": "Yes. We still do not know any of that. If I do not use something, or if I cannot tell whether it made a difference, I do not want that turned into a score on how I did. Please keep the work stress, routines, withdrawal, cravings, thoughts about buying, and actual smoking separate."
+    }
+  ],
+  "doctor_close": "For now, we will keep the work-overload, routine-cue, and withdrawal pathways distinct. Your smoke-free outcome remains yours, and no medication or nicotine-product change is being made today.",
+  "patient_close": "This feels more workable. I still expect the cravings to be rough, but I am willing to see whether either situation comes up and what happens. I just do not want the result turned into a judgment about whether I succeeded or failed."
+}

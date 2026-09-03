@@ -1,0 +1,318 @@
+{
+  "patient_id": "pt_e45a203b93b5404b",
+  "profile_id": "pt_e45a203b93b5404b",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "I’m glad you’re here. What would be useful for us to work on today?",
+      "exchange_id": "v1_e01",
+      "patient": "Maybe one easy thing for when cigarettes cross my mind on the way out. I don’t want a bunch of notes or tracking.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "why_now",
+      "doctor": "You’re looking for a light-touch response during departures. What makes that worth addressing now?",
+      "exchange_id": "v1_e02",
+      "patient": "Last week, leaving the house was the closest I came to wanting one. I want to stay stopped, just without building some big routine around it.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "What has your cigarette use been like recently?",
+      "exchange_id": "v1_e03",
+      "patient": "None. I stopped three weeks ago and haven’t smoked since.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_amount",
+      "doctor": "Tell me about the recent thought that came closest to smoking.",
+      "exchange_id": "v1_e04",
+      "patient": "It happened before we came up with any plan. I was getting ready to go out and thought about a cigarette, but I left for the errand without one.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "sustain_help",
+      "doctor": "What have you appreciated about making those departures without smoking?",
+      "exchange_id": "v1_e05",
+      "patient": "They feel simpler when there aren’t cigarettes around. There’s no little argument with myself about having one.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "sustain_story",
+      "doctor": "Not having to make that decision gives the departure a cleaner feel.",
+      "exchange_id": "v1_e06",
+      "patient": "Yeah, though I still remember how familiar a cigarette felt when my body was off somehow. That old response comes back to mind pretty easily.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "most_reluctant",
+      "doctor": "What do you most want to avoid as you protect the progress you’ve made?",
+      "exchange_id": "v1_e07",
+      "patient": "Making every urge into an assignment. I really don’t want cigarettes taking up my thoughts all day.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_cost",
+      "doctor": "The familiar response is gone, and you don’t want its replacement to dominate your day. What is the difficult part in the moment itself?",
+      "exchange_id": "v1_e08",
+      "patient": "Sometimes I’m kind of unsettled—maybe cold—and then I’m not sure what to do. I don’t know how long it lasts or why it happens.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "future",
+      "doctor": "A few months from now, what would make you feel that departures were going in the direction you want?",
+      "exchange_id": "v1_e09",
+      "patient": "Just continuing to run errands without smoking would build my confidence. I’m not saying every single time will be easy.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "double_reflection",
+      "doctor": "Cigarettes still carry that sense of familiarity when you feel unsettled, while leaving without them is building confidence you want to keep. And any response has to stay small enough not to become another burden.",
+      "exchange_id": "v1_e10",
+      "patient": "Exactly. I want to hold on to what I’ve done, but I need anything new to be simple enough that I’ll really do it.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "clarify_contradiction",
+      "doctor": "Missing what was familiar does not cancel your wish to remain smoke-free.",
+      "exchange_id": "v1_e11",
+      "patient": "Right. I can miss that feeling and still not want to smoke. I also honestly don’t know what brought on that last urge.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "history_first_use",
+      "doctor": "How did cigarettes first become part of your life?",
+      "exchange_id": "v1_e12",
+      "patient": "Someone offered me one at a get-together about nine years ago, and I took it. The exact place, time, even my age then—I don’t remember.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "history_after_first",
+      "doctor": "How did things develop after that first cigarette?",
+      "exchange_id": "v1_e13",
+      "patient": "It didn’t become regular immediately. That happened later, but I couldn’t tell you exactly when. And that one offer wasn’t the whole reason for everything afterward.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "current_pattern",
+      "doctor": "So there was an initial social offer about nine years ago, followed by a period before smoking became regular. How would you compare the pattern before you stopped with the last three weeks?",
+      "exchange_id": "v1_e14",
+      "patient": "By the time I quit, smoking had been regular for years. Since then I’ve had thoughts here and there, but I haven’t gone back to cigarettes.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_1",
+      "doctor": "Walk me through one recent setting where a cigarette came to mind.",
+      "exchange_id": "v1_e15",
+      "patient": "One time was after a short errand. I’d just come back and was near the entry when I felt a little off and thought of smoking. I can’t say whether coming home mattered or whether it was the body feeling.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_2",
+      "doctor": "What other recent moment do you remember?",
+      "exchange_id": "v1_e16",
+      "patient": "The newer one was while I was about to leave home. The puzzle was still spread out on the little table, I started collecting my stuff, and I felt maybe chilled or just unsettled. Then I thought about a cigarette.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "select_event",
+      "doctor": "Which of those moments can you describe most clearly today?",
+      "exchange_id": "v1_e17",
+      "patient": "The one where I was leaving. I remember that one better, although I don’t want to guess at why it happened.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_before",
+      "doctor": "What had you been doing immediately before you prepared to go?",
+      "exchange_id": "v1_e18",
+      "patient": "I’d been at the small table working on the puzzle. Then I started getting together what I needed for a quick errand.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_1",
+      "doctor": "Take me through the next part, beginning when you left the table.",
+      "exchange_id": "v1_e19",
+      "patient": "Heading toward the door, I felt physically uneasy, maybe cold. I had this thought that a cigarette might settle me down. I’m fuzzy on whether that was before I started putting my shoes on or just after.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_2",
+      "doctor": "What followed that thought?",
+      "exchange_id": "v1_e20",
+      "patient": "I got my shoes on, went out, and did the errand. I didn’t turn around to get a cigarette.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_effect",
+      "doctor": "How did the thought change once you were on the errand?",
+      "exchange_id": "v1_e21",
+      "patient": "It faded while I was out. Maybe leaving helped, maybe it just wore off, maybe something else shifted. I really can’t tell.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "The urge was present and then eased during the errand. We can say that much, but not that walking out was necessarily what changed it.",
+      "exchange_id": "v1_e22",
+      "patient": "That’s about it. I definitely wanted one for a bit, but I didn’t smoke. I don’t know what deserves the credit.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_after",
+      "doctor": "What was it like afterward, knowing you had continued with the errand without smoking?",
+      "exchange_id": "v1_e23",
+      "patient": "Mostly relief. I was glad I kept going, but it didn’t feel like I’d figured cigarettes out for good.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "recent_skip",
+      "doctor": "Before any plan existed, what do you recall about another recent departure?",
+      "exchange_id": "v1_e24",
+      "patient": "There was another time when I just went out. I hadn’t thought up anything special to do, and I still didn’t smoke. That one’s blurrier in my memory.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "In the better-remembered departure, you moved from the puzzle table toward the exit, felt unsettled, thought about smoking, and completed the errand without a cigarette. The thought later eased, although its cause is unknown. You also recall another smoke-free departure less clearly. Because both happened before a plan existed, neither was a failed attempt at one. They show that the smoking outcome was avoided, but they do not yet tell us what changed the urge.",
+      "exchange_id": "v1_e25",
+      "patient": "Yes, that matches what I remember. The leaving-home one is clearest, and I still don’t know why the feeling went away.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "patient_elaboration",
+      "doctor": "The strongest evidence is that you kept moving through the departure without smoking; what influenced the urge remains uncertain.",
+      "exchange_id": "v1_e26",
+      "patient": "What sticks with me is that stretch from the table to the door. Maybe having one obvious next thing would help there. I’m not sure.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "Would you be open to one limited experiment focused only on that transition?",
+      "exchange_id": "v1_e27",
+      "patient": "I could try something small. I want to keep not smoking, but I don’t want to pretend one idea will explain every urge.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What simple thing has occurred to you for that moment?",
+      "exchange_id": "v1_e28",
+      "patient": "Maybe put the puzzle stuff away before I go. Nothing fancy—just something clear to do right then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "That fits the actual episode because the materials were already present, so it would not introduce an unrelated activity. My recommendation is to try putting them away during one fitting departure, then continue out as usual. This would test whether a clear next action makes that transition easier; we would not assume it reduces the urge. How does that recommendation sit with you?",
+      "exchange_id": "v1_e29",
+      "patient": "That seems reasonable. It’s already part of what’s around me, which feels less forced than adding some random new task.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "scope_preference",
+      "doctor": "What boundary would keep the experiment acceptably small?",
+      "exchange_id": "v1_e30",
+      "patient": "Only one departure at a time, and only if the puzzle is already sitting there. I don’t want a day-long rule.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "For that one departure, what matters more than whether the step is done perfectly?",
+      "exchange_id": "v1_e31",
+      "patient": "Getting out and doing the errand without a cigarette. The puzzle thing is just to see if that part of leaving feels any easier.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "Are you comfortable treating it as one experiment and reviewing what actually occurs rather than demanding a particular result?",
+      "exchange_id": "v1_e32",
+      "patient": "Yes. I can try it once and then tell you what really happened.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "What might prevent the step from getting started?",
+      "exchange_id": "v1_e33",
+      "patient": "If I’m rushing, I could forget. Same if my shoes are already on. And I might accidentally make it into a whole cleanup.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_concern_1",
+      "doctor": "What needs to be addressed first for the plan to remain usable?",
+      "exchange_id": "v1_e34",
+      "patient": "The forgetting part. Once the shoes go on, I’m probably halfway out before it crosses my mind.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_revision_1",
+      "doctor": "Then I recommend attaching it to the existing shoe sequence rather than adding a separate reminder: puzzle materials first, shoes second. Would that timing be easier to remember?",
+      "exchange_id": "v1_e35",
+      "patient": "Yes, I can picture that order. Put the stuff away, then shoes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_concern_2",
+      "doctor": "That gives the action a place in the sequence without adding a new reminder. What still feels likely to make it too burdensome?",
+      "exchange_id": "v1_e36",
+      "patient": "I could get caught cleaning and organizing everything. Then I’m late, which I don’t want.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_revision_2",
+      "doctor": "To prevent that, I recommend a strict stopping point: place only the loose puzzle pieces in their container, with no sorting and no other cleanup, then proceed to your shoes. How does that version feel?",
+      "exchange_id": "v1_e37",
+      "patient": "Better. Loose pieces into the container, no organizing, and then I move on.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_concern_3",
+      "doctor": "Where would this experiment simply not belong?",
+      "exchange_id": "v1_e38",
+      "patient": "If there’s no puzzle out. I don’t want one little idea treated like it applies to every time I leave.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_revision_3",
+      "doctor": "Then when no puzzle is out, the experiment does not apply and you leave in your usual way. Does that preserve the limit you want?",
+      "exchange_id": "v1_e39",
+      "patient": "Yes. No puzzle means no extra step. I just go.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "When might you naturally have a chance to try this?",
+      "exchange_id": "v1_e40",
+      "patient": "Probably the next short errand, assuming the puzzle happens to be out then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "At that next fitting opportunity, what is most likely to throw off the sequence?",
+      "exchange_id": "v1_e41",
+      "patient": "Being in a hurry, especially if I’ve already put my shoes on. That’s when I’d forget the first part.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If the action never starts because you are already rushing, how will you handle the departure?",
+      "exchange_id": "v1_e42",
+      "patient": "I’ll keep going out without adding it. I’m not going to call the whole thing a setback just because I forgot.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine a departure when the puzzle is out and you are not rushed. Talk me through what you see yourself doing.",
+      "exchange_id": "v1_e43",
+      "patient": "I finish at the table, drop the loose pieces into the container, put it in the nearby storage spot, get my shoes on, and head out for the errand.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "Here is the final recommendation: at one unhurried departure when the puzzle is already out, put only the loose pieces into their container, place it in the nearby storage spot, then put on your shoes and leave. Do not sort, track anything, or add the step when you are rushed or no puzzle is present. The main outcome is whether you leave for the short errand without a cigarette; if you forget the puzzle step but still leave smoke-free, the behavioral goal is still met. Are you willing to try that once?",
+      "exchange_id": "v1_e44",
+      "patient": "Yes, once is fine. The important part for me is still getting out without smoking, not remembering every detail perfectly.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’ve chosen a small experiment with clear limits. Try it at one suitable departure, and judge the main result by whether you complete the departure without a cigarette—not by perfect use of the puzzle step. Next time, we can review what you actually did, whether smoking occurred, what happened to the urge, and whether the action felt manageable enough to repeat.",
+  "patient_close": "I’ll try it once. I still don’t know whether putting the puzzle away will make leaving any easier, but I’m willing to see what happens."
+}

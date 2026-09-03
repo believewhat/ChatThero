@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_f0229f4423ebe35e",
+  "profile_id": "pt_f0229f4423ebe35e",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking",
+      "doctor": "Tell me what has been happening with work, your breaks, and smoking since our last visit.",
+      "exchange_id": "v3_e01",
+      "patient": "Work has been pretty bad. I am still smoking every day, usually seven or eight cigarettes. On the worst workdays, it is more like nine or ten. I gave both things we discussed one try, but neither became something I kept doing. The amount I smoke has basically stayed the same.",
+      "stage": "opening_and_current_smoking"
+    },
+    {
+      "controller_key": "current_pattern_and_readiness",
+      "doctor": "How does smoking fit into an ordinary day now, and where are you with the idea of stopping?",
+      "exchange_id": "v3_e02",
+      "patient": "The one with coffee and the cigarette after lunch still happen without much thought. When work turns chaotic, I tend to add more. I have not decided to stop, and I am not committing to quitting. Honestly, I still doubt that giving up cigarettes would make those hard days easier.",
+      "stage": "current_pattern_and_readiness"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "Tell me what you notice physically and emotionally when you delay smoking, including how you are functioning day to day.",
+      "exchange_id": "v3_e03",
+      "patient": "The urge starts taking over my attention, and I keep wondering when I can go smoke. I get short-tempered and on edge, and sometimes I feel restless too. I cannot really separate the nicotine part from the work-stress part. If I wait too long late in the day, I may still feel wound up at bedtime. Most nights are okay when I smoke as usual. At work I reread things more than I used to, but I am still getting my work and regular responsibilities done. I eat about the same, although I snack sometimes, and I feel tired a lot.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "nicotine_and_medication_history",
+      "doctor": "For the record, please remind me of your history with smoking medicines, nicotine replacement, and any tobacco or nicotine products besides cigarettes.",
+      "exchange_id": "v3_e04",
+      "patient": "I have never used nicotine gum, lozenges, or a patch. I have not taken varenicline or bupropion either, so I have no benefits or side effects from those to describe. The mint gum was just regular gum. Cigarettes are the only tobacco product I use. I do not vape or use cigars, chewing tobacco, nicotine pouches, or any other nicotine product.",
+      "stage": "nicotine_and_medication_history"
+    },
+    {
+      "controller_key": "physical_and_immediate_safety",
+      "doctor": "What new physical or immediate safety concerns, if any, have come up during this period?",
+      "exchange_id": "v3_e05",
+      "patient": "I have not had any new chest symptoms, trouble breathing, or other physical concerns. Work leaves me frustrated and worn out, but I have not had panic that I could not manage. I have not thought about harming myself or about not being alive.",
+      "stage": "physical_and_immediate_safety"
+    },
+    {
+      "controller_key": "medical_history_boundary",
+      "doctor": "We have not completed your broader medical history today. We can return to that later, and we will also revisit it if any new physical symptoms related to smoking appear.",
+      "exchange_id": "v3_e06",
+      "patient": "That is okay with me. There is nothing new physically that I need to mention today.",
+      "stage": "medical_history_boundary"
+    },
+    {
+      "controller_key": "review_work_overload_v3",
+      "doctor": "Please take me through what happened when an early work cue appeared and tell me exactly what you did.",
+      "exchange_id": "v3_e07",
+      "patient": "It happened Monday, not long after lunch. An email came in saying one requirement had changed, but I could still see one thing I could begin. I was not completely wiped out yet. I stopped opening more threads for about two minutes, picked the action I could see, and stayed with it for around ten minutes. I left the rest alone instead of sorting it or marking anything as waiting. I had not brought food, and I did not want to go out for any, so I skipped the meal break. A different email showed up later that week, but it was late and much too unclear.",
+      "stage": "review_work_overload_v3"
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "review_work_overload_v3_followup_1",
+      "stage": "review_work_overload_v3",
+      "doctor": "How workable did that part feel?",
+      "patient": "I just did not do the steps then."
+    },
+    {
+      "controller_key": "work_plan_effects_and_appraisal",
+      "doctor": "The Monday episode was a completed use of the shortened work steps, while the later email was not a usable opening and the plan was not started. During the Monday use, what did you notice afterward?",
+      "exchange_id": "v3_e09",
+      "patient": "Focusing on one thing cleared up that small piece, and for a little while I was not jumping around as much. Everything else was still sitting there, though, so I still felt boxed in. Even the two-minute stop was one more instruction I had to hold in my head. Since I did not take a food break, I stayed hungry and irritable. I had an extra cigarette later that afternoon. My work looked a bit more orderly, but I did not feel much freer, and I did not smoke less overall. The later email came too late to use this.",
+      "stage": "work_plan_effects_and_appraisal"
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "work_plan_effects_and_appraisal_followup_1",
+      "stage": "work_plan_effects_and_appraisal",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "I would not call the Monday thing pointless, but I cannot tell you that it affected my smoking."
+    },
+    {
+      "controller_key": "review_social_cue_v3",
+      "doctor": "Walk me through what happened when you first noticed your coworker preparing to go outside.",
+      "exchange_id": "v3_e11",
+      "patient": "On Wednesday I saw him getting ready before he had offered me anything. I went straight to the non-smoking break room. I did not say a prepared line, explain myself, or contact my sister. I stayed there for about five minutes, away from both the computer and the smoking talk. I did not use gum. When the five minutes were over, I still chose to go outside and smoke. There was another time when I did not notice until I was already outside. By then, I had missed the early moment completely.",
+      "stage": "review_social_cue_v3"
+    },
+    {
+      "controller_key": "social_plan_effects_and_appraisal",
+      "doctor": "That first episode was a completed use of the inside pause, followed by your own decision to smoke. What was the experience like for you?",
+      "exchange_id": "v3_e12",
+      "patient": "I really did get away from the computer for a few minutes. The urge eased some, but it was still there. Without talking to my coworker, the break felt kind of empty. Nothing about the work pressure had changed when I came back. I still wanted a cigarette, so I went out and had one. When I am tired, remembering to move early and then stay inside for five minutes feels like a lot of little steps. It was easier than the work thing, though. The pause helped, but I did not realize how much I would miss the conversation.",
+      "stage": "social_plan_effects_and_appraisal"
+    },
+    {
+      "controller_key": "recent_stress_linked_smoking_chain",
+      "doctor": "Please describe your most recent cigarette connected with work stress, beginning with the first sign that pressure was building.",
+      "exchange_id": "v3_e13",
+      "patient": "It was late in the afternoon, and I had already stayed longer than I meant to. Several messages were open, and one of the requirements had changed again. I had barely eaten. My shoulders were tight, and I felt tired, annoyed, and restless. I kept reading the same lines and opening more things without knowing what to deal with first. I remember thinking, \"I need five minutes away from this. I cannot keep sorting it right now.\" My coworker went outside with his pack and offered me one. I took it and smoked the whole cigarette.",
+      "stage": "recent_stress_linked_smoking_chain"
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "recent_stress_linked_smoking_chain_followup_1",
+      "stage": "recent_stress_linked_smoking_chain",
+      "doctor": "What made the result mixed?",
+      "patient": "I got away from the screen, talked to him, and had something different to focus on. For a short time, I felt calmer. When I went back in, I was still hungry, the requirement was still changed, and I still did not know what came first. The stress returned pretty quickly."
+    },
+    {
+      "controller_key": "smoking_function_and_boundaries",
+      "doctor": "In your own words, what were you looking for in that break?",
+      "exchange_id": "v3_e15",
+      "patient": "I needed everything to stop for a few minutes. There were too many decisions, and I wanted to be away from the screen without answering anything. Being tired and hungry had already used up my patience. Smoking made the break feel like a real break, and it gave me something to do while we talked. I still do not know whether the cigarette calmed me or whether leaving, changing my focus, and talking did most of it. It definitely was not about how I felt about myself.",
+      "stage": "smoking_function_and_boundaries"
+    },
+    {
+      "controller_key": "warning_signs_and_other_patterns",
+      "doctor": "What have you noticed about the early warning signs and whether this same pattern occurs outside work?",
+      "exchange_id": "v3_e16",
+      "patient": "I start reading the same thing over and over. Then I open more messages instead of dealing with one, watch the clock, tighten my shoulders, notice I am hungry, and think about needing five minutes. If I catch it early, walking briefly, chewing mint gum, or waiting a few minutes sometimes gives me a little room. Once everything feels out of control, those things do much less. The coffee cigarette and the one after lunch still feel like habits, not emergencies caused by work.",
+      "stage": "warning_signs_and_other_patterns"
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "warning_signs_and_other_patterns_followup_1",
+      "stage": "warning_signs_and_other_patterns",
+      "doctor": "How did the home part compare?",
+      "patient": "I have not paid close enough attention to smoking at home or in other social situations to say whether it works the same way there."
+    },
+    {
+      "controller_key": "lapse_and_relapse_clarification",
+      "doctor": "Because abstinence was never the goal of these trials, the cigarettes afterward were not lapses or relapses. In a quit attempt, clinicians usually call a cigarette or brief return a lapse and a return to regular smoking a relapse. Here, the important distinction is that you completed each planned activity once, neither clearly reduced smoking, and the late opportunities were not started because the cues were unusable. None of that is proof of personal failure.",
+      "exchange_id": "v3_e18",
+      "patient": "That makes sense to me. I do not want the cigarette afterward to erase the fact that I did something first and noticed what it was like.",
+      "stage": "lapse_and_relapse_clarification"
+    },
+    {
+      "controller_key": "readiness_and_patient_appraisal",
+      "doctor": "When you step back and look at the past week, what stands out most to you?",
+      "exchange_id": "v3_e19",
+      "patient": "Each thing helped with one piece and missed another. Picking one work action cleared my head a little, but it also felt like one more job when I was overloaded. Staying inside gave me a proper pause, but I missed talking to my coworker and still wanted to smoke. I cannot see any real change in how much I smoked. I am not ready to say I will stop, and I want the cigarettes I smoke from habit kept separate from the extra ones at work.",
+      "stage": "readiness_and_patient_appraisal"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My working view is that two smoking patterns overlap here. Your coworker leaving with cigarettes makes a break, a change of attention, and conversation immediately available. The work plan was completed once and produced modest clarity, but it added burden and did not clearly affect the trapped feeling or smoking. This remains a tentative working understanding, not a diagnosis or a demand that you quit. How well does it fit your experience?",
+      "exchange_id": "v3_e20",
+      "patient": "Yes, that is close. I did get something from both tries even though I kept smoking. The work one only helped because I could already see what to do first. The break inside was real, but without the conversation it did not feel as worth it. I also think some of the calming may come from getting away and talking, not only from the cigarette. For now I am only trying the small step, and I may still smoke.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "planning_explanation_and_initial_proposals",
+      "doctor": "You are not choosing abstinence or a quit date, so the purpose here is to learn whether a small change can better match what happens before an extra work cigarette. A first-pass social version would use a prepared refusal, the non-smoking break room, mint gum, contact with your sister, and five minutes away before you decided about smoking. Given what happened this week and what you have already rejected, how do those first-pass versions strike you?",
+      "exchange_id": "v3_e21",
+      "patient": "The work one sounds like more chores dropped into the exact moment when I cannot handle more. Sorting everything, dealing with food, and calling my supervisor would make me avoid the whole thing.",
+      "stage": "planning_explanation_and_initial_proposals"
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "planning_explanation_and_initial_proposals_followup_1",
+      "stage": "planning_explanation_and_initial_proposals",
+      "doctor": "What limit would make this feel more workable?",
+      "patient": "I cannot always get food anyway, and I do not want my supervisor involved."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "planning_explanation_and_initial_proposals_followup_2",
+      "stage": "planning_explanation_and_initial_proposals",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "With the social one, I do not want a line to recite or a conversation where I explain myself. I am not calling my sister about this, and the gum was not what made the break useful. Sitting inside gave me time away, but I lost the talk with my coworker."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "planning_explanation_and_initial_proposals_followup_3",
+      "stage": "planning_explanation_and_initial_proposals",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I do not expect either idea to wipe out the urge, and I do not want any of this turned into quitting."
+    },
+    {
+      "controller_key": "response_to_objection_and_material_revision",
+      "doctor": "Your reaction confirms that those first-pass versions repeat burdens we already know do not fit. I am dropping the sorting categories, food requirement, supervisor contact, prepared refusal, sister contact, and gum as planned components. I will also shift both cues earlier and simplify each activity so that it does not depend on several decisions during an overloaded moment. The next recommendations will use different triggers and fewer steps rather than asking you to work harder at plans that already felt wrong.",
+      "exchange_id": "v3_e25",
+      "patient": "That deals with the parts that bothered me most. I do not want any of those pieces slipped back in later, and I still do not want either idea called a quit attempt.",
+      "stage": "response_to_objection_and_material_revision"
+    },
+    {
+      "controller_key": "work_overload_v4_component_redesign",
+      "doctor": "My revised work recommendation is a single-action trial at one early, usable opportunity during the next seven days. The cue is the first time you notice yourself rereading or opening more messages, before work becomes chaotic and only when one concrete action is already visible on the screen. At the end, notice whether the next work move is any clearer, and then choose what to do next. How does this recommendation sit with you?",
+      "exchange_id": "v3_e26",
+      "patient": "I could do that once if I catch myself early and there is already one clear thing on the screen. I am not saying it will make me smoke less. If it is late, nothing is clear, hunger is the main issue and I cannot get food, or doing it makes work and tiredness worse, I want to leave it alone without being blamed.",
+      "stage": "work_overload_v4_component_redesign"
+    },
+    {
+      "controller_key": "social_cue_v4_component_redesign",
+      "doctor": "My revised social recommendation is one indoor walk during the next seven days. The cue is the first moment you see your coworker starting to head outside, before a cigarette is offered and before you are outside. I am recommending a walk rather than another break-room pause because the break room gave you time away but felt empty without the conversation; moving may provide a stronger shift in attention without requiring a script or involving anyone else. What is your reaction to this version?",
+      "exchange_id": "v3_e27",
+      "patient": "I might manage one indoor walk if I see him leaving soon enough. It may fit without changing the urge itself. I am only trying the step itself, without a smoking or tracking target. If I notice too late or the walk makes me more tired, uncomfortable, or behind at work, I do not want to push through it.",
+      "stage": "social_cue_v4_component_redesign"
+    },
+    {
+      "controller_key": "limited_acceptance_and_review_agreement",
+      "doctor": "Then both revised trials are pending, and neither has an outcome yet. Each is limited to one early, usable opportunity during the next seven days and does not commit you to quitting. At our next visit, I will review them separately: whether the cue occurred, what you actually did, how burdensome it felt, what need the activity did or did not meet, what happened to the urge and any extra cigarette, and whether work functioning changed. One cigarette will not determine success or failure, and the coffee and after-lunch cigarettes will remain outside these trials.",
+      "exchange_id": "v3_e28",
+      "patient": "Yes, I am willing to give each one a single try, but only under those conditions. I still do not know whether I want to stop. For now I am only trying the small step, and I may still smoke.",
+      "stage": "limited_acceptance_and_review_agreement"
+    }
+  ],
+  "doctor_close": "For the next week, you have nothing to prove. If an early work cue appears while one clear action is visible, you may try the twelve-minute single-action plan once. If neither usable cue occurs, we simply will not know yet; that will not be a failure. At the next review, we will decide whether each plan should be kept, changed, replaced, or left unresolved. This is not a quit commitment, and the routine cigarettes remain separate.",
+  "patient_close": "That is as far as I am willing to go right now. I may try each one once if the early cue actually shows up. Nothing has happened with these new plans yet. I can try the agreed step, but I may still smoke."
+}

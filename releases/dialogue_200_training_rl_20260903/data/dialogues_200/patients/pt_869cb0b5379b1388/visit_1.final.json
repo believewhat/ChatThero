@@ -1,0 +1,241 @@
+{
+  "patient_id": "pt_869cb0b5379b1388",
+  "profile_id": "pt_869cb0b5379b1388",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. What would you like us to work on today?",
+      "patient": "I was away from cigarettes for quite a while, but I keep ending up back with them. I want to figure out why this time is different."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_smoking",
+      "stage": "current_smoking",
+      "doctor": "Where do things stand with smoking right now?",
+      "patient": "I am smoking again. I had one about forty-five minutes before coming in."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_amount",
+      "stage": "current_amount",
+      "doctor": "What does your cigarette use look like on a typical day now?",
+      "patient": "Most days it is ten or twelve. If work gets rough, it can creep up toward fifteen."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "time_to_first_cigarette",
+      "stage": "time_to_first_cigarette",
+      "doctor": "How much time usually passes between waking and your first cigarette?",
+      "patient": "Usually less than half an hour. On an early-shift day, it may be sooner."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "other_tobacco_or_nicotine",
+      "stage": "other_tobacco_or_nicotine",
+      "doctor": "Besides cigarettes, are you currently using any other tobacco or nicotine products?",
+      "patient": "No. Cigarettes are the only tobacco product I use."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "symptoms_when_delaying",
+      "stage": "symptoms_when_delaying",
+      "doctor": "Tell me what you notice when you delay smoking for a couple of hours.",
+      "patient": "The urge just keeps hanging around. I get edgy and cannot sit still. I can wait if I have to, but cigarettes stay on my mind."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "mood_sleep_concentration_appetite",
+      "stage": "mood_sleep_concentration_appetite",
+      "doctor": "How have your mood, sleep, concentration, and appetite been recently?",
+      "patient": "Mostly I am irritable. I would not say I am particularly anxious or depressed, and I sleep fairly well. When I am waiting for a cigarette, my focus gets bad and I have to read things again. My appetite seems normal."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "How has this affected your daily functioning, and is there any concern about thoughts of self-harm or being unable to stay safe?",
+      "patient": "I am still doing my job and handling things at home. It distracts me, especially around work breaks, but I am not missing shifts or falling apart. I have not thought about hurting myself, and I have not felt unsafe with myself."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "prior_abstinence",
+      "stage": "prior_abstinence",
+      "doctor": "How long were you smoke-free, and what was stopping like at the beginning?",
+      "patient": "It lasted about fourteen months. I quit all at once. That first week was pretty bad, but after that it got easier than I thought it would."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_coping",
+      "stage": "prior_coping",
+      "doctor": "Staying smoke-free for fourteen months involved a lot of persistence. What helped you maintain it?",
+      "patient": "I kept cigarettes out of the house. I would take a short walk after eating, and sometimes I went somewhere else during breaks instead of staying near people who smoked. My partner knew I was trying, too."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_cessation_aids",
+      "stage": "prior_cessation_aids",
+      "doctor": "What quit-smoking medications or nicotine-replacement products have you tried in the past?",
+      "patient": "I used a nicotine patch and a small amount of nicotine gum. I never tried lozenges. I tried varenicline once, but I have not tried bupropion."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_patch_and_gum",
+      "stage": "prior_patch_and_gum",
+      "doctor": "How long did you use the patch and gum, and what did you experience with each one?",
+      "patient": "I wore the patch for four or five days. Maybe the morning urge eased a little, but the patch made my skin itchy and irritated, so I quit using it. I only chewed a few pieces of the gum. My jaw got sore, and I did not really stick with it long enough to know whether it worked."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_varenicline",
+      "stage": "prior_varenicline",
+      "doctor": "The side effects kept you from using the patch and gum long enough for a clear assessment. What happened during the varenicline trial?",
+      "patient": "I took it for about a week. I felt nauseated and had strange dreams, so I stopped. In that short time, I do not remember noticing much help from it."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "return_to_smoking_setting",
+      "stage": "return_to_smoking_setting",
+      "doctor": "Let us look closely at the first cigarette after those fourteen months. Tell me what was happening around you then.",
+      "patient": "That was roughly six weeks ago, on a Friday after a late shift. We had been short-staffed, and I had felt wound up all day. Two coworkers headed outside, and I followed them even though smoking had not been my plan."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "return_to_smoking_internal_cues",
+      "stage": "return_to_smoking_internal_cues",
+      "doctor": "What were you noticing in yourself immediately before you smoked?",
+      "patient": "My shoulders felt tight, and I was annoyed. Mostly I wanted five minutes away from the job. The thought was more, \"I need a break,\" than, \"I need nicotine.\""
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "return_to_smoking_access",
+      "stage": "return_to_smoking_access",
+      "doctor": "How did the cigarette come into your hands?",
+      "patient": "One of my coworkers offered it, and I said yes almost right away. I had drunk one beer after work, but I was not drunk. Being out there with everyone and getting the offer seemed more important than the beer."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "meaning_of_accepting",
+      "stage": "meaning_of_accepting",
+      "doctor": "In that moment, what did accepting the cigarette allow you to do?",
+      "patient": "It gave me permission to stop for a few minutes without feeling like the odd person out. I told myself it was only one cigarette and that I was not really starting again."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "immediate_effect",
+      "stage": "immediate_effect",
+      "doctor": "After smoking it, what was different and what had not changed?",
+      "patient": "I loosened up for a few minutes. My hands had something to do, and I could stand there talking with the others. Still, all the work was waiting when I went back inside. Nothing was actually fixed."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "escalation",
+      "stage": "escalation",
+      "doctor": "Walk me through what followed over the next several days.",
+      "patient": "At lunch the next day, someone else offered me one, and I took it without thinking as much. A couple of days later, I bought a pack and told myself I could keep it under control. Then it turned into most days and, before long, every day."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "lapse_and_relapse_education",
+      "stage": "lapse_and_relapse_education",
+      "doctor": "Clinically, one cigarette after a long smoke-free period is considered a lapse or slip. Relapse refers to smoking building back into a regular pattern. The first cigarette was important, but it neither erased your fourteen smoke-free months nor made the later return unavoidable.",
+      "patient": "I did not look at it that way. Once I smoked the first one, I figured I had ruined everything. By the time I bought the pack, it almost seemed like the damage was already done."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "early_warning_signs",
+      "stage": "early_warning_signs",
+      "doctor": "That all-or-nothing response may have helped the smoking gather momentum. What signs did you notice before you bought the pack?",
+      "patient": "During breaks, I caught myself watching the smoking area. I was thinking ahead to the next break more than I wanted to admit. I also kept the first cigarette from my partner because I did not want to have a whole conversation about it."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "previously_helpful_interruptions",
+      "stage": "previously_helpful_interruptions",
+      "doctor": "What had helped you step out of this kind of sequence before, even though you did not use it then?",
+      "patient": "Going somewhere with a coworker who does not smoke might have helped. In the past, a walk or a call to my partner helped too. I skipped all of that because I wanted a simple break. I did not want to turn it into a big issue."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "current_cues",
+      "stage": "current_cues",
+      "doctor": "When does smoking tend to happen now, apart from especially difficult workdays?",
+      "patient": "It comes up with morning coffee, after I eat, and when coworkers head outside. A lot of it feels automatic. It is strongest when I am behind at work and everyone else is taking a break."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "underlying_pressure",
+      "stage": "underlying_pressure",
+      "doctor": "When the pressure or urge arrives, what are you hoping the cigarette will change for you?",
+      "patient": "Usually I just want to get away from whatever I am doing for five minutes. When work piles up, I feel trapped. If everyone else goes outside, I do not want to be the only one left indoors. Nicotine is part of it, but so are getting a break and being with them."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "patient_meaning",
+      "stage": "patient_meaning",
+      "doctor": "Does smoking connect with how you see your worth as a person?",
+      "patient": "No, I do not think so. I get mad at myself afterward, sure, but a cigarette does not mean something about my value as a person. That feels like too much of a stretch."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "importance_ambivalence_and_context",
+      "stage": "importance_ambivalence_and_context",
+      "doctor": "What gives you a reason to address smoking now, and what makes changing it hard?",
+      "patient": "I do not want daily smoking to become my normal again. The smell bothers me, and so does the money. At work, though, those smoking breaks are about the only time I feel allowed to step away, and joining those coworkers is easy. My role changed a few months back, so I have more late shifts now and run into that situation more often."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "tentative_summary",
+      "stage": "tentative_summary",
+      "doctor": "Let me organize what I have heard. You are currently smoking about ten to twelve cigarettes most days and sometimes nearly fifteen when work is bad. The first cigarette usually comes within thirty minutes of waking. Waiting brings persistent craving, irritability, restlessness, and trouble concentrating, although you continue to function at work and home. Sleep and appetite are mostly stable, you have not reported significant anxiety or depression, and there is no current safety concern. You previously went about fourteen months without smoking by keeping cigarettes unavailable, walking after meals, leaving smoking areas, and letting your partner know what you were doing. Smoking returned after a stressful late shift when a coworker offered you a cigarette. It briefly gave you a break and social contact, but it did not change the unfinished work. Over the following days, a second offer, increasing attention to the smoking area, keeping the first cigarette private, and buying a pack contributed to regular smoking. My tentative formulation is that craving and routine now sustain most cigarettes, while work overload, the need for an acceptable break, and the social setting create openings for the first cigarette or additional smoking. Low self-worth does not appear to be driving the pattern. The beer may have played some role, but the evidence does not support calling it the main cause. We still do not know how often alcohol is present in other episodes, whether you carry cigarettes at work, whether offered cigarettes feel different from routine ones, or how consistently you notice a warning before accepting. What needs correcting in that summary?",
+      "patient": "That is mostly it. I would change one part: most cigarettes happen out of habit, not because I am under heavy stress. The pressure at work and being around coworkers matter more when I am having the first one or smoking extra. Also, I cannot swear that I bought the pack exactly two days later. It might have been the following day, but things built up over several days rather than all at once."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "updated_formulation",
+      "stage": "updated_formulation",
+      "doctor": "That distinction changes the formulation. It would be inaccurate to assign every cigarette to one emotional cause. Routine and craving appear to maintain most of the current smoking. The more vulnerable moments are the first cigarette during a difficult shift and the additional cigarettes when coworkers leave to smoke. In those moments, smoking provides a brief, socially accepted pause and keeps you included, while only temporarily reducing tension and leaving the workload unchanged. Repeated offers, anticipation of breaks, and ready access then strengthen the automatic sequence. I will leave both the beer's contribution and the precise day of the pack purchase unresolved.",
+      "patient": "Yes, that fits better. Most of the time, I am not having some major emotional crisis. I am just doing what has become usual again."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "initial_planning",
+      "stage": "initial_planning",
+      "doctor": "I recommend a small test aimed at both openings we identified, without requiring a quit date or a decision about medication or nicotine replacement. On each of your next three late shifts, take one ordinary break in a safe nonsmoking location chosen before the shift, going there as soon as you notice yourself looking toward the smoking area or feeling boxed in. If someone offers a cigarette, a simple response could be, \"I am taking my break over here today.\" For the automatic smoking, use one brief location change and a three-to-five-minute walk or nonsmoking pause after morning coffee and after one meal before deciding whether to smoke. This fits your experience because it preserves an actual break while interrupting the movement toward an offer or an automatic reach. A same-day response can remain available if one cigarette starts to feel like a reason to abandon the entire effort. How does this recommendation land with you?",
+      "patient": "Some of it feels like too much. I do not want to make an announcement to my coworkers, and I do not want a nonsmoking coworker pulled into a quit plan because then I would feel watched. I also will not keep up with walking after every meal or trying to handle every break perfectly. And honestly, I am not ready to promise I will turn down every cigarette when everybody is outside."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "revised_work_break_plan",
+      "stage": "revised_work_break_plan",
+      "doctor": "Feeling observed would undermine the break you are trying to protect, so disclosure and coworker monitoring are removed. The work plan is only one break during each of the next three late shifts. Before work, choose a safe nonsmoking place that fits your normal break time and does not interfere with your responsibilities. At the first warning, such as noticing the smoking area, seeing coworkers leave, or feeling trapped, go to that place before entering the smoking area or accepting an offer. Take the entire regular break rather than using it to catch up on work. A nonsmoking coworker may join casually if they happen to be available, but you do not need to invite anyone or explain yourself. You may give a brief everyday response to an offer without discussing quitting, and you are not promising to refuse every cigarette. At the end of the break, return to one visible next task. If your chosen location is unavailable, use the nearest safe nonsmoking area on your own. If none is available, use the separate brief pause. This tests whether you can have a genuine break and some connection without making anyone responsible for you. What is your reaction to this narrower version?",
+      "patient": "I could try one different break on each of those three late shifts, as long as I do not have to tell everyone why. The coworker who does not smoke cannot be put in charge of me. I am also still not promising to say no every time."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "revised_automatic_cue_plan",
+      "stage": "revised_automatic_cue_plan",
+      "doctor": "The routine plan will also be narrower. For the next seven days, use it after dinner, with morning coffee optional. It does not apply after every meal or every urge. When you notice the familiar sequence beginning, move cigarettes out of immediate reach if they are beside you and doing so is practical and safe; we have not established how you usually carry or store them. Change locations and walk for three to five minutes. If walking is impractical, spend the same brief period in a nonsmoking place. Then make a conscious decision about smoking rather than reaching automatically. If you smoke, return to your next normal activity instead of treating it as total failure or immediately adding another cigarette. You do not need a detailed diary. Simply notice any change in timing, craving, the automatic reach, or the number smoked. Do not use any step that would divide your attention or require unsafe stopping while driving. How manageable does that feel?",
+      "patient": "After dinner seems manageable, and I might use it after coffee too. I still cannot say there will be no cigarettes."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "lapse_recovery_backup",
+      "stage": "lapse_recovery_backup",
+      "doctor": "No promise of abstinence is required. The lapse response is only a backup for a future smoke-free period, or for a moment when one cigarette starts to feel like evidence that all effort is over. If you choose to use it, identify the cigarette as a lapse rather than allowing it to erase the fourteen smoke-free months, avoid automatically obtaining more cigarettes when practical, notice the earliest opening in the sequence, and use the revised break or brief pause at the next similar moment. There is no need to wait for Monday or another formal restart date. A lapse is not harmless, but it also does not automatically become a full return to regular smoking. Telling your partner remains entirely optional. There will be no required disclosure, family monitoring, punishment, or demand to account for every cigarette. Does that preserve the boundary you want?",
+      "patient": "Yes, I understand the distinction now. But I am not promising to tell my partner immediately if it happens, and I do not want to start reporting every cigarette to someone."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "limited_acceptance_and_review",
+      "stage": "limited_acceptance_and_review",
+      "doctor": "I hear a specific, limited agreement, and we will keep it within that scope. The work-break test will be evaluated by whether it provides a real, usable pause, makes accepting a cigarette less automatic, and helps you return to one next task. It will not be judged by perfection or immediate abstinence. The dinner pause, and coffee pause if used, will be assessed for changes in timing, craving, automatic reaching, or cigarette count. A brief walk does not treat the whole nicotine dependence. The work plan is a poor fit if it leaves you isolated, exposed, watched, unable to perform your duties, or under greater pressure to smoke. The routine pause needs revision if it becomes exhausting, cannot be accessed, changes nothing, or merely helps you avoid a real work problem. The lapse backup should never turn into self-attack, forced reporting, or avoidance of the work and social trigger. Is this the limited plan you are willing to carry forward?",
+      "patient": "Yes, if it stays this contained. I can try the three work breaks and the pause after dinner, with coffee as a possibility. I am not agreeing to quit immediately, reject every offer, involve my partner, or let a coworker keep track of me."
+    }
+  ],
+  "doctor_close": "We have not resolved your entire smoking pattern today, and there is not yet a treatment result to interpret. Over the next week, the bounded test is one nonsmoking break during each of three late shifts and a three-to-five-minute pause after dinner, with morning coffee optional. You only need rough impressions, not a detailed record: whether the work break was genuinely usable, whether the brief pause interrupted the automatic reach, what occurred when an urge or offer appeared, and whether either plan felt burdensome or isolating. If you smoke a cigarette, it can provide information rather than prove the effort is finished, and same-day recovery remains available if you want it. At our review, we will decide which parts to continue, modify, or replace based on what actually happened.",
+  "patient_close": "Okay. That matches what I am actually willing to try."
+}

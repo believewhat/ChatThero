@@ -1,0 +1,248 @@
+{
+  "patient_id": "pt_df017d9254fed96b",
+  "profile_id": "pt_df017d9254fed96b",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. Where would you like us to begin today?",
+      "patient": "I need help stopping smoking. I usually mix tobacco with weed, and lately it has been much harder to stay away from it."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_use_clarification",
+      "stage": "current_use_clarification",
+      "doctor": "Please describe what you currently smoke and how it usually fits into your day.",
+      "patient": "It is usually a joint made with weed and tobacco. I do not normally smoke cigarettes by themselves. Most days I smoke three or four times, and sometimes it is five, but I am not very precise about how much tobacco goes into it."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "last_use",
+      "stage": "last_use",
+      "doctor": "How long has it been since you last smoked that mixture?",
+      "patient": "I smoked about an hour and a half before coming in."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "dependence_markers",
+      "stage": "dependence_markers",
+      "doctor": "What usually happens between waking up and your first smoke of the day?",
+      "patient": "I usually wait only twenty or thirty minutes. If I am rushing to get ready for work, I may smoke even sooner."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "other_tobacco",
+      "stage": "other_tobacco",
+      "doctor": "Apart from the tobacco in your joints, what experience have you had with other nicotine or tobacco products?",
+      "patient": "Almost none. The tobacco is basically all in the joints. I have smoked a cigarette once or twice in social situations, but cigarettes are not something I usually use."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "withdrawal_craving",
+      "stage": "withdrawal_craving",
+      "doctor": "What do you notice when you put off the first smoke or go longer than usual without one?",
+      "patient": "The urge gets hard to ignore. I become restless and on edge, and I cannot settle into what I am doing. Then smoking keeps running through my mind."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "withdrawal_symptoms",
+      "stage": "withdrawal_symptoms",
+      "doctor": "What other changes have you noticed when you have not smoked?",
+      "patient": "I am more irritable. If I skip smoking in the evening, sleep is harder, although the weed may be part of that. I can still concentrate, but I end up reading the same thing again. My appetite is mostly the same, except that I might snack a little more."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "symptom_function",
+      "stage": "symptom_function",
+      "doctor": "How do those symptoms affect you, and what difference does smoking make?",
+      "patient": "I still get my work and other things done, but I am distracted and less patient with people. Smoking quiets the craving for maybe twenty minutes and gives me a way to shift out of what I was doing. Whatever I was avoiding is still there afterward."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "safety_functioning",
+      "stage": "safety_functioning",
+      "doctor": "During the strongest distress, have you had any trouble staying safe or managing your normal responsibilities?",
+      "patient": "No. I have not thought about hurting myself or anybody else. I keep functioning, although I feel uncomfortable and scattered. I also do not drive after I have smoked."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_quit_attempt",
+      "stage": "prior_quit_attempt",
+      "doctor": "What previous efforts have you made to stop or reduce smoking?",
+      "patient": "I made one serious attempt last winter. I went about eight days without either the weed or the tobacco."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_attempt_experience",
+      "stage": "prior_attempt_experience",
+      "doctor": "Getting through eight days required a lot from you. How did that period go, and what helped at all?",
+      "patient": "The beginning was pretty rough. Going for a walk helped, and sometimes I used regular gum or took a shower when I felt wound up. I occasionally texted a friend too. Those things gave me some time, but the urge would come back."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_cessation_aid_history",
+      "stage": "prior_cessation_aid_history",
+      "doctor": "During that eight-day attempt, what use, if any, did you make of a nicotine patch, nicotine gum, lozenges, varenicline, or bupropion?",
+      "patient": "I did not use a nicotine patch, nicotine gum, or lozenges. I have also never taken varenicline or bupropion."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_aid_effects",
+      "stage": "prior_aid_effects",
+      "doctor": "Because you did not try those products or medicines, we do not have any past benefit or side effects to review. What influenced your decision to quit without them?",
+      "patient": "I just tried to do it by myself. I was unsure about taking medication, and I never really investigated the nicotine products."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "lapse_chain_setting",
+      "stage": "lapse_chain_setting",
+      "doctor": "Please take me through the first time you smoked after those eight days, starting with what was happening around you.",
+      "patient": "I had finished a late shift and got home at about ten. I was exhausted, but my mind was still going from work. My roommate was in the room rolling a joint."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "lapse_chain_body_emotion_meaning",
+      "stage": "lapse_chain_body_emotion_meaning",
+      "doctor": "What was happening inside you at that point?",
+      "patient": "I felt restless and stuck in my own thoughts. I had too much in my head and wanted the day to be over."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "lapse_chain_access_offer",
+      "stage": "lapse_chain_access_offer",
+      "doctor": "You were worn out and wanted immediate relief. How did the joint get from being in the room to you smoking it?",
+      "patient": "My roommate asked whether I wanted some. They did not pressure me. It was sitting right there, and I answered yes without giving it much thought."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "lapse_chain_action_effect",
+      "stage": "lapse_chain_action_effect",
+      "doctor": "After you smoked, what did you notice?",
+      "patient": "I was calmer and sleepier for a few minutes, and it felt like a definite break from the day. The problem from work had not changed, though, and I was still tired the next morning. Nothing was really easier."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "lapse_chain_escalation",
+      "stage": "lapse_chain_escalation",
+      "doctor": "How did smoking on that evening lead back to your usual routine?",
+      "patient": "By the next morning, I already wanted it again. There was tobacco left, so I smoked. I bought more two days later, and within the next several days I was back to my normal pattern."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "lapse_warning_signs",
+      "stage": "lapse_warning_signs",
+      "doctor": "Looking back now, what signs suggested that you were becoming more vulnerable before you bought more tobacco?",
+      "patient": "Around the fifth or sixth day, I had started thinking about smoking more often, and I was clearly more irritable. I kept telling myself that having one would not count. Once I did smoke, I acted as if I had already wrecked the whole effort, so buying more did not seem like such a big step."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "previously_helpful_coping",
+      "stage": "previously_helpful_coping",
+      "doctor": "Did you use any of the things that had helped earlier when you came home that evening?",
+      "patient": "No, I did not use any of them that night. Earlier in the eight days, walking had helped the most. It never removed the urge, but it made smoking feel less urgent. Texting also helped on the occasions when I actually sent a message."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "That first smoking episode would be considered a lapse or slip. The return toward your regular pattern over the following days is the relapse. The lapse increased the risk of further smoking, but it did not erase the eight days you had completed, and it did not make the later return to regular smoking inevitable.",
+      "patient": "I had not understood it that way. I took the first smoke to mean that I had failed, so I gave up on the rest of the effort."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "current_episode_underlying_pressure",
+      "stage": "current_episode_underlying_pressure",
+      "doctor": "Think of a recent strong urge and tell me what the experience was like for you.",
+      "patient": "This morning, I was drinking coffee and looking through emails. Nothing major had gone wrong, but I felt jumpy and did not want to begin the day. I wanted ten minutes when nobody expected anything from me. I could feel the tobacco craving too, and smoking made it easier to move into the day."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "patient_meaning_and_uncertainty",
+      "stage": "patient_meaning_and_uncertainty",
+      "doctor": "How do you make sense of what you are seeking when that urge appears?",
+      "patient": "I am not always sure. At times I really want how the weed feels. At other times, the restlessness makes me think I am mainly after the tobacco. They are so connected now that I cannot reliably tell them apart."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "context_and_risk",
+      "stage": "context_and_risk",
+      "doctor": "What have you noticed about the circumstances in which you are most likely to smoke?",
+      "patient": "It happens a lot when I am by myself after work, especially in the evening. If somebody near me is smoking, saying yes becomes much easier. I had not been drinking alcohol when I went back to smoking last time, and I do not generally smoke before driving."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "concerns_and_appraisal",
+      "stage": "concerns_and_appraisal",
+      "doctor": "What concerns you most about where this pattern is heading?",
+      "patient": "The cravings worry me most. I am afraid I will try again, become irritable and unfocused, smoke once, and then quickly end up back where I started. I also do not want us to act as though the weed has nothing to do with it."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "Let me check that I have this right. Other nicotine use is not part of your regular pattern. Smoking briefly softens that discomfort and creates a private break, while leaving the underlying demands unchanged. The next morning you smoked the remaining tobacco, bought more two days later, and returned to your usual pattern over the following several days. What needs correcting in that picture?",
+      "patient": "Most of it fits. Three or four times is only my best guess, and I cannot tell whether being alone or being stressed from work matters more. Sometimes I am mainly looking for the cannabis feeling, not the tobacco. Still, the craving was real, and after smoking once I behaved as if there was no point continuing."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "formulation_explanation",
+      "stage": "formulation_explanation",
+      "doctor": "That distinction is important. We should not pretend that we can separate the tobacco withdrawal from the cannabis effect precisely today. A second pathway appears in the evening: a demanding late shift, tiredness, the transition home, access to smoking, and the belief that one lapse ends the entire effort. Those two pathways call for different plans. What would you change in that summary?",
+      "patient": "Yes, that feels closer to what is actually happening than treating it all as the same problem."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "treatment_options",
+      "stage": "treatment_options",
+      "doctor": "I’d like to keep the next test focused and easy to remember. When tension is the main cue, use the brief physical reset once rather than turning it into a routine. When the plan does not fit the moment, let it go and tell me what got in the way. At our next conversation, we’ll review how well it fit and what happened afterward. Which part of that feels most usable to you?",
+      "patient": "I can discuss another option, but I would drop a body-focused exercise. If the plan makes me scan my body, the step has to avoid turning inward into more monitoring."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "treatment_options_continued",
+      "stage": "treatment_options_continued",
+      "doctor": "Based on what you described, let’s keep the plan simple. Use the small home-based option at the trigger you identified, then notice what happens to the urge. If the setting gets in the way, skip the plan that time instead of adding pressure. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Which part of that feels most usable to you?",
+      "patient": "Keeping the plan to trying one familiar home activity when the cue comes up works for me. That feels clearer than several steps at once."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "objection",
+      "stage": "objection",
+      "doctor": "Tell me where these recommendations stop fitting your life.",
+      "patient": "Walking helped before. I do not want it to become another routine or assignment."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "shared_decision_keep_selected_plan",
+      "stage": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding a new home routine as the main plan, so I am leaving body-focused exercises out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "patient": "In the moment when I would use it, I need one usable step rather than a list of ideas."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "revision_continued",
+      "stage": "revision_continued",
+      "doctor": "That version put too much on you at once. Let’s make the next step smaller. Use the small home-based option at the trigger you identified, then notice what happens to the urge. When the plan does not fit the moment, let it go and tell me what got in the way. At our next conversation, we’ll review how well it fit and what happened afterward. What would you change to make that workable this week?",
+      "patient": "I can see the logic, but I am not sure yet. That home step is small enough for me to consider."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "Let me confirm the small plan you’re willing to try. At home, use the familiar activity that fits that moment before making a decision about smoking. If the step is not practical or safe, skip it rather than force it. Next time, we’ll review whether it was usable and what happened with smoking. Is that an accurate version of what you agreed to?",
+      "patient": "That sounds manageable. I could give the familiar alternative one chance when the cue appears."
+    },
+    {
+      "exchange_id": "v1_e34",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "Let’s leave the discussion there for now. This is a small test, not a promise of a particular result. Try only the agreed version, and we’ll look at what helped or got in the way.",
+      "patient": "It seems manageable enough for me to try. I cannot predict how strong the cravings will be, but I know what I am supposed to do."
+    }
+  ],
+  "doctor_close": "Let’s stop there for today. Use the plan as a test, not as another demand. Next time, we’ll review what actually happened.",
+  "patient_close": "This version feels workable. I’ll keep the next step limited to the one home step. At the next visit, we can decide whether it needs changing."
+}

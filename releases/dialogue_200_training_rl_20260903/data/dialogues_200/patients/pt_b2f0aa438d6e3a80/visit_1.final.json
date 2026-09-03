@@ -1,0 +1,311 @@
+{
+  "patient_id": "pt_b2f0aa438d6e3a80",
+  "profile_id": "pt_b2f0aa438d6e3a80",
+  "difficulty": "hard",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "Welcome. What would be helpful to talk through today?",
+      "exchange_id": "v1_e01",
+      "patient": "That cigarette in the evening keeps happening, and I want to understand it a little better. Just one simple thing, though—not a big tracking project.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "why_now",
+      "doctor": "What are you hoping to learn about it right now?",
+      "exchange_id": "v1_e02",
+      "patient": "Whether I can make it through one evening pull without smoking. I am not making promises about everything else.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_status",
+      "doctor": "What is your smoking like at the moment?",
+      "exchange_id": "v1_e03",
+      "patient": "I still smoke. I haven't stopped.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "current_amount",
+      "doctor": "About how many cigarettes do you have on an ordinary day?",
+      "exchange_id": "v1_e04",
+      "patient": "Around four, usually. I don't keep an exact count every single day.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "sustain_help",
+      "doctor": "What matters to you about that evening cigarette?",
+      "exchange_id": "v1_e05",
+      "patient": "It gives me a proper pause. Like, now I can stop going around doing things and let the evening start.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "sustain_story",
+      "doctor": "It sounds woven into the moment when you shift from activity to rest.",
+      "exchange_id": "v1_e06",
+      "patient": "Yes. I might get back from being out, go into another room, put a screen on, and sit down with a cigarette. I call it stress sometimes, but honestly, I don't know if that explains every one.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "most_reluctant",
+      "doctor": "What are you most unwilling to have happen as you look at changing this?",
+      "exchange_id": "v1_e07",
+      "patient": "I don't want some rule hanging over me from morning to night. That would feel like I was being monitored or managed.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_cost",
+      "doctor": "What feels at risk if you leave out only that evening cigarette?",
+      "exchange_id": "v1_e08",
+      "patient": "The break. I worry the day will just run straight into sitting down, with no clear stop in between.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "future",
+      "doctor": "Farther ahead, what would you like to be different?",
+      "exchange_id": "v1_e09",
+      "patient": "I'd like to reach a point where I don't need cigarettes. Right now, though, one evening urge is about as far as I can honestly go.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "double_reflection",
+      "doctor": "You value the definite pause the cigarette provides, while another part of you wonders whether you could still cross into the evening without smoking.",
+      "exchange_id": "v1_e10",
+      "patient": "Right. I like what that moment does for me. I also wonder if the cigarette has to be in it.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "clarify_contradiction",
+      "doctor": "How do you understand those two positions sitting together?",
+      "exchange_id": "v1_e11",
+      "patient": "They don't clash for me. I can want the pause and still be curious about whether I need to smoke to get it.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "history_current_cue_start",
+      "doctor": "What do you remember about when the evening screen first became connected with smoking?",
+      "exchange_id": "v1_e12",
+      "patient": "I had already been smoking for some time before that particular pattern showed up. I couldn't give you a month. There was also some kind of attempt after I was ill, but I can't place when that was or really say what I did.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "history_current_cue_change",
+      "doctor": "What happened to the evening pattern after it began?",
+      "exchange_id": "v1_e13",
+      "patient": "At first it was only now and then. These last several months, it's become much more regular—almost automatic once I sit down with a screen.",
+      "stage": "history"
+    },
+    {
+      "controller_key": "current_pattern",
+      "doctor": "So this screen-linked cigarette came later in your smoking history and has become more automatic in recent months. It now stands out as the clearest way smoking marks the beginning of your quiet evening, while the rest of your smoking varies more. Have I got that right?",
+      "exchange_id": "v1_e14",
+      "patient": "Yes, the evening one is the easiest pattern to see. Other cigarettes happen, but I am much less sure what is going on with those.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_1",
+      "doctor": "Describe where that evening pattern usually unfolds.",
+      "exchange_id": "v1_e15",
+      "patient": "At home. I move into the room, switch on a screen, sit down, and pretty soon the urge is there.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "context_2",
+      "doctor": "Where else have you noticed an urge coming up?",
+      "exchange_id": "v1_e16",
+      "patient": "Sometimes during the day when I'm out and going from one place or situation to another. It can come during that shift, but not reliably.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "select_event",
+      "doctor": "Which recent occasion can you remember well enough for us to examine closely?",
+      "exchange_id": "v1_e17",
+      "patient": "The evening one. It's clearer in my head, and that's the bit I actually want to figure out.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_before",
+      "doctor": "Take me through the lead-up to the urge on that evening.",
+      "exchange_id": "v1_e18",
+      "patient": "It was a few evenings ago, before today. I came in, went to another room, turned on a screen, and sat down. The exact day and time? I don't remember.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_1",
+      "doctor": "What did you become aware of once you were seated?",
+      "exchange_id": "v1_e19",
+      "patient": "There was that pull to have a cigarette. It felt like this was the moment the quiet part was meant to start.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_sequence_2",
+      "doctor": "What happened after you noticed the pull?",
+      "exchange_id": "v1_e20",
+      "patient": "I picked up the cigarettes, lit one, and carried on watching. I remember that order, just not how many minutes any of it took.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_effect",
+      "doctor": "What did you notice after smoking it?",
+      "exchange_id": "v1_e21",
+      "patient": "I got the pause, and the pull eased. Whether I was less stressed or whether enough time had simply gone by, I couldn't tell you.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "The remembered facts are that you smoked, experienced a pause, and then noticed less urge. From this one episode, we cannot separate the effect of the cigarette from the passing time or the evening transition itself.",
+      "exchange_id": "v1_e22",
+      "patient": "That's where I get stuck. The screen, changing rooms, wanting to stop moving, the stress thing—I don't know which bit mattered most.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "event_after",
+      "doctor": "How did the rest of that part of the evening go?",
+      "exchange_id": "v1_e23",
+      "patient": "I stayed there with the screen and felt settled enough to carry on. Maybe the cigarette got me there, maybe I would have settled anyway. I don't know.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "recent_skip",
+      "doctor": "Tell me about a recent evening when the usual sequence did not happen in quite the same way.",
+      "exchange_id": "v1_e24",
+      "patient": "Another evening, I went into a different room before I settled. I didn't smoke at that moment. I can't say the move was why, and I don't remember how long that lasted.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "The first episode was a baseline example from before any plan: you settled with the screen, felt the urge, smoked, and then felt more settled. On the other evening, you moved rooms before settling and did not smoke at that point. That comparison does not establish that the room caused the difference, but it identifies a narrow possibility we could test without assuming stress is the explanation.",
+      "exchange_id": "v1_e25",
+      "patient": "Yes. I'm still smoking, and the screen one is the pattern I notice most now. I just want to try something small and private, not sign up for a whole program.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "patient_elaboration",
+      "doctor": "You are open to examining the immediate setting, but you do not want the word stress turned into a conclusion we have not earned.",
+      "exchange_id": "v1_e26",
+      "patient": "Exactly. Stress is just what I've called it. The different room caught my attention because that evening wasn't the usual way, that's all.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "readiness",
+      "doctor": "How willing are you to conduct one limited test around the evening urge?",
+      "exchange_id": "v1_e27",
+      "patient": "I could do one evening. For now I am only trying the small step, and I may still smoke.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "What small change are you considering?",
+      "exchange_id": "v1_e28",
+      "patient": "Maybe when that first pull comes after the screen goes on, I could get up and go into the other room before I grab a cigarette.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "Here is the specific experiment I would recommend based on what you described: at the first clear urge after turning on the screen, put your feet down, stand, and move to the other room before deciding whether to smoke. The room change once coincided with not smoking at that moment, although we do not know that it caused it. This version changes the immediate setting, preserves a deliberate pause, and leaves the final decision with you. How does that land?",
+      "exchange_id": "v1_e29",
+      "patient": "It sounds manageable if it's only that first urge. Getting up after I've already settled could feel awkward, especially with the cigarettes right there.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "scope_preference",
+      "doctor": "What boundary do you want around the experiment?",
+      "exchange_id": "v1_e30",
+      "patient": "One urge on one evening. I don't want it stretched across every cigarette or made into an all-day task.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "What would make that single attempt worthwhile to you?",
+      "exchange_id": "v1_e31",
+      "patient": "Getting through the urge without a cigarette. Then at least I will have done that transition once. That's enough for now, even if stopping altogether is still farther off.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "Would you be comfortable with me tightening up this one room-change plan while keeping it private and limited to that single evening urge?",
+      "exchange_id": "v1_e32",
+      "patient": "Yes. Just don't let it grow into something bigger.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "The timing matters: the move would happen when the first urge follows the screen coming on, before the usual reach for the cigarettes. It is not meant to prove that the room or stress is the cause. It is a practical test of whether you can keep the evening pause and pass through that urge without smoking. What is your reaction to that reasoning?",
+      "exchange_id": "v1_e33",
+      "patient": "That makes sense to me. I can move and see what happens without pretending I already know why the urge is there.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_boundary",
+      "doctor": "What should stay out of the plan so it remains acceptable to you?",
+      "exchange_id": "v1_e34",
+      "patient": "No ten-minute timer, no writing a little log, and no bringing another person into the screen time.",
+      "stage": "planning"
+    },
+    {
+      "exchange_id": "v1_e35",
+      "controller_key": "hard_boundary_followup_1",
+      "stage": "planning",
+      "doctor": "What do you want us to leave out?",
+      "patient": "I want this private, simple, and just for one evening."
+    },
+    {
+      "controller_key": "hard_option_set",
+      "doctor": "Then my recommendation is limited to the room change you chose. At the first urge after the evening screen comes on, stand and walk into the other room before you decide about a cigarette. There will be no timer, record, or other person involved. This interrupts the usual reach while keeping the pause, privacy, and decision in your hands.",
+      "exchange_id": "v1_e36",
+      "patient": "Yes, that's the version I can tolerate. One move before I decide, not a rule following me around all day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_option_response",
+      "doctor": "How does that exact version seem when you picture doing it?",
+      "exchange_id": "v1_e37",
+      "patient": "Mostly doable. It's private and there's only one action. The difficult bit is making myself stand once I'm comfortable and the cigarette is close.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "hard_develop_choice",
+      "doctor": "We will not add another method. Tell me how you understand the plan you are choosing.",
+      "exchange_id": "v1_e38",
+      "patient": "The first time the urge comes, I get up and go to the other room before deciding. That's it. It doesn't apply to the rest of the day.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "To make the test observable, I have the cue as the first urge after you turn on a screen at home the next evening, the action as standing and changing rooms before deciding, and the intended result as getting through that one urge without a cigarette. Is that accurate?",
+      "exchange_id": "v1_e39",
+      "patient": "Yes. Next evening when I put the screen on, that's the moment. I move rooms before reaching, and I see if I can let that urge pass without smoking.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with starting the move?",
+      "exchange_id": "v1_e40",
+      "patient": "I might not really notice the urge until I'm already seated with the cigarettes beside me. And once I'm settled, getting up may feel a bit ridiculous.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you recognize the urge later than intended, how will you handle that?",
+      "exchange_id": "v1_e41",
+      "patient": "I can still get up at the next moment I clearly notice it. I don't have to call the whole thing ruined. But if I never do the move that evening, I'll say so.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "Imagine the screen is on and the first pull begins. What do you picture happening next?",
+      "exchange_id": "v1_e42",
+      "patient": "Feet on the floor, stand up, walk into the other room—before my hand goes to the cigarettes.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "You are choosing one private test at the next evening screen urge: change rooms before deciding, then report what you actually did, whether you smoked, and what happened to the urge. Are you willing to try it on those terms?",
+      "exchange_id": "v1_e43",
+      "patient": "I'll give that one move a try. And I'll tell you what happened, including if I still smoked or if the urge felt no different.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You are choosing a small, private experiment that keeps the smoking decision with you and preserves a clear evening pause: at the first screen-related urge, move to another room before deciding about one cigarette. Next time, we will distinguish whether you started the move, what you completed, whether you smoked, how the urge changed, and how burdensome the action felt.",
+  "patient_close": "I'll try it privately next evening. I don't know if changing rooms will make any difference, but I'm willing to see."
+}

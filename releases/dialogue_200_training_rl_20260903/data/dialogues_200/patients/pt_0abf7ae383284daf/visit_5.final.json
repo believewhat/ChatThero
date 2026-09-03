@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_0abf7ae383284daf",
+  "profile_id": "pt_0abf7ae383284daf",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "opening_current_smoking_and_functioning",
+      "doctor": "Tell me how smoking and your day-to-day functioning have been since our last review.",
+      "exchange_id": "v5_e01",
+      "patient": "I am still smoking every day, usually eighteen to twenty cigarettes. I normally have the first one within twenty minutes of waking. Nothing has really shifted overall. I have not had a smoke-free stretch or a lasting drop, but I do not think things have gotten worse either.",
+      "stage": "opening_current_smoking_and_functioning"
+    },
+    {
+      "exchange_id": "v5_e02",
+      "controller_key": "opening_current_smoking_and_functioning_clarification_1",
+      "stage": "opening_current_smoking_and_functioning_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "The urges hit hard around work breaks and when I get home. Waiting makes me restless and irritable, and I start reading the same thing repeatedly because I cannot focus. I still get through work and manage things at home."
+    },
+    {
+      "exchange_id": "v5_e03",
+      "controller_key": "opening_current_smoking_and_functioning_clarification_2",
+      "stage": "opening_current_smoking_and_functioning_clarification_2",
+      "doctor": "How did the urge and the rest of your symptoms develop?",
+      "patient": "Sleep is mostly all right, though it can be rough after a bad workday. My appetite seems normal, except I may snack more when I put off smoking. I still want to get off cigarettes eventually, but I am not saying I will quit or cut down now."
+    },
+    {
+      "controller_key": "prior_work_handoff_review",
+      "doctor": "Please describe what happened with the short work handoff when you noticed yourself getting stuck.",
+      "exchange_id": "v5_e04",
+      "patient": "I caught myself going over the same email on several days. Twice, urgent work took over and there was no opening. One time, I had only a few seconds, so I typed two or three words about the next step into the work system I already use. I did not make a list, add anything else, start working on it, stay late, bring it home, or make it up afterward. That was all I managed.",
+      "stage": "prior_work_handoff_review"
+    },
+    {
+      "controller_key": "prior_work_handoff_outcome",
+      "doctor": "Writing only a few words was partial execution of the fallback rather than completion of the full handoff. It briefly interrupted the rereading, but you smoked later, so that occasion did not reach the smoking endpoint. What got in the way on the remaining days?",
+      "exchange_id": "v5_e05",
+      "patient": "For a little while, the note helped me quit circling the email and get back to what I was doing. I still smoked that evening. Most days I either noticed too late or the moment was just wrong.",
+      "stage": "prior_work_handoff_outcome"
+    },
+    {
+      "exchange_id": "v5_e06",
+      "controller_key": "prior_work_handoff_outcome_clarification_1",
+      "stage": "prior_work_handoff_outcome_clarification_1",
+      "doctor": "How did the work situation shape what happened next?",
+      "patient": "Even trying to come up with the right words could feel like one more job after a hard shift. It never kept me late, and I did not take work home. I might manage it if I catch things very early, but that hardly happened."
+    },
+    {
+      "controller_key": "prior_work_break_review",
+      "doctor": "Tell me what happened when work breaks came up.",
+      "exchange_id": "v5_e07",
+      "patient": "There were some breaks, although urgent work wiped out at least one of them. On two occasions, I had already gone outside or started smoking before the plan came back to me. Once, I remembered soon enough and sat in the indoor non-smoking area for about five minutes. I did not walk. The pack was sometimes still in my jacket.",
+      "stage": "prior_work_break_review"
+    },
+    {
+      "controller_key": "prior_work_break_outcome",
+      "doctor": "You completed the seated break once. It made that break somewhat less automatic, smoking occurred later, and one use is not enough to judge the component across the week. What was the experience like for you?",
+      "exchange_id": "v5_e08",
+      "patient": "It gave me a few minutes inside instead of heading straight out. I did smoke afterward, and there was no smoke-free period or overall drop. Nothing about it felt unsafe, and nobody gave me trouble. The hard part was remembering before my feet were already taking me to the usual place. Urgent work also got in the way.",
+      "stage": "prior_work_break_outcome"
+    },
+    {
+      "controller_key": "prior_home_access_review",
+      "doctor": "Please walk me through what happened with moving the jacket and pack at home.",
+      "exchange_id": "v5_e09",
+      "patient": "Most nights, I thought of it only after opening an email, looking at the bills, or getting ready to smoke. One evening, I remembered early and left both the jacket and the pack in the entryway before I opened the email.",
+      "stage": "prior_home_access_review"
+    },
+    {
+      "exchange_id": "v5_e10",
+      "controller_key": "prior_home_access_review_clarification_1",
+      "stage": "prior_home_access_review_clarification_1",
+      "doctor": "What was the next thing you noticed or did?",
+      "patient": "I did not make myself wait, take a walk, use a substitute, throw anything away, or avoid buying cigarettes. None of those things was part of what I had agreed to."
+    },
+    {
+      "controller_key": "prior_home_access_outcome",
+      "doctor": "That was one completed placement, followed by smoking later the same evening. You did not notice a meaningful change in access or timing, but one occasion cannot establish that the access mechanism is ineffective. What burden did the placement create?",
+      "exchange_id": "v5_e11",
+      "patient": "It did not cause an argument, feel unsafe, or add much work. I just could not tell that it bought me any real time before I smoked. Usually I was exhausted and already caught up in the email or bills by the time I remembered. I was not making a choice to ignore it.",
+      "stage": "prior_home_access_outcome"
+    },
+    {
+      "controller_key": "prior_plan_interpretation_and_boundaries",
+      "doctor": "Clinically, I would separate the results this way: the written handoff received only partial execution, the seated break was completed once, and the home placement occurred once without a discernible timing benefit. Taken together, there was not enough use to call any of the three a completed trial or to conclude that the mechanisms failed. Urgent work, fatigue, poor timing, and late recognition limited exposure. I will also preserve your earlier limits. There will be no lengthy closing work block, full inventory, multiple work tasks, clock-based routine, work carried home, required home walk or seated pause, substitute before smoking, routine partner or supervisor involvement, tobacco disposal, no-buy rule, or immediate promise to quit or reduce smoking. Have I understood the record correctly?",
+      "exchange_id": "v5_e12",
+      "patient": "Yes. I was not purposely avoiding the steps. At work, urgent things took over, or the idea came back too late. At home, I was tired and already dealing with the email or bill before I thought about the pack. I barely got a chance to do any of it. Those extra rules are still not things I agreed to.",
+      "stage": "prior_plan_interpretation_and_boundaries"
+    },
+    {
+      "controller_key": "other_tobacco_and_context",
+      "doctor": "What have you noticed about tobacco use in situations outside the episode we have been discussing?",
+      "exchange_id": "v5_e13",
+      "patient": "I still sometimes have three or four bowls with tobacco in the evening. I have not watched closely enough to know whether they happen before or after cigarettes or follow the same pattern with stress, tiredness, unfinished work, craving, and easy access.",
+      "stage": "other_tobacco_and_context"
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "other_tobacco_and_context_clarification_1",
+      "stage": "other_tobacco_and_context_clarification_1",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "Alcohol was not involved in the recent night we discussed. I have not traveled lately. I also have not seen a separate pattern around other people, so I cannot say whether those situations carry a different risk."
+    },
+    {
+      "controller_key": "functional_sequence",
+      "doctor": "My understanding of the recent episode is that you came home after a stressful, short-staffed shift feeling tired and restless. An unfinished email and a bill were waiting, and you repeatedly read the email without being able to choose the next step. Your shoulders and jaw tightened, the craving was strong, and the pack was immediately available in your jacket. Smoking then created a brief, firm break from demands and lowered the pressure and craving, but it left the email, bill, and decision unresolved. You smoked again later while those matters were still open. Is that account accurate?",
+      "exchange_id": "v5_e15",
+      "patient": "Yes, that is how it went. The first sign was getting stuck on the same email and not being able to make the next decision. Smoking gave me a few minutes when no one wanted anything from me. I was stressed, worn out, surrounded by unfinished things, craving a cigarette, and carrying the pack right there. I cannot tell which part mattered most.",
+      "stage": "functional_sequence"
+    },
+    {
+      "controller_key": "medication_nicotine_and_tobacco_history",
+      "doctor": "Please update the record on current cessation products and your previous experience with varenicline. I am not recommending a medication or nicotine product today.",
+      "exchange_id": "v5_e16",
+      "patient": "I am still smoking cigarettes, but I am not using any cessation medication, vaping product, patch, nicotine gum, lozenge, bupropion, or other nicotine product now. I do not use chewing tobacco or cigars. I took varenicline in the past, and it lowered the background urge. I stopped because I thought I was doing well, not because it caused a significant side effect.",
+      "stage": "medication_nicotine_and_tobacco_history"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "What changes related to safety or health have you noticed since our last visit?",
+      "exchange_id": "v5_e17",
+      "patient": "Craving has not affected my driving, and I have not felt unsafe. While driving, I do not use my phone, text, read, walk, look at plan material, or do anything hands-on for the plan.",
+      "stage": "safety"
+    },
+    {
+      "exchange_id": "v5_e18",
+      "controller_key": "safety_clarification_1",
+      "stage": "safety_clarification_1",
+      "doctor": "What was happening in your body and mood then?",
+      "patient": "I have not had panic, a major drop in mood, thoughts of hurting myself, or suicidal thoughts. My shoulders and jaw still tense up when I am overloaded, but nothing new has been severe or lasted."
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "Here is my clinical summary. Smoking remains daily at about eighteen to twenty cigarettes, generally starting within twenty minutes of waking, with no smoke-free stretch or sustained reduction. Delaying smoking brings sharp cravings, restlessness, irritability, rereading, and reduced concentration, although you remain able to work and manage household tasks. The written work step received partial execution once, the seated break was completed once and briefly reduced automaticity, and the home access move occurred once without a noticeable timing change. Those results are too limited to establish whether the mechanisms are effective or ineffective. In the home episode, physical tension, exhaustion, an unresolved decision, craving, and immediate access converged. Smoking supplied a short boundary from demands but did not address the unfinished matters. We cannot rank one factor as the cause, and nothing supports an explanation based on your character, worth, trauma, identity, or unwillingness to cooperate. Does any part of that need correction?",
+      "exchange_id": "v5_e19",
+      "patient": "No, that sounds right. I want it clear that I only got as far as a tiny note and one break inside. That is not much to go on, especially for smoking. Most of the trouble was that the moment did not fit or I remembered after it had passed. I do not have some deeper reason to add.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "initial_upstream_option_and_objection",
+      "doctor": "I do not recommend asking you to repeat the same writing plan with more effort. Because shoulder and jaw tension appeared early in the disclosed episode, I recommend changing the work mechanism from recording a next action to briefly lowering physical arousal. The first version would use about four minutes during an ordinary, non-urgent work moment on relevant days. If tightening, rereading, or the stuck feeling later appeared, a shorter two-to-four-minute practice could be used at a safe desk or private work area. It would involve comfortable shoulder and arm movements, releasing the jaw, and slowing your physical pace before returning to the current task or closing work safely. It would require no phone, application, partner, supervisor, or new material. This would target bodily activation only; it would not resolve unfinished work, replace established smoking-cessation treatment, guarantee less craving, or ensure that smoking changes. Missed or urgent moments would be skipped. More discomfort, pressure, clock-watching, or staying late would make it a poor fit. How does that recommendation land with you?",
+      "exchange_id": "v5_e20",
+      "patient": "I see why it is different, but four minutes on certain days and then doing it again when I tense up still sounds like an assignment. Maybe I could do it once in a while. I do not want a set routine, something for every single cue, or a reason to keep checking the time.",
+      "stage": "initial_upstream_option_and_objection"
+    },
+    {
+      "controller_key": "initial_home_option_and_objection",
+      "doctor": "For the home sequence, my initial recommendation is to put the jacket and pack in the entryway before opening emails or looking at bills, then spend five minutes in a non-smoking transition before deciding about smoking. The aim is to change access and the order of events, not to remove withdrawal, finish the work, or require abstinence. It would use only your current entryway, jacket, and pack, with no phone, new material, partner, or supervisor. If you remembered after smoking began, you would only note the timing. What concerns do you have about that home recommendation?",
+      "exchange_id": "v5_e21",
+      "patient": "I do not want to be told that I have to wait five minutes before I can smoke. I may forget the entryway when I come home wiped out, so I cannot promise it every night. I also do not want a special container, reminder, substitute, throwing anything away, a cigarette target, or more steps added to getting through the door.",
+      "stage": "initial_home_option_and_objection"
+    },
+    {
+      "controller_key": "response_to_objections",
+      "doctor": "Your objections fit what we have learned. Clock-watching at work and a required delay at home would reproduce the burden that already interfered with earlier plans. I will remove the fixed work routine and every-cue expectation. I will also remove the home pause and any required delay, walk, replacement, container, reminder, disposal, no-buy rule, every-arrival rule, partner or supervisor involvement, and smoking-count target. The revised tests will focus only on naturally available moments and the earliest practical access cue. Is that closer to what you could tolerate?",
+      "exchange_id": "v5_e22",
+      "patient": "Yes, that is closer. I could consider the movements when a safe moment comes up on its own. At home, it would have to remain just about where I leave the jacket and pack.",
+      "stage": "response_to_objections"
+    },
+    {
+      "controller_key": "revised_upstream_plan",
+      "doctor": "For about the next seven days, I recommend a small movement trial on no more than two workdays. When a safe moment arises naturally and nothing urgent needs attention, use gentle shoulder and arm movement, loosen your jaw, and deliberately slow your physical pace for a brief period of about three minutes by feel. Do not use an alarm, score the exercise, or watch the clock. If tension, rereading, or the stuck-decision feeling appears later and a second safe moment occurs, you may repeat the sequence once, but it is never required at every cue. Afterward, return to the task you were doing or close work safely. If there is no opening or you notice too late, simply leave it. Do not catch up, stay late, or bring work home. Stop immediately if discomfort, tightness, or pressure increases. We will observe smoking afterward, but a smoking change is not required to learn whether the physical practice fits. What is your reaction to this narrower version?",
+      "exchange_id": "v5_e23",
+      "patient": "I could try it on up to two days if a safe moment comes up naturally. I am not agreeing to do it every time I feel tense. If it adds pressure or makes my shoulders or jaw feel worse, I will stop.",
+      "stage": "revised_upstream_plan"
+    },
+    {
+      "controller_key": "revised_home_access_plan",
+      "doctor": "At home, I recommend moving the cue to the moment you take off your jacket. When feasible, put the jacket and pack in the entryway spot you already identified before opening an email or looking at bills. Then carry on with the evening however you choose. There is no required pause, waiting period, walk, substitute, disposal, no-buy response, or smoking reduction. If you remember only after opening an email, looking at bills, preparing to smoke, or beginning to smoke, note whether the placement came before or after smoking and do not try to redo the evening. Over about seven days, I will assess whether the opportunity occurred, whether access changed earlier, whether the first after-work cigarette shifted at all, and whether the tobacco bowls followed the same sequence. Repeatedly noticing too late, added strain when tired, an unusable entryway, conflict, or safety concerns would make this a poor fit. How does this revision sound?",
+      "exchange_id": "v5_e24",
+      "patient": "That is easier to accept because it only changes where the pack goes. I can try moving it when I take off my jacket and it is practical. I may still forget when I am tired, and I do not want that to mean I did not care. I cannot promise it at every arrival.",
+      "stage": "revised_home_access_plan"
+    },
+    {
+      "controller_key": "retained_work_break_component",
+      "doctor": "I recommend retaining the work-break component because the seated use was completed, made the break modestly less automatic, and caused no safety or social problem, even though smoking occurred later. At the first or next naturally safe break, before heading toward the usual smoking location, go to the existing indoor non-smoking area for about five minutes and then decide whether to smoke. Sitting there is sufficient, and walking remains optional. Keeping the pack out of your jacket is useful when feasible but is not a requirement for using the break. If urgent work blocks the first opening, use only the next naturally safe one. If you remember after going outside or smoking, note the timing and do not catch up. This applies to an anchored break rather than every craving and does not require you to avoid smoking later. Does retaining it on those terms work for you?",
+      "exchange_id": "v5_e25",
+      "patient": "I can keep trying the indoor break at the first or next safe opening when work allows. I may not remember each time, and the pack may still end up in my jacket. I am not promising fewer cigarettes.",
+      "stage": "retained_work_break_component"
+    },
+    {
+      "controller_key": "portfolio_and_limited_acceptance",
+      "doctor": "I am retiring the single-line work handoff as an active plan. Depending on catching the rereading cue and finding the right words has repeatedly been a poor fit, so the work mechanism is changing from written task containment to optional physical downshifting at a naturally safe moment. The brief benefit from the one note remains unresolved rather than being labeled ineffective or resisted. The active limited plan now consists of the movement practice on no more than two naturally safe workdays, the first-or-next-safe indoor work break, and feasible placement of the jacket and pack when you take off the jacket at home. For each part, record only whether an opportunity occurred, whether you remembered, whether you used it, whether smoking came before or after the transition, and whether the step felt useful, burdensome, or unsafe. A blocked opening, forgotten step, late cue, non-use, or continued smoking will guide revision and will not be treated as failure. Nothing needs to be made up. Does this final scope match what you are willing to try?",
+      "exchange_id": "v5_e26",
+      "patient": "Yes, as a small test. I can try the movements on no more than two workdays if a safe opening appears. I can use the indoor break when work permits and move the jacket and pack at home when I remember in time.",
+      "stage": "portfolio_and_limited_acceptance"
+    },
+    {
+      "exchange_id": "v5_e27",
+      "controller_key": "portfolio_and_limited_acceptance_clarification_1",
+      "stage": "portfolio_and_limited_acceptance_clarification_1",
+      "doctor": "What part of the work pressure mattered in that moment?",
+      "patient": "I am not promising to do every part each time, cut down, quit this week, go without smoking, throw tobacco away, wait before smoking at home, walk or use a substitute there, involve my partner or supervisor, or catch up on anything I miss."
+    }
+  ],
+  "doctor_close": "For approximately the next week, use only the revised components when they fit safely and naturally. Do not create a missed opportunity afterward, force a step once the cue has passed, remain at work beyond safe hours, or treat smoking as if it ruins the day. We will review the movement practice, indoor work break, and home access placement separately, paying attention to availability, timing, sequence, benefit, and burden. Cigarette use and the evening tobacco bowls may be observed, but neither will be the sole measure. Do not use a phone, text, read, walk, perform a visual task, or complete any hands-on plan activity while driving. Seek appropriate medical assessment if the shoulder or jaw tightness becomes new, severe, persistent, or otherwise concerning. Getting back off cigarettes remains the longer-term direction, without requiring you to make an immediate quit commitment.",
+  "patient_close": "I understand. I can try the pieces within those limits and note when there was no opening or I remembered too late. I am not promising to quit or reduce smoking."
+}

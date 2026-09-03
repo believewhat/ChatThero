@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_4b2b7afbe71c51f2",
+  "profile_id": "pt_4b2b7afbe71c51f2",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "opening",
+      "doctor": "How did cigarettes, cravings, and last week's plan show up in your everyday life?",
+      "exchange_id": "v2_e01",
+      "patient": "It was uneven. I did not start smoking every day again, but I had one cigarette after work last Thursday. I managed some pieces of the plan, but the timing was awkward.",
+      "stage": "opening"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "What has happened with cigarette smoking since Thursday compared with your old daily pattern?",
+      "exchange_id": "v2_e02",
+      "patient": "I have not had another cigarette. Before Thursday, I had made it several days without one. I am not back to smoking about ten a day, and buying cigarettes has not become a regular thing again.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "How has stopping cigarettes affected you physically and in your usual daily activities?",
+      "exchange_id": "v2_e03",
+      "patient": "The urges still come and go in waves. Most are around a five or six out of ten, but after a long shift they can get close to seven. My mouth feels like it needs something, and I become restless and short-tempered. I sleep more lightly and usually wake once. I can concentrate, though sometimes I have to read something again. A strong craving slows me down at work, but I keep going. I am also keeping up with chores. My appetite seems about the same.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "What, if anything, raised a safety concern for you this week?",
+      "exchange_id": "v2_e04",
+      "patient": "I did not have severe anxiety or a big drop in my mood. I feel safe, and I have not thought about hurting myself. I also kept my phone put away while driving. Whenever I needed to do something, the car was already parked.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "current_vaping_and_medication_history",
+      "doctor": "Tell me about your nicotine-vape use this week and whether anything changed with the quit aids we discussed previously.",
+      "exchange_id": "v2_e05",
+      "patient": "I still use the disposable nicotine vape from the time I wake up until I go to bed, and I reach for it more when an urge gets strong. I do not know the nicotine strength, and I have not been counting puffs. I did not use nicotine gum or any other quit aid this week. Last year, I tried nicotine gum for about two days. It took the edge off briefly, but I chewed it too fast, it tasted bad, and it made me nauseated, so I stopped. I have never used a nicotine patch or lozenge, and I have never taken varenicline or bupropion.",
+      "stage": "current_vaping_and_medication_history"
+    },
+    {
+      "controller_key": "review_body_practice",
+      "doctor": "Walk me through what you actually did with the morning body practice and what you noticed afterward.",
+      "exchange_id": "v2_e06",
+      "patient": "I did the whole six minutes after coffee on three mornings. I paid attention to the restless feeling, tightened and relaxed my hands, shoulders, and jaw, slowed my exhale without forcing it, and then named what I was going to do next. The other mornings were rushed, so I skipped it. I never tried it in the middle of a real craving because I was either at work or driving. My shoulders loosened a little for a short while, but the craving did not go away. I did not become dizzy or more agitated.",
+      "stage": "review_body_practice"
+    },
+    {
+      "exchange_id": "v2_e07",
+      "controller_key": "review_body_practice_followup_1",
+      "stage": "review_body_practice",
+      "doctor": "What was happening physically at that point?",
+      "patient": "It was mildly helpful for the tightness and was fine when I had enough time. I just cannot tell if it made any difference to the urges or the smoking. Afterward, I could continue with my normal morning."
+    },
+    {
+      "controller_key": "review_after_work_plan",
+      "doctor": "Please take me through each long or tiring shift and what happened between leaving work and getting home.",
+      "exchange_id": "v2_e08",
+      "patient": "There were four of those shifts. Once, I used the longer route and walked for ten minutes after I parked. I did not smoke, and the urge eased a little, but the extra driving took more time. On two shifts, I drove straight home without stopping. I skipped the walk and the ten-minute break because I wanted to get indoors. On the fourth shift, I went to the store and smoked one cigarette.",
+      "stage": "review_after_work_plan"
+    },
+    {
+      "controller_key": "after_work_plan_effect_and_burden",
+      "doctor": "How did the after-work plan fit when you used it?",
+      "exchange_id": "v2_e09",
+      "patient": "On the three days when I passed the store, that at least kept me from buying cigarettes. I cannot tell whether the route mattered, whether I was more set on not smoking, or whether I simply wanted to be home. The walk put some space between me and that one urge, but it also felt like extra time. Taking a different route after every shift would stress me out. Going directly home suits me better than adding a special routine.",
+      "stage": "after_work_plan_effect_and_burden"
+    },
+    {
+      "controller_key": "recent_lapse_chain",
+      "doctor": "Please describe Thursday from the first sign of trouble through what happened after the cigarette.",
+      "exchange_id": "v2_e10",
+      "patient": "I had finished a long shift and was alone in the car. Cigarettes had been on my mind since lunch. By the end of work, I was worn out, irritated, and restless, and I kept using the vape. My mouth had that strong needing-something feeling. Then I began thinking about the road past the convenience store. At the time, one cigarette seemed like it might shut off the pressure and give me a proper break. I pulled in, bought a pack, stayed in the car, and smoked one. For around ten minutes, the craving eased and I got the break I wanted.",
+      "stage": "recent_lapse_chain"
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "recent_lapse_chain_followup_1",
+      "stage": "recent_lapse_chain",
+      "doctor": "How did the craving change, if at all?",
+      "patient": "Then the urge started creeping back, and I was still tired and irritated."
+    },
+    {
+      "controller_key": "underlying_pressure",
+      "doctor": "Right before you turned toward the store, what did you want the cigarette to change?",
+      "exchange_id": "v2_e12",
+      "patient": "Mostly, I wanted the physical feeling to quit bothering me. I also wanted a short escape from being alone at the end of the day. Maybe it was simply the craving, the exhaustion, and wanting the day to be finished. I am not sure there was more to it.",
+      "stage": "underlying_pressure"
+    },
+    {
+      "controller_key": "review_lapse_recovery",
+      "doctor": "Thursday was another one-cigarette lapse rather than a return to regular smoking, and you interrupted it before a second cigarette. What did you do after smoking?",
+      "exchange_id": "v2_e13",
+      "patient": "I put the pack in an outdoor trash bin, got out of the car, and left. I did not have a second one. I forgot about finding the first warning sign or going over the day when I got home. I only thought through it the next day. Getting away from the car was the part I remembered to do.",
+      "stage": "review_lapse_recovery"
+    },
+    {
+      "controller_key": "review_optional_support",
+      "doctor": "What happened with the option of contacting your friend or sister once you were safely parked?",
+      "exchange_id": "v2_e14",
+      "patient": "I could have sent a message on Thursday because I was parked, but I did not. I did not want it to become a big event. Since I did not contact either of them, I cannot say whether it would have helped. I would rather leave the situation on my own.",
+      "stage": "review_optional_support"
+    },
+    {
+      "controller_key": "other_contexts_and_prior_help",
+      "doctor": "Outside the usual after-work pattern, what smoking pressure or useful coping showed up this week?",
+      "exchange_id": "v2_e15",
+      "patient": "Alcohol and travel were not involved, and I was not in a social smoking situation or offered a cigarette. The hard part was still being alone after work. The one walk helped with that specific urge, but I never called my sister.",
+      "stage": "other_contexts_and_prior_help"
+    },
+    {
+      "controller_key": "empathy_and_uncertainty",
+      "doctor": "You were already exhausted and focused on getting home, so the rushed mornings, longer route, and extra break sound like poor timing and added extra effort. What have I missed?",
+      "exchange_id": "v2_e16",
+      "patient": "I think that covers it. Once I am tired, I want to be home, and anything that stretches out the trip is harder for me to do. I still cannot sort out how much of the urge comes from stopping cigarettes and how much comes from the routine at the end of work.",
+      "stage": "empathy_and_uncertainty"
+    },
+    {
+      "controller_key": "formulation_and_correction",
+      "doctor": "I’d like to keep the next test focused and easy to remember. Use the small home-based option at the trigger you identified, then notice what happens to the urge. When the step would create a problem, do not force it; simply notice that it did not fit. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. What would you change to make that workable this week?",
+      "exchange_id": "v2_e17",
+      "patient": "I can start with trying one familiar home activity when the cue comes up and see how it fits. That feels clearer than several steps at once.",
+      "stage": "formulation_and_correction"
+    },
+    {
+      "controller_key": "shared_decision_keep_selected_plan",
+      "doctor": "We already have adding a new home routine as the main plan, so I am leaving body-focused exercises out rather than adding another component. What boundary should we keep around the plan you chose?",
+      "exchange_id": "v2_e18",
+      "patient": "At a busy point in the day, I need the action to fit inside what I am already doing.",
+      "stage": "shared_decision_keep_selected_plan"
+    },
+    {
+      "controller_key": "doctor_revises_after_objection",
+      "doctor": "The earlier plan was too complicated for the moment it was meant for. Let’s narrow it. When the home cue comes up, give the brief alternative one chance without adding a new routine. If the situation does not allow it, leave the step for that occasion. At the next visit, we’ll look at whether the step fit the situation and what followed. Does that feel simple enough to test once or twice?",
+      "exchange_id": "v2_e19",
+      "patient": "I can work with one simple change that already fits the home routine. I need it to stay optional rather than become another routine.",
+      "stage": "doctor_revises_after_objection"
+    },
+    {
+      "controller_key": "review_plan",
+      "doctor": "Let’s turn what you noticed into a short, practical plan. At home, use the familiar activity that fits that moment before making a decision about smoking. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Could you see yourself trying that when the cue comes up?",
+      "exchange_id": "v2_e20",
+      "patient": "The workable piece is trying one familiar home activity when the cue comes up. For now I am only choosing the step, not a smoking target.",
+      "stage": "review_plan"
+    }
+  ],
+  "doctor_close": "Let’s finish with that. Use the plan only when it fits safely. At follow-up, we’ll decide whether anything needs changing.",
+  "patient_close": "I can work with that for now. I’ll use the brief home alternative only when the moment allows it. I’ll tell you what fit and what did not."
+}

@@ -1,0 +1,297 @@
+{
+  "patient_id": "pt_61746279aa9f5d7d",
+  "profile_id": "pt_61746279aa9f5d7d",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "Welcome. What would make today's conversation useful for you?",
+      "patient": "I keep thinking I should stop smoking, but I have not done it. Stress keeps getting in the way."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "clarify_current_smoking",
+      "stage": "clarify_current_smoking",
+      "doctor": "What are you smoking currently?",
+      "patient": "I smoke joints mixed with tobacco and hash. I am 22 now, and I started at about 16."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "current_status",
+      "stage": "current_status",
+      "doctor": "When was your most recent smoke?",
+      "patient": "It was last night, around ten. Nothing so far today."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "usual_amount_and_other_tobacco",
+      "stage": "usual_amount_and_other_tobacco",
+      "doctor": "What does your tobacco and nicotine use look like on an ordinary day?",
+      "patient": "Most days it is one joint. On a stressful day, it can be two. I do not smoke cigarettes by themselves, and I do not use nicotine pouches."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "dependence_markers",
+      "stage": "dependence_markers",
+      "doctor": "How much tobacco do you think you put into a joint?",
+      "patient": "Honestly, I have no idea. I mix some in, but I never measure it. Counting it as cigarettes per day does not really work for me."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "time_to_first_smoke",
+      "stage": "time_to_first_smoke",
+      "doctor": "At what point after waking do you usually first smoke something containing tobacco?",
+      "patient": "It is not first thing. Usually it happens in the afternoon or once work is over. When I am occupied, several hours can pass before I smoke."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "withdrawal_craving",
+      "stage": "withdrawal_craving",
+      "doctor": "What is the first thing you notice when you go longer than usual without smoking?",
+      "patient": "It starts taking up more space in my head. The urge comes and goes in waves, but it is not unbearable."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "withdrawal_irritability_restlessness",
+      "stage": "withdrawal_irritability_restlessness",
+      "doctor": "How do irritability and restlessness show up, if at all, when you delay smoking?",
+      "patient": "Sometimes I get a little short with people, and I can feel fidgety. I am not always sure whether that is from waiting to smoke or from everything else going on."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "sleep_concentration_appetite",
+      "stage": "sleep_concentration_appetite",
+      "doctor": "How have your sleep, focus, and appetite been lately?",
+      "patient": "Sleep is generally fine, though I woke up a few times last night. My focus is good enough to do my job, and I have not noticed any change in appetite."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "functioning",
+      "stage": "functioning",
+      "doctor": "How has smoking or thinking about smoking affected your daily functioning?",
+      "patient": "I still go to work and handle the things I have to do. When I am stressed, starting and finishing tasks gets harder, and smoking becomes an excuse to get away for a while. I am not missing work over it, though."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "mood_and_safety",
+      "stage": "mood_and_safety",
+      "doctor": "What changes have you noticed in your mood or sense of safety beyond the stress and occasional irritability?",
+      "patient": "Nothing major. I have not felt like hurting myself or had thoughts like that."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "other_relevant_safety",
+      "stage": "other_relevant_safety",
+      "doctor": "How do you handle driving or other potentially risky activities after smoking?",
+      "patient": "I do not drive after I smoke. It is usually something I do at home or when work is finished."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "current_concern_and_readiness",
+      "stage": "current_concern_and_readiness",
+      "doctor": "What is making you consider stopping now, even without committing to it?",
+      "patient": "I hate feeling like stress makes the choice for me. It costs money, and it has become automatic whenever work gets difficult. I do not want that to keep growing, but I still like smoking too."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "previous_quit_attempt",
+      "stage": "previous_quit_attempt",
+      "doctor": "Tell me about any period when you stopped smoking completely.",
+      "patient": "There was one long stretch, maybe eight or nine months. I did not smoke joints or cigarettes at all then."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "prior_cessation_aid_history",
+      "stage": "prior_cessation_aid_history",
+      "doctor": "Did you use any nicotine replacement or prescription quit-smoking medicine during those months?",
+      "patient": "No. I have never used nicotine patches, nicotine gum, or lozenges. I have not taken varenicline or bupropion either, so I did not have any benefits or side effects from them."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "prior_quit_coping",
+      "stage": "prior_quit_coping",
+      "doctor": "Eight or nine months is a meaningful amount of time. What supported you during it?",
+      "patient": "A steady routine made a difference. I ran more, kept tobacco out of the house, and stayed busy. One friend also knew I was trying not to smoke."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "prior_lapse_context",
+      "stage": "prior_lapse_context",
+      "doctor": "Please walk me through what was happening around the first smoke after that long period.",
+      "patient": "Work had been awful for a while. I had a pile of unfinished tasks and was barely sleeping. I cannot remember the exact date."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "prior_lapse_body_emotion",
+      "stage": "prior_lapse_body_emotion",
+      "doctor": "What was happening in your body and emotions just before you smoked?",
+      "patient": "I was exhausted and wound tight. Restless too. My mind felt packed, and I just wanted some time when I did not have to think about any of it."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "prior_lapse_meaning",
+      "stage": "prior_lapse_meaning",
+      "doctor": "What were you telling yourself in that moment?",
+      "patient": "It was mostly, \"I need to switch off for a little while.\" I was not thinking that I was bad or worthless."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "prior_lapse_access_offer",
+      "stage": "prior_lapse_access_offer",
+      "doctor": "How did you come to have a joint available then?",
+      "patient": "A friend offered me one outside after work. I did not have tobacco with me, but I agreed almost immediately."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "prior_lapse_action_and_immediate_effect",
+      "stage": "prior_lapse_action_and_immediate_effect",
+      "doctor": "What happened once you accepted the offer?",
+      "patient": "We smoked it together outside. For a while, I felt calmer and not so wound up. It felt like an actual break."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "prior_lapse_what_did_not_change",
+      "stage": "prior_lapse_what_did_not_change",
+      "doctor": "The quiet you got from it mattered at the time. What was still unresolved afterward?",
+      "patient": "All the work was waiting for me. I was still behind the next morning, and nothing had been fixed. I had only stopped thinking about it for a bit."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "prior_relapse_escalation",
+      "stage": "prior_relapse_escalation",
+      "doctor": "How did your smoking develop after that first joint?",
+      "patient": "It came back in stages. I smoked again that weekend, and a couple of days later I bought tobacco and hash. About a week after the first one, I was smoking every day again."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "prior_warning_signs",
+      "stage": "prior_warning_signs",
+      "doctor": "Looking back, what signs appeared before smoking became daily again?",
+      "patient": "My sleep was poor, and I kept thinking about smoking while I travelled home. I also told myself one joint would not matter. Being around people who were smoking probably played a part as well."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "prior_coping_review",
+      "stage": "prior_coping_review",
+      "doctor": "What coping choices were available to you that day?",
+      "patient": "A walk or a shower had helped me before, but I did neither. I could also have texted the friend who knew I was trying to stop. I just did not want to explain myself."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "recent_concrete_episode",
+      "stage": "recent_concrete_episode",
+      "doctor": "Now take me through the most recent time you smoked.",
+      "patient": "Yesterday, after work, I read messages from my manager about something I had not finished. I was already tense. I went out to the balcony, rolled a joint, and smoked."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "recent_episode_body_emotion",
+      "stage": "recent_episode_body_emotion",
+      "doctor": "What did you notice just before you moved toward the balcony?",
+      "patient": "My shoulders were clenched, and I felt tired and irritated. I had also been pacing around the kitchen."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "recent_episode_meaning",
+      "stage": "recent_episode_meaning",
+      "doctor": "What did smoking seem able to give you then?",
+      "patient": "I wanted twenty minutes with nobody asking anything of me. Mostly I wanted to get away from that message. It was not that I felt worthless. The work just felt like it was closing in on me."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "recent_episode_access_action",
+      "stage": "recent_episode_access_action",
+      "doctor": "How did you get access to the tobacco and hash that evening?",
+      "patient": "They were already in the house, so there was hardly any pause to think about it. I made the joint and smoked by myself."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "recent_episode_effects",
+      "stage": "recent_episode_effects",
+      "doctor": "What was the rest of the evening like after you smoked?",
+      "patient": "I settled down and forgot about the message for a while. The work still was not done, though, and I ended up going to bed later than I had planned."
+    },
+    {
+      "exchange_id": "v1_e31",
+      "controller_key": "recent_episode_warnings_and_uncertainty",
+      "stage": "recent_episode_warnings_and_uncertainty",
+      "doctor": "Where was the earliest point when you could see the sequence beginning?",
+      "patient": "Probably when I read the message again and started pacing while thinking, \"Just one.\" There was definitely a craving, but wanting to escape may have mattered just as much. I cannot really separate them."
+    },
+    {
+      "exchange_id": "v1_e32",
+      "controller_key": "recent_episode_previously_helpful_coping",
+      "stage": "recent_episode_previously_helpful_coping",
+      "doctor": "What has helped you get some breathing room on other difficult days without smoking?",
+      "patient": "Sometimes I take a shower or walk around the block. Sending my friend a message can help too, but yesterday I did not feel like going through the whole story."
+    },
+    {
+      "exchange_id": "v1_e33",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "Clinically, that first smoke after eight or nine smoke-free months would be considered a lapse, meaning a slip rather than an immediate return to the full pattern. A relapse is the move back toward regular smoking. The first joint did not cancel the months you had stopped, but it did create an opening. Smoking again, buying tobacco and hash, and returning to daily use over the following week marked the shift into relapse.",
+      "patient": "I understand. After that first joint, I basically thought, \"Well, I am smoking again now.\" Then I did not see much point in trying to stop the next one."
+    },
+    {
+      "exchange_id": "v1_e34",
+      "controller_key": "tentative_formulation_and_correction",
+      "stage": "tentative_formulation_and_correction",
+      "doctor": "Let me organize what I have heard. You smoke tobacco mixed with hash in joints each day, usually one and sometimes two, although we do not know the amount of tobacco in each one. Your first smoke tends to be several hours after waking. Delaying brings real cravings and sometimes irritability or restlessness, but you remain able to function, and nothing you have described suggests severe withdrawal or an immediate safety risk. Work pressure, poor sleep, rising physical tension, and easy access at home appear to set up recent episodes. Smoking then provides a quick, protected break, while the work itself stays unresolved. During your earlier smoke-free period, routine, running, activity, keeping tobacco away, and support from a friend helped. The later return began with an offered joint and then grew through further smoking and buying supplies. What would you correct in that summary?",
+      "patient": "Most of it is right, but stress is not the whole story. I enjoy smoking, and doing it with other people matters to me. The cravings are real too, even though they are not extreme. Still, getting to switch off and step away is a big part of it."
+    },
+    {
+      "exchange_id": "v1_e35",
+      "controller_key": "formulation_confirmation",
+      "stage": "formulation_confirmation",
+      "doctor": "That correction matters. I will not frame this as only a stress habit or as a self-worth problem that you have not reported. At this point, the best working picture is an overlap of manageable but genuine nicotine-related urges, enjoyment, social connection, and the wish for a protected break when work feels intrusive. We cannot yet say how much comes from the tobacco, the hash, the established routine, the social setting, or avoiding work for a while. Watching what happens in real episodes will give us better information than assuming one cause explains everything.",
+      "patient": "Yes. That is a better description of it."
+    },
+    {
+      "exchange_id": "v1_e36",
+      "controller_key": "treatment_options",
+      "stage": "treatment_options",
+      "doctor": "I recommend first targeting the unfinished-work pressure because your recent episode began with rereading your manager's message and pacing. At that point, you would use the message already in front of you, identify the one item with the nearest real consequence, and spend fifteen minutes beginning it. When the time ends, you could deliberately stop or keep going. If the task could not be started because something was unclear, you would raise it through your usual work discussion rather than carrying it in your head. The aim is not to remove all stress or demand immediate abstinence. It is to see whether making one part of the work concrete reduces the trapped feeling that smoking temporarily interrupts. How does that recommendation sit with you?",
+      "patient": "I get the logic, but when work is already the problem, adding more work does not sound great. I do not want a worksheet every day, and I am not going to message my manager whenever I get stressed."
+    },
+    {
+      "exchange_id": "v1_e37",
+      "controller_key": "treatment_options_proximal",
+      "stage": "treatment_options_proximal",
+      "doctor": "A separate recommendation can address the automatic movement toward smoking. At home, the tobacco and hash would no longer sit in their usual easy-to-reach place. When you notice the thought \"just one\" or find yourself heading toward the balcony, you would step away from that route and take a ten- to fifteen-minute shower before deciding whether to smoke. If a shower genuinely was not available, the same pause could be created with a walk around the block. In a social setting, the same principle would mean trying one meeting in a place where smoking is not built into the activity and not carrying tobacco that time. The purpose is not to deny that you enjoy smoking. It is to put a pause between the cue and the joint, then see whether the pause gives you any of the break or connection you wanted. Your friend would not be responsible for watching you. What concerns come up for you?",
+      "patient": "The part at home seems more doable than keeping records. I am not promising that I will not smoke, though, and I do not want to stay away from friends because they smoke. If the work idea requires contacting my manager while I am stressed, I doubt I will do it."
+    },
+    {
+      "exchange_id": "v1_e38",
+      "controller_key": "objection_acknowledgement_and_work_revision",
+      "stage": "objection_acknowledgement_and_work_revision",
+      "doctor": "Those limits are useful. A daily record, immediate contact with your manager, or extra monitoring would turn the plan into another burden. I recommend revising the work sequence so it begins earlier, at the second reading of the message or the first moment you notice yourself pacing. Using only the existing message, you would choose the single item with the nearest consequence and give it one twelve-minute start. There would be no worksheet, tally, or contact with your manager during the stressful moment. If choosing an item feels impossible, you would open the most obvious related file and spend five minutes on the first visible part. Afterward, you could stop, continue, or seek clarification through your normal work channel the next day. Does that version feel usable enough to try?",
+      "patient": "That is not as heavy. I think I could give it a try when I notice I am stuck."
+    },
+    {
+      "exchange_id": "v1_e39",
+      "controller_key": "material_revision_proximal",
+      "stage": "material_revision_proximal",
+      "doctor": "For the home sequence, I recommend changing both access and the first action. Keep the tobacco and hash in a closed container away from the balcony, and do not prepare a joint ahead of time. When pacing begins or the thought \"just one\" appears, leave the path to the balcony, take a ten- to fifteen-minute shower, and then make a conscious decision about smoking. If the shower is unavailable, walk around the block before deciding. The social version can remain an optional later test. Your friend would not supervise you, and you would not need to avoid or end the friendship. If social pressure became uncomfortable and the setting could not change, leaving would remain available without having to argue. This is a preparation-and-pause plan, not a commitment to abstinence. What is your reaction to that version?",
+      "patient": "I am not thrilled about putting the supplies somewhere else. Still, having them right there does make smoking almost too easy. I can try the home version. The social part feels harder."
+    },
+    {
+      "exchange_id": "v1_e40",
+      "controller_key": "accepted_plan_details",
+      "stage": "accepted_plan_details",
+      "doctor": "We will leave the social piece optional and retain only the work-start and home sequences for now. For the work sequence, the cue is rereading your manager's message or pacing after work. In your normal work area, use that existing message, select one item with a near-term consequence, and work on it for twelve minutes before deciding whether to stop or continue. If selection is impossible, spend five minutes on the first visible part of the most obvious related file. Try it only when that specific situation occurs; one or two occasions will be enough, with no daily rehearsal or tally. We would consider it a poor fit if it increases pressure, pulls you into perfectionistic overwork, takes away needed rest, or leaves the task just as unclear. The behavioral question is whether one concrete work action begins and whether the urge to escape becomes less automatic. How does that limited test sound?",
+      "patient": "I can do it once or twice. I am just not saying that it will keep me from smoking."
+    },
+    {
+      "exchange_id": "v1_e41",
+      "controller_key": "accepted_proximal_plan_details",
+      "stage": "accepted_proximal_plan_details",
+      "doctor": "Agreed. Not smoking is not required for the sequence to be worth reviewing. For the home sequence, the cue is thinking \"just one,\" pacing, or starting toward the balcony after work. Keep the tobacco and hash in a closed container away from the balcony, with no joint already prepared. Move away from the balcony route, take a ten- to fifteen-minute shower, and then decide whether to smoke. If a shower cannot happen, walk around the block before making the decision. Use this only when the cue occurs, not as a daily ritual, and never while driving or when safety requires your full attention. We would reconsider it if the pause intensifies the urge, feels intolerable or draining, creates conflict over moving the supplies, or simply postpones the same automatic movement without creating a real choice. We will look for a usable pause, fewer automatic trips to the balcony, and any occasion when it provides a protected break without smoking. Does that preserve the choice you want?",
+      "patient": "Yes, that seems fair. I will test it, as long as we are clear that I may still smoke afterward."
+    }
+  ],
+  "doctor_close": "Absolutely. We are agreeing only to test the two revised sequences when the relevant situations arise. There is no quit date, no promise to abstain, no daily worksheet or shared count, no monitoring by your friend or manager, and no expectation that you avoid friends who smoke. If you smoke after the pause, the test still gives us useful information about what the sequence changed or failed to change. We cannot assume an outcome because neither sequence has been tried yet. In about one to two weeks, we can review an episode you remember clearly: whether the work-start cue appeared and you used the twelve-minute start, whether you moved away from the balcony route and took the break, what smoking did or did not provide, and what suggested either sequence was a poor fit. You do not need to count every joint or promise to stop now. For the moment, we are testing whether one concrete response to the work problem and one separate pause before the home-smoking routine give you more choice. We will continue to consider enjoyment, social meaning, and cravings. If these plans do not help, we will revise them rather than treat the result as a personal failure. How does it feel to stop there today?",
+  "patient_close": "It feels manageable. I still do not know whether I want to quit, but I can try the two sequences when those situations come up instead of assuming stress will decide everything."
+}

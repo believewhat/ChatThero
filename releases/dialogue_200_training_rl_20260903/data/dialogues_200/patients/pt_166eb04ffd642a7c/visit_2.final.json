@@ -1,0 +1,227 @@
+{
+  "patient_id": "pt_166eb04ffd642a7c",
+  "profile_id": "pt_166eb04ffd642a7c",
+  "difficulty": "medium",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. What has it been like with vaping and the plan since our last visit?",
+      "exchange_id": "v2_e01",
+      "patient": "I still haven’t vaped. I want to keep it that way, without vaping turning into the substitute, but I don’t want close calls becoming a whole production.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_episode",
+      "doctor": "Tell me about a recent close moment that you can remember fairly well.",
+      "exchange_id": "v2_e02",
+      "patient": "The arrival is probably the clearest one. It wasn’t just a thought drifting by. Vaping suddenly felt pretty near.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "before",
+      "doctor": "You made it through that arrival without vaping. What was going on before the thought became stronger?",
+      "exchange_id": "v2_e03",
+      "patient": "I’d been there with other people for a bit. Things weren’t happening at predictable times, and then the thought of vaping got louder.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_1",
+      "doctor": "What did you do next?",
+      "exchange_id": "v2_e04",
+      "patient": "I caught myself, waited a second, then chose to send a short message.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "sequence_2",
+      "doctor": "What happened after you made that choice?",
+      "exchange_id": "v2_e05",
+      "patient": "I asked someone for a quick check-in. I stayed there, let the moment go by, and didn’t vape.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "Looking back, what sense do you make of why the urge showed up?",
+      "exchange_id": "v2_e06",
+      "patient": "Honestly, I don’t know. Maybe it was something about being there, or maybe an uneasy feeling just came over me.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "clarify",
+      "doctor": "What was that uneasy feeling like for you?",
+      "exchange_id": "v2_e07",
+      "patient": "Sudden. Sort of a pull that felt hard to ignore, though I can’t name it better than that. That’s when I sent the message. I wouldn’t do that for every little thought, or for that hollow-stomach thing I sometimes get.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "reflection_only",
+      "doctor": "It felt immediate enough that you wanted support, even though you still cannot tell what brought it on.",
+      "exchange_id": "v2_e08",
+      "patient": "Right. I know I didn’t vape. I just don’t know how much was the message and how much was me waiting it out.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "effect",
+      "doctor": "While the moment was passing, how did the check-in affect you?",
+      "exchange_id": "v2_e09",
+      "patient": "It steadied me in what I’d already decided. But I had paused too, so I can’t really pull those things apart.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "after",
+      "doctor": "Once the urge eased, what happened?",
+      "exchange_id": "v2_e10",
+      "patient": "I went back to what was happening at the arrival. No vaping, then or afterward.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "second_attempt",
+      "doctor": "Tell me about any other recent time when vaping felt that close and the message came to mind.",
+      "exchange_id": "v2_e11",
+      "patient": "There was one more, also around a quiet kind of arrival. I sent another short message. I can’t place exactly when it happened, though.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "distinguish",
+      "doctor": "After that second message, what happened with vaping?",
+      "exchange_id": "v2_e12",
+      "patient": "I didn’t do it. I stayed there until it passed. Most thoughts just float off, but this one felt like I might actually vape.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "helped",
+      "doctor": "What made sending the message manageable the second time?",
+      "exchange_id": "v2_e13",
+      "patient": "Nobody was prompting me. I got to decide, and it was only one quick message. That kept it from feeling like a big thing.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "missed",
+      "doctor": "Across the close arrivals you recall, what was difficult about using the option consistently?",
+      "exchange_id": "v2_e14",
+      "patient": "I don’t remember a close one where I meant to send it and didn’t. If it was only a small thought, I just carried on.",
+      "stage": "review"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "In both close arrivals, you fully used the agreed option: you chose a brief message yourself, did not vape, and reported no added burden. That makes the plan effective and acceptable for the goal we set. It does not prove that the message caused the outcome, because pausing and waiting happened too.",
+      "exchange_id": "v2_e15",
+      "patient": "Yeah, that matches how it felt. The message was useful and didn’t take over, but I was also giving myself time.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "ambivalence",
+      "doctor": "You value having quick help when things feel close, and you are equally protective of staying vape-free without organizing your day around support.",
+      "exchange_id": "v2_e16",
+      "patient": "Exactly. In a rough minute, quick help sounds good. Still, not vaping matters more, and I don’t want this following me around all day.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "direction",
+      "doctor": "My recommendation is to retain the plan unchanged: let passing thoughts go without action, and keep one brief message available only when vaping feels genuinely close. We will not bring back routine messages, reminders, or conversations that are expected to continue.",
+      "exchange_id": "v2_e17",
+      "patient": "I’d rather keep it like that. Something I can reach for if it gets close, not something I have to do every time vaping pops into my head.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "elicit_idea",
+      "doctor": "How does that recommendation sit with you?",
+      "exchange_id": "v2_e18",
+      "patient": "Pretty well. The backup is there, but I’m not getting ready for every urge that may never amount to anything.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "develop_idea",
+      "doctor": "Specifically, you would start the contact yourself, send one short request for a quick check-in, and stop there unless you personally chose to continue.",
+      "exchange_id": "v2_e19",
+      "patient": "That limit matters. If people expected it from me, or one message automatically became a long talk, I’d feel pushed into it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "goal_link",
+      "doctor": "The purpose of that boundary is to help you pass through a close social-arrival moment without vaping while leaving control of the contact with you.",
+      "exchange_id": "v2_e20",
+      "patient": "Yes. I can still decide what happens, and the check-in doesn’t swallow up the whole moment.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "permission",
+      "doctor": "May I connect the recommendation more directly to what happened, without adding another task?",
+      "exchange_id": "v2_e21",
+      "patient": "Sure. Checking the fit is fine. I just don’t want another piece added.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "provide_elicit",
+      "doctor": "The plan is tied to a specific point: vaping begins to feel immediate enough that you might act, rather than merely crossing your mind or appearing alongside an unclear body sensation. You paused, chose a short check-in message, stayed through the moment, and then continued without vaping. Because we cannot separate the effects of the message, the pause, and waiting, I would not claim that the message alone prevented vaping. What is your reaction to that reasoning?",
+      "exchange_id": "v2_e22",
+      "patient": "It fits what I want. One quick message when it feels really close is enough. I don’t want every thought turned into homework or somebody else deciding for me.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_response",
+      "doctor": "If the check-in starts becoming a longer exchange, the agreed boundary is still to stop after the check-in unless you decide that you want more conversation.",
+      "exchange_id": "v2_e23",
+      "patient": "I can live with that. It doesn’t feel like a duty as long as any extra talking is up to me.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_concern_1",
+      "doctor": "What else might make this plan feel larger or more intrusive than you want?",
+      "exchange_id": "v2_e24",
+      "patient": "Having to judge every odd feeling would do it. Sometimes washing up, I get that hollow feeling in my stomach. I have no idea whether it means anything about vaping.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "medium_followup_revision_1",
+      "doctor": "Then that hollow feeling and other passing thoughts remain outside the plan. They do not call for a message. The option applies only when the pull becomes immediate enough that vaping seems likely to happen.",
+      "exchange_id": "v2_e25",
+      "patient": "Good. I don’t need the message changed. The smaller stuff can just be left alone.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "At another low-key arrival, what might get in the way of remembering the option soon enough?",
+      "exchange_id": "v2_e26",
+      "patient": "Things can shift fast when people are around. I might realize what’s happening late, or just forget the message is available.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "If you notice late, there will be no required fallback. Washing your hands can remain an ordinary thing you may do, but it will not become another plan step.",
+      "exchange_id": "v2_e27",
+      "patient": "That’s better. I might step away and wash them like I have before, but I don’t want a rule saying I must.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "rehearsal",
+      "doctor": "So when you notice in time that vaping feels close, you pause and decide whether to send the one brief message, then continue without vaping. When you notice late, nothing extra is required. How does that sequence feel?",
+      "exchange_id": "v2_e28",
+      "patient": "Simple enough. I still get to make the call.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "review",
+      "doctor": "At our next review, we can look at whether another genuinely close moment occurred, what you chose, whether vaping happened, and whether the message felt difficult or burdensome. Does that approach work for you?",
+      "exchange_id": "v2_e29",
+      "patient": "Yes. The two close times I remember both passed without me vaping, and I chose to message when it felt more serious.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "Here is the unchanged plan: only when vaping feels genuinely close, you may choose a support contact and send one brief message, such as, “I feel close to vaping and could use a quick check-in.” There are no reminders, no response required for passing thoughts or body sensations, and no expectation that the conversation continue. What needs correcting?",
+      "exchange_id": "v2_e30",
+      "patient": "Nothing, really. The message did help, but I was also pausing and waiting. I can’t say it was the whole reason I stayed off it.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "Then we will keep the message as optional support rather than a requirement. Are you willing to continue on that basis?",
+      "exchange_id": "v2_e31",
+      "patient": "Yes. I’ll keep it in reserve for when vaping feels truly close, start it myself, and have no reminders. I want to stay vape-free without building another routine.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You remained vape-free through both close arrivals you recalled. You chose the brief message yourself each time, and it was acceptable without reminders or extra burden. Since the goal was met and the option preserved your control, we will retain the plan unchanged while staying cautious about what actually made the difference. Next time, we can review any new close moment, what you chose to do, whether vaping occurred, and whether any part became difficult.",
+  "patient_close": "That works for me. I’m still vape-free. I just can’t predict what might make the next close moment harder."
+}

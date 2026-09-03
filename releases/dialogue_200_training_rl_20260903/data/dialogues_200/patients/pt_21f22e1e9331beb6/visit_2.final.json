@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_21f22e1e9331beb6",
+  "profile_id": "pt_21f22e1e9331beb6",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Bring me up to date on your smoking, including when you last smoked and whether you have used any tobacco product besides cigarettes.",
+      "exchange_id": "v2_e01",
+      "patient": "Not much has changed. I still smoke every day, usually ten cigarettes and sometimes twelve. I had one about forty-five minutes ago. Most mornings, I smoke within half an hour of waking, and it can be sooner on workdays. Cigarettes are the only tobacco product I use.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "What happens for you when a few hours pass without a cigarette, and how is that affecting daily life?",
+      "exchange_id": "v2_e02",
+      "patient": "The craving gets hard to ignore. I start moving around, my jaw sometimes tightens, and I get irritated with people. I look at the time a lot too. I am still sleeping, eating, concentrating, working, and getting things done normally. The main problem is that I plan my breaks around smoking.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "treatment_goal_and_boundaries",
+      "doctor": "The physical discomfort is becoming strong enough that the next cigarette is shaping your schedule. What change feels acceptable to work on now?",
+      "exchange_id": "v2_e03",
+      "patient": "I want to have more say over it and keep it from getting worse. I am not saying that I will stop right away, and I am not setting a date. I also do not want anyone calling this a formal quit attempt.",
+      "stage": "treatment_goal_and_boundaries"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "As the frustration rises, have there been any times when you felt unsafe, lost control, or thought about harming yourself or someone else?",
+      "exchange_id": "v2_e04",
+      "patient": "No. I get frustrated, but I have not felt unsafe or out of control. I have not thought about hurting myself or anyone else.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "work_start_plan_review",
+      "doctor": "Tell me exactly what happened with the two planned work-start mornings.",
+      "exchange_id": "v2_e05",
+      "patient": "I did it on Tuesday and Thursday. Before leaving work, I used the calendar entry that was already there and marked one task for the next morning. Then I worked on it for twenty-five minutes each morning. Thursday changed on me, so I waited for the first open block instead of planning everything again.",
+      "stage": "work_start_plan_review"
+    },
+    {
+      "controller_key": "work_start_plan_outcome_and_appraisal",
+      "doctor": "You carried out both work-start trials and adjusted the timing rather than abandoning Thursday's trial. What effect did the plan have, and what did it cost you in effort?",
+      "exchange_id": "v2_e06",
+      "patient": "One morning felt a little less scattered at the start. It did not touch the craving, though, and I smoked at about the same times as usual. I could use the plan, and waiting for an open block helped on Thursday. Still, writing down the task felt like extra paperwork when I was already swamped. Twice was fine. I do not want to track it every day or turn it into my regular system.",
+      "stage": "work_start_plan_outcome_and_appraisal"
+    },
+    {
+      "controller_key": "lobby_plan_opportunities",
+      "doctor": "Walk me through what you did when the delayed meeting or inbox pressure gave you an opportunity to use the lobby plan.",
+      "exchange_id": "v2_e07",
+      "patient": "It came up twice. Each time, I moved the pack from my jacket into the closed work bag, went down to the lobby for around seven minutes, and returned before deciding about a cigarette.",
+      "stage": "lobby_plan_opportunities"
+    },
+    {
+      "controller_key": "lobby_plan_outcome_and_burden",
+      "doctor": "What changed during those two episodes, including the urge, the reach for the pack, the cigarette timing, and any effect on your work?",
+      "exchange_id": "v2_e08",
+      "patient": "The first time, walking took the edge off a little, but the craving came back once I was at my desk. I smoked a few minutes later. The second time, I was not as wound up, and I waited maybe ten or fifteen minutes after I returned. I did not reach into my jacket automatically because the pack was in the bag. Getting away from the desk helped some, and work was not disrupted. I had to remember the pack was in the bag and watch the time, so the decision was less automatic, but I also thought about the cigarette more during the break.",
+      "stage": "lobby_plan_outcome_and_burden"
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "lobby_plan_outcome_and_burden_followup_1",
+      "stage": "lobby_plan_outcome_and_burden",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "Afterward, I went back to smoking the way I normally do. It helped in spots, but it did not solve much."
+    },
+    {
+      "controller_key": "concrete_functional_chain",
+      "doctor": "Take me through the recent inbox episode, beginning with the first thing you noticed and ending with what you did.",
+      "exchange_id": "v2_e10",
+      "patient": "A few hours had passed since I smoked. My jaw felt tight, I kept moving in my chair, and I felt tense and stuck at the desk. I wanted to get away, but the craving was what was pushing me right then. I put the cigarettes in my work bag, went to the lobby, came back, and smoked.",
+      "stage": "concrete_functional_chain"
+    },
+    {
+      "controller_key": "immediate_effect_and_remaining_problem",
+      "doctor": "Once you smoked, what eased and what remained unchanged?",
+      "exchange_id": "v2_e11",
+      "patient": "Smoking felt like the fastest way to quiet the physical urge and get ten minutes away. For a while, I was less restless and less wound up. I was still tired, the emails and deadline were waiting, and my smoking afterward was no different overall.",
+      "stage": "immediate_effect_and_remaining_problem"
+    },
+    {
+      "controller_key": "root_uncertainty",
+      "doctor": "When you look closely at these episodes, do you notice any underlying reason beyond the craving, the physical agitation, and feeling confined at the desk?",
+      "exchange_id": "v2_e12",
+      "patient": "I do not see anything deeper. Being tired and under pressure makes the craving harder to sit with, and getting outside does matter. I honestly still cannot separate what comes from the cigarette and what comes from leaving my desk.",
+      "stage": "root_uncertainty"
+    },
+    {
+      "controller_key": "assessment_summary_and_correction",
+      "doctor": "Here is how I am organizing what we know. After several hours without smoking, a sharp craving develops along with jaw tension, restlessness, clock-checking, and irritability. Work pressure and feeling trapped increase the strain, while having the pack nearby shortens the path to smoking. You completed the work-start plan, which made one morning slightly more organized but did not change craving or cigarette timing. What needs correcting in that summary?",
+      "exchange_id": "v2_e13",
+      "patient": "Most of it fits. I would put the craving even more in the foreground. I do not think work stress caused the whole thing. It just makes the urge harder to deal with. I also still do not know whether the cigarette or the time away helps more.",
+      "stage": "assessment_summary_and_correction"
+    },
+    {
+      "controller_key": "formulation",
+      "doctor": "Both earlier plans were carried out, so this was not a problem of failing to start them. The work-start trial had a small organizational benefit once, but it did not engage the physical craving or change smoking. The lobby sequence affected access and sometimes bought a short period of relief or delay, yet it also increased cigarette awareness and had no lasting effect on the daily pattern. Does that treatment direction fit what you experienced?",
+      "exchange_id": "v2_e14",
+      "patient": "Yes, as long as you are not turning the old plans into things I have to do every day. I did them, and they only helped a little. Trying something brief at the point when my body starts getting tense makes more sense to me.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "body_release_option",
+      "doctor": "I recommend a brief body-release sequence for the early jaw tension and restlessness. This is not based on the idea that the craving is imaginary. The purpose is to learn whether loosening that physical buildup gives you any room to choose before the urge takes over your attention. You could use it at your desk when safe and practical, or in another permitted quiet place. It is not expected to replace the effect of smoking or stop you from smoking by itself. What is your reaction?",
+      "exchange_id": "v2_e15",
+      "patient": "I can see why you are suggesting it. I am worried that paying closer attention will make me think about the craving even more. I also do not want to rehearse it every day.",
+      "stage": "body_release_option"
+    },
+    {
+      "controller_key": "morning_habit_chain_option",
+      "doctor": "I also recommend a small test in the morning because your first cigarette usually happens within half an hour of waking and sometimes sooner on workdays. For one or two practical workday mornings over the next two weeks, the closed pack would be placed the night before in an existing closed bag or place near your usual exit. This uses a different setting and trigger from the lobby plan: it addresses the automatic first reach at home rather than a pressured break at work. What concerns does that raise for you?",
+      "exchange_id": "v2_e16",
+      "patient": "It is different from what I did at work, which is better. Still, moving the pack might put it on my mind more. I do not want this to become a morning rule, and I cannot risk being late.",
+      "stage": "morning_habit_chain_option"
+    },
+    {
+      "controller_key": "objection_clarification",
+      "doctor": "You are not rejecting change altogether. You are protecting yourself from plans that add daily practice, fixed scheduling, searching, paperwork, or an unspoken demand that you resist the cigarette. Given how overloaded you already feel, those burdens could defeat the purpose of the plan.",
+      "exchange_id": "v2_e17",
+      "patient": "That is right. I might tolerate something very small. I will not keep records every day, repeat an exercise at every craving, or agree that I cannot smoke afterward.",
+      "stage": "objection_clarification"
+    },
+    {
+      "controller_key": "revised_body_release_plan",
+      "doctor": "Then I recommend reducing the body test to the smallest useful version. There will be no daily schedule and no written record. We will rehearse it once together now. During the next two weeks, use it only once when the familiar early-warning cluster begins after a few hours without smoking, including jaw tightening, shifting around, or repeated clock-checking, before the urge reaches its sharpest point. You will only need somewhere safe to sit or stand. No device, tracker, worksheet, coworker, supervisor, or support person is involved. How does that narrower plan sit with you?",
+      "exchange_id": "v2_e18",
+      "patient": "That feels less like homework. I can do it with you now and use it once when I first notice the jaw tension or the restless feeling.",
+      "stage": "revised_body_release_plan"
+    },
+    {
+      "controller_key": "guided_body_release_rehearsal_and_steps",
+      "doctor": "For this guided rehearsal, pause for about three minutes and notice your jaw, shoulders, hands, and breathing without criticizing what you find. Allow your jaw to loosen and your shoulders to drop. Gently tighten and release your hands and shoulders five times rather than trying to make your entire body relax. If it feels comfortable, take five slow breaths and let each out-breath last slightly longer than the in-breath.",
+      "exchange_id": "v2_e19",
+      "patient": "I have done the rehearsal with you now. I can repeat those steps once when the warning signs begin. I know I can still have a cigarette afterward.",
+      "stage": "guided_body_release_rehearsal_and_steps"
+    },
+    {
+      "controller_key": "body_release_fallback_and_review",
+      "doctor": "If the breathing increases discomfort, omit it and use only the jaw-and-shoulder release while standing. Stop the sequence if it intensifies the craving, causes excessive body-checking, dizziness, panic, agitation, or discomfort that continues after you stop the breathing. At follow-up, I will organize what you remember about when you noticed the signs, what happened to the jaw tension, restlessness, and irritability, how long it was before you smoked if you did, and whether returning to the required task became any easier. What stands out to you about what happened?",
+      "exchange_id": "v2_e20",
+      "patient": "I understand. If watching my body makes things worse or I feel dizzy or panicky, I will stop. I can tell you afterward what I noticed, even if nothing changed.",
+      "stage": "body_release_fallback_and_review"
+    },
+    {
+      "controller_key": "revised_morning_access_plan",
+      "doctor": "I recommend narrowing the morning test as well, from one or two mornings to a single workday morning, and only when the setup is practical. The night before, if the cigarettes are usually within immediate reach in the morning, place the closed pack in an existing closed bag or another closed place already available near your usual exit. If the pack is already kept away from the bedroom, do not complicate the arrangement. If there is no suitable closed place near the exit, do not invent a hiding place. In that case, leave the morning question unanswered rather than adding burden.",
+      "exchange_id": "v2_e21",
+      "patient": "One morning is more reasonable. I can do that if there is already a simple place for the pack, but I am not going to create a whole hiding setup.",
+      "stage": "revised_morning_access_plan"
+    },
+    {
+      "controller_key": "morning_plan_steps_fallback_and_review",
+      "doctor": "On that one morning, begin when you first reach for the cigarettes or notice that you are about to look for them. If the changed pack location causes searching, sharply increases cigarette thoughts, makes the morning rushed or unsafe, threatens to make you late, or disrupts your normal routine by adding a task, put the pack back in its usual place and end the test. No daily record, all-day rule, work administration, or involvement from anyone else is required. How does that plan sound to you?",
+      "exchange_id": "v2_e22",
+      "patient": "I can try it on one work morning if everything stays simple. If it starts making me search, rush, or worry about being late, I will put the pack back. That is outside the plan I am willing to try.",
+      "stage": "morning_plan_steps_fallback_and_review"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Our agreement is limited to what you have accepted: the body-release sequence was rehearsed once here, you will use it during one real early-warning episode at work, and you will try one practical morning access-and-routine change if the setup works. You have not agreed to abstinence, a quit date, a formal quit attempt, daily monitoring, an all-day restriction, or any promise that your cigarette count will fall. If either test has no effect, increases cigarette preoccupation, or adds too much burden, I will use that information to revise or stop it rather than blame you.",
+      "exchange_id": "v2_e23",
+      "patient": "Okay. I will use the body steps once when the tension starts, and I will try the morning change on one workday if it stays practical. I will tell you what happened, including whether I smoked anyway.",
+      "stage": "limited_acceptance"
+    }
+  ],
+  "doctor_close": "We have kept this separate from a formal quit attempt. The earlier work-start and lobby plans are now closed as completed trials. One briefly improved organization, while the other sometimes provided some distance from the desk or a short delay, but neither changed your regular smoking pattern. At follow-up, I will review the actual timing, craving, irritability, physical sensations, cigarette preoccupation, and burden without judging how perfectly you carried out the plan.",
+  "patient_close": "I understand. I will try the two limited tests within those boundaries. My goal is still to have more control, not to promise that I am quitting."
+}

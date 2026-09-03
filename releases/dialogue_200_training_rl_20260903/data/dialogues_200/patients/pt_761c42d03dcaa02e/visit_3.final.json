@@ -1,0 +1,199 @@
+{
+  "patient_id": "pt_761c42d03dcaa02e",
+  "profile_id": "pt_761c42d03dcaa02e",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "exchange_id": "v3_e01",
+      "controller_key": "opening_interval_review",
+      "stage": "opening_interval_review",
+      "doctor": "Tell me how the past week went with your smoking and the plan we made.",
+      "patient": "It was up and down. I followed this version more than the earlier one, and parts of it did help. Still, having to remember it took some effort. I smoked, but there were several days when I did not. On the days I smoked, it was usually one or two cigarettes. I had three on one really bad day. I am not back to what I used to smoke every day."
+    },
+    {
+      "exchange_id": "v3_e02",
+      "controller_key": "current_smoking_state",
+      "stage": "current_smoking_state",
+      "doctor": "It took effort to bring the plan to mind while you were already stressed. Please describe your current smoking, including your most recent cigarette and any other tobacco or nicotine use.",
+      "patient": "I still smoke here and there. Most smoking days are one or two cigarettes, except for that hard day when I had three. The last one was around 7 PM yesterday. I smoked two that day. I have not used vaping products, cigars, smokeless tobacco, or anything else with nicotine."
+    },
+    {
+      "exchange_id": "v3_e03",
+      "controller_key": "craving_withdrawal_sleep_and_function",
+      "stage": "craving_withdrawal_sleep_and_function",
+      "doctor": "Please describe what you notice physically and mentally when you put off smoking, as well as how you have been sleeping, concentrating, and eating.",
+      "patient": "The urge mostly shows up when work has me stuck or overloaded. It hangs around for a few minutes. I can wait it out without feeling sick or shaky. I get irritable around deadlines, but I honestly cannot tell whether that is from not smoking or just the work. I slept okay except for one bad night when a deadline was close. I can focus well enough to get things done, though stress makes me read the same thing over and over. My appetite is the same."
+    },
+    {
+      "exchange_id": "v3_e04",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "Please tell me how you have been functioning and whether there have been any changes in the chest tightness or in your safety.",
+      "patient": "I am handling things at home and doing my usual activities. Work gets finished, but it takes more out of me, and I waste time when I freeze up. During one deadline, I had that same brief tight feeling. It went away once I settled down. I did not have real chest pain, trouble breathing, or anything brought on by exertion. I feel safe, and I have not thought about hurting myself."
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "cessation_aid_history",
+      "stage": "cessation_aid_history",
+      "doctor": "Since we last met, have you used any cessation medication or nicotine product? I am reviewing the history only and am not adding one today.",
+      "patient": "No. The only thing I ever used was nicotine gum years ago. I chewed a few pieces over one day, but I hated the taste and had a mildly upset stomach. I did not use it long enough to know whether it helped. I have never tried a nicotine patch, a lozenge, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v3_e06",
+      "controller_key": "shared_lapse_language",
+      "stage": "shared_lapse_language",
+      "doctor": "How do you understand where your smoking stands now compared with your old daily pattern?",
+      "patient": "It is somewhere in the middle. This is not just one odd cigarette anymore, but I am also not smoking five or six every day like before. I do not want to act as if the nearly three years when I did not smoke somehow vanished."
+    },
+    {
+      "exchange_id": "v3_e07",
+      "controller_key": "lapse_relapse_review",
+      "stage": "lapse_relapse_review",
+      "doctor": "Clinically, the repeated smoking has moved beyond a single lapse and could continue developing into a regular pattern. At the same time, the current intermittent amount does not establish a complete return to your former daily smoking. Your nearly three years of abstinence remain important.",
+      "patient": "That sounds right. Smoking is creeping back in, but I am not all the way back to my old routine."
+    },
+    {
+      "exchange_id": "v3_e08",
+      "controller_key": "prior_work_plan_review",
+      "stage": "prior_work_plan_review",
+      "doctor": "Let us review only the work-clarity portion. Please walk me through the occasions when you used it and what you did.",
+      "patient": "On Monday, a report came back with several corrections, and they moved the deadline earlier. I caught myself rereading and checking the clock. Since the report was already open, I marked the correction that had to come first and worked on it for fifteen minutes."
+    },
+    {
+      "exchange_id": "v3_e09",
+      "controller_key": "prior_work_plan_review_detail_1",
+      "stage": "prior_work_plan_review_detail_1",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "One question stopped me from doing part of it, so I typed that question into the report and kept going with what I could do. Later that week, I noticed the same thing sooner. I marked one correction right away and did another fifteen minutes. The report was available both times, so I never had to switch to a different document."
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "prior_work_plan_outcome",
+      "stage": "prior_work_plan_outcome",
+      "doctor": "What effect did that work step have, and what was it like to carry out?",
+      "patient": "For a while, picking one correction made it easier to see what came next, and I reread less. It did not take away the deadline or the rest of the corrections, and I still smoked later. Going straight to one correction was easier than messing with the calendar. It was useful enough, I guess, and it did not feel like some kind of exam. Remembering it when the pressure was really high was still work, though."
+    },
+    {
+      "exchange_id": "v3_e11",
+      "controller_key": "prior_smoking_route_review",
+      "stage": "prior_smoking_route_review",
+      "doctor": "Now please walk me through how you handled cigarette access, the indoor breaks, and the coworker offers during the week.",
+      "patient": "The pack and lighter stayed home all seven days, even when I was late. That stopped the car from being my automatic place to go. Once, when I noticed the work feeling starting, I spent about eight minutes in the indoor non-smoking area instead of heading to the car. Another time that room was in use, so I went to a different indoor place where nobody smokes. I turned down one cigarette from a coworker without explaining myself. Later, when I was much more wound up, someone else offered me one and I took it."
+    },
+    {
+      "exchange_id": "v3_e12",
+      "controller_key": "prior_smoking_route_outcome",
+      "stage": "prior_smoking_route_outcome",
+      "doctor": "What did you notice after the indoor pauses and after the cigarette you accepted?",
+      "patient": "Both pauses gave me a few minutes to settle down and get some space. I went back to work afterward. They did not make the job easier, and they did not stop me from smoking later. When that later offer came, the deadline felt more urgent, and I said yes. I did not decide the whole week was ruined. I did not move the pack back to the car or wait for some special day to start over. Keeping everything at home was helpful, and saying no the first time was not awkward. It just did not take away the pressure from work."
+    },
+    {
+      "exchange_id": "v3_e13",
+      "controller_key": "specific_recent_episode",
+      "stage": "specific_recent_episode",
+      "doctor": "You kept the cigarettes at home after smoking instead of giving up on the week. Please take me through the latest cigarette, beginning with the setting and the first signs you noticed.",
+      "patient": "It was late in the workday. A report had come back with corrections, and the deadline was getting close. I kept reading the same section and looking at the clock. I was avoiding deciding which correction to start with. I felt tense, tired, irritated, and boxed in. The thought in my head was, \"I need to get away from this for a few minutes.\""
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "specific_recent_episode_action_and_consequence",
+      "stage": "specific_recent_episode_action_and_consequence",
+      "doctor": "Please continue from that point through the cigarette and what you noticed afterward.",
+      "patient": "I had taken the indoor break earlier, but the work was still hanging there unresolved. Later, I went outside, and a coworker offered me a cigarette. I took it and smoked the whole thing. For a few minutes, I had something else to pay attention to and felt less trapped. I would not call it actual calm. Then I went back inside. The deadline, corrections, and not knowing what to do first were exactly where I had left them. The work was no easier."
+    },
+    {
+      "exchange_id": "v3_e15",
+      "controller_key": "assessment_correction",
+      "stage": "assessment_correction",
+      "doctor": "What would you change or add to my understanding of that episode, especially the coworker's part in it?",
+      "patient": "The offer made it very easy to smoke right then, but it was not why I wanted one. I was already stuck and wanted enough space to figure out what to do next. I cannot point to some deeper reason than that. Also, this is not mainly about whether I am alone."
+    },
+    {
+      "exchange_id": "v3_e16",
+      "controller_key": "shared_formulation",
+      "stage": "shared_formulation",
+      "doctor": "My clinical formulation is that unclear or unfinished work starts the sequence. You begin rereading, checking the clock, becoming tense and tired, and feeling boxed in. You then want a few minutes of distance. Smoking briefly provides that distance and gives your attention somewhere else to go, but it does not produce lasting calm or resolve the work. A coworker's offer makes smoking immediately available, just as the car did previously, although access is not the primary driver. The report step and indoor pauses had brief benefits when you reached them, yet both became harder to remember as pressure rose. There is still no strong evidence of continuous withdrawal, and the cause of the deadline irritability remains uncertain.",
+      "patient": "Most of that sounds right. A cigarette gives me some distance, not real calm. The offer is just an easy way into smoking. What gets me there is being stuck and wanting to step away long enough to work out my next move."
+    },
+    {
+      "exchange_id": "v3_e17",
+      "controller_key": "uncertainty_review",
+      "stage": "uncertainty_review",
+      "doctor": "We still do not know whether the smoking will decrease, remain intermittent, or move toward your former regular pattern. We also do not know whether the work step will remain reachable under the most intense pressure, whether limiting access changes smoking independently of work performance, whether smoking will prompt self-criticism or abandonment of the plan, or whether smoking outside work follows the same chain.",
+      "patient": "I really do not know yet. I cannot tell where the smoking is headed, and I am not sure I will remember the work step when things are at their worst."
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "plan_history_status",
+      "stage": "plan_history_status",
+      "doctor": "I want the work-plan history recorded accurately. You did not accept the first broad work-overload proposal in its original form. You accepted a narrower seven-day version at the first visit, used part of it, and we later replaced it because it created too much mental work and came to mind too late. At the second visit, we revised the first work-clarity proposal because it sounded too similar to the calendar routine. You then accepted and carried out the revised version. It briefly improved clarity, although remembering it under heavy pressure still required effort. These were bounded trials with mixed outcomes, not simple refusals or personal failures.",
+      "patient": "Yes, that is how it happened. I used the plans I had agreed to. The trouble was how much I had to hold in my head and how late I sometimes remembered."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "smoking_plan_history_status",
+      "stage": "smoking_plan_history_status",
+      "doctor": "The smoking-plan history also needs that distinction. You declined permanent disposal and limited the original preference for walking. You accepted the reduced seven-day version at the first visit, but we replaced it after the full sequence proved difficult to retrieve. At the second visit, your concerns about disclosure, monitoring, and the usefulness of another pause led us to revise the access plan. You used the redesigned home-storage boundary and indoor pauses. They helped briefly, while smoking still occurred when pressure became greater.",
+      "patient": "Right. I never agreed to throw cigarettes away for good, make walking a strict rule, explain things to coworkers, or have anyone monitor me. I did keep the cigarettes at home and take the indoor breaks. Those breaks helped for a few minutes, but the work pressure was still there."
+    },
+    {
+      "exchange_id": "v3_e20",
+      "controller_key": "initial_current_options",
+      "stage": "initial_current_options",
+      "doctor": "The evidence does not support asking you to repeat the same routine with more effort. I recommend one pared-down plan with two linked times of action. Because uncertainty about the next correction begins the sequence, the first part would happen once at the start of a known deadline block: use the report already in front of you, mark the correction that determines the next move, and work on it for fifteen minutes. If one question blocks part of the work, write only that question in the same document and continue elsewhere. If pressure is already high, mark one visible correction without further analysis. Because your latest cigarette became immediately available through a coworker's offer, the second part would begin only after you smoke or accept a cigarette. For the rest of that day, you would avoid buying a pack or restoring cigarettes and a lighter to the car, then return anything already with you to its usual home location when it is safe. This single plan does not require a worksheet, calendar, call, disclosure, monitoring, or a promise that it will solve either smoking or the deadline. What is your reaction?",
+      "patient": "The work piece still feels like the calendar idea dressed up with different words. When I am overloaded, I do not want one more thing to remember. The part after a cigarette sounds like keeping records and following pack rules. Honestly, I wonder whether all of this is too much for one or two cigarettes on some days. I do not want my partner or people at work watching me, and I do not need one more plan I can mess up. Neither piece gives me the distance from work that I keep needing."
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "response_to_objection",
+      "stage": "response_to_objection",
+      "doctor": "Your objection is understandable. You made genuine use of the earlier plans, and asking you to retrieve more steps under pressure would repeat the main burden we already found. I will narrow the recommendation. The work portion will be one brief launch at the beginning rather than a process you restart whenever you feel trapped. The smoking portion will begin only after a cigarette and will address same-day access rather than asking you to track urges or take another pause. It will require no notes, reports, coworker requests, partner involvement, or monitoring.",
+      "patient": "That is more in line with what I mean. I do not want to start the whole thing over each time I get overwhelmed. I also do not want tracking or anyone else involved."
+    },
+    {
+      "exchange_id": "v3_e22",
+      "controller_key": "revised_upstream_plan",
+      "stage": "revised_upstream_plan",
+      "doctor": "Here is the revised work portion. Once, at the beginning of each known deadline block, open the report already in use, mark the correction that determines what can happen next, and spend fifteen minutes working on it. Write one blocking question in that same document only when the question is already preventing progress, then continue with work that remains possible. After that, return to your usual way of working and do not restart the routine whenever the trapped feeling returns. If you are already overwhelmed, simply mark the first visible correction and begin the fifteen minutes. Missing the early moment creates no catch-up task. This is intended to reduce the specific uncertainty that feeds the boxed-in feeling. It does not claim to fix the deadline, guarantee concentration, or prevent smoking. How does this revised portion strike you?",
+      "patient": "It is simpler if I only do it once at the beginning. I do not want to repeat it every time I feel cornered. I would only agree to try it briefly, though. Remembering it before everything gets intense could still be hard."
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "revised_proximal_plan",
+      "stage": "revised_proximal_plan",
+      "doctor": "The revised smoking portion starts only after you smoke a cigarette or accept one from a coworker. For the remainder of that day, do not purchase another pack or return cigarettes or a lighter to the car. If tobacco is already with you, place it back in the existing home location at the next safe opportunity; permanent disposal is not required. Continue at the next work cue instead of waiting for a special restart day. If a purchase or car access occurs, restore the home arrangement at the next safe opportunity rather than ending the trial. This step is meant only to limit escalation after a cigarette. It cannot resolve the work pressure or guarantee abstinence. What concerns do you still have about it?",
+      "patient": "I can see that it is much narrower than tracking every urge or making me take a break. I just do not want it turned into a permanent rule, and I do not want anyone saying it means I should be able to stop every cigarette."
+    },
+    {
+      "exchange_id": "v3_e24",
+      "controller_key": "explicit_boundaries",
+      "stage": "explicit_boundaries",
+      "doctor": "Those limits will remain explicit. The plan includes no permanent disposal, lifelong pledge, forced promise of zero cigarettes, new worksheet, broad work analysis, required clarification call, partner monitoring, coworker monitoring or disclosure, urge reporting, or rigid walking requirement. We are not adding medication or a nicotine product. If either portion is burdensome, unreachable, impractical, unsafe, or feels like a performance test, you may ask to have it changed.",
+      "patient": "Good. I need those limits to stay in place. I do not want a forever promise, people keeping an eye on me, or a plan that turns into one more thing I failed."
+    },
+    {
+      "exchange_id": "v3_e25",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "With those boundaries in place, are you willing to try the two-part plan for seven days without committing to zero cigarettes or permanent success?",
+      "patient": "I can try the early work step because it is simpler and only happens once at the start. After a cigarette, I can try not to buy a pack or put cigarettes and the lighter back in the car. I am not saying I will not smoke, that this will solve the work problem, or that I will do it forever. If it starts feeling like an exam or just does not work for me, I want it changed."
+    },
+    {
+      "exchange_id": "v3_e26",
+      "controller_key": "review_plan",
+      "stage": "review_plan",
+      "doctor": "Our agreement is a limited seven-day behavioral trial rather than a permanent commitment. At the next visit, we will review smoke-free days, smoking on stressful workdays, whether the early launch was reachable before pressure peaked, whether selecting one correction clarified the next action, and whether the launch added mental work, delayed the assignment, or felt like a performance test. Separately, we will examine whether the first cigarette was followed by a same-day purchase, restored car access, or additional smoking, and whether keeping cigarettes at home remained practical and safe. Work functioning and smoking will be assessed separately rather than assumed to move together.",
+      "patient": "That makes sense to me. I do not want a hard day at work to automatically mean the smoking part went badly, or smoking to decide whether the work step helped."
+    },
+    {
+      "exchange_id": "v3_e27",
+      "controller_key": "adjustment_signals",
+      "stage": "adjustment_signals",
+      "doctor": "We will revise the work portion if it adds mental effort, slows the assignment, cannot be reached before the pressure peaks, or feels like a test. We will revise the smoking portion if home storage becomes impractical or unsafe, if smoking triggers self-criticism or abandonment of the week, or if the boundary does not affect same-day purchasing, car access, or further smoking. If work and smoking change in different ways, we will modify them separately.",
+      "patient": "Okay. If one part is too much, does not work for my situation, or is not helping with what it is meant to do, I will speak up. I will not assume the whole week was a waste."
+    }
+  ],
+  "doctor_close": "That limited commitment is sufficient. For the next seven days, use the early work launch once at the beginning of each known deadline block, and use the access boundary only after you smoke a cigarette or accept one. We will review how each portion worked in one week. A cigarette gives us information about what happened in the sequence; it does not erase your nearly three years without smoking. If either portion feels like another test, cannot be reached, or becomes impractical, we will change its timing, setting, or fallback rather than ask you to push harder. If the chest tightness becomes significant pain, occurs with breathing difficulty, or appears during exertion, seek medical evaluation instead of assuming it is caused by work stress.",
+  "patient_close": "That seems reasonable. I can try it for a week and see how it goes. If it becomes too much or is not helping, I will tell you."
+}

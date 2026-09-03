@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_401a27bccd22d600",
+  "profile_id": "pt_401a27bccd22d600",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "It’s good to see you. What has the time since our last visit been like?",
+      "exchange_id": "v3_e01",
+      "patient": "Kind of uneven. I’m still vaping, and honestly I haven’t had much energy to give it a lot of thought.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Tell me about a recent vaping-related moment that has stayed with you.",
+      "exchange_id": "v3_e02",
+      "patient": "Probably when I was getting ready to leave the house. I remembered the movement before the urge got very strong and did it, but it felt like one more thing to do. I couldn’t tell that it helped.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "Walk me through what was happening around you just before that urge began.",
+      "exchange_id": "v3_e03",
+      "patient": "I was at home, getting myself ready to go out. I did the movement before the urge had really built up, then went back to getting ready.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "What unfolded after you began the movement?",
+      "exchange_id": "v3_e04",
+      "patient": "I went through it and then carried on with getting ready. It took a little extra effort, and nothing seemed noticeably different afterward.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "What do you remember about vaping after you returned to getting ready?",
+      "exchange_id": "v3_e05",
+      "patient": "That part is fuzzy. I can’t say there was a definite stretch when I didn’t vape, but I also don’t remember a particular time I used it right afterward. I mainly remember carrying on and not feeling any benefit.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_setting",
+      "doctor": "Describe where you were during the other getting-ready memory.",
+      "exchange_id": "v3_e06",
+      "patient": "Still at home. I was going back and forth collecting my things, not settled in one spot or sitting down.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_action",
+      "doctor": "What did you manage to do with the planned movement while you were walking around?",
+      "exchange_id": "v3_e07",
+      "patient": "Only one piece of it came to mind. I did that much, but not the rest.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_outcome",
+      "doctor": "What happened after you did that one part?",
+      "exchange_id": "v3_e08",
+      "patient": "Maybe it put things off for a moment. The urge itself felt about the same, though, and I can’t remember if I vaped right then.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_setting",
+      "doctor": "What do you recall about the setting of the third moment?",
+      "exchange_id": "v3_e09",
+      "patient": "The picture I have is the same sort of thing: at home, moving around and gathering what I needed before leaving. I noticed the urge coming on while I was doing that. I’m not certain it was a completely separate time.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_action",
+      "doctor": "When you noticed the urge in that memory, what did you do?",
+      "exchange_id": "v3_e10",
+      "patient": "I remembered one bit of the movement and did that. The whole thing never came back to me in the moment.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_3_outcome",
+      "doctor": "What followed that one part of the movement?",
+      "exchange_id": "v3_e11",
+      "patient": "There seemed to be a small pause before anything else, but the urge didn’t ease up. Whether I vaped right then—I really don’t know.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "You cannot clearly separate that into another episode, and the vaping outcome is missing from your memory. When you describe a slight delay, what do you remember being delayed?",
+      "exchange_id": "v3_e12",
+      "patient": "Honestly, I can’t sort it out that precisely. I don’t have another separate scene beyond being at home getting ready. There was the one part of the movement and a sense that things paused a little, but I don’t remember vaping or a definite period without it.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "As you think back on getting ready, what place did vaping have in that routine?",
+      "exchange_id": "v3_e13",
+      "patient": "It was just easy to work in without interrupting what I was doing. I’m used to reaching for it, and it was right there. I can’t say it actually settled the urge or gave me some particular benefit.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is the most careful reading of what you remember. One getting-ready memory includes doing the movement before the urge became strong and then finishing it; another, or possibly overlapping, memory includes doing only one part. The movement added effort, and the partial use may have introduced a brief delay, but you noticed no clear change in the urge. Because you cannot recall whether vaping followed, these episodes do not tell us whether the movement changed tobacco use. What would you change in that summary?",
+      "exchange_id": "v3_e14",
+      "patient": "That sounds about right. I was pretty drained during at least one of those times, so even doing one piece felt like extra work. And I still couldn’t tell you what, if anything, actually changed.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "The selected couch plan remains not started because the specific day-off couch moment has not happened. The getting-ready activity occurred outside that plan, included incomplete use in the memory we examined, and has an unknown vaping outcome. We therefore cannot treat the couch approach as either effective or ineffective.",
+      "exchange_id": "v3_e15",
+      "patient": "Yes. I haven’t tried it on the couch yet. When I was getting ready, I was low on energy, and what I did felt like extra effort without any obvious difference.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What matters to you about being able to vape without interrupting your getting-ready routine?",
+      "exchange_id": "v3_e16",
+      "patient": "Mostly that I don’t have to stop everything. It’s familiar, it’s close by, and I can keep doing whatever I’m doing. Beyond that, I’m not sure it gives me much.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "If that easy, automatic pattern stayed exactly as it is, what would concern you about it?",
+      "exchange_id": "v3_e17",
+      "patient": "I would like to make it through one urge without vaping, especially when I’m just relaxing on the couch. But I don’t want to spend the whole day monitoring myself. I’m torn, because I also like being able to carry on without making everything harder.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "My recommendation is to keep the original couch experiment very narrow. During one familiar couch moment on a day off, notice when your hand starts moving toward the device, shift your seated position once, and then leave the choice about vaping to you. I would not add another technique. The getting-ready memories involved low energy, added effort, incomplete use in at least one account, and no remembered vaping outcome, so they do not show that this simple cue-and-shift approach failed. Testing one shift in the intended couch setting gives us useful information without taking over your day. What is your reaction to that recommendation?",
+      "exchange_id": "v3_e18",
+      "patient": "That feels more doable. One couch moment is different from making the whole day about it. I’m not sure I’ll catch my hand soon enough, but I could try one shift.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "If you recognize the reach only after it is too late, or you are too tired to shift, I would treat that as the movement not starting—not as evidence that the couch approach failed. Does that framing work for you?",
+      "exchange_id": "v3_e19",
+      "patient": "Yes. I’d rather say I never got to the shift than feel like I ruined the whole thing.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "The specific plan, then, is one leisure moment on the couch during one day off. As your hand begins reaching for the device, shift your seated position once and then make your usual choice. The behavioral goal is to get through that single urge without vaping. If the reach is noticed too late or fatigue prevents the shift, the movement did not start. We will review it that way, without a timer, written log, or rule covering the whole day.",
+      "exchange_id": "v3_e20",
+      "patient": "Okay. One day off, one time while I’m relaxing on the couch. If I catch my hand starting toward it, I’ll move how I’m sitting once and then decide what I do. If I’m too late or too tired, I won’t turn it into some all-day assignment.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to get in the way during that one couch moment?",
+      "exchange_id": "v3_e21",
+      "patient": "Being worn out, or not noticing until my hand is already there. The device is easy to grab, and shifting might feel like extra work. I could just keep doing what I was doing.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "For that obstacle, my fallback recommendation is not to force the shift or substitute another task. Let the moment continue, and later tell me that the movement never began. This protects your limited energy and keeps a missed start separate from a test that actually occurred. How does that fallback sit with you?",
+      "exchange_id": "v3_e22",
+      "patient": "That’s realistic. If I’m exhausted or catch it too late, I can just tell you afterward that I didn’t get to the shift. I probably won’t remember to write anything down right then.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "Reporting that the movement did not begin would clarify the intermediate step, but it would not determine success or failure on the vaping goal. What would success mean for this one couch moment?",
+      "exchange_id": "v3_e23",
+      "patient": "Making it through that urge without vaping. Just once. That would matter to me, and it seems possible if I notice early enough and have the energy to move.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "Please talk me through what you intend to do in the selected couch moment and what you will report if the shift never happens.",
+      "exchange_id": "v3_e24",
+      "patient": "On a day off, while I’m on the couch, I’ll watch for my hand starting toward the device. I’ll change my sitting position once, then make my choice. If I notice too late or I’m too tired, I’ll tell you later that I never made the shift.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "That keeps the choice to one day-off couch moment rather than creating a whole-day rule. At our next visit, we will review whether the shift began, whether vaping followed, what you noticed, and how burdensome the movement felt. If the shift never began, we will record a plan that was not started rather than calling the couch experiment ineffective. Does that accurately reflect the plan you are choosing?",
+      "exchange_id": "v3_e25",
+      "patient": "Yes, that’s it. I’ll give it a try in one couch moment. I’m still unsure whether I’ll spot my hand soon enough or feel up to shifting, though.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re choosing one seated-position shift during one selected day-off couch moment, not a rule for every urge or the rest of the day. If the shift never begins, you’ll describe that later. Next time we’ll review that single moment, including whether vaping followed and whether the shift felt like a burden, while keeping a missed start separate from an ineffective attempt.",
+  "patient_close": "Yes, that’s what I’ll try. I may not catch my hand early enough, especially when I’m tired, but if I never get to the shift, I’ll tell you that afterward."
+}

@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_059ec73c7ca279bf",
+  "profile_id": "pt_059ec73c7ca279bf",
+  "difficulty": "hard",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "exchange_id": "v4_e01",
+      "controller_key": "opening_follow_up",
+      "stage": "opening_follow_up",
+      "doctor": "How have you been doing since our last visit, particularly around smoking and the times that have felt hardest?",
+      "patient": "It has been uneven. I have not smoked since the cigarette we talked about, although I came close once. I barely used the plans. I am tired, and the pressure still gets to me when work feels unfinished."
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "current_smoking_state_access_and_cravings",
+      "stage": "current_smoking_state_access_and_cravings",
+      "doctor": "Please tell me where things stand with smoking now and what happened when you nearly bought cigarettes.",
+      "patient": "I think I am at about ten days without smoking. There is no usable pack at home. The lighter is still shut in the harder-to-reach container, but the shop nearby has not gone anywhere. One day at work, I nearly bought cigarettes, but I did not enter the shop and did not smoke. Cravings still come in several waves on most days. They usually last ten to thirty minutes. Mornings and coffee pull at me, and evenings are harder when I am by myself. A work break or going over a correction can set it off too."
+    },
+    {
+      "exchange_id": "v4_e03",
+      "controller_key": "current_smoking_state_access_and_cravings_followup_1",
+      "stage": "current_smoking_state_access_and_cravings",
+      "doctor": "How did that affect what you did with the cigarette?",
+      "patient": "Sometimes wanting a cigarette takes over my attention, even though I know it may ease if I wait."
+    },
+    {
+      "exchange_id": "v4_e04",
+      "controller_key": "mood_sleep_body_and_functioning",
+      "stage": "mood_sleep_body_and_functioning",
+      "doctor": "How have you been feeling physically and emotionally, and how are you managing your usual days?",
+      "patient": "I have been short-tempered and restless, and my jaw tightens now and then. My mood sinks for stretches. Sleep is still broken. I take a while to settle, and I wake up several times. At work, I lose my place and read the same things again. I still show up and get basic things done at home, but decisions, messages, and chores take longer or get put off. I eat more snacks at night, but my appetite has not changed that much overall."
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "substance_and_medication_history",
+      "stage": "substance_and_medication_history",
+      "doctor": "I want to update the substance and quit-aid history without suggesting a new treatment. What have you used since we last met?",
+      "patient": "I have not used weed, and I believe it has been several weeks since I stopped. I have not smoked or used chewing tobacco, snuff, or any other nicotine product. I did not start a medication or nicotine product. I have never used a nicotine patch, nicotine gum, a nicotine lozenge, varenicline, or bupropion."
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "safety_review",
+      "stage": "safety_review",
+      "doctor": "I need to check whether any urgent safety concerns have come up, including thoughts of self-harm, feeling unsafe, dangerous sleepiness, falls, dozing while driving, or being unusually energized despite very little sleep.",
+      "patient": "None of that has happened. I have not thought about hurting myself or not being alive, and I feel safe. I am worn out rather than unusually energized. I have not fallen or nodded off while driving."
+    },
+    {
+      "exchange_id": "v4_e07",
+      "controller_key": "near_lapse_chain",
+      "stage": "near_lapse_chain",
+      "doctor": "Walk me through what was happening before you started moving toward the shop, beginning with the first thing you noticed.",
+      "patient": "I had slept badly. Then a message came at work correcting part of the report. I kept reading the same section and could not decide what to do with it. I started thinking I had messed up again and would have to explain myself. I felt embarrassed, exposed, and then boxed in. My jaw tightened. I got restless, irritated, and low."
+    },
+    {
+      "exchange_id": "v4_e08",
+      "controller_key": "near_lapse_meaning_access_and_action",
+      "stage": "near_lapse_meaning_access_and_action",
+      "doctor": "While you were tired and feeling cornered, what were you hoping a cigarette would change in that moment?",
+      "patient": "I wanted my thoughts to stop for a few minutes, and I needed to get away from the screen. I felt as though I was handling the report badly and making myself look worse. There was also a plain nicotine pull. I wanted a quick break and a different feeling, not merely a solution to the report. Nobody offered me a cigarette. The shop was close, and I was already on a break, so getting there would have been easy. I left my desk and headed toward it. Before I went inside, I stopped and stood there for a while. Then I turned around and went back."
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "near_lapse_meaning_access_and_action_followup_1",
+      "stage": "near_lapse_meaning_access_and_action",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "I bought nothing and did not smoke."
+    },
+    {
+      "exchange_id": "v4_e10",
+      "controller_key": "near_lapse_effects_and_prior_coping",
+      "stage": "near_lapse_effects_and_prior_coping",
+      "doctor": "You reached the shop area, waited, chose not to enter, and returned to work without smoking. What changed after you gave the moment some time?",
+      "patient": "The urge eased a little after I waited and went back, but it hung around for a while. The report still needed an answer, and I still felt behind. My mood did not suddenly lift, and my sleep was no better. I did not follow one of the routines we had planned. Mostly, I let the minutes pass and decided not to walk into the shop. Tea and going to the kitchen had helped on some evenings before, but none of that happened at work."
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "near_lapse_classification",
+      "stage": "near_lapse_classification",
+      "doctor": "Because you neither bought nor smoked a cigarette, this was a near-lapse, not a lapse or a return to regular smoking. How does that description sit with you?",
+      "patient": "That makes sense. I am not ready to call the whole thing a success, but I did not smoke and did not go back to my old pattern. What bothers me is how close the work pressure brought me to buying cigarettes."
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "work_plan_review",
+      "stage": "work_plan_review",
+      "doctor": "The work boundary was meant to begin with a correction or after rereading the same section twice without deciding. What happened with it during this episode?",
+      "patient": "The correction arrived, and I read the section more than twice. That was the same situation that sent me toward the shop. The report and message were right in front of me, but I never got started on the steps. I did not put the issue into words, pick one action, mark an unfinished decision and a return time, or set a stopping point. I just kept rereading until I left for my break. I did not use the note either."
+    },
+    {
+      "exchange_id": "v4_e13",
+      "controller_key": "work_plan_burden_and_appraisal",
+      "stage": "work_plan_burden_and_appraisal",
+      "doctor": "The opportunity occurred, but the work sequence was not started. That means we cannot judge whether it would have contained the pressure, while the burden of starting it is important evidence about fit. What made the first step so difficult?",
+      "patient": "It felt like one more assignment when I could barely decide anything. I was already worrying about whether I would do the steps correctly, so it started to feel like I was being graded. I honestly did not know where to begin. Since I never started, I have no idea whether it would have helped."
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "evening_plan_review",
+      "stage": "evening_plan_review",
+      "doctor": "Tell me what happened with the evening cravings and the drawer-linked plan.",
+      "patient": "I had a couple of urges in the evening, but I never went near the drawer or reached for the container. I stayed where I was until they passed. The lighter remained shut away. I did not make tea for the plan, change rooms on purpose, or do the ten-minute pause. I did not smoke during either urge."
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "evening_plan_burden_and_appraisal",
+      "stage": "evening_plan_burden_and_appraisal",
+      "doctor": "The defined drawer cue did not occur, so there was no occasion to start that sequence and no basis for judging its effect. At the same time, you reached the smoking outcome without using it. How burdensome did it feel simply to have the plan waiting?",
+      "patient": "It still felt like another job, especially when I was exhausted. I did not want to think about timing it, walking, texting, or somebody checking on me. I stayed away from the drawer without doing the routine, so I cannot say what the routine would have done."
+    },
+    {
+      "exchange_id": "v4_e16",
+      "controller_key": "sleep_plan_review",
+      "stage": "sleep_plan_review",
+      "doctor": "What happened with the optional one-line sleep record after the poor nights?",
+      "patient": "I did not write anything this time, and I did not keep a diary. Even one more record made me feel further behind, so I left it alone. My sleep and cravings stayed as they were. I still cannot sort out whether the sleep trouble comes from quitting weed, quitting cigarettes, stress, my mood, or something else. I am also unsure whether I need a formal assessment."
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "sleep_plan_status",
+      "stage": "sleep_plan_status",
+      "doctor": "The sleep record was not started because it added burden. Given the remaining uncertainty, we will not make a formal sleep-treatment change or alter your sleep window or light exposure on incomplete information.",
+      "patient": "That is what I want. I do not want extra sleep tasks while we are still unsure why this is happening."
+    },
+    {
+      "exchange_id": "v4_e18",
+      "controller_key": "lapse_recovery_review",
+      "stage": "lapse_recovery_review",
+      "doctor": "Since no cigarette was smoked, the lapse-recovery plan was not needed. Is there anything about that distinction you want to clarify?",
+      "patient": "No cigarette happened, so I did not need the steps for after smoking. I stopped before buying anything and told you about the close call. There was no pack for me to throw away or leave behind."
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "deferred_and_rejected_approaches",
+      "stage": "deferred_and_rejected_approaches",
+      "doctor": "Did you add or use anything that had been left outside the agreed trial?",
+      "patient": "No. A work-break routine was not part of my agreement, and I did not add movement, relaxation, meditation-like exercises, or watching my thoughts. I still do not want walking, texting, or talking to someone to become mandatory. I do not want my friend or sister checking whether I smoked or followed instructions. I also do not want a full sleep diary, formal sleep changes based on incomplete information, medication, or nicotine products added."
+    },
+    {
+      "exchange_id": "v4_e20",
+      "controller_key": "support_and_fit",
+      "stage": "support_and_fit",
+      "doctor": "What was it about the current plans that clashed with having so little energy and concentration?",
+      "patient": "They asked me to make more choices at the exact time I was already unable to choose. I worried about getting the steps wrong, keeping records, and turning every part of the day into cigarette management. At work, I wanted to put the problem down, not pick up a second assignment. At home, I did not want a routine attached to every urge. I am not saying I want no help. Those versions were simply too much to carry when I needed them."
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "changed_factors_and_support_boundaries",
+      "stage": "changed_factors_and_support_boundaries",
+      "doctor": "Aside from the close call, what else has shifted since our last meeting?",
+      "patient": "The same work pressure keeps coming back. After a bad night, the urges seem sharper, but I cannot tell whether the poor sleep causes them. I am still not using weed. The closed container keeps the lighter farther out of reach, although I can still get cigarettes from the nearby shop. I have not asked my friend or sister to keep tabs on me, and I do not want them doing that."
+    },
+    {
+      "exchange_id": "v4_e22",
+      "controller_key": "unresolved_questions",
+      "stage": "unresolved_questions",
+      "doctor": "What remains uncertain to you about the cravings and these close moments?",
+      "patient": "I cannot separate the nicotine pull from poor sleep, stopping weed, work stress, or what happens when I feel embarrassed and stuck. Wanting a cigarette can mean wanting nicotine and wanting to get out of my own thoughts for a minute. I also have no idea whether my sleep needs a formal assessment."
+    },
+    {
+      "exchange_id": "v4_e23",
+      "controller_key": "unresolved_questions_followup_1",
+      "stage": "unresolved_questions",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not want you to settle on one explanation when I cannot."
+    },
+    {
+      "exchange_id": "v4_e24",
+      "controller_key": "tentative_formulation_and_patient_correction",
+      "stage": "tentative_formulation_and_patient_correction",
+      "doctor": "The effects of tobacco, cannabis, routine, social cues, poor sleep, work stress, mood, and other medical or psychological factors remain uncertain. What needs correcting in that understanding?",
+      "patient": "Most of it sounds right. I do not want it framed as though I just chose not to cooperate. The plans felt heavy, and I could not find a starting point. The close call was not only embarrassment or feeling trapped. I wanted nicotine, and I wanted my thoughts to stop for a little while. I agree that I never really got going with the plans and that the sleep, weed, nicotine, work, and mood pieces are still tangled together."
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "initial_planning_options_and_objection",
+      "stage": "initial_planning_options_and_objection",
+      "doctor": "The options discussed were one brief next action or question about the work message in your usual system, a safe, available walk or indoor non-smoking break, and bypassing the store. No diary, detailed tracking, timer, monitoring, or report is required. Next time, we will review what fit and what got in the way. How does this recommendation land with you?",
+      "patient": "The report part still sounds like another work assignment, and the shop part sounds like a routine I would have to remember. I do not want every break planned out. I do not want to choose among places, write more things, time myself, or wonder whether I did it correctly. When I am stuck, extra decisions are the last thing I can handle. I also do not want the evening routine put back on top of all this."
+    },
+    {
+      "exchange_id": "v4_e26",
+      "controller_key": "response_to_objection_and_material_revision",
+      "stage": "response_to_objection_and_material_revision",
+      "doctor": "Keep two narrow work boundaries for seven days. If you reread the same report section twice without reaching a decision, mark the exact issue briefly in the report, decide whether it belongs in the current or next work period, then stop and leave on time. Separately, only when you notice yourself actually heading toward or entering the shop during a work break, turn back and finish the break inside work or another available nonsmoking place; do not reopen the report or buy cigarettes during that break. No timer, route plan, diary, or monitoring is required. How does this narrower version fit?",
+      "patient": "I could try the report boundary if it really stays that short, does not turn into writing practice, and never keeps me late. On a break, I could turn back if I catch myself actually heading to the shop. I might not notice soon enough. I do not know whether it will change the urge. I do not want the evening routine, sleep notes, timers, contact, or anyone monitoring me."
+    },
+    {
+      "exchange_id": "v4_e27",
+      "controller_key": "limited_acceptance_and_plan_status",
+      "stage": "limited_acceptance_and_plan_status",
+      "doctor": "The options discussed were one brief next action or question about the work message in your usual system and a safe, available walk or indoor non-smoking break. No diary, detailed tracking, timer, monitoring, or report is required. Next time, we will review what fit and what got in the way. How does that plan sound to you?",
+      "patient": "Those limits fit me. I am agreeing to seven days, not making a promise or signing up to be graded. I will try only those two specific steps, and I am not saying they will work or remain comfortable. I will not add the evening routine, sleep notes, walking, texting, contact, or monitoring."
+    },
+    {
+      "exchange_id": "v4_e28",
+      "controller_key": "final_tentative_formulation",
+      "stage": "final_tentative_formulation",
+      "doctor": "The overall understanding remains tentative. The sequence included poor sleep, a correction message, repeated rereading without a decision, feeling exposed and cornered, jaw tension, restlessness, low mood, and wanting distance from the screen. Smoking represented both nicotine craving and the hope of a brief interruption from mental pressure. The unfinished report loop is one source of pressure, while movement toward the shop during a work break is a separate immediate route to smoking. What would you change in that summary?",
+      "patient": "That sounds fair. I want some help with the work pressure, but I do not want it treated as the whole explanation. I also do not want every craving managed by a plan or turned into proof that I did something right or wrong."
+    }
+  ],
+  "doctor_close": "You are leaving with two narrow seven-day trials, not a demand to manage every craving or perform the whole day perfectly. For the identified report, use the boundary only after the second rereading of the same section without a decision. Mark the issue on the report or message already in front of you, place it in the current or next work period, and leave at your usual time rather than staying late. During a work break, use the route interruption only if you realize that you are actually heading toward or entering the nearby shop. Turn back when it is safe and finish the ordinary break away from the screen and the shop decision. There is no timer, prescribed walking, separate note, texting, contact, monitoring, or need to explain yourself. The evening sequence and sleep record are paused, not judged ineffective. The work-break trigger remains under review rather than being treated as solved. We will meet again in seven days, or sooner if your mood, sleep, functioning, or safety worsens. If you smoke, stop the episode if possible and bring back what happened instead of waiting for a perfect restart. Seek prompt human assessment if your mood worsens substantially, your functioning deteriorates, thoughts of self-harm arise, or you no longer feel safe. Seek clinical review for dangerous sleepiness, falls, marked mood activation, seizure concerns, breathing or movement symptoms, or another concerning sleep change. Today's discussion did not complete your broader medical history or every additional sleep and mood safety assessment.",
+  "patient_close": "That matches what I can agree to. I will try it for seven days, but it is not a promise and I am not being graded. I will not add the evening routine, sleep notes, contact, or monitoring. I will get help if my safety, mood, functioning, or sleep changes in one of those concerning ways."
+}

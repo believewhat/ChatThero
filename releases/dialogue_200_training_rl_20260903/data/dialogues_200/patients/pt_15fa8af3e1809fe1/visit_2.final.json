@@ -1,0 +1,143 @@
+{
+  "patient_id": "pt_15fa8af3e1809fe1",
+  "profile_id": "pt_15fa8af3e1809fe1",
+  "difficulty": "hard",
+  "visit_id": 2,
+  "pairs": [
+    {
+      "controller_key": "interval_update_and_current_vaping",
+      "doctor": "Tell me how smoking and the plan from last week have gone since we met.",
+      "exchange_id": "v2_e01",
+      "patient": "I had a couple of brief periods when things were a little better, but work and those difficult emails still set me off. I did not follow the seven-day plan the way we wrote it. I have not smoked a cigarette since 2016, and I have not begun using any other tobacco or nicotine product. I am still smoking on most days, here and there all day, and sometimes I barely notice that I am doing it. I did not count puffs, and I do not want to start. I still do not know how much I use or the nicotine strength.",
+      "stage": "interval_update_and_current_vaping"
+    },
+    {
+      "exchange_id": "v2_e02",
+      "controller_key": "interval_update_and_current_vaping_followup_1",
+      "stage": "interval_update_and_current_vaping",
+      "doctor": "What changed, if anything, about the smoking?",
+      "patient": "On two mornings, I left the device in the kitchen and waited about twenty or thirty minutes before smoking. One morning it stayed there for a while longer, but eventually I went back to my usual routine."
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "You engaged with two difficult emails, although you did not complete the planned work-entry sequence. What happened when each email appeared?",
+      "exchange_id": "v2_e03",
+      "patient": "I opened the first one, but I never picked a ten-minute step or worked on it. I reached for the device instead. Somewhere else, I only read the subject line and shut the email again. I did not write the private sentence or start any part of the work, so I never got as far as deciding whether to continue.",
+      "stage": "work_plan_review"
+    },
+    {
+      "controller_key": "work_plan_fit",
+      "doctor": "Even opening those emails took effort when you already felt pressure from them. What got in the way of using the rest of the sequence?",
+      "exchange_id": "v2_e04",
+      "patient": "I was going from meeting to meeting, and the steps felt like more work being piled on. Writing the private sentence reminded me of keeping a record, which I did not want. I was also working in different places, so the routine did not match what was happening. Then I started worrying about doing it the right way. It was not that I had decided not to bother.",
+      "stage": "work_plan_fit"
+    },
+    {
+      "controller_key": "cue_and_interruption_plan_review",
+      "doctor": "Across the four moments you had considered for changing access and taking a break, what actually unfolded?",
+      "exchange_id": "v2_e05",
+      "patient": "The device stayed out of reach for part of one morning, but I did not keep doing that consistently. I made tea once, although that was after I had already smoked. It did not take the place of smoking. I never took the planned break beforehand. At the social event, I neither walked away nor texted my friend. Meetings, moving around, and the setting with alcohol all shifted too fast for me to follow the whole routine. I delayed briefly once, but I did not get through an entire planned situation.",
+      "stage": "cue_and_interruption_plan_review"
+    },
+    {
+      "controller_key": "lapse_review",
+      "doctor": "How did the evening with somewhat heavier smoking differ from your return to regular smoking last winter?",
+      "exchange_id": "v2_e06",
+      "patient": "This time I had not stopped smoking and then suddenly gone back to it. After a hard email one evening, I smoked a little more than usual, but it did not shoot up over the next few days like it did last winter. I was not consciously using the steps for containing it. Honestly, I do not know why it settled down. It did not feel like a separate return after quitting.",
+      "stage": "lapse_review"
+    },
+    {
+      "controller_key": "concrete_functional_chain",
+      "doctor": "Please describe one recent work episode from the beginning, in the order you remember it.",
+      "exchange_id": "v2_e07",
+      "patient": "It was late in the afternoon, and I was working at home. I had slept badly and had felt low for a few days. Then I opened an email asking why a project was behind. My stomach clenched, my shoulders tightened, and I felt wound up and cornered. Answering seemed likely to bring even more demands, with no obvious point where they would stop. The device was right next to the monitor, and I smoked on and off for around twenty minutes.",
+      "stage": "concrete_functional_chain"
+    },
+    {
+      "controller_key": "immediate_effects_and_meaning",
+      "doctor": "What did you notice in the minutes after you began smoking?",
+      "exchange_id": "v2_e08",
+      "patient": "For a few minutes, I was less agitated and seemed to breathe more slowly. Smoking also gave me an excuse to leave the screen. But the email and deadline were waiting, the task was still unfinished, and my mood had not lifted. Then I was irritated with myself. At the time, all I could think was that I could not take one more demand and needed to get away for a few minutes. I still cannot separate how much came from nicotine and how much came from breaking the moment and switching gears.",
+      "stage": "immediate_effects_and_meaning"
+    },
+    {
+      "exchange_id": "v2_e09",
+      "controller_key": "immediate_effects_and_meaning_followup_1",
+      "stage": "immediate_effects_and_meaning",
+      "doctor": "And after that?",
+      "patient": "I also do not know whether using less nicotine has anything to do with feeling low."
+    },
+    {
+      "controller_key": "other_cues_withdrawal_and_functioning",
+      "doctor": "Outside that episode, what have you noticed about your triggers, delaying smoking, and getting through daily responsibilities?",
+      "exchange_id": "v2_e10",
+      "patient": "Coffee can make me reach for it automatically, even when I am not particularly upset. I smoked more on one occasion when alcohol was involved, but the strongest pattern is still work pressure, feeling trapped, and wanting an actual break. If I wait, the craving comes and goes in waves. I get restless, irritable, and keyed up, but I would not call it panic. Sometimes I keep rereading the same thing because my concentration slips for a while. Lately I have slept around six hours, and delaying can make it take longer to fall asleep.",
+      "stage": "other_cues_withdrawal_and_functioning"
+    },
+    {
+      "exchange_id": "v2_e11",
+      "controller_key": "other_cues_withdrawal_and_functioning_followup_1",
+      "stage": "other_cues_withdrawal_and_functioning",
+      "doctor": "What did you notice when work was involved?",
+      "patient": "I snack a bit more too, though not by much. I am still managing basic responsibilities and important work. Some things take longer, and I put off the harder emails."
+    },
+    {
+      "controller_key": "mood_sleep_and_safety",
+      "doctor": "How have your mood and safety been since our last visit? If the low mood becomes persistent or begins to interfere substantially with your functioning, we will assess it separately instead of assuming nicotine is the cause.",
+      "exchange_id": "v2_e12",
+      "patient": "The low feeling comes and goes, and it is worse when work backs up. I have not thought about hurting or killing myself, and I have not wished I were dead. I am safe. I still cannot say whether cutting down on nicotine is connected to the low mood.",
+      "stage": "mood_sleep_and_safety"
+    },
+    {
+      "controller_key": "aid_history",
+      "doctor": "Since we last met, have you started any medication, nicotine product, or aid intended to help you stop smoking?",
+      "exchange_id": "v2_e13",
+      "patient": "No, I have not started anything. The patch, nicotine gum, and varenicline were all in the past. I wore the patch for about five days, but my skin itched and I had vivid dreams. I only tried a few pieces of nicotine gum because I hated the taste and never used it regularly. I took varenicline for roughly a week, maybe a little longer, and stopped because of nausea and difficult dreams. I have never tried lozenges, and I have never taken bupropion.",
+      "stage": "aid_history"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "The pattern you described points to one small next step. If a work message leaves you stuck, identify one concrete next move and start it without reorganizing everything. If the situation does not allow it, leave the step for that occasion. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. What would you change to make that workable this week?",
+      "exchange_id": "v2_e14",
+      "patient": "For now, I can try choosing one next action when the pressure starts to build. I would rather learn from that one piece first.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_revised_options_and_objection",
+      "doctor": "The earlier plan was too complicated for the moment it was meant for. Let’s narrow it. When work starts looping, choose one visible next task in your usual system and begin there. If the step is not practical or safe, skip it rather than force it. At the next visit, we’ll look at whether the step fit the situation and what followed. Which part of that feels most usable to you?",
+      "exchange_id": "v2_e15",
+      "patient": "The smaller version feels more workable. I could try choosing one next task from the work system I already use when I get stuck.",
+      "stage": "initial_revised_options_and_objection"
+    },
+    {
+      "controller_key": "material_revision_and_work_sequence",
+      "doctor": "That version put too much on you at once. Let’s make the next step smaller. Use your normal work list to choose one doable action when the task starts to feel blocked. If the situation does not allow it, leave the step for that occasion. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Which part of that feels most usable to you?",
+      "exchange_id": "v2_e16",
+      "patient": "That removes some of what felt burdensome. That work step is small enough for me to try at the stuck point. Please keep it simple and free of formal tracking.",
+      "stage": "material_revision_and_work_sequence"
+    },
+    {
+      "controller_key": "revised_access_movement_and_lapse_boundary",
+      "doctor": "You’ve identified too many moving parts. Let’s keep only the most workable step. When the restless feeling shows up, try the short movement or breathing step once and see whether the intensity shifts. If the setting gets in the way, skip the plan that time instead of adding pressure. At our next conversation, we’ll review how well it fit and what happened afterward. How does that sound for the next week?",
+      "exchange_id": "v2_e17",
+      "patient": "For me, a body-focused exercise is not the useful part of this idea. On an overloaded workday, I can only use something that stays simple.",
+      "stage": "revised_access_movement_and_lapse_boundary"
+    },
+    {
+      "controller_key": "limited_acceptance_and_review_plan",
+      "doctor": "We’ve narrowed this to one manageable plan. If a work message leaves you stuck, identify one concrete next move and start it without reorganizing everything. When the step would create a problem, do not force it; simply notice that it did not fit. We’ll review what you actually tried, how burdensome it felt, and what happened with smoking. Is that the plan you feel comfortable taking away today?",
+      "exchange_id": "v2_e18",
+      "patient": "I can agree to that small step. That work step is small enough for me to try at the stuck point. Trying it does not mean I have decided to quit or reduce yet.",
+      "stage": "limited_acceptance_and_review_plan"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "We can finish with the plan at that size. Trying it does not require confidence that it will solve the whole problem. Take the limited plan into the week, and we’ll decide later what should stay or change.",
+      "exchange_id": "v2_e19",
+      "patient": "I can try it in three situations without treating that as a promise to quit for good. I will see you next week.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "Let’s finish with that. Use the plan as a test, not as another demand. Next time, we’ll review the result together.",
+  "patient_close": "I am willing to see how that goes. I’ll see how the one work step fits in the real situation. We can see next time whether it belonged in the situation at all."
+}

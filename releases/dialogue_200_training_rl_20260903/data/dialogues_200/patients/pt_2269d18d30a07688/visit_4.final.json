@@ -1,0 +1,185 @@
+{
+  "patient_id": "pt_2269d18d30a07688",
+  "profile_id": "pt_2269d18d30a07688",
+  "difficulty": "medium",
+  "visit_id": 4,
+  "pairs": [
+    {
+      "controller_key": "interval_update",
+      "doctor": "What has happened since we last met, especially around smoking and the situations that have pulled you toward it?",
+      "exchange_id": "v4_e01",
+      "patient": "I smoked one cigarette about a week ago. It may have been Friday night, but I am not sure. Since then, I have not smoked again or gone back to smoking in the morning or every day.",
+      "stage": "interval_update"
+    },
+    {
+      "exchange_id": "v4_e02",
+      "controller_key": "interval_update_clarification_1",
+      "stage": "interval_update_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "I have not vaped or used nicotine pouches, nicotine gum, or any other nicotine. I am still off cannabis. The school forms are still what get me closest to smoking, and I cannot promise that I will never smoke again."
+    },
+    {
+      "controller_key": "lapse_and_access",
+      "doctor": "Tell me how you obtained the cigarette and what you did afterward.",
+      "exchange_id": "v4_e03",
+      "patient": "I did not have any cigarettes with me. I went to the store and bought a pack because smoking seemed like the fastest way to get away from everything. I smoked one outside, then threw out the rest of the pack later that night. I am relieved that I stopped there, but I do not think that means I am past the danger of starting up again.",
+      "stage": "lapse_and_access"
+    },
+    {
+      "controller_key": "symptoms_and_uncertainty",
+      "doctor": "Stopping after one cigarette and disposing of the pack mattered, and it does not erase the risk you are worried about. What have these days been like physically and mentally?",
+      "exchange_id": "v4_e04",
+      "patient": "The cravings still come several times a day. The stronger ones usually hang around for five to ten minutes. I keep waking up at night, and I have been short-tempered and wound up.",
+      "stage": "symptoms_and_uncertainty"
+    },
+    {
+      "exchange_id": "v4_e05",
+      "controller_key": "symptoms_and_uncertainty_clarification_1",
+      "stage": "symptoms_and_uncertainty_clarification_1",
+      "doctor": "Which part of that result can you not confidently explain?",
+      "patient": "Sometimes I pace without actually going anywhere. With the school instructions, I read the same unclear part over and over, and I have been eating more snacks."
+    },
+    {
+      "exchange_id": "v4_e06",
+      "controller_key": "symptoms_and_uncertainty_clarification_2",
+      "stage": "symptoms_and_uncertainty_clarification_2",
+      "doctor": "What effect did you actually notice, if any?",
+      "patient": "The cravings seem connected to nicotine, but the sleep and irritability are harder to sort out. Stopping nicotine and cannabis could both be involved, and the school pressure definitely makes my temper worse."
+    },
+    {
+      "controller_key": "safety_and_functioning",
+      "doctor": "You are dealing with several kinds of discomfort at once. How safe and manageable has daily life felt?",
+      "exchange_id": "v4_e07",
+      "patient": "I am still showering, eating, replying to people, and taking care of the basic things. The paperwork is behind, but I can get through the day. I feel safe. I have not been severely confused, felt out of control, or had thoughts about hurting myself or anyone else.",
+      "stage": "safety_and_functioning"
+    },
+    {
+      "controller_key": "recent_lapse_chain",
+      "doctor": "Your basic functioning and safety are intact even though the paperwork has fallen behind. Please take me through the smoking episode from the start.",
+      "exchange_id": "v4_e08",
+      "patient": "I was at home by myself with coffee, working in the school portal. A correction about an attachment came back, and I could not figure out what they wanted me to change. I just stared at the screen and kept checking the time.",
+      "stage": "recent_lapse_chain"
+    },
+    {
+      "exchange_id": "v4_e09",
+      "controller_key": "recent_lapse_chain_clarification_1",
+      "stage": "recent_lapse_chain_clarification_1",
+      "doctor": "What did you actually do with that part of the plan?",
+      "patient": "Then I started walking around. My jaw tightened, my shoulders went up, and I felt irritated and boxed in. I remember thinking, \"I cannot deal with another thing.\" I wanted to get away from the form and from how tense I felt, so I headed to the store."
+    },
+    {
+      "controller_key": "smoking_function_and_warning_signs",
+      "doctor": "The unclear correction and the feeling of being trapped appear to have started the move toward the store. What did you notice during and after smoking?",
+      "exchange_id": "v4_e10",
+      "patient": "For a few minutes, I was not as wound up, and I had another place to stand. It gave me some space from the form, both in my head and physically. But the attachment still made no sense, the instructions were not any clearer, and the form was still unfinished.",
+      "stage": "smoking_function_and_warning_signs"
+    },
+    {
+      "exchange_id": "v4_e11",
+      "controller_key": "smoking_function_and_warning_signs_clarification_1",
+      "stage": "smoking_function_and_warning_signs_clarification_1",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "The irritation came back too. Looking back, I can see the staring, checking the time, tight jaw and shoulders, pacing, thinking about the store, and telling myself one cigarette would not matter."
+    },
+    {
+      "exchange_id": "v4_e12",
+      "controller_key": "smoking_function_and_warning_signs_clarification_2",
+      "stage": "smoking_function_and_warning_signs_clarification_2",
+      "doctor": "How did the smoking pattern itself unfold after that?",
+      "patient": "I did not do either of the revised steps before I left. I threw away the pack after one cigarette, but I cannot honestly say the written instructions were why I stopped."
+    },
+    {
+      "controller_key": "prior_plan_review",
+      "doctor": "Tell me how the two revised plans showed up during the week.",
+      "exchange_id": "v4_e13",
+      "patient": "When the correction was really difficult, I did not use the capture step because even picking one item felt like more work. I did use it with an easier correction, and that one felt a little less scattered afterward.",
+      "stage": "prior_plan_review"
+    },
+    {
+      "exchange_id": "v4_e14",
+      "controller_key": "prior_plan_review_clarification_1",
+      "stage": "prior_plan_review_clarification_1",
+      "doctor": "How did the urge and the rest of your symptoms develop?",
+      "patient": "I did not notice it changing whether I wanted to smoke. During the strong urge, I caught what was happening too late and had not chosen a route, so I did not take the fixed walk."
+    },
+    {
+      "exchange_id": "v4_e15",
+      "controller_key": "prior_plan_review_clarification_2",
+      "stage": "prior_plan_review_clarification_2",
+      "doctor": "What did you actually do with that part of the plan?",
+      "patient": "I used the route once when the urge was milder. It gave me a bit of space, but I was still irritated and still wanted a cigarette. I did not notice either step doing much to the urge itself."
+    },
+    {
+      "controller_key": "other_prior_plans",
+      "doctor": "What happened with the remaining parts of our earlier agreement?",
+      "exchange_id": "v4_e16",
+      "patient": "I did not message my friend. I still do not want repeated messages, check-ins, or anything that makes my friend responsible for me. I also did not write things down every day because it felt like one more assignment.",
+      "stage": "other_prior_plans"
+    },
+    {
+      "exchange_id": "v4_e17",
+      "controller_key": "other_prior_plans_clarification_1",
+      "stage": "other_prior_plans_clarification_1",
+      "doctor": "What did you do when the cigarette became immediately available?",
+      "patient": "I stopped after the first cigarette and got rid of the pack, but I was not deliberately following the written steps. I can keep them in mind, but I did not actually use them that way."
+    },
+    {
+      "controller_key": "patient_meaning_and_boundaries",
+      "doctor": "What do you most want me to understand correctly about this episode and about why the plans were hard to use?",
+      "exchange_id": "v4_e18",
+      "patient": "This is about getting trapped in a confusing task and wanting out for a while. It is not about me feeling worthless or incapable. When I skipped parts of the plans, it was because I was already overloaded, not because I wanted no help at all.",
+      "stage": "patient_meaning_and_boundaries"
+    },
+    {
+      "exchange_id": "v4_e19",
+      "controller_key": "patient_meaning_and_boundaries_clarification_1",
+      "stage": "patient_meaning_and_boundaries_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "I am not smoking now, but I am not making a forever promise. I also do not want a quick routine or a walk talked about as if it gives me the same relief as smoking."
+    },
+    {
+      "controller_key": "prior_plan_status_and_assessment_confirmation",
+      "doctor": "My clinical reading is that you are currently abstinent from cigarettes and all other nicotine after a brief lapse, with no return to morning or daily smoking. The capture step was not initiated during the high-pressure correction. It was completed once in an easier situation and made that task feel less spread out, but there was no observed effect on smoking. The route was also not initiated during the lapse; it was completed once during a milder urge, produced some distance, and left the urge and irritation in place. This family of route plans has now missed two high-pressure episodes, so I am retiring the early body cue and fixed route as the main intervention because they are a poor fit when pressure is strongest. I am also retiring the idea of identifying or capturing the correction after overload has already begun. We can keep the useful principle of making the task smaller, but the next intervention needs to occur before you open the correction and should direct the uncertainty toward the school. Friend contact remains optional and unused, so its effect here is unknown. Although your actions after smoking overlapped with parts of the recovery instructions, you did not deliberately use that sequence, so it remains untested. We will continue reviewing events in conversation rather than adding daily records. Overall, the non-initiation and limited use fit overload, late recognition, and treatment burden better than rejection of help. Does this account match your experience?",
+      "exchange_id": "v4_e20",
+      "patient": "Yes, that sounds right. The small steps made one easier moment a little less messy, but they felt like extra work when I was really wound up. I cannot connect them to whether I smoked.",
+      "stage": "prior_plan_status_and_assessment_confirmation"
+    },
+    {
+      "exchange_id": "v4_e21",
+      "controller_key": "prior_plan_status_and_assessment_confirmation_clarification_1",
+      "stage": "prior_plan_status_and_assessment_confirmation_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "I am not smoking now, but I still cannot promise forever, and one cigarette followed by throwing out the pack does not mean everything is under control."
+    },
+    {
+      "controller_key": "initial_revised_options_and_objection",
+      "doctor": "I recommend one linked plan that moves action away from the overloaded middle of the episode and places boundaries at two points in the same sequence. Before one planned daytime session at your desk during the next seven days, select one school correction. When you open it, read it once and send one factual clarification through the usual school contact channel if that channel exists. The message should identify the document or change that is unclear without explaining the entire history of the form. Limit preparation and sending to about ten minutes. Then close the portal and choose one specific time to return. At that time, use only the school's answer. If no answer has arrived, stop rather than reorganizing the whole application. If the contact channel is unavailable or composing the message makes you feel more trapped, preserve the correction and the return time and end the school portion there. There is no requirement to finish the form, involve your friend, keep a worksheet, or feel immediate relief. The reason for moving clarification outside your own head is that the cigarette briefly changed your setting but could not provide the missing information. The same linked plan places a boundary before pack access. If the sequence reaches the thought of going to the store or the thought that one cigarette would not matter, leave the shopping route before entering to buy tobacco when it is safe to do so. If smoking has already occurred, I would classify it as a lapse rather than a return to regular smoking. Stop that day if possible, do not buy another pack, and safely dispose of any remaining cigarettes if a pack was bought. Do not wait for a symbolic restart date. No written account, friend message, monitoring, medication, nicotine product, or daily rehearsal is required. Keep only the known jacket or bag access point clear; do not search endlessly. This component is meant to interrupt the move from one cigarette to pack access and several days of smoking, not to remove the original urge or reproduce the relief of smoking. It would be a poor fit if leaving the route were unsafe or impossible, disposing of cigarettes created a safety or household problem, or the plan became punishment, a test of control, or pressure to involve someone else. We would review what happened at the next visit, with earlier ordinary clinical contact if smoking escalates. How does this recommendation land when you picture the pressure building?",
+      "exchange_id": "v4_e22",
+      "patient": "The school part still expects me to come up with the right words when my head is already full. Sending a question could turn into a whole extra job, and it might not touch the urge to smoke.",
+      "stage": "initial_revised_options_and_objection"
+    },
+    {
+      "exchange_id": "v4_e23",
+      "controller_key": "initial_revised_options_and_objection_clarification_1",
+      "stage": "initial_revised_options_and_objection_clarification_1",
+      "doctor": "What limits do you want us to preserve around that?",
+      "patient": "The store part also sounds late to me. By then, I may already be set on getting away. I do not want to write a note, message my friend, or add another routine. I also do not expect any of this to feel like the break I get from smoking."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your concern identifies two fit problems: the school wording still begins after overload has started, and the store boundary may begin after the decision is already gathering momentum. I am revising the linked plan rather than asking for more effort. Before opening the selected correction, place the correction beside the existing school contact channel and prepare this factual message: \"I received a correction about the attachment. Please tell me exactly which document or change is needed.\" Add only the identifying words already shown in the correction. If the ordinary channel is available, send that single message, close the portal immediately, and set one return time. When that time comes, follow only the reply. If there is no reply, leave the issue for the next appropriate contact instead of staring at the portal. If even sending the prepared message becomes another task, stop after preserving the correction and choosing the return time; no additional organizing is required. This moves the trigger to before the correction is opened, gives the wording in advance, and sends the uncertainty to the source that can answer it. For the smoking side, act at the first thought of going to the store or the first thought that one cigarette would not matter. Leave the shopping route before buying tobacco when it is safe. If a cigarette has already been smoked, treat it as a lapse, stop the episode that day, and do not buy another pack. If a pack has already been purchased, discard the remainder safely. Resume nicotine-free status without waiting for a new start date, writing an account, or contacting your friend. We will discuss any event at the next review without requiring daily tracking. This retains the containment behavior you actually carried out while avoiding the unsupported claim that the old written sequence caused it. Are you willing to try the prepared school message once if the ordinary channel is available and use the earlier store boundary or same-day containment if another smoking sequence begins?",
+      "exchange_id": "v4_e24",
+      "patient": "I can send the school message once if it stays simple and does not turn into explaining the whole form. If I start heading toward the store, I can try to leave before buying cigarettes.",
+      "stage": "material_revision_and_limited_acceptance"
+    },
+    {
+      "exchange_id": "v4_e25",
+      "controller_key": "material_revision_and_limited_acceptance_clarification_1",
+      "stage": "material_revision_and_limited_acceptance_clarification_1",
+      "doctor": "Which part of that boundary matters most for the plan?",
+      "patient": "If I have already smoked and bought a pack, I can throw out what is left. I am not saying this will stop me from smoking. I still do not want friend contact or tracking, and I am not promising permanent abstinence."
+    }
+  ],
+  "doctor_close": "Our agreement is bounded and does not assume that either component will work. You are currently abstinent from cigarettes and other nicotine after one recent lapse that stopped after a single cigarette and disposal of the remaining pack. You are not making a permanent abstinence commitment, and neither containing this episode nor getting through easier situations establishes that the risk of returning to regular smoking has disappeared. During the next week, the upstream test is one prepared factual clarification sent through the ordinary school channel before you open one selected correction. After sending it, close the portal and set one return time; you do not have to complete the form. The downstream boundary is separate: if thoughts of the store or of one cigarette begin, leave the route before purchasing tobacco when safe. If smoking has already occurred, stop after that cigarette if possible and safely discard any remainder without waiting for a new start date, writing a note, or contacting your friend. These steps do not have to reproduce smoking relief, end the craving, resolve all of the paperwork, or guarantee abstinence. If either component adds overload or creates another fit problem, we will revise it rather than demand more effort. At our follow-up in about one week, we will review cigarette and other nicotine use, any further lapse or pack purchase, the timing and setting of urges, whether the school correction became clearer, whether the prepared message was usable without extra overload, whether the store boundary occurred before purchase, whether any smoking episode stayed contained, and how you are doing with school tasks, sleep, concentration, irritability, appetite, and restlessness. We will also continue considering possible effects of cannabis cessation, burden, confusion, safety, and signs of poor fit. It remains uncertain how much nicotine cessation, cannabis cessation, and school pressure each contribute to your sleep and irritability. We also do not yet know whether being alone, coffee, unclear corrections, checking the time, and unfinished tasks will continue to predict stronger urges. Difficulty concentrating or carrying out a step will not be used to infer a diagnosis. We will not attribute an outcome to a plan unless there was a genuine opportunity, the relevant step was actually used, and you noticed an effect. Improved sleep would not prove that the smoking treatment worked, and ongoing sleep or irritability would not automatically be blamed on nicotine cessation. Another lapse would not mean the entire quit was over, while containing one would not prove that relapse risk was gone. No medication or nicotine product is being recommended. Your earlier patch and nicotine gum experiences, along with the history concerning varenicline and bupropion, remain historical information rather than a current treatment plan. If smoking increases, contact an ordinary clinical service sooner instead of waiting for the next appointment. Seek prompt human medical or crisis assessment if you develop severe confusion, feel unable to control your mood or behavior, cannot manage basic functioning, or have thoughts of harming yourself or someone else.",
+  "patient_close": "That seems manageable. I will try the short school message once if the usual contact channel is available. If I start going to the store, I will try to turn away before buying cigarettes, and if I have already smoked from a pack, I will throw out the rest. I am still not promising forever. I will see how it actually goes."
+}

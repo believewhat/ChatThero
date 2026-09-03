@@ -1,0 +1,171 @@
+{
+  "patient_id": "pt_b2f0aa438d6e3a80",
+  "profile_id": "pt_b2f0aa438d6e3a80",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "open",
+      "doctor": "Good to see you again. How have things gone since we last talked?",
+      "exchange_id": "v5_e01",
+      "patient": "Up and down, I guess. I'm still smoking. Maybe a bit less than before, but I haven't quit. And I never really had a clear moment to do what we'd talked about.",
+      "stage": "engagement"
+    },
+    {
+      "controller_key": "choose_event",
+      "doctor": "Which recent moment would be most helpful to focus on today?",
+      "exchange_id": "v5_e02",
+      "patient": "There was something around a meal. I got the urge, remembered one piece of the idea, and held off for a little while. The urge didn't seem any different, though.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_setting",
+      "doctor": "Tell me what you recall about where you were and what had just happened when you noticed that urge.",
+      "exchange_id": "v5_e03",
+      "patient": "It was during a meal or right after it. I can't place exactly where I was. I just remember eating, or maybe having just finished, and then noticing I wanted a cigarette.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_action",
+      "doctor": "Walk me through what you did after the urge showed up.",
+      "exchange_id": "v5_e04",
+      "patient": "I remembered to wait, so I did that briefly. That's about all I can say for sure. I didn't do the other parts we'd discussed, or at least I have no memory of doing them.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_1_outcome",
+      "doctor": "What happened with the urge and the cigarette after you had waited?",
+      "exchange_id": "v5_e05",
+      "patient": "I waited a little and then smoked one cigarette. Before I decided to smoke, I don't remember the urge easing much, if at all.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_setting",
+      "doctor": "What else can you recall about the setting of that meal-related moment?",
+      "exchange_id": "v5_e06",
+      "patient": "Not much. I might have still been eating, or I may have just finished. The particular room or place is a blur.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_action",
+      "doctor": "Thinking about the plan we made for after a shower, did any part of that plan come into what you did then?",
+      "exchange_id": "v5_e07",
+      "patient": "Only the waiting part came to mind. I paused for a bit, but nothing else that I can remember.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "opportunity_2_outcome",
+      "doctor": "As best you can remember, what followed that short pause?",
+      "exchange_id": "v5_e08",
+      "patient": "The wanting didn't really let up. I'm not clear now on whether I smoked at that exact point, though.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "no_new_episode",
+      "doctor": "The details and ending of that moment are hard to pin down. What stands out most clearly about your smoking overall since the last visit?",
+      "exchange_id": "v5_e09",
+      "patient": "Mostly that I'm still doing it, possibly a little less. I can't pull up another specific incident. There's just that meal one, and even the end of that is muddled.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "meaning",
+      "doctor": "What did you want the cigarette to give you at the end of that meal?",
+      "exchange_id": "v5_e10",
+      "patient": "A proper break, I think. Like, the meal is over and now I can settle. I'm not even sure it's the cigarette that makes that happen. Some of it may just be stopping and shifting out of the meal.",
+      "stage": "assessment"
+    },
+    {
+      "controller_key": "tentative_summary",
+      "doctor": "Here is my best reading of what we have. You recall an urge around a meal, remembered one element of our discussion, and delayed briefly. You did not notice much change in the urge. You initially remembered smoking one cigarette, but you cannot confidently tie that cigarette to the exact moment, and the location and sequence are also unclear. I would call the meal event partial use of one step, with the tobacco outcome and effect of the pause uncertain. It gives us no evidence that the separate one-time after-shower test happened. Is that accurate enough for what you remember?",
+      "exchange_id": "v5_e11",
+      "patient": "Yes, mostly. I do think I smoked after waiting, but I can't swear it happened right then in that same moment. So the ending isn't something I'm sure about. And no, the urge didn't feel much different.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "plan_classification",
+      "doctor": "Then I would keep the prior after-shower plan treated as not started. There was no clear opportunity to begin that specific test, so it has no endpoint result. The meal event involved only a brief wait and was not the agreed after-shower situation. Although the wait did not seem to ease the urge, that does not establish that the after-shower plan is ineffective.",
+      "exchange_id": "v5_e12",
+      "patient": "That matches it. I didn't get the right after-shower moment. At the meal I just paused briefly. I probably did smoke, but I can't place it for certain, and waiting didn't seem to do much to the urge.",
+      "stage": "formulation"
+    },
+    {
+      "controller_key": "sustain_side",
+      "doctor": "What about that definite pause after a meal feels especially worth preserving?",
+      "exchange_id": "v5_e13",
+      "patient": "I need it to feel like a real stopping point. Eating is finished, I can sit back, that's it. I don't want some artificial little exercise standing in for it.",
+      "stage": "evocation"
+    },
+    {
+      "exchange_id": "v5_e14",
+      "controller_key": "sustain_side_followup_1",
+      "stage": "evocation",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I don't want to feel like I'm no longer the one choosing, even if the cigarette isn't actually what creates the break."
+    },
+    {
+      "controller_key": "change_side",
+      "doctor": "What concerns you about continuing to rely on a cigarette to make the end of a meal feel complete?",
+      "exchange_id": "v5_e15",
+      "patient": "I'd hate for it to become something I just can't settle without. I want to finish eating and be okay without needing a cigarette to close it out. But if I take it away, I'm afraid the meal will still feel unfinished. And I don't want somebody else's routine controlling the break instead.",
+      "stage": "evocation"
+    },
+    {
+      "controller_key": "doctor_recommendation",
+      "doctor": "Given what you have described, I recommend retaining the original one-time after-shower test and not creating a new meal routine. The meal pause was too incomplete and poorly recalled to guide a separate plan, and simply waiting did not noticeably reduce the urge. The after-shower test addresses something different: whether completing a transition you are already in can provide a natural stopping point without making the pause feel staged. On one occasion, if restlessness begins while you are dressing, finish dressing, get settled, and only then decide about smoking. What is your reaction to keeping the test that simple?",
+      "exchange_id": "v5_e16",
+      "patient": "That sounds more doable. I'm already getting dressed, so it isn't another routine being put on me. I can finish and then make up my own mind. I still don't know if it'll feel like a proper pause without smoking, but I'd try it once.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "patient_reaction",
+      "doctor": "Your choice is central here. Once you have finished dressing and settled, do you understand that smoking is still an option?",
+      "exchange_id": "v5_e17",
+      "patient": "Yes. I can still smoke then if that's what I want. I'm only seeing whether I can get to that settled feeling before I make the decision.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "specifics",
+      "doctor": "The recommendation is limited to one private after-shower occasion at home. If restlessness appears before you are dressed, leave the smoking decision undecided, complete dressing, and settle yourself first. If you become aware that your hand is already moving toward the nearby cigarettes, stop when you notice and continue getting dressed; you do not have to restart or recreate anything. After you are settled, the decision is yours. Smoking at that point would not erase what the transition taught us.",
+      "exchange_id": "v5_e18",
+      "patient": "Okay, one time at home after a shower. If I get twitchy while I'm dressing, I don't decide yet. I get dressed and settle first. If I've already started reaching, I can stop when I catch myself and keep going—not go back and do the whole thing over. Then I choose.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "obstacle",
+      "doctor": "What is most likely to interfere with getting dressed and settled before you make that decision?",
+      "exchange_id": "v5_e19",
+      "patient": "I'll probably notice too late. It comes fast, and the cigarettes are close by, so my hand may already be going for them. Also, I still might get settled and feel like the break isn't real.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "fallback",
+      "doctor": "Because the restlessness can move faster than your awareness, the fallback should begin at the point when you notice the reach. Stop the movement then, finish dressing, and settle before deciding; there is no requirement to catch the urge earlier or start the sequence again. That preserves the natural transition we are testing and keeps the later smoking choice with you. How does that fit with your concern about the pause needing to feel genuine?",
+      "exchange_id": "v5_e20",
+      "patient": "That I can live with. If I catch my hand already moving, I stop it there. I don't want to be expected to spot the feeling sooner or rewind anything. I'll finish getting dressed, settle, and see how it feels before I decide.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "success_definition",
+      "doctor": "For this single episode, the goal is reaching the fully dressed-and-settled point without smoking before or during the transition. Catching and stopping a reach is useful, but the endpoint is met only if you then get settled without smoking. If you smoke once settled, the transition was completed, although the no-cigarette endpoint was not met. If the situation never arises or you do not begin, I will record the test as not started rather than as a failure. We will separately examine whether the pause actually felt definite and genuine.",
+      "exchange_id": "v5_e21",
+      "patient": "It matters to me because I want to know if I can get all the way to settled before lighting up. Once seems possible since I'm only finishing getting dressed. Whether it actually feels complete when I get there—I don't know.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "teachback",
+      "doctor": "To make sure my explanation was clear, what will you do if the restlessness starts while you are still dressing after that shower?",
+      "exchange_id": "v5_e22",
+      "patient": "I won't settle the cigarette question right away. I'll finish dressing and get settled. After that, I can decide whether I want to smoke.",
+      "stage": "planning"
+    },
+    {
+      "controller_key": "joint_choice",
+      "doctor": "We have agreed on one private after-shower test. If restlessness begins during dressing, you will keep the cigarette decision open until you are dressed and settled. If your hand is already reaching when you notice, you can stop at that point and continue, with no need to restart. Once settled, the choice remains entirely yours. Next time we will review the actual sequence, whether you reached the settled point before smoking, whether the pause felt real, and what helped or interfered. If no clear opportunity occurred or you did not begin, I will treat it as not started, not as a failure.",
+      "exchange_id": "v5_e23",
+      "patient": "Yes, I can keep it to that one occasion. I'll get settled first and make my own decision then. I'm doubtful that it'll feel fully finished without a cigarette, but I'm willing to see.",
+      "stage": "joint_choice"
+    }
+  ],
+  "doctor_close": "You’re agreeing to one private test while keeping the final choice yours. After a shower, if restlessness appears during dressing, finish getting dressed and reach a settled point before deciding about a cigarette. Next time we’ll look at what actually occurred and whether that pause felt genuine. If the opportunity never comes or you do not start, we will not treat that as failure.",
+  "patient_close": "All right. I'll try it that one time and pay attention to how it feels. I'm willing, even though I'm not sure the pause will seem truly complete without the cigarette."
+}

@@ -1,0 +1,206 @@
+{
+  "patient_id": "pt_6d794fbc08dd0e9b",
+  "profile_id": "pt_6d794fbc08dd0e9b",
+  "difficulty": "medium",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_smoking_state",
+      "doctor": "Welcome back. Tell me how smoking or nicotine use has gone and what happened when the home step came up.",
+      "exchange_id": "v3_e01",
+      "patient": "Nothing changed dramatically. I am still off cigarettes, although the cravings have continued. I have not smoked or bought cigarettes. No one offered me one, and I did not use any other nicotine product. I think it has been about four weeks, but I have not kept track of the exact day. I tried the home step when it came up, and I can tell you what happened.",
+      "stage": "opening_and_current_smoking_state"
+    },
+    {
+      "controller_key": "craving_review",
+      "doctor": "Remaining smoke-free while cravings continue has required effort. How have the cravings been showing up lately?",
+      "exchange_id": "v3_e02",
+      "patient": "They come up on most days, maybe four or five times. The strongest part usually lasts a few minutes. The idea of smoking can stick around longer, though. I notice it most after work, when I am by myself, or when work changes and there is no obvious place to stop.",
+      "stage": "craving_review"
+    },
+    {
+      "controller_key": "withdrawal_and_functioning",
+      "doctor": "How have you been feeling and functioning from day to day?",
+      "exchange_id": "v3_e03",
+      "patient": "On a bad day, I lose my temper faster. I am still sleeping lightly and waking up. If I am tired at work, I read the same thing again and lose where I was. I snack at night, and sometimes I barely eat during a rough workday. My mood drops after a difficult work problem, and I feel anxious and worn out. It is not a severe low mood. I am still doing my job, looking after myself, and keeping up at home. It all takes more out of me.",
+      "stage": "withdrawal_and_functioning"
+    },
+    {
+      "controller_key": "substance_and_medication_history",
+      "doctor": "Please update me on alcohol, cannabis, and any medication or nicotine product related to smoking since our last visit.",
+      "exchange_id": "v3_e04",
+      "patient": "I have not returned to drinking every day or using cannabis heavily. I have not started anything new for smoking. I used the nicotine patch for about four days during an earlier quit attempt, but I stopped because the application area itched. There was no serious reaction. I also used nicotine gum inconsistently for about a week, usually three or four pieces a day. It sometimes took the edge off, but it gave me hiccups and made my jaw sore. I never used the nicotine lozenge, varenicline, or bupropion.",
+      "stage": "substance_and_medication_history"
+    },
+    {
+      "exchange_id": "v3_e05",
+      "controller_key": "substance_and_medication_history_followup_1",
+      "stage": "substance_and_medication_history",
+      "doctor": "How did that affect your energy or functioning?",
+      "patient": "I had concerns about mood and sleep with varenicline and bupropion. None of those is part of what I am doing now."
+    },
+    {
+      "controller_key": "medical_and_mood_safety",
+      "doctor": "I want to check both your physical and emotional safety. Since our last visit, have you had an urgent symptom after stopping alcohol or any thoughts of harming yourself or being unable to stay safe?",
+      "exchange_id": "v3_e06",
+      "patient": "I have not had severe shaking, confusion, hallucinations, a seizure, or anything else that seemed medically urgent. I have felt overwhelmed and exhausted, but I have not wanted to harm myself or die. I feel safe, and I can take care of myself.",
+      "stage": "medical_and_mood_safety"
+    },
+    {
+      "controller_key": "upstream_plan_opportunity_review",
+      "doctor": "Let us review the work handoff first. What happened when priorities clearly changed or came into conflict?",
+      "exchange_id": "v3_e07",
+      "patient": "One message changed the next deliverable while I was already behind. There was a short gap before I had to start the next thing, so I could do something then. A different meeting added more work and went straight into the next task. There was no pause at all after that one.",
+      "stage": "upstream_plan_opportunity_review"
+    },
+    {
+      "controller_key": "upstream_plan_steps",
+      "doctor": "Walk me through what you did in each of those situations.",
+      "exchange_id": "v3_e08",
+      "patient": "With the message, I wrote the next priority in the notes I already use. I added one sentence about what could wait. The order seemed clear, so I did not ask my manager anything. Then I closed the notes and shut the laptop instead of opening the full list again. After the faster meeting, I did not do those steps. I might have kept one task in my head, but I did not write it down or decide what to leave.",
+      "stage": "upstream_plan_steps"
+    },
+    {
+      "controller_key": "upstream_plan_burden_effect_and_appraisal",
+      "doctor": "The first opportunity was when you completed the shortened handoff. In the second, the handoff was not started because the transition gap was absent, which is a context limitation. How did those two situations affect the rest of your evening?",
+      "exchange_id": "v3_e09",
+      "patient": "The first one was manageable because I knew the priority and had a little time. It did not feel like filling out a worksheet. Work seemed slightly more contained for a while, but I still carried it into the evening. A craving came later anyway. I cannot tell whether writing the note made any difference to smoking, and I did not smoke. In the fast situation, stopping to sort things would have felt like one more job. The idea fit once, when things were clear and slower.",
+      "stage": "upstream_plan_burden_effect_and_appraisal"
+    },
+    {
+      "exchange_id": "v3_e10",
+      "controller_key": "upstream_plan_burden_effect_and_appraisal_followup_1",
+      "stage": "upstream_plan_burden_effect_and_appraisal",
+      "doctor": "How did that affect the work pressure?",
+      "patient": "It did not fit when the meeting ran into the next task or several messages changed things at once. There was simply no room for it, and I still do not know whether it helps much."
+    },
+    {
+      "controller_key": "proximal_plan_opportunity_review",
+      "doctor": "Now tell me about the times when you felt a strong urge to leave after difficult remote work.",
+      "exchange_id": "v3_e11",
+      "patient": "There were two times that seemed relevant. Before one hard remote meeting at home, I kept the keys in their normal place. When the meeting went badly, I caught the agitation before I started heading for the door. On a different evening, I noticed much later. By then, the keys were already in my hand.",
+      "stage": "proximal_plan_opportunity_review"
+    },
+    {
+      "controller_key": "proximal_plan_steps",
+      "doctor": "What did you do when you noticed the urge early, and what happened when you noticed it late?",
+      "exchange_id": "v3_e12",
+      "patient": "The first time, I left the keys alone, stepped away from the screen, and went into another room to change my clothes. I was there for around ten minutes, but I did not time it. It actually felt like a break. The second time, I was already close to the door when I put the keys down. Then I paced. I did not try to recall a phrase or work through every step.",
+      "stage": "proximal_plan_steps"
+    },
+    {
+      "controller_key": "proximal_plan_outcome_and_appraisal",
+      "doctor": "The early episode was when you completed the setting-change plan and felt acceptable, while the door episode was a late, partial interruption. What did you notice afterward in each case?",
+      "exchange_id": "v3_e13",
+      "patient": "After I changed rooms the first time, the urge was not as sharp. I still thought about smoking. Maybe leaving the room helped, or maybe enough time passed after the meeting. I really cannot separate it. After the second one, I paced until I felt less wound up, but I do not know whether pacing was the reason. I did not buy cigarettes or smoke either time. I would not say the plan deserves the credit for that. It worked best as something I could tolerate when I caught the feeling early, stayed home, left the keys alone, and had somewhere else to go.",
+      "stage": "proximal_plan_outcome_and_appraisal"
+    },
+    {
+      "exchange_id": "v3_e14",
+      "controller_key": "proximal_plan_outcome_and_appraisal_followup_1",
+      "stage": "proximal_plan_outcome_and_appraisal",
+      "doctor": "And what happened at home?",
+      "patient": "Once I was at the door, more instructions would have felt like homework. I still do not want a timer, a set phrase, or a rule about texting my sister."
+    },
+    {
+      "controller_key": "lapse_recovery_review",
+      "doctor": "Did anything happen that called for the same-day recovery plan?",
+      "exchange_id": "v3_e15",
+      "patient": "No. Nobody offered me a cigarette, I did not buy any, and I did not smoke. There was nothing to use the recovery steps for. I still sometimes think one cigarette would ruin the whole quit, but that thought did not lead anywhere this week.",
+      "stage": "lapse_recovery_review"
+    },
+    {
+      "controller_key": "lapse_relapse_clarification",
+      "doctor": "Because there was no offer or cigarette, the recovery plan had no opportunity rather than an unsuccessful result. If one cigarette occurred later, I’d describe it as a lapse, meaning a single slip. A relapse would mean smoking moved back toward your previous regular pattern. How does that distinction fit with your concern?",
+      "exchange_id": "v3_e16",
+      "patient": "It fits. My worry is that one cigarette could feel like permission to keep going. I understand that smoking once would not automatically mean I had returned to regular smoking.",
+      "stage": "lapse_relapse_clarification"
+    },
+    {
+      "controller_key": "concrete_recent_pressure_sequence",
+      "doctor": "Please take me through one recent time when smoking began to seem worth considering.",
+      "exchange_id": "v3_e17",
+      "patient": "I was home after a remote meeting. The meeting ended with another priority change, and nobody had made it clear what came first. I was alone and kept reading the message over and over. My chest and shoulders tightened. I felt agitated, low, and anxious about having to drag one more change into the evening.",
+      "stage": "concrete_recent_pressure_sequence"
+    },
+    {
+      "controller_key": "mental_health_sequence_and_meaning",
+      "doctor": "What did you most want or need in that moment?",
+      "exchange_id": "v3_e18",
+      "patient": "I wanted the pressure to stop for a while. I could not get away from the work in my head, and I needed a real break from the screen. I did start criticizing myself for not sorting it out better. I was anxious, overloaded, and stuck with unfinished work.",
+      "stage": "mental_health_sequence_and_meaning"
+    },
+    {
+      "controller_key": "access_offer_and_smoking_action",
+      "doctor": "Tell me what access you had to cigarettes and what you did next.",
+      "exchange_id": "v3_e19",
+      "patient": "No one offered me a cigarette. The nearby shop was open, and the keys were available. This time I remembered before I picked them up. I left the screen, went into another room, and made tea instead of going to the shop. I did not smoke, buy cigarettes, or use any other nicotine.",
+      "stage": "access_offer_and_smoking_action"
+    },
+    {
+      "controller_key": "immediate_effect_warnings_and_coping",
+      "doctor": "What stood out to you about how that episode changed over time?",
+      "exchange_id": "v3_e20",
+      "patient": "After a while, I felt less wound up. Being away from the desk felt more like an actual break. The thoughts about smoking were still there, and nothing about the work had been solved. The priorities were still changed, and the tasks were still unfinished. I cannot tell whether the room, the tea, moving around, the end of the meeting, or just waiting helped most. The tightness in my chest and shoulders came early. So did rereading the message and feeling like I could not remain at the screen.",
+      "stage": "immediate_effect_warnings_and_coping"
+    },
+    {
+      "exchange_id": "v3_e21",
+      "controller_key": "immediate_effect_warnings_and_coping_followup_1",
+      "stage": "immediate_effect_warnings_and_coping",
+      "doctor": "What was happening physically at that point?",
+      "patient": "If the keys are already in my hand, I am much further along and it is harder to stop. Leaving the screen, pacing, changing clothes, and making tea can sometimes settle me somewhat, but none of them makes the craving disappear every time."
+    },
+    {
+      "controller_key": "causal_uncertainty",
+      "doctor": "How are you making sense of the cravings and the other changes you have experienced since stopping cigarettes, alcohol, and cannabis together?",
+      "exchange_id": "v3_e22",
+      "patient": "The craving for cigarettes is connected to quitting cigarettes. Anxiety was already part of my life before I stopped. I cannot sort out what is behind the sleep, mood, or concentration problems. Nicotine withdrawal could be involved, but so could stopping alcohol and cannabis, work stress, poor sleep, not eating enough, or the mental-health problems I already deal with. Alcohol and cannabis do not make me want a cigarette directly now. I do not know how long any of this will last.",
+      "stage": "causal_uncertainty"
+    },
+    {
+      "exchange_id": "v3_e23",
+      "controller_key": "causal_uncertainty_followup_1",
+      "stage": "causal_uncertainty",
+      "doctor": "And after that?",
+      "patient": "If something changes after stopping alcohol, I am also unsure when it would need medical attention."
+    },
+    {
+      "controller_key": "prior_attempts_and_current_concern",
+      "doctor": "When you compare this period with your earlier attempts to stop smoking, what concerns you most now?",
+      "exchange_id": "v3_e24",
+      "patient": "I have tried several times before. A cigarette still feels like a quick way to interrupt whatever I am feeling, and that part has not changed. I am most worried that the cravings will keep hanging around until one terrible evening makes smoking feel worth the risk. I do not want quitting to turn into another complicated project.",
+      "stage": "prior_attempts_and_current_concern"
+    },
+    {
+      "controller_key": "tentative_formulation_off_table_ack",
+      "doctor": "You ruled out adding another work task, and I do not want to keep bringing it back. What is the main condition a better plan needs to meet?",
+      "exchange_id": "v3_e25",
+      "patient": "On an overloaded workday, the plan has to feel like less work, not more.",
+      "stage": "shared_decision_after_prior_rejection"
+    },
+    {
+      "controller_key": "initial_planning_options",
+      "doctor": "Based on what you described, let’s keep the plan simple. Use your normal work list to choose one doable action when the task starts to feel blocked. If the step is not practical or safe, skip it rather than force it. We’ll use the next visit to decide whether this helped, added work, or needs replacing. Could you see yourself trying that when the cue comes up?",
+      "exchange_id": "v3_e26",
+      "patient": "I am still doubtful that writing in my notes has much to do with whether I smoke. Please keep this between us rather than involving anyone else.",
+      "stage": "initial_planning_options"
+    },
+    {
+      "controller_key": "work_plan_revision",
+      "doctor": "You’re right that the earlier version asked too much, so let’s simplify it. At the first stuck point, open the work tool you already use and start one clearly defined action. If the situation does not allow it, leave the step for that occasion. At our next conversation, we’ll review how well it fit and what happened afterward. Does that feel simple enough to test once or twice?",
+      "exchange_id": "v3_e27",
+      "patient": "I understand why you suggested it, but adding another work step is not workable for me. At a busy point in the day, the plan should clarify one move rather than create a new process.",
+      "stage": "work_plan_revision"
+    },
+    {
+      "controller_key": "exit_plan_revision_and_limited_acceptance",
+      "doctor": "You’ve identified too many moving parts. Let’s keep only the most workable step. If the urge first feels physical, use the brief body-based step you chose before deciding what to do next. When the step would create a problem, do not force it; simply notice that it did not fit. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Does that keep the plan within the limits you wanted?",
+      "exchange_id": "v3_e28",
+      "patient": "That sounds manageable. I can work with one short breathing or movement pause.",
+      "stage": "exit_plan_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "Let’s leave it there. Take only the small action we agreed on. The next visit is about whether it was usable, not whether you did it perfectly.",
+  "patient_close": "That feels manageable. I can focus on the short movement step and leave the rest alone. We can decide afterward whether it is worth keeping."
+}

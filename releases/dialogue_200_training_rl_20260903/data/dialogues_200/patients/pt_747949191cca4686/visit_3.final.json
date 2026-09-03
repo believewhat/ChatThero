@@ -1,0 +1,150 @@
+{
+  "patient_id": "pt_747949191cca4686",
+  "profile_id": "pt_747949191cca4686",
+  "difficulty": "hard",
+  "visit_id": 3,
+  "pairs": [
+    {
+      "controller_key": "opening_interval_review",
+      "doctor": "Tell me how smoking and the plan went over the past two weeks.",
+      "exchange_id": "v3_e01",
+      "patient": "I did use the steps. At first, I had a couple of days with around sixteen to eighteen cigarettes. Then work got intense, and I drifted back toward my usual amount. There was also one evening that almost turned into a very heavy smoking night.",
+      "stage": "opening_interval_review"
+    },
+    {
+      "controller_key": "current_smoking_state",
+      "doctor": "Please describe your current smoking pattern, including your recent cigarette use and any nicotine products.",
+      "exchange_id": "v3_e02",
+      "patient": "I am still smoking every day. Most days it is about twenty cigarettes, and on the worst workdays it reaches twenty-four or twenty-five. I have not had a full day without smoking. I smoked about twenty minutes ago, and my first cigarette is still ten to fifteen minutes after I wake up. I have not vaped or used cigars, smokeless tobacco, nicotine pouches, or any other nicotine product.",
+      "stage": "current_smoking_state"
+    },
+    {
+      "controller_key": "current_pattern_and_cues",
+      "doctor": "How does the pull to smoke change across your usual routines and more pressured moments?",
+      "exchange_id": "v3_e03",
+      "patient": "Coffee, the commute, breaks at work, meals, and leaving work still set it off without much thought. Sometimes the cigarette is already lit before I really register choosing it. Work-stress cigarettes feel more pressing. If I am alone in the evening, tired from poor sleep, and looking at a nearly empty pack, I can start thinking about the store very quickly.",
+      "stage": "current_pattern_and_cues"
+    },
+    {
+      "controller_key": "withdrawal_and_related_symptoms",
+      "doctor": "What happens for you when you put off a cigarette?",
+      "exchange_id": "v3_e04",
+      "patient": "The urge comes and goes in waves, but sometimes it takes over what I am thinking about. I get fidgety and irritable. Focusing gets harder, and I end up reading the same thing again. My sleep is broken, and I eat more snacks, but I cannot tell how much is nicotine and how much is stress.",
+      "stage": "withdrawal_and_related_symptoms"
+    },
+    {
+      "controller_key": "functioning",
+      "doctor": "How are you getting through your daily responsibilities with the fatigue and distraction?",
+      "exchange_id": "v3_e05",
+      "patient": "I am keeping up with work and the basic things at home. I feel worn down and scattered, but I can still function.",
+      "stage": "functioning"
+    },
+    {
+      "controller_key": "work_plan_review",
+      "doctor": "There were two qualifying work situations, and you carried out the work step both times. What followed when you used it?",
+      "exchange_id": "v3_e06",
+      "patient": "The first time, I got clear on the problem and sent it to the person who needed to handle it. My head felt less crowded for a while. The second issue barely went anywhere. I put off one cigarette after the first one, but I smoked it later anyway. I could do the step, but it took extra effort and did not consistently affect my smoking.",
+      "stage": "work_plan_review"
+    },
+    {
+      "controller_key": "evening_plan_review",
+      "doctor": "You also used the planned interruption on both selected evenings. Please tell me what happened.",
+      "exchange_id": "v3_e07",
+      "patient": "The first evening, I took my shoes off, put the keys farther away, waited ten minutes, and had a shower. I did not go straight to the store, and I never bought another pack that night. I did keep smoking from the pack I already had. The other time, moving around indoors eased the tight feeling a little, but I still went to the store. I smoked more than I normally do, though I did not stay up smoking nonstop all night.",
+      "stage": "evening_plan_review"
+    },
+    {
+      "controller_key": "spare_pack_review",
+      "doctor": "How did keeping no spare pack work in everyday life?",
+      "exchange_id": "v3_e08",
+      "patient": "For most of the first week, I did not have an extra pack at home. It helped once when the evening could have gotten out of hand. Still, seeing the pack run low made me anxious because then the store felt like the obvious next move. I kept a spare for part of the second week. That was easier to live with, although it also meant cigarettes were easier to reach.",
+      "stage": "spare_pack_review"
+    },
+    {
+      "controller_key": "deferred_plans_and_history",
+      "doctor": "Please update me on the support and smoking-cessation aids that had remained optional.",
+      "exchange_id": "v3_e09",
+      "patient": "I did not call my sister because I still do not want her checking up on whether I smoke. I used no cessation medicine or nicotine product. Years ago, I took varenicline for about a week. It made me nauseated and gave me very vivid dreams, and I could not tell if it helped. I have never used bupropion, a nicotine patch, nicotine gum, or nicotine lozenges.",
+      "stage": "deferred_plans_and_history"
+    },
+    {
+      "controller_key": "concrete_recent_sequence",
+      "doctor": "Walk me through the hardest recent evening from the first thing you can remember.",
+      "exchange_id": "v3_e10",
+      "patient": "Work had been rough, with a deadline changed late and a lot left unfinished. I had slept badly, and I came home to an empty place. I kept going over the work issue, and then I saw that I was running low on cigarettes. I honestly do not know whether the work stress or the lonely feeling hit first. I was restless, exhausted, sad, and annoyed. My chest had that same tight feeling I get with stress. I wanted the pressure to stop for a few minutes and needed something different to think about.",
+      "stage": "concrete_recent_sequence"
+    },
+    {
+      "controller_key": "recent_sequence_action_and_effect",
+      "doctor": "Please continue the sequence through what happened afterward.",
+      "exchange_id": "v3_e11",
+      "patient": "I already had cigarettes in the pack I was carrying. No one offered me one. I smoked pretty fast, then put my shoes on and headed toward the store because I was afraid of running out. I caught what I was doing, turned back, removed my shoes, and moved around indoors. The cigarette took the edge off the tightness for a few minutes and distracted me. Moving around pulled my attention elsewhere and brought the urge down some. It did not fix the deadline, being alone, feeling sad, sleeping badly, or still wanting relief.",
+      "stage": "recent_sequence_action_and_effect"
+    },
+    {
+      "controller_key": "near_escalation_clarification",
+      "doctor": "This was not a relapse because you had already been smoking daily. It was a near-escalation: you smoked, began the trip that could have led to more cigarettes, and then interrupted the store-purchase sequence. How well does that description match what happened?",
+      "exchange_id": "v3_e12",
+      "patient": "That fits. I had one cigarette and nearly went to get more, but I turned back before the store. It scared me because the night could have become much worse very easily.",
+      "stage": "near_escalation_clarification"
+    },
+    {
+      "controller_key": "new_or_changed_factors",
+      "doctor": "What has changed in the circumstances surrounding your smoking since the last visit?",
+      "exchange_id": "v3_e13",
+      "patient": "Work is just as unpredictable, nights alone are still difficult, and I am not sleeping much better. I have had a few drinks, but there has been no binge night in the past month. I have not brought anyone else into this. I still do not want required phone calls or daily contact.",
+      "stage": "new_or_changed_factors"
+    },
+    {
+      "controller_key": "safety_review",
+      "doctor": "Please tell me about any physical or emotional safety concerns that have come up.",
+      "exchange_id": "v3_e14",
+      "patient": "The chest tightness has only shown up with stress as far as I can tell. I have not noticed it during exertion. Walking and moving indoors did not worsen it or make me dizzy. I have had no shortness of breath or fainting. I have not thought about harming myself, and I am able to keep myself safe.",
+      "stage": "safety_review"
+    },
+    {
+      "controller_key": "reasons_and_readiness",
+      "doctor": "How are you thinking now about changing your smoking?",
+      "exchange_id": "v3_e15",
+      "patient": "The reasons are still there. I hate cigarettes controlling so much of my day, the smell bothers me, and the cost bothers me. I especially do not want a stressful stretch to end with me chain-smoking again. Sometimes the work step gave my mind a little room, and moving around helped me turn away from buying more. But I am still close to my usual smoking pattern. So yes, something helped, just not enough to make me say I am quitting right now.",
+      "stage": "reasons_and_readiness"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "My understanding is that two pathways continue to overlap. Routine cues and easy access support automatic smoking with coffee, commuting, work breaks, meals, and leaving work, sometimes before you notice a decision. A more urgent pathway appears when unpredictable work, poor sleep, loneliness, sadness, an unstructured evening, and bodily tension accumulate. We still cannot determine precisely how much comes from nicotine, stress, or poor sleep. What would you change in that understanding?",
+      "exchange_id": "v3_e16",
+      "patient": "That sounds close. Some cigarettes happen so automatically that I cannot blame every one on my mood. The ones during pressure feel harder to resist. When the pack is low, the idea of going to the store starts almost by itself. Moving around was more useful after the first cigarette, when I was close to getting another pack. The work step sometimes quieted my head, but I would resent it if it became one more duty.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "initial_options_and_objection",
+      "doctor": "I do not recommend adding more effort across the whole day. You would stop after no more than three minutes, use no worksheet or new record, and involve someone only when genuine work communication is needed. To address the automatic pathway earlier, you would take your coffee to a different practical location on two naturally occurring coffee occasions, finish it there, and then make your own decision about smoking. You would keep the pack with you, and there would be no requirement to run out, discard cigarettes, delay a purchase, reduce your overall smoking, or use a nicotine product. How does this recommendation land with you?",
+      "exchange_id": "v3_e17",
+      "patient": "The work part still feels like homework, even at three minutes. When everything is overloaded, I do not want one more instruction to remember. Drinking coffee somewhere else could also put cigarettes in my head even more.",
+      "stage": "initial_options_and_objection"
+    },
+    {
+      "exchange_id": "v3_e18",
+      "controller_key": "initial_options_and_objection_followup_1",
+      "stage": "initial_options_and_objection",
+      "doctor": "Which boundary matters most for this plan?",
+      "patient": "I do not want the pack moved, and I do not want any delay around buying cigarettes because running low already makes me anxious."
+    },
+    {
+      "exchange_id": "v3_e19",
+      "controller_key": "initial_options_and_objection_followup_2",
+      "stage": "initial_options_and_objection",
+      "doctor": "What do you want us to leave out?",
+      "patient": "Most of all, neither piece can become a hidden promise that I will not smoke."
+    },
+    {
+      "controller_key": "material_revision_and_limited_acceptance",
+      "doctor": "Your objections are about burden, anxiety, and preserving your choice, and they fit what happened during the last two weeks. There will be no checkpoint, exercise, timer, note, tracking, or catch-up task. You may take the coffee to a different practical place from your usual smoking location, finish it there, and then decide for yourself whether to smoke. There will be no waiting period, purchase delay, access restriction, cessation medicine, nicotine product, tracking, or abstinence promise. Are you willing to try this narrower recommendation?",
+      "exchange_id": "v3_e20",
+      "patient": "I can do one actual work handoff if the right situation comes up, as long as there is no separate checkpoint or note. I can try having coffee somewhere different twice too. I want to leave out the added requirements and keep the plan simple. We can talk about what happened afterward, but I do not expect my whole smoking pattern to shift right away.",
+      "stage": "material_revision_and_limited_acceptance"
+    }
+  ],
+  "doctor_close": "We have agreed on a deliberately small two-week experiment, not a quit attempt. You will not need to move the pack, delay a purchase, or promise not to smoke. A missed or late-noticed cue will tell us about timing and fit rather than personal failure. At follow-up, we will separately review whether a real work issue moved, whether the embedded action was less burdensome, what occurred during the two coffee situations, and whether the setting affected awareness or timing.",
+  "patient_close": "Yes, that is what I agreed to. I will try the small steps without treating them as a promise to quit, and in about two weeks I will tell you honestly what happened."
+}

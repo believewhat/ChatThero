@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_b82857e13670772f",
+  "profile_id": "pt_b82857e13670772f",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "controller_key": "opening_and_current_status",
+      "doctor": "Good to see you. Where would you like us to start today?",
+      "exchange_id": "v1_e01",
+      "patient": "Staying stopped from smoking. It has been thirty-eight days without cigarettes or any, but cravings still come out of nowhere sometimes.",
+      "stage": "opening_and_current_status"
+    },
+    {
+      "controller_key": "previous_nicotine_use",
+      "doctor": "Tell me what your smoking pattern was like before you stopped.",
+      "exchange_id": "v1_e02",
+      "patient": "Only cigarettes. Most days it was five, sometimes six. The first was usually within about forty-five minutes after I woke up, though not the minute I got out of bed.",
+      "stage": "previous_nicotine_use"
+    },
+    {
+      "controller_key": "other_tobacco_and_nicotine",
+      "doctor": "What other tobacco or, if any, were you using then?",
+      "exchange_id": "v1_e03",
+      "patient": "None.",
+      "stage": "other_tobacco_and_nicotine"
+    },
+    {
+      "controller_key": "abstinence_effects",
+      "doctor": "What has been different in your body or mood since you stopped?",
+      "exchange_id": "v1_e04",
+      "patient": "The urges are the main thing. I get a bit snappy now and then, and a strong craving can make me fidgety for a few minutes. It does not feel like serious anxiety. Mostly my mood has been all right.",
+      "stage": "abstinence_effects"
+    },
+    {
+      "controller_key": "sleep_concentration_appetite_and_function",
+      "doctor": "How are you managing day to day since stopping?",
+      "exchange_id": "v1_e05",
+      "patient": "Pretty normally. I had one rough night, but otherwise sleep is okay. I can concentrate, although some work takes me longer. Maybe I am eating more snacks. I cannot tell if that is from quitting or just being home more. I am still getting work and home stuff done. I snapped at my partner once, but it has not kept me from functioning.",
+      "stage": "sleep_concentration_appetite_and_function"
+    },
+    {
+      "controller_key": "prior_attempts_and_aid_history",
+      "doctor": "What previous attempts or treatment experiences have you had related to stopping smoking?",
+      "exchange_id": "v1_e06",
+      "patient": "This is the first time I have really tried to quit. I had said before that I should stop, but I never actually tried or made a plan with a doctor. I took a prescription cessation medication for something else for around three months. It seemed fine, and I do not remember any big side effects, but I was not taking it to quit smoking.",
+      "stage": "prior_attempts_and_aid_history"
+    },
+    {
+      "controller_key": "current_concern",
+      "doctor": "What feels most risky about the cravings at this point?",
+      "exchange_id": "v1_e07",
+      "patient": "I worry that one awful day, or just one cigarette, could pull me back into smoking regularly. I do not want those thirty-eight days to be for nothing.",
+      "stage": "current_concern"
+    },
+    {
+      "controller_key": "recent_near_lapse_context",
+      "doctor": "Walk me through a recent craving that felt especially difficult, starting with what happened beforehand.",
+      "exchange_id": "v1_e08",
+      "patient": "Three days ago, after work, an email came in saying a deadline had been brought forward. I read it while I was parked in my driveway. Instead of going into the house, I just sat there.",
+      "stage": "recent_near_lapse_context"
+    },
+    {
+      "controller_key": "recent_near_lapse_experience",
+      "doctor": "What was going on for you as you sat there?",
+      "exchange_id": "v1_e09",
+      "patient": "My shoulders had gone tight. I was irritated and felt boxed in by all the work. The thought in my head was, 'I need five minutes away from this.' Smoking felt familiar, like a way to get that pause. I knew it would not do anything about the deadline.",
+      "stage": "recent_near_lapse_experience"
+    },
+    {
+      "controller_key": "recent_near_lapse_access_and_outcome",
+      "doctor": "What happened next?",
+      "exchange_id": "v1_e10",
+      "patient": "I did not have cigarettes, and no one was there offering one. There is a corner shop nearby, and I thought about driving over. I did not go, buy anything, or smoke. I went indoors, drank some water, and messaged my sister. After ten or fifteen minutes, the craving eased.",
+      "stage": "recent_near_lapse_access_and_outcome"
+    },
+    {
+      "controller_key": "recent_near_lapse_review",
+      "doctor": "You got through that without smoking even though the work problem had not gone away. Looking back, what stands out?",
+      "exchange_id": "v1_e11",
+      "patient": "I was less wound up once the urge dropped, but the deadline and the work were exactly the same. I had started making little deals with myself and thinking about driving past the shop. Sitting there reading that email again and again was part of it too.",
+      "stage": "recent_near_lapse_review"
+    },
+    {
+      "controller_key": "previous_pattern_and_existing_coping",
+      "doctor": "How did you respond to that kind of work pressure when you smoked, and what has helped since you stopped?",
+      "exchange_id": "v1_e12",
+      "patient": "I used to step outside for a cigarette. It felt like a break for a few minutes, then I came back and the work was still there. Now a walk can help. Sometimes I text my sister. Even just waiting ten minutes works better than I thought it would.",
+      "stage": "previous_pattern_and_existing_coping"
+    },
+    {
+      "controller_key": "contextual_factors",
+      "doctor": "What else was part of the situation that day?",
+      "exchange_id": "v1_e13",
+      "patient": "Nothing social. I was by myself, nobody else was smoking, and I had not been drinking.",
+      "stage": "contextual_factors"
+    },
+    {
+      "controller_key": "empathy_and_lapse_education",
+      "doctor": "I would describe that as a near-lapse, not a lapse. Relapse means moving back toward the old regular pattern.",
+      "exchange_id": "v1_e14",
+      "patient": "That is helpful. My mind tends to go straight to, 'One cigarette means I ruined all of it.'",
+      "stage": "empathy_and_lapse_education"
+    },
+    {
+      "controller_key": "safety",
+      "doctor": "Have there been any severe mood changes, concerns about keeping yourself safe, or thoughts of harming yourself or ending your life?",
+      "exchange_id": "v1_e15",
+      "patient": "No, none of that.",
+      "stage": "safety"
+    },
+    {
+      "controller_key": "autonomy_and_boundaries",
+      "doctor": "Before I put the pieces together, what would you not want me to assume?",
+      "exchange_id": "v1_e16",
+      "patient": "Please do not turn it into a lecture or jump straight into talking about a cessation aid. From what I can see, work pressure is the big issue.",
+      "stage": "autonomy_and_boundaries"
+    },
+    {
+      "controller_key": "tentative_formulation",
+      "doctor": "Here is how I am organizing what you have told me. Your sleep, concentration, appetite, and functioning remain mostly intact, with one restless night, some slower work, and possible extra snacking whose cause is uncertain. My current view is that work pressure and the wish to get away from an overwhelming task are central to this episode, while being alone and having a nearby shop increased the risk. What needs correcting in that summary?",
+      "exchange_id": "v1_e17",
+      "patient": "Mostly that is it. Wanting away from the task is at least as important as just feeling stressed. The old quit-aid issue does not seem relevant here. And yes, I do not want this made into something bigger or into a cessation aid conversation.",
+      "stage": "tentative_formulation"
+    },
+    {
+      "controller_key": "formulation_confirmation",
+      "doctor": "That distinction is important. I will frame this as a work-pressure and task-escape pattern, not a problem with your character or evidence of some deeper identity issue. A fitting response needs to do two jobs: reduce the sense of being trapped where the work can actually be clarified, and interrupt the short path from rereading the email in the car to thinking about the shop. Work may be one trigger rather than the only trigger because we have not fully explored mornings, ordinary breaks, social situations, or future high-pressure days. I will recommend a concrete, limited sequence rather than expecting you to design one on the spot.",
+      "exchange_id": "v1_e18",
+      "patient": "Good. That sounds more useful than sitting there arguing with myself about whether I should want a cigarette.",
+      "stage": "formulation_confirmation"
+    },
+    {
+      "controller_key": "initial_upstream_option",
+      "doctor": "I recommend starting the sequence at work when a deadline changes or you notice yourself repeatedly reading the same message. The first version would be an eight-minute block at your desk before leaving. Keep the email and your usual task list open. Name the piece of work affected, separate what is fixed from one part you can control, and select one specific work block for the next working period. If the scope is truly unclear, send one short, factual question to the person responsible for the deadline. If it is already clear, do not add unnecessary messages. Once you have one next step, stop sorting and leave.",
+      "exchange_id": "v1_e19",
+      "patient": "So the point is to shift the work situation a little, not only settle me down.",
+      "stage": "initial_upstream_option"
+    },
+    {
+      "controller_key": "initial_upstream_details",
+      "doctor": "Right. This part is only for an actual deadline change or an obviously trapped and overloaded work moment, not every routine craving. It would last eight minutes, with no more than one planned twenty-five-minute work block afterward when the workday allows it. If nothing seems controllable, enter one visible next action in the work system you already use and stop rather than carrying the email into the car and continuing to circle around it.",
+      "exchange_id": "v1_e20",
+      "patient": "I can see the idea. Eight minutes might still feel like one more assignment when the day is already bad, though.",
+      "stage": "initial_upstream_details"
+    },
+    {
+      "controller_key": "initial_proximal_option",
+      "doctor": "The second part of the same sequence begins if the warning pattern reaches the car. At the first bargaining thought, the idea of taking the shop route, or repeated rereading of the email, close the work email while you are safely parked. If you still have to drive home, use a safe route that avoids the shop when one is available. Keep your attention on driving and do not handle the phone while the car is moving. Once home, take a ten-minute walk in a safe, familiar place before going back to unfinished work. The walk is there to give you a genuine transition break, which has helped before, rather than to prove your willpower.",
+      "exchange_id": "v1_e21",
+      "patient": "A real break would help. I just do not want a rule saying I have to do that at the end of every workday.",
+      "stage": "initial_proximal_option"
+    },
+    {
+      "controller_key": "initial_proximal_details",
+      "doctor": "It would not be a daily rule and would not apply to every mild craving. Use it only when the stronger sequence appears: bargaining, thinking about the shop route, or getting stuck over the email in the car. Contacting your sister remains optional support; she would not be asked to monitor you. At review, I would separate whether smoking or purchasing occurred, how quickly you left the car, and whether the urge became shorter or less forceful.",
+      "exchange_id": "v1_e22",
+      "patient": "It makes sense to use it when those warning signs show up. I am still not comfortable with my sister being pulled in every time.",
+      "stage": "initial_proximal_details"
+    },
+    {
+      "controller_key": "objection",
+      "doctor": "Your sister does not need to be part of the routine. The recommendation connects one brief step for the unfinished work with another step for access and the first minutes of the stronger urge. It does not assume work is your only trigger. What part still feels impractical?",
+      "exchange_id": "v1_e23",
+      "patient": "The work step could turn into another chore, especially if I have to keep records, and then I would probably dodge it. I also do not want to walk or text my sister whenever a craving pops up. I need help for the occasional really bad day, not a daily thing I can fail at.",
+      "stage": "objection"
+    },
+    {
+      "controller_key": "material_revision_upstream",
+      "doctor": "That concern changes the recommendation. A plan meant to reduce overload should not create another standard hanging over you. I am shortening the desk step to five minutes and removing all tracking. Use it only after a real deadline change or when you catch yourself repeatedly reading the same message and feeling trapped. With the email and your existing task system in front of you, identify the affected work, separate the fixed demand from one controllable piece, and choose either one next action or one factual clarification. Then stop. You are not expected to solve or finish the entire assignment before leaving.",
+      "exchange_id": "v1_e24",
+      "patient": "Five minutes, and only when the deadline really changes, feels a lot more doable.",
+      "stage": "material_revision_upstream"
+    },
+    {
+      "controller_key": "material_revision_proximal",
+      "doctor": "I am narrowing the car portion as well. Your sister will not be in the default sequence, and there will be no daily walk. If you still need to drive, take a safe route away from the shop when possible, keep your attention on the road, and leave the phone alone while moving. When the break ends, return to the next work action rather than reconsidering whether to smoke. How does that revised version land with you?",
+      "exchange_id": "v1_e25",
+      "patient": "That is different enough. I could do the short desk thing the next time a deadline moves, and save the car steps for a truly bad day. I cannot say I will walk or text every time. And I definitely cannot promise the cravings will disappear.",
+      "stage": "material_revision_proximal"
+    },
+    {
+      "controller_key": "final_plan_boundaries_and_fit",
+      "doctor": "Those limits belong in the plan. The five-minute work step applies only to a changed deadline or a clearly recognized trapped-work episode. If you cannot find a controllable piece, place one visible next action in your current work system and stop. We will drop or revise that step if it stretches toward fifteen minutes, worsens rumination or confusion, replaces doing the next action, or starts feeling like a judgment of your worth. How does that plan sound to you?",
+      "exchange_id": "v1_e26",
+      "patient": "I can agree to trying it within those limits. I am not saying it will go perfectly, and I am not saying work is the only thing that could set me off.",
+      "stage": "final_plan_boundaries_and_fit"
+    },
+    {
+      "controller_key": "final_plan_outcomes",
+      "doctor": "When we review the desk step, I will look for whether you identified one next action before leaving, spent less time in the car rereading the message, and had a clearer sense of what could happen next. We will also examine whether you left the car sooner, movement toward the shop felt less automatic, and the urge became shorter or less commanding even if it remained present. We will check whether the walk or audio break gave you the brief pause that smoking used to provide. How does that plan sound to you?",
+      "exchange_id": "v1_e27",
+      "patient": "Okay. I can just describe what happened instead of treating the whole thing like I passed or failed.",
+      "stage": "final_plan_outcomes"
+    },
+    {
+      "controller_key": "same_day_lapse_boundary",
+      "doctor": "That would be a lapse, and it would matter because continuing could become more likely, but it would not erase the thirty-eight days or prove the entire plan had failed. When safe and feasible, do not buy the next pack. Then identify the earliest warning sign and the point where the sequence opened, and use the revised work or car response at the next similar cue. You could contact your sister if you wanted support, but that would remain your decision. The aim would be to return to not smoking that same day rather than waiting for another week or a new quit date.",
+      "exchange_id": "v1_e28",
+      "patient": "That takes some of the disaster feeling out of it. If it happened, I could deal with it that day instead of deciding all thirty-eight days had vanished.",
+      "stage": "same_day_lapse_boundary"
+    },
+    {
+      "controller_key": "limited_acceptance",
+      "doctor": "Then the agreed plan is limited to specific cues. After a changed deadline or a clearly trapped-work episode, use the five-minute desk step. If the stronger sequence appears around the car, close the email while parked, use a safe route away from the shop when possible, and take one ten-minute walk or indoor audio break. Your sister remains optional and is not monitoring you. You are not promising complete relief from cravings, a walk or text after every urge, or that work pressure explains every future trigger. Nothing has been concluded about effectiveness because you have not used this plan yet.",
+      "exchange_id": "v1_e29",
+      "patient": "Yes, that is what I am agreeing to. I will try the five-minute step when a deadline moves and use the car routine on one of the really difficult days. No promise that every craving stops, or that I walk or message my sister each time.",
+      "stage": "limited_acceptance"
+    },
+    {
+      "controller_key": "natural_close",
+      "doctor": "The thirty-eight days still count, and this does not depend on a perfect response. We will review it in seven days or at your next visit, whichever happens first. We will look separately at how work went, what happened during the urge sequence, whether any smoking occurred, and whether the replacement break gave you the kind of pause you were seeking. If any step does not fit, we will change the step rather than decide that you simply did not try hard enough.",
+      "exchange_id": "v1_e30",
+      "patient": "All right. I will give it a try that way and tell you what actually happened.",
+      "stage": "natural_close"
+    }
+  ],
+  "doctor_close": "The thirty-eight days still count, and this does not depend on a perfect response. We will review it in seven days or at your next visit, whichever happens first. We will look separately at how work went, what happened during the urge sequence, whether any smoking occurred, and whether the replacement break gave you the kind of pause you were seeking. If any step does not fit, we will change the step rather than decide that you simply did not try hard enough.",
+  "patient_close": "All right. I will give it a try that way and tell you what actually happened."
+}

@@ -1,0 +1,220 @@
+{
+  "patient_id": "pt_a6977ffeb3960294",
+  "profile_id": "pt_a6977ffeb3960294",
+  "difficulty": "medium",
+  "visit_id": 1,
+  "pairs": [
+    {
+      "exchange_id": "v1_e01",
+      "controller_key": "opening",
+      "stage": "opening",
+      "doctor": "It is good to meet you. What feels most important for us to discuss today?",
+      "patient": "I want help staying away from cigarettes. I have quit, but the cravings still scare me. I have been getting through them with nicotine pouches, mainly Zyn."
+    },
+    {
+      "exchange_id": "v1_e02",
+      "controller_key": "current_cigarette_status",
+      "stage": "current_cigarette_status",
+      "doctor": "When did you last smoke a cigarette?",
+      "patient": "It was about three weeks ago, on a Saturday morning before grocery shopping. I have not had one since then."
+    },
+    {
+      "exchange_id": "v1_e03",
+      "controller_key": "baseline_smoking_pattern",
+      "stage": "baseline_smoking_pattern",
+      "doctor": "Please take me through an ordinary day of smoking before you quit.",
+      "patient": "Most days, it was twelve to fifteen cigarettes. A really bad workday could push it close to twenty. The first one usually came with coffee, around twenty or thirty minutes after I woke up."
+    },
+    {
+      "exchange_id": "v1_e04",
+      "controller_key": "other_nicotine_or_tobacco",
+      "stage": "other_nicotine_or_tobacco",
+      "doctor": "Tell me about all of your tobacco and nicotine use since you stopped smoking, including how often you use Zyn.",
+      "patient": "I have not smoked or used cigars or chewing tobacco. With the pouches, it depends. On a bad craving day, I probably use three to five. I do not keep an exact count. I just put one in when an urge hits."
+    },
+    {
+      "exchange_id": "v1_e05",
+      "controller_key": "withdrawal_craving",
+      "stage": "withdrawal_craving",
+      "doctor": "What have you noticed in yourself since giving up cigarettes?",
+      "patient": "The cravings keep rolling back in. Morning and after meals make sense, but sometimes one shows up in the evening without an obvious reason. I am also quicker to get irritated with people. Not all day, just more easily than usual."
+    },
+    {
+      "exchange_id": "v1_e06",
+      "controller_key": "withdrawal_symptoms",
+      "stage": "withdrawal_symptoms",
+      "doctor": "Beyond the cravings, how has the adjustment affected you?",
+      "patient": "That first week, I was restless and barely sleeping. Sleep is mostly better, though I still wake earlier than I used to. By the afternoon, my mind can get foggy, and I catch myself reading the same email again. I snack a little more too. When a craving comes, I feel tense, but I would not call myself depressed."
+    },
+    {
+      "exchange_id": "v1_e07",
+      "controller_key": "functioning_and_safety",
+      "stage": "functioning_and_safety",
+      "doctor": "Your body is still adjusting while you are keeping up with daily life. How has this affected your ability to function and stay safe?",
+      "patient": "I am still going to work and taking care of what needs to get done. Sometimes I am slower, and I snapped at my partner once. I felt bad afterward. I have not missed work, I do not feel unsafe, and I have not thought about hurting myself or anyone else. It is hard, but it does not feel out of control."
+    },
+    {
+      "exchange_id": "v1_e08",
+      "controller_key": "prior_quit_attempt",
+      "stage": "prior_quit_attempt",
+      "doctor": "What experience have you had with quitting before now?",
+      "patient": "I tried once last year. I lasted about a month, maybe five weeks, before I started again during a very rough period. This quit has gone better up to now, but what happened before is still in my head."
+    },
+    {
+      "exchange_id": "v1_e09",
+      "controller_key": "prior_cessation_aid_history",
+      "stage": "prior_cessation_aid_history",
+      "doctor": "Please tell me which quit-smoking medicines or nicotine-replacement products you used during that earlier attempt. I am asking about your history rather than suggesting a change today.",
+      "patient": "I did not use nicotine patches, gum, or lozenges. I took varenicline, the prescription quit-smoking tablet, for a while. I have never taken bupropion."
+    },
+    {
+      "exchange_id": "v1_e10",
+      "controller_key": "prior_medication_effects",
+      "stage": "prior_medication_effects",
+      "doctor": "Please walk me through your experience with varenicline from the time you started it until you stopped.",
+      "patient": "I took it on most days for around six weeks. There were a few missed doses, but I was generally taking it. The cravings did not feel as sharp, and quitting seemed easier. If I took it without food, I sometimes got nauseated, and I had a few vivid dreams. Nothing serious, though. I stopped because I felt steady, not because the medicine was too much for me. This time, I have not used a prescription tablet or nicotine replacement. It has only been the pouches."
+    },
+    {
+      "exchange_id": "v1_e11",
+      "controller_key": "prior_relapse_context",
+      "stage": "prior_relapse_context",
+      "doctor": "It sounds discouraging to have smoking return after more than a month, especially when varenicline had softened the cravings. What was going on when you smoked that first cigarette?",
+      "patient": "Work was awful then. We had a deadline, I kept staying late, and my partner was gone for several days. I was hardly sleeping. The exact day is fuzzy because that whole stretch ran together."
+    },
+    {
+      "exchange_id": "v1_e12",
+      "controller_key": "prior_lapse_setting_and_access",
+      "stage": "prior_lapse_setting_and_access",
+      "doctor": "How did you come to have a cigarette available that night?",
+      "patient": "I had just come out of work late. A coworker was standing outside smoking and offered me one. I had not bought any. I heard myself say yes before I had really thought it through."
+    },
+    {
+      "exchange_id": "v1_e13",
+      "controller_key": "prior_lapse_preceding_state",
+      "stage": "prior_lapse_preceding_state",
+      "doctor": "What was happening inside you just before you accepted it?",
+      "patient": "I was exhausted but still wound tight. My jaw was clenched, and I wanted my brain to stop working on the deadline for a minute. I remember thinking, \"I only need to make it through tonight.\" I was not sitting there deciding to become a smoker again."
+    },
+    {
+      "exchange_id": "v1_e14",
+      "controller_key": "prior_lapse_immediate_effect",
+      "stage": "prior_lapse_immediate_effect",
+      "doctor": "How did smoking it affect the next few minutes and the situation you were facing?",
+      "patient": "For a little while, I slowed down and felt less keyed up. It kept my hands busy and gave me an excuse to stand outside. The deadline and the unfinished work were still there, and I was still short on sleep. The calmer feeling did not last very long."
+    },
+    {
+      "exchange_id": "v1_e15",
+      "controller_key": "prior_relapse_escalation",
+      "stage": "prior_relapse_escalation",
+      "doctor": "Tell me how smoking developed from there.",
+      "patient": "The following morning, I stopped at a gas station and bought a pack. I told myself I would smoke only one. By that afternoon, I had already had several. Within two or three days, I was back to around ten to twelve a day. It built fast, even if it was not completely immediate."
+    },
+    {
+      "exchange_id": "v1_e16",
+      "controller_key": "lapse_relapse_education",
+      "stage": "lapse_relapse_education",
+      "doctor": "We would call the offered cigarette a lapse, meaning a brief return to smoking. The relapse was the later movement back toward your former regular pattern after you bought the pack and continued over the next few days. That first cigarette was important, but it did not cancel the month you had already spent without smoking.",
+      "patient": "I can see the difference. Back then, once I smoked the first one, I told myself I had blown the quit. After that, I did not see a reason to stop again until I felt ready for a whole new attempt."
+    },
+    {
+      "exchange_id": "v1_e17",
+      "controller_key": "prior_warning_signs",
+      "stage": "prior_warning_signs",
+      "doctor": "When you look back now, what signs showed that you were becoming vulnerable?",
+      "patient": "I was not sleeping, I kept working late on my own, and I said \"just one\" to myself more than once. I also quit texting my partner because I did not want to explain how stressed I was. Buying the pack should have set off alarms, but at the time I just kept going."
+    },
+    {
+      "exchange_id": "v1_e18",
+      "controller_key": "previously_helpful_coping",
+      "stage": "previously_helpful_coping",
+      "doctor": "What helped you make it through difficult moments during that earlier quit?",
+      "patient": "Varenicline took some of the physical bite out of the urges. A walk after work could help, and sometimes calling my partner got me through the worst ten minutes. When work became bad, I stopped doing those things regularly."
+    },
+    {
+      "exchange_id": "v1_e19",
+      "controller_key": "current_episode_transition",
+      "stage": "current_episode_transition",
+      "doctor": "Previously, a coworker's offer was followed by access to an entire pack. Your cravings now may not unfold in exactly the same way. Please take me through a recent urge that felt especially strong.",
+      "patient": "Sunday night was probably the worst recent one. I had finished dinner and then opened a work email about a report that was still not done. My partner was showering, so it was quiet in the apartment. I was tired already."
+    },
+    {
+      "exchange_id": "v1_e20",
+      "controller_key": "current_episode_body_and_meaning",
+      "stage": "current_episode_body_and_meaning",
+      "doctor": "What did you notice as that urge took hold?",
+      "patient": "My jaw tightened, and I got restless, like I had to get up and move. I would put the urge at about eight out of ten. First I thought, \"I need something to take the edge off.\" Then the idea of walking to the store came up. It was partly about needing a pause, but the physical cigarette craving was definitely there."
+    },
+    {
+      "exchange_id": "v1_e21",
+      "controller_key": "current_episode_access_and_action",
+      "stage": "current_episode_access_and_action",
+      "doctor": "Walk me through the access you had to cigarettes and what you did next.",
+      "patient": "There were no cigarettes in the apartment or the car, and nobody was offering me one. The store is only about five minutes away. I used a Zyn pouch and walked out to the mailbox instead. I never went to the store, and I did not smoke."
+    },
+    {
+      "exchange_id": "v1_e22",
+      "controller_key": "current_episode_effect",
+      "stage": "current_episode_effect",
+      "doctor": "You stayed away from the store and did not smoke during an eight-out-of-ten urge. How were you doing after the pouch and the walk?",
+      "patient": "After ten or fifteen minutes, the urge was closer to a four. I was not as restless. I still felt tense, though, and the report was still sitting there unfinished. It did not fix anything about work. It just got me past acting on the craving."
+    },
+    {
+      "exchange_id": "v1_e23",
+      "controller_key": "current_episode_warning_signs_and_coping",
+      "stage": "current_episode_warning_signs_and_coping",
+      "doctor": "What helped you recognize the risk and get through that period without smoking?",
+      "patient": "I kept reading the same paragraph, and I started negotiating with myself about going to the store. Having the pouch close by helped with the physical urge. The walk got me away from sitting there staring at the email. Waiting seemed important too, because the craving lost some strength as the minutes passed."
+    },
+    {
+      "exchange_id": "v1_e24",
+      "controller_key": "current_risk_and_ambivalence",
+      "stage": "current_risk_and_ambivalence",
+      "doctor": "Tell me how smoking, urges, and pouch use have gone since this quit began.",
+      "patient": "I have not had a cigarette or even a puff. On Friday, I drank one beer and felt an urge, but I used a pouch and it went away. I am most afraid that one terrible workday will end up like last time. The pouches help, but I also wonder whether I am just keeping the nicotine habit going. Then again, I do not want to give up something that is helping me stay away from cigarettes."
+    },
+    {
+      "exchange_id": "v1_e25",
+      "controller_key": "tentative_formulation",
+      "stage": "tentative_formulation",
+      "doctor": "I want to summarize what I have heard, and you can correct me. In the recent Sunday episode, fatigue and work tension again accompanied a strong physical urge, but you had no cigarette immediately available. Fatigue, sleep loss, overload, managing a difficult period alone, less contact with your partner, a direct offer, and convenient access through a store or pack can increase the chance that smoking begins. What would you revise in that summary?",
+      "patient": "Most of it fits. I would put the physical craving ahead of the work stress. Stress gives it room to come in, but I can feel the nicotine urge in my body. Also, when my partner was away, I did not exactly feel isolated. I was just dealing with everything by myself. Right now, the pouches are more than some habit I happen to have. On Sunday, one helped me avoid smoking. And last time, it was not as if the first cigarette decided everything by itself. I had one, then bought a pack, and over the next few days I slid back into my old routine."
+    },
+    {
+      "exchange_id": "v1_e26",
+      "controller_key": "agreed_formulation",
+      "stage": "agreed_formulation",
+      "doctor": "That correction is important. The recurrent craving you feel in your body is the chief immediate barrier, while fatigue, tension, and unfinished work make it harder to tolerate. Sunday unfolded differently. No cigarette was available, and the delay, movement away from the email, and passage of time helped you remain smoke-free without solving the work problem. What would you change in that summary?",
+      "patient": "Yes. That matches it. The craving in my body is what worries me most."
+    },
+    {
+      "exchange_id": "v1_e27",
+      "controller_key": "initial_planning",
+      "stage": "initial_planning",
+      "doctor": "A smaller plan fits what you described better. Use your normal work list to choose one doable action when the task starts to feel blocked. When the step would create a problem, do not force it; simply notice that it did not fit. Next time, we’ll focus on whether the plan was easy to use and whether it changed the sequence at all. Would that be realistic to try before we meet again?",
+      "patient": "I would rather move away from adding another work step. At the cue where the work pressure starts, I can only use something that stays simple."
+    },
+    {
+      "exchange_id": "v1_e28",
+      "controller_key": "shared_decision_after_objections",
+      "stage": "shared_decision_after_objections",
+      "doctor": "Those responses tell us to leave out adding another work task. Before considering anything else, what would make the next plan feel usable?",
+      "patient": "At the point where I am already stuck, I need something I can begin without organizing the whole problem."
+    },
+    {
+      "exchange_id": "v1_e29",
+      "controller_key": "limited_acceptance",
+      "stage": "limited_acceptance",
+      "doctor": "You can leave the plan open, or consider body-focused exercises because it fits the limit you just set. We’ve narrowed this to one manageable plan. At the first sign of physical restlessness, try one short movement or breathing pause if the setting allows it. When the step would create a problem, do not force it; simply notice that it did not fit. Next time, we’ll review whether it was usable and what happened with smoking. Does any part of that still need to change before we finish?",
+      "patient": "The workable piece is trying the brief movement or breathing step once. I do not want to add anything else to it yet."
+    },
+    {
+      "exchange_id": "v1_e30",
+      "controller_key": "natural_close",
+      "stage": "natural_close",
+      "doctor": "That expectation is realistic. You do not need to settle your entire future today. This week, the priority is to protect the time you have already spent without cigarettes and learn which points in the sequence can be changed, without requiring the cravings to vanish.",
+      "patient": "That seems fair. I will try the shorter plan and find out how it goes. I am not counting on the cravings disappearing."
+    }
+  ],
+  "doctor_close": "That gives us a clear place to finish. Keep to the one step we discussed. We’ll review whether the step fit the moment.",
+  "patient_close": "That seems realistic enough. I can try the limited physical reset when the cue actually comes up. We can review whether it was usable rather than whether I did it perfectly."
+}

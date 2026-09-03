@@ -1,0 +1,129 @@
+{
+  "patient_id": "pt_1434706369901370",
+  "profile_id": "pt_1434706369901370",
+  "difficulty": "hard",
+  "visit_id": 5,
+  "pairs": [
+    {
+      "controller_key": "interval_opening_and_current_smoking_state",
+      "doctor": "Bring me up to date on your smoking and what happened with the limited plan from our last visit.",
+      "exchange_id": "v5_e01",
+      "patient": "There has not been much change. I still smoke on most days, usually around seven cigarettes, or eight to ten if work runs late. I did the quick check by myself, and I tried the coffee thing one evening. I did not try to quit. My last cigarette was about 45 minutes ago, and the first one is still usually within 30 to 60 minutes after I wake up. I want to stop before smoking settles in even more, but I am not making a promise about never smoking.",
+      "stage": "interval_opening_and_current_smoking_state"
+    },
+    {
+      "controller_key": "withdrawal_functioning_and_safety",
+      "doctor": "Tell me what you have noticed in your body, mood, daily functioning, and safety when you put off smoking.",
+      "exchange_id": "v5_e02",
+      "patient": "The body craving is still the biggest thing. If I wait, I get restless and wound up, my jaw tightens, and I become short-tempered. Thinking takes longer too. I catch myself reading the same thing again. I am still getting through work and things at home. Sleep has mostly been fine, except I woke up once recently. I have been snacking a little more, but I cannot tell if that has anything to do with smoking. I am driving safely. I have not thought about hurting myself or anyone else, and I can function and keep myself safe.",
+      "stage": "withdrawal_functioning_and_safety"
+    },
+    {
+      "controller_key": "quit_aid_and_nicotine_history",
+      "doctor": "Tell me about any quit medication, nicotine product, or tobacco product you have used recently or during earlier attempts.",
+      "exchange_id": "v5_e03",
+      "patient": "I have not started anything new. Cigarettes are still the only tobacco product I use. I am not vaping or using nicotine gum, lozenges, pouches, chewing tobacco, snuff, or any other nicotine product. I have never tried a nicotine patch, nicotine gum, a nicotine lozenge, varenicline, or bupropion. Usually I have tried to quit cold turkey. Walking, water, and telling my partner helped a bit before, although I stopped using those things consistently when work got rough.",
+      "stage": "quit_aid_and_nicotine_history"
+    },
+    {
+      "controller_key": "decision_check_v2_review",
+      "doctor": "What happened when you had the private moment to check your direction?",
+      "exchange_id": "v5_e04",
+      "patient": "I did it once at home when everything was quiet. I reminded myself why I want to stop, and I admitted that the physical craving worries me and that I do not want extra pressure. What I came up with was that I am getting ready, not trying to quit yet. I did not pick a date. It was quick. I did not argue with myself, give myself a score, write it down, or tell anyone. It cleared things up a little, although I am still unsure about dealing with the craving. It did not bother me or feel pushy.",
+      "stage": "decision_check_v2_review"
+    },
+    {
+      "controller_key": "decision_check_appraisal",
+      "doctor": "What effect, if any, did that private check have afterward?",
+      "exchange_id": "v5_e05",
+      "patient": "It did not change the craving or how many cigarettes I smoke. It just helped me put words to where I am. I am moving toward getting ready, but I still do not know if or when I will actually quit. So, a little clearer, yes. Nothing dramatic.",
+      "stage": "decision_check_appraisal"
+    },
+    {
+      "controller_key": "home_coffee_v2_opportunity_and_steps",
+      "doctor": "Walk me through what you did on the evening when you used the after-dinner coffee plan.",
+      "exchange_id": "v5_e06",
+      "patient": "It came up one night after dinner. I had finished a few things and was having coffee, and I had already held off on smoking for a while. There was a safe cabinet I could use, so I took the pack off the counter and put it there. Then I had my coffee the usual way and let a normal pause happen. I did not time it, write anything down, bring my partner into it, or start changing meals, boredom, and everything else.",
+      "stage": "home_coffee_v2_opportunity_and_steps"
+    },
+    {
+      "controller_key": "home_coffee_v2_outcome_and_burden",
+      "doctor": "What did you notice as that coffee occasion unfolded?",
+      "exchange_id": "v5_e07",
+      "patient": "The urge kept building. My jaw tightened, I felt restless and keyed up, and I was starting to get irritated. Having the pack put away bought me a little time, and reaching for a cigarette was less automatic because I had to make a decision. Still, the body craving did not ease. I went to the cabinet, got a cigarette, and smoked it. So it helped a little, but it was no cure, and I am not smoking any less overall. I could tolerate it, though it took some effort. It was not unsafe or especially awkward, and I was leaving it out to avoid anything.",
+      "stage": "home_coffee_v2_outcome_and_burden"
+    },
+    {
+      "exchange_id": "v5_e08",
+      "controller_key": "home_coffee_v2_outcome_and_burden_followup_1",
+      "stage": "home_coffee_v2_outcome_and_burden",
+      "doctor": "And what happened at home?",
+      "patient": "I just do not want it turned into regular homework."
+    },
+    {
+      "controller_key": "specific_empathy_and_plan_appraisal",
+      "doctor": "You carried out what we had agreed on even while the physical urge remained strong. Did anything about the experience make you wonder whether you had done it wrong?",
+      "exchange_id": "v5_e09",
+      "patient": "No. I did what we had talked about. One normal pause just was not enough for that kind of physical urge. Then I smoked. I do not want that part described as me failing.",
+      "stage": "specific_empathy_and_plan_appraisal"
+    },
+    {
+      "controller_key": "future_lapse_reset_review",
+      "doctor": "Did you have a smoke-free quit attempt followed by a cigarette, which is the situation where the private reset would apply?",
+      "exchange_id": "v5_e10",
+      "patient": "No. I kept smoking, so there was never a new smoke-free stretch followed by one cigarette. I did not use the reset, and there was no pack purchase after anything like that. I still understand the idea. If I stop for a while and then smoke one, that one cigarette does not erase the time I had stopped. Going back to smoking regularly would be a different thing. I could say a few words to myself about what happened, but I would not do a worksheet, keep a detailed log, report to my partner, or agree to monitoring.",
+      "stage": "future_lapse_reset_review"
+    },
+    {
+      "controller_key": "paused_and_completed_prior_plans",
+      "doctor": "What happened with the paused morning practices and the earlier late-work plan?",
+      "exchange_id": "v5_e11",
+      "patient": "I left them alone. I did not restart the body routine or add the walk, and I did not do the late-work plan again. I did not want one more exercise, and I did not want the work thing turned into something I had to keep repeating after I had already tried it.",
+      "stage": "paused_and_completed_prior_plans"
+    },
+    {
+      "controller_key": "changed_context",
+      "doctor": "What has changed in your life, routines, substance use, or health since we last met?",
+      "exchange_id": "v5_e12",
+      "patient": "Not much, really. Work still changes suddenly, goes late, and brings revision messages. A proper break is not always available. At home, coffee, finishing a meal, boredom, and having cigarettes close by still bring up smoking. Socially and health-wise, nothing major has changed. Sleep and snacking are about the same. I use cannabis sometimes, but to me it is separate from tobacco, and it was not part of the cigarette I am talking about.",
+      "stage": "changed_context"
+    },
+    {
+      "controller_key": "recent_smoking_episode_chain",
+      "doctor": "Please tell me the story of one recent cigarette from the moments before it through smoking it.",
+      "exchange_id": "v5_e13",
+      "patient": "It was the same evening with coffee, after the ordinary pause. The physical pull came first. My jaw was tight, I felt restless and wound up, and I was irritated. There was no big hidden thought. I wanted nicotine and a break I knew I could get. The pack was put away, but I knew exactly where it was and could reach it. I got one out and smoked the whole cigarette.",
+      "stage": "recent_smoking_episode_chain"
+    },
+    {
+      "controller_key": "episode_effects_and_prior_coping",
+      "doctor": "What did you notice before and after that cigarette, including whether anything familiar helped?",
+      "exchange_id": "v5_e14",
+      "patient": "For a few minutes, I was less wound up, and I got the pause I wanted. Then the craving returned. The coffee and the things I had been finishing were still there. Smoking had not fixed any of that. The tight jaw and restlessness had warned me it was building. Water has sometimes helped, and walking has helped some before, but I did not walk that night. The pause bought me a little time. Smoking still seemed like the fastest way to take the edge off.",
+      "stage": "episode_effects_and_prior_coping"
+    },
+    {
+      "controller_key": "patient_supported_meaning",
+      "doctor": "How do you understand that episode in ordinary terms?",
+      "exchange_id": "v5_e15",
+      "patient": "Mostly, my body wanted nicotine. Dinner was over, I had coffee, the cigarettes were still easy enough to get, and I wanted a dependable pause. All of that added up. I do not see some deep reason underneath it, and I do not want smoking turned into a judgment about what kind of person I am. Work makes certain cigarettes harder, but not every cigarette is about work. Also, that little bit of extra time does not mean the whole problem is solved, and smoking afterward does not mean I blew it.",
+      "stage": "patient_supported_meaning"
+    },
+    {
+      "controller_key": "shared_formulation",
+      "doctor": "It gave you modest clarity that you are preparing rather than making a quit attempt, but it did not change craving, smoking, or your uncertainty about handling the physical pull. It did not affect the physical craving, prevent smoking afterward, or change your overall amount. How well does that summary match your experience?",
+      "exchange_id": "v5_e16",
+      "patient": "That is pretty close. I would still put the body craving right at the front. Putting the pack away gave me a bit more room to choose, but it did not change the bigger pattern or make the urge disappear. I was trying, and I do not see the cigarette afterward as something I did wrong. I am getting ready in a general way, but I still have doubts. I am not setting a date or promising that I will quit. Coffee, dinner, easy access, and wanting a reliable pause matter, but there is not one deep explanation for it.",
+      "stage": "shared_formulation"
+    },
+    {
+      "controller_key": "planning_options_and_objection",
+      "doctor": "I recommend that we stop scheduling it. For the active behavior, I recommend one narrower change to the coffee sequence. On one after-dinner coffee occasion, before pouring the coffee or sitting down and before the urge has built, move the pack to an ordinary safe closed place outside the immediate coffee area, but only if doing so is easy. What is your reaction to that recommendation?",
+      "exchange_id": "v5_e17",
+      "patient": "I do not want this to turn back into two things I have to do. The check was fine once, but I will not keep repeating reasons I should quit or prove that I am getting ready. I am glad you are not scheduling it. The coffee idea still sounds like an assignment if I have to set something up or wait a certain amount of time. I can accept that I might still smoke. I can try it without predicting the outcome.",
+      "stage": "planning_options_and_objection"
+    }
+  ],
+  "doctor_close": "You have been clear that the private check and the coffee pause must not become recurring proof or homework. Before the coffee routine starts and before the craving has already built, you may move the cigarettes to an ordinary safe closed place outside the immediate coffee area, but only when that is simple and safe. The morning body sequence and walk remain paused, the late-work plan will not be repeated automatically, and the private reset remains reserved for a future smoke-free quit attempt followed by a cigarette.",
+  "patient_close": "Yes, with those limits. The private check can stay optional if I notice that my direction has really changed, but I will not repeat it on a schedule. I can try the coffee version once if there is an easy, safe place for the pack and it does not start feeling like homework. I want to leave tracking and reminders out. I want to keep the plan private and under my control. I may still smoke, and I do not want that called failure."
+}
